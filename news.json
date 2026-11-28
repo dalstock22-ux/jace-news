@@ -1,18 +1,6 @@
 {
- "updated": "2026-11-28T23:30+09:00",
+ "updated": "2026-11-29T06:52+09:00",
  "items": [
-  {
-   "s": "BBC",
-   "t": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-   "u": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o",
-   "k": "파이살 이슬람: 트럼프의 새로운 관세가 덜 위협적인 이유"
-  },
-  {
-   "s": "CNBC",
-   "t": "Semiconductor chips are the new oil. Here's why",
-   "u": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
-   "k": "반도체 칩이 새로운 석유가 된 이유"
-  },
   {
    "s": "DW",
    "t": "EU-Indonesia trade deal opens new markets, but challenges remain",
@@ -45,9 +33,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "The economic fallout of a data centre hack",
-   "u": "https://economictimes.indiatimes.com/ai/ai-insights/a-data-centre-cyberattack-could-disrupt-an-economy-warns-accentures-harpreet-sidhu/articleshow/136240942.cms",
-   "k": "데이터 센터 해킹의 경제적 파급 효과"
+   "t": "US targets ship for violating Iran port blockade",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/us-targets-ship-for-violating-iran-port-blockade/articleshow/136252649.cms",
+   "k": "이란 항구 봉쇄 위반으로 미국이 선박을 제재 대상에 포함"
   },
   {
    "s": "DW",
@@ -75,9 +63,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Gold, silver rates today: Check prices across brands",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-and-silver-rates-today-november-28-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/136237109.cms",
-   "k": "오늘의 금, 은 시세: 브랜드별 가격 확인"
+   "t": "India beat China to take Women's Asian hockey crown",
+   "u": "https://economictimes.indiatimes.com/news/sports/hockey/india-beat-china-3-1-to-clinch-third-straight-womens-asian-champions-trophy-hockey-title/articleshow/136250917.cms",
+   "k": "인도, 중국을 꺾고 여자 아시아 하키 우승"
   },
   {
    "s": "DW",
@@ -111,9 +99,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Seoul monitoring signs of Kim Jong Un visit to China",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/seoul-monitoring-signs-of-possible-kim-jong-un-visit-to-china/articleshow/136237319.cms",
-   "k": "서울, 김정은 위원장의 중국 방문 징후를 주시"
+   "t": "The economic fallout of a data centre hack",
+   "u": "https://economictimes.indiatimes.com/ai/ai-insights/a-data-centre-cyberattack-could-disrupt-an-economy-warns-accentures-harpreet-sidhu/articleshow/136240942.cms",
+   "k": "데이터 센터 해킹의 경제적 파급 효과"
   },
   {
    "s": "DW",
@@ -144,21 +132,54 @@
    "t": "Failed California billionaire tax proposal gets close look in China tax circles",
    "u": "https://www.scmp.com/business/china-business/article/3376043/failed-california-billionaire-tax-proposal-gets-close-look-china-tax-circles",
    "k": "실패한 캘리포니아 억만장자 세금 제안, 중국 세무계에서 면밀히 검토"
+  },
+  {
+   "s": "Economic Times",
+   "t": "Gold, silver rates today: Check prices across brands",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-and-silver-rates-today-november-28-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/136237109.cms",
+   "k": "오늘의 금, 은 시세: 브랜드별 가격 확인"
+  },
+  {
+   "s": "DW",
+   "t": "Could the Airbus €3 billion loan row reignite a US-EU trade dispute?",
+   "u": "https://www.dw.com/en/could-the-airbus-€3-billion-loan-row-reignite-a-us-eu-trade-dispute/a-79943075?maca=en-rss-en-bus-2091-rdf",
+   "k": "에어버스의 30억 유로 대출 논란이 미-EU 무역 분쟁을 재점화할 수 있을까요?"
   }
  ],
  "metals": [
+  {
+   "s": "IndexBox",
+   "t": "Aluminum Foil Bundle Market To 2035: Convenience Demand Supports Forward Growth - News and Statistics",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdFlyRmlmemNKTDJyaXdlZkluYXJvUVF2Yk00T3BBUDdkcjZiVmFpNjRKQk1qNXFSTEE2eFctX1dZbm1jaDlHSlg5ZmYzVVkyd2h5S2plWHhHRV9zcy05NTBfOWxXVFlOSVNJbDQxTUMyZUJvYS15Z1JBMW1aZlVBZTVwQVNHZnFKNFJzMkIzbVBldFdQaU1QOEF2N3VFdkNwNERqTnpvZll1Q0JxUmpDNDdMMWV0cE5pcU5mTkdXWjZBUQ?oc=5",
+   "k": "2035년까지의 알루미늄 호일 번들 시장: 편의성 수요가 향후 성장을 뒷받침 - 뉴스 및 통계",
+   "d": "2026-11-29"
+  },
+  {
+   "s": "Spherical Insights",
+   "t": "Panama’s Cobre Panamá Process: Can a New Operating Framework Unlock Copper Investment and Supply?",
+   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcTE1NTdtVUpNUEdZNW1xX096b2ZHSUJwLXJZdzNXSUdtaFVQN3A0SFkwaG82Z01yUTV3MzVJQWFvMnVWLVI0S3JUSFJESVRkUWRESDJzOXlseDZyUmhzRjhzY1dUY1JIaUZKcnlkWDR6R0tSd09NNklWWndydGJMRkJQOEQ5WU53M1g4QXRGNDZiZTJ1dzh3a003RjVxM1JCU20wY1UxLUQtbEM0TEtkTGZwMmZheGhfX0cwbWgyN1d3VHB0ODExdV9JeV8?oc=5",
+   "k": "파나마의 코브레 파나마 공정: 새로운 운영 체계가 구리 투자 및 공급을 촉진할 수 있을까?",
+   "d": "2026-11-29"
+  },
+  {
+   "s": "Xinhua",
+   "t": "Feature: Second life for a flooded Zambian copper mine",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VN3RZUkR0NU9nalBteGRXTDJNZWNpRG9naUlOS2t4LW5nM0lFRXZ2UzFGQXhQTnVEZ1hoN21KbV95ckc4UFJvMnpybUxZcGpCN0JSbjhsUU1selNWellTMEZOVVR1NUpnQlp1TWRlLTNWMC15dFBUUm8weUM?oc=5",
+   "k": "특집: 침수된 잠비아 구리 광산에 새로운 생명을 불어넣다",
+   "d": "2026-11-29"
+  },
+  {
+   "s": "Traders Union",
+   "t": "Luke Gromen: Copper and silver prices must rise for U.S. buildout projections",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNW4xelVIM0ZTdzdYUUdCQ2J0bXRLemstMnFDTVZ2emQtalBGenhTZllfLWllU3ExVkRNWmhmejhIUUlYRDVra3lFU19PZ1NjSW5rY3ZIbFkxS21iNFliQ0M2TEpLdkU3US1nbnlMbFJMM2NXV2hjN19DNFZ6dFc1U09Uam5EcUtrNHBGRFdn?oc=5",
+   "k": "루크 그로멘: 미국의 건설 계획을 고려할 때 구리와 은 가격은 상승해야 합니다.",
+   "d": "2026-11-29"
+  },
   {
    "s": "TradingView",
    "t": "Indian recyclers seek zero import duty on aluminium scrap amid EU export curbs",
    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWV9YNWZOcUNWNXJVMXZSZk9ETk9BVzdHVnVHQlpaMnVHM1E4LUEtZE9Hb1JuYzNSVEgwdzdpRGpDWEJJVUVpNnRTZDIyb0ZpZU9rRHRRcnJKU2Z0TXB2VE5ydmp6WjF5TEo1aHVCRmgwT3RlbzZSYjhrQUlkYXgzd28zLVBfcUJaTFZJREhxQXBtWUtMdEJ2d1RGUE9zMlJNSk8xT2F1TlEyZ3h5UDdmNjVBNWdNMVBIazZsbjJORWVLSThrcVUzOFNINDBVQmxnWWxYY0FxNFNlWElVWnpKTHN3?oc=5",
    "k": "EU의 수출 제한 조치 속에서 인도 재활용업체들이 알루미늄 고철에 대한 수입관세 면제를 요구하다",
-   "d": "2026-11-28"
-  },
-  {
-   "s": "ing think",
-   "t": "The Commodities Feed: Oil extends rally as copper rebounds",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWXVsOXA3eHZqb3dZTHBpd3dEX1Q2dEJCTkJvVV9zTHpVd1NxaFVRaG1MYnZQU1hSV1hTbGlucm5yMnFqTmE1ZFdmZGttZFNUYVoxYXNkS3Z3ZmhSeE1jTmk3eXFQQkxJVV9HSkZRZUh0YUNCOWdOYkdMVjVVbkg0eG1ORWk?oc=5",
-   "k": "원자재 피드: 유가는 상승세를 이어가고 구리는 반등",
    "d": "2026-11-28"
   },
   {
@@ -183,13 +204,6 @@
    "d": "2026-11-28"
   },
   {
-   "s": "BigMint",
-   "t": "India: Copper scrap prices remain mixed despite LME recovery",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWmxKY0hzYjdTZVdjU3NsVm9JOFdNcVY1enRnV0JrbWpWaE9leGtRNmlrVFZ1QXp2bWRVTVh2SGJCX19EaEFmT2oyNTRzYkR6UnoxdEZ0TkhZa3FkaXR6WkpjbDh4ZnJBejlSNjE4UXk5QXZicnM5Z1RZMHZnaXBRWFJydGE2bzZIc0FjcmlyU0xNWEQ3WXBMenJCcE13TWZsQmFmVXN4ZVQ?oc=5",
-   "k": "인도: LME 가격 회복에도 불구하고 구리 스크랩 가격은 혼조세 유지",
-   "d": "2026-11-28"
-  },
-  {
    "s": "NAI500",
    "t": "Spot Aluminum Prices Remain Inverted as LME Steps In to Restore Market Order",
    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVnEyc3cyX3VDZkRIdkotYnZUTk0weWozYjRmeHBQVzdfckEta001R2QwOUJvMnR0MDN3aDZQWm4yZFlDQ3p1YXFiNVpUcENRVm4zTU9aQm9fcHp5bHY2eE83S01JeG9HcUNBNkpaOG44anIxSzBOMzItZTQ0RGhXYUFmaFFTYUw4T1FwMTNrYkFZM2l5M1FrUUd1Tkhua21QbThsSXVRZEE3aGxoNmc?oc=5",
@@ -197,24 +211,10 @@
    "d": "2026-11-28"
   },
   {
-   "s": "Shanghai Metals Market",
-   "t": "SMM: Global Copper and Aluminum Industry Chain Supply-Demand Pattern and Price Outlook [Motor Annual Conference]",
-   "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZFB0cE4zSmQ4bVFzaENTTWlIbW9NX2dCOG9hMGUtdDB0MzZNcW0xSjVOZ3pUQjV6VUJ2d3ktNDZCMTVhMlVwdENUeXBxYmE3MnY4ZWloMkxzeHJBVU1OQ3FwX0FYRVZfbVpWbm5CQ3pfNmJfR05EbFdIdVgwYkliTWt5bmJjZmV6WTZIRHhOQUJGLTJEUm1KWDNoT1FvNHBETXZ0RnZ6ODREWExUVGYwMGhOWUNiZThnOWllUFlwaGdQMGxfMjZQSGlNSUE1WUhiM0ZBOHFMWm42V2w1b0M1eWpuTU5tXy1Bd2pkeC1hd1BUbE9QWG5BQ3AtT0JYT0dPNlN6RUF4MU5QeEZDY1ByN253?oc=5",
-   "k": "SMM: 글로벌 구리 및 알루미늄 산업 가치 사슬의 수급 패턴 및 가격 전망 [모터 연례 컨퍼런스]",
-   "d": "2026-11-28"
-  },
-  {
-   "s": "Latin Times",
-   "t": "Codelco Copper Output Falls as Accounting Scandal and Asset Write-Downs Deepen Crisis",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb0ZQMzRER1l2OTdnUXFvcmVNekNsZ2Z4VzJHSzItNVRKeHhQdmg5N2IyMlhlVTJ6SU5QNXZwa2NVV1FrQmpaVFQ0N0Jlb1JuLWdTWEdxVERSVG8yQ2p4bnpicUo3dkJMRFBTbkVfaDdQR2VpeHZwa0U3MDVvMlBwQTNJc0xxd2x1?oc=5",
-   "k": "회계 스캔들과 자산 가치 하락으로 위기가 심화되면서 코델코의 구리 생산량 감소",
-   "d": "2026-11-28"
-  },
-  {
-   "s": "Traders Union",
-   "t": "Japan shrines shift roof repairs to steel as copper thefts rise",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTVlRekNTQ3J3ZTRoVUpFUHdvaEtsSUNiY2p5aUxIVjRGcUF5TDRwazZqdXRnUnRCNnJGd0VXekM0T19rN0Z4cG5CZ0dEb0JFQXZHcTVkLTRwbzBneWwyYzliREN2YWNJOUc5Z2pQeXFMM1hLWlVURzIybkZ2MzhMM0cyTlBfYjVkTzdNNGdZdTlVN0kwVW9XNE1n?oc=5",
-   "k": "일본 신사, 동(銅) 도난 증가로 지붕 수리 시 강철 사용으로 전환",
+   "s": "Discovery Alert",
+   "t": "Section 232 Steel Tariffs Moved Mexico’s US Orders to Asia",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmYtV091QlNwVGZVNWVKY19hVmxpRm44R0RQbU0xOXlSX0M2dzFXM09BTVczdEVIX1dwck45Q1NYYkRVMWRwWmxoQnZ1czFoTmtybWlJeVJmQ3hXSjRDclctSjJ5NHZ2RW5RSUZ0NFU2Mkt2Wi1zUEs1ZzlsLUdDcFVrNW8zT19TMHVwQ1RVWUJYelJCSWc?oc=5",
+   "k": "232조 강철 관세로 인해 멕시코의 미국 주문이 아시아로 이동",
    "d": "2026-11-28"
   }
  ]
