@@ -1,17 +1,17 @@
 {
- "updated": "2026-11-30T11:56+09:00",
+ "updated": "2026-11-30T23:26+09:00",
  "items": [
   {
    "s": "BBC",
-   "t": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-   "u": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
-   "k": "유럽의 혹독한 겨울, 에너지 가격 '더욱 상승' 가능성 - 국제에너지기구(IEA) 수장 경고"
+   "t": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+   "u": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o",
+   "k": "재무장관, 1월 인상에 앞서 가구에 에너지 가격 고정 고려 권고"
   },
   {
-   "s": "MarketWatch",
-   "t": "A stock-market bottom could be forming — but the Fed remains a wild card",
-   "u": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-   "k": "주식 시장의 바닥이 형성되고 있을 수 있지만, 연준은 여전히 변수입니다."
+   "s": "Guardian",
+   "t": "Stock markets head for worst month since March; Iraq ‘considers suspending Opec membership’ – business live",
+   "u": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
+   "k": "주식 시장, 3월 이후 최악의 한 달을 맞이하다. 이라크, 'OPEC 회원국 자격 정지'를 고려하다 – 비즈니스 라이브"
   },
   {
    "s": "DW",
@@ -21,28 +21,39 @@
   },
   {
    "s": "Straits Times",
-   "t": "Japan’s October factory output unexpectedly dips after inventory buildup",
-   "u": "https://www.straitstimes.com/business/japans-october-factory-output-unexpectedly-dips-after-inventory-buildup"
+   "t": "India’s GDP growth beats forecasts as consumers keep spending",
+   "u": "https://www.straitstimes.com/business/economy/indias-gdp-growth-beats-forecasts-as-consumers-keep-spending",
+   "k": "인도 GDP 성장률, 소비 지출 지속으로 전망치 상회"
   },
   {
    "s": "Yonhap",
-   "t": "U.S. defense firm Shield seeks to expand autonomous flight partnerships in S. Korea",
-   "u": "https://en.yna.co.kr/view/AEN20261130006300320"
+   "t": "Lee pledges support for software industry to build AI powerhouse",
+   "u": "https://en.yna.co.kr/view/AEN20261130009800315",
+   "k": "이재용, AI 강국을 위한 소프트웨어 산업 지원 약속"
   },
   {
    "s": "Korea Herald",
-   "t": "N. Korean leader Kim Jong-un to make state visit to China 'soon'",
-   "u": "https://www.koreaherald.com/article/10953660"
+   "t": "South Korean, Japanese lawmakers adopt first joint economic resolution",
+   "u": "https://www.koreaherald.com/article/10954420",
+   "k": "한일 의원, 첫 경제 분야 공동 결의안 채택"
   },
   {
    "s": "SCMP",
-   "t": "Why Macau’s gaming tycoon Lawrence Ho bets big on longevity industry",
-   "u": "https://www.scmp.com/business/companies/article/3376118/why-macaus-gaming-tycoon-lawrence-ho-bets-big-longevity-industry"
+   "t": "HKEX adds 7-day repo rate to Swap Connect to hedge against yuan risks",
+   "u": "https://www.scmp.com/business/banking-finance/article/3376326/hkex-adds-7-day-repo-rate-swap-connect-hedge-against-yuan-risks",
+   "k": "홍콩거래소, 위안화 리스크 헤지 목적으로 Swap Connect에 7일물 레포 금리 추가"
   },
   {
    "s": "Economic Times",
-   "t": "Korea's Kim Jong Un to visit China at Xi's invite",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/north-korea-leader-kim-jong-un-to-visit-china-at-xi-jinpings-invitation/articleshow/136278786.cms"
+   "t": "India retains fastest-growing major economy status",
+   "u": "https://economictimes.indiatimes.com/news/economy/indicators/india-retains-worlds-fastest-growing-major-economy-status-with-7-9-q2-growth/articleshow/136295571.cms",
+   "k": "인도, 가장 빠르게 성장하는 주요 경제국 지위 유지"
+  },
+  {
+   "s": "Guardian",
+   "t": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+   "u": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+   "k": "Nvidia의 젠슨 황, 중국 스파이 의혹이 제기된 여성과의 불륜 이후 하원 질의에 직면"
   },
   {
    "s": "DW",
@@ -52,30 +63,39 @@
   },
   {
    "s": "Straits Times",
-   "t": "AEM, subsidiaries and CEO named in US trade secrets complaint; AEM to ‘vigorously defend’ itself",
-   "u": "https://www.straitstimes.com/business/aem-subsidiaries-and-ceo-named-in-us-trade-secrets-complaint-aem-to-vigorously-defend-itself"
+   "t": "Oil heads for first monthly loss in five on Middle East exports",
+   "u": "https://www.straitstimes.com/business/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
+   "k": "중동 수출로 인해 5개월 만에 첫 월간 손실을 기록한 유가"
   },
   {
    "s": "Yonhap",
-   "t": "(2nd LD) N. Korea's Kim to visit China 'soon' at Xi's invitation",
-   "u": "https://en.yna.co.kr/view/AEN20261130003753315"
+   "t": "S. Korea, Indonesia hold economic cooperation talks",
+   "u": "https://en.yna.co.kr/view/AEN20261130004500320",
+   "k": "한국, 인도네시아 경제 협력 회담 개최"
   },
   {
    "s": "Korea Herald",
-   "t": "Industrial output, retail sales, facility investment fall in October triple whammy",
-   "u": "https://www.koreaherald.com/article/10953657"
+   "t": "After $1tr export milestone, Korea Customs Service turns to small exporters",
+   "u": "https://www.koreaherald.com/article/10954413",
+   "k": "1조 달러 수출 고지를 넘어선 한국관세청, 이제 중소 수출업체에 주목"
   },
   {
    "s": "SCMP",
-   "t": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
-   "u": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap",
-   "k": "중국 본토 반도체 패키징 업체 신더, 미국 규제와 AI 붐을 바탕으로 대만과의 기술 격차를 좁히다"
+   "t": "The West won’t admit it, but China’s green factories fill a global void",
+   "u": "https://www.scmp.com/opinion/china-opinion/article/3376153/west-wont-admit-it-chinas-green-factories-fill-global-void",
+   "k": "서방은 인정하지 않겠지만, 중국의 친환경 공장은 전 세계적인 공백을 메우고 있습니다."
   },
   {
    "s": "Economic Times",
-   "t": "Tata Steel-APL Apollo deal to get feedback on Dec 1",
-   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-board-to-meet-on-december-1-to-discuss-shareholders-feedback-on-apl-apollo-deal/articleshow/136271638.cms",
-   "k": "타타 스틸-APL 아폴로 거래, 12월 1일 피드백 예정"
+   "t": "PM Modi hails India's 7.9% Q2 GDP growth",
+   "u": "https://economictimes.indiatimes.com/news/india/india-remains-a-global-bright-spot-pm-modi-hails-7-9-gdp-growth-in-q2-fy27/articleshow/136293866.cms",
+   "k": "모디 총리, 인도의 2분기 GDP 성장률 7.9%에 대해 찬사"
+  },
+  {
+   "s": "BBC",
+   "t": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+   "u": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
+   "k": "유럽의 혹독한 겨울, 에너지 가격 '더욱 상승' 가능성 - 국제에너지기구(IEA) 수장 경고"
   },
   {
    "s": "DW",
@@ -85,32 +105,33 @@
   },
   {
    "s": "Straits Times",
-   "t": "Emerging markets will overtake developed economies by 2034, report says",
-   "u": "https://www.straitstimes.com/business/emerging-markets-will-overtake-developed-economies-by-2034-report-says",
-   "k": "보고서에 따르면 신흥 시장이 2034년까지 선진국을 추월할 것이라고 합니다."
+   "t": "China’s factory activity extends decline as slowdown spreads",
+   "u": "https://www.straitstimes.com/business/chinas-factory-activity-extends-decline-as-slowdown-spreads",
+   "k": "경기 둔화가 확산되면서 중국의 제조업 활동이 계속 하락세"
   },
   {
    "s": "Yonhap",
-   "t": "Seoul in close communication with Beijing over N. Korean leader's trip to China: Cheong Wa Dae",
-   "u": "https://en.yna.co.kr/view/AEN20261130004951315"
+   "t": "(5th LD) N. Korea's Kim to embark on trip to China, starting Monday at earliest",
+   "u": "https://en.yna.co.kr/view/AEN20261130003756315",
+   "k": "(5번째 LD) 북한의 김정은, 이르면 월요일부터 중국 방문 시작"
   },
   {
    "s": "Korea Herald",
-   "t": "[Man-Ki Kim] Who speaks for a trillion-dollar Korea?",
-   "u": "https://www.koreaherald.com/article/10952992",
-   "k": "[김만기] 1조 달러 규모의 한국을 대표하는 사람은 누구인가?"
+   "t": "Korea Customs Service steps up war against drugs",
+   "u": "https://www.koreaherald.com/article/10954372",
+   "k": "관세청, 마약과의 전쟁 강화"
   },
   {
    "s": "SCMP",
-   "t": "China’s corporate scions are concentrated in Hong Kong and Shenzhen: report",
-   "u": "https://www.scmp.com/business/companies/article/3376188/chinas-corporate-scions-are-concentrated-hong-kong-and-shenzhen-report",
-   "k": "중국의 기업 가문 후계자들은 홍콩과 선전에 집중되어 있다: 보고서"
+   "t": "As gold’s strategic appeal grows, China’s SOEs look deeper into Africa",
+   "u": "https://www.scmp.com/economy/policy/article/3376269/golds-strategic-appeal-grows-chinas-soes-look-deeper-africa",
+   "k": "금의 전략적 매력이 커짐에 따라 중국 국유기업들이 아프리카에 더욱 주목하고 있습니다."
   },
   {
    "s": "Economic Times",
-   "t": "OPEC+ set to keep oil output unchanged",
-   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/articleshow/136263005.cms",
-   "k": "OPEC+, 석유 생산량 동결 결정"
+   "t": "Europe's carmakers look to the past to fight Chinese EV",
+   "u": "https://economictimes.indiatimes.com/news/international/business/renault-volkswagen-bmw-stellantis-maruti-suzuki-tata-motors-passenger-vehicles-a-look-into-the-past-europes-carmakers-go-back-in-time-to-fight-chinas-electric-future/articleshow/136137710.cms",
+   "k": "유럽 자동차 제조업체, 중국산 전기차에 맞서기 위해 과거를 돌아보다"
   },
   {
    "s": "DW",
@@ -119,86 +140,82 @@
    "k": "트럼프 대통령의 압박이 거세지는 가운데 이란, 중국 및 러시아와의 관계 균형 유지"
   },
   {
-   "s": "Yonhap",
-   "t": "Foreigners own over 110,000 homes in S. Korea, mostly in greater Seoul area",
-   "u": "https://en.yna.co.kr/view/AEN20261130002900320"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "[Lee Kyong-hee] Momentum for rebuilding inter-Korean relations",
-   "u": "https://www.koreaherald.com/article/10952991",
-   "k": "[이경희] 남북관계 재건의 모멘텀"
-  },
-  {
-   "s": "SCMP",
-   "t": "Chinese heavy-machinery giants XCMG, Sany deploy driverless, electric fleets in global push",
-   "u": "https://www.scmp.com/business/china-business/article/3376048/chinese-heavy-machinery-giants-xcmg-sany-deploy-driverless-electric-fleets-global-push",
-   "k": "중국 중장비 대기업 XCMG, Sany, 글로벌 시장 공략을 위해 무인 전기차량 도입"
+   "s": "Straits Times",
+   "t": "Japan’s October factory output unexpectedly dips after inventory build-up",
+   "u": "https://www.straitstimes.com/business/japans-october-factory-output-unexpectedly-dips-after-inventory-buildup",
+   "k": "재고 증가로 인해 일본의 10월 공장 생산량이 예상치 못하게 감소"
   }
  ],
  "metals": [
   {
-   "s": "Mining Magazine Australia",
-   "t": "Caravel Minerals eyes funding for major WA copper mine",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3hiOGgzYlVPWVEwakhUdzFWNHk3aTcxLTBMM1pnM1JWZnB5WTdWTjB5ZWpLT3MwUTZUazVrU19SdUxUOEdHaXpXM01FOXplS1pXQUtiUTBhZWZsNTZBaDZfN29rTXZZU1dUOEJ3dWFXRXp0a0kwYzJyRE9zMFFiWWNHNGlFaGJBTjMybTVB?oc=5",
+   "s": "kalkine.ca",
+   "t": "Aluminium Near $2,800 as LME Supply Risks Keep Western Buyers Alert",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdFVmWTNQYXo1WV9NR2w3NERpbjQteFdUaDJTS1dnM0pvYkZvNjB5VGltSlU5Tk0tT0pTQ3ZaMjNxUmdFc0RTRzBIN2lXbm9Qcm5yWFZ4dVBfTnpDVXNUQ1dWb3pYZXNVaXp5bm1ZMUJtcHRrNEM1M0pZZXdDQVhpNERMNkN5TDVfSG5QOVVVYW5LbkR6SUxwVTU3Q1pfLVpkWnZBdg?oc=5",
+   "k": "LME 공급 위험으로 서방 구매자들이 경계하는 가운데 알루미늄 가격이 2,800달러에 근접",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "FX News Group",
+   "t": "LME introduces new standardised market data licensing framework",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQnl2U0JLS3V2bHdzQnJJRTlhN1VFZ1dlaUxhcHR3TVN1UVVlVS00cGxSeEMtMGplQV9ENzBQeGZ0R0lXdHFoX2I2emtlZk9UcE5maWd5VTZwM1FvTzcxcGx6cXZxNnBGNDFZZDdYN21sQ1ZYTF82eGM1Y3hfUGJVRUY4cW5zdXVMX2owbW5MTzI2OUt6d2hZcUhUNUM4TUdZc2tEb3ZFU2k1dUtXRmc?oc=5",
+   "k": "LME, 새로운 표준화된 시장 데이터 라이선스 체계 도입",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "ChemAnalyst",
+   "t": "Ero Copper Halts Brazil Mine After Heavy Rain, Faces $2.9M Fine",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVRyN1BTUHdCNG9fSFJDdENxajk1X1JuQTlMSGgwV2tBYkI0VktqVTFFUWEyVjJDeDBEWUdYYndzdHRsaENFRkhzT3lrX1FVYTViOThrd1U5WU4wU21SWkpDeDhCanJiRDFoSHBUZi0yd3pHcl9PbXRuYllLYmFjcFdQY0JQdGJBOXNoWHRlMGFDM283eG52UkxNODlfVVJxQ0VGVmRvV3VqUjczX3hF?oc=5",
+   "k": "Ero Copper, 폭우로 브라질 광산 가동 중단, 290만 달러의 벌금 부과",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "ChemAnalyst",
+   "t": "Caravel Minerals Confirms 70,700 T/Y Copper Output in Major Australia DFS",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaFF1Mm5od2hMX0JhQ1hIM0ZKMWgyT09MQ1Y2WTlPQmxEakJsSVV4X3Q5YnNmOTVTb3JpZzVubTdLajZqZTFJbVk0Mk5HMzhNY29FRllmeGxqdXRGbUYtTDU4Z0dmUmktZjJmRF9FcTVfRXc2RkEyMERQMGo4U0ZqaEd2T00tRjRaMS1wTzhwTk5adm9JVEEtN2FBMmxKMGZWR0FDcHpSeFFBODhhb0lQTVV0R29WbFRB?oc=5",
+   "k": "Caravel Minerals, 호주 주요 DFS에서 연간 70,700톤의 구리 생산량 확인",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "Finimize",
+   "t": "Copper’s Slump Deepens As LME Stockpiles Pile Up",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNXJjSWNnemZaZ1JrQVlMNFloZXdkMFBTbkdjRXdnRkdOWWFMSVJETEF2dkpjREU3UWpYMGlNR3hKbzRON29wMnRLako1ZWdyZnVndmlyMHlNVndmc2RqMTZIMmZNaERTZHp0a2ptLXJ4RkNMWUxuamFYR240c3pkSnh3?oc=5",
+   "k": "LME 재고가 쌓이면서 구리 가격 하락세 심화",
+   "d": "2026-11-30"
+  },
+  {
+   "s": "StreetInsider",
+   "t": "UBS upgrades miners Rio, Antofagasta, Boliden after steep share price falls",
+   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNenhkRlZKa3ZFSXZfcVQ4UVFPa19WT0RaTUVDdjhBNS1RVTVXUHlrZmtTV1pkaEhVVEdYaWtQZ3FjaWdCajhQNlpGdVg4YWVsUlR4X3E1SEZMdk9rUWlfd29QNzhiVFFnWXVxQ1RzeTlkQTZzUXRwcmt6UUlmbG5KbXR2dUdaS1dqSEdSWGM5Zm1HWVZMVnl4VHpGOUl6RGszaXdINjBzQkdmYVRMd0ZNWWp5WVJwdTh6WlBVZldoQmVHSlUtUlNmZEFEaVBwUQ?oc=5",
+   "k": "UBS, 주가 급락 후 리오, 안토파가스타, 볼리덴 광산업체 상향 조정",
    "d": "2026-11-30"
   },
   {
    "s": "Shanghai Metals Market",
-   "t": "Chinese enterprises accelerate aluminum capacity deployment in Indonesia, with a 400,000 mt smelting project planned",
-   "u": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSGFPajFLUWl0RTRoMGdGczZ5ZjVQM1Y2amJ4R2dpejFaanpIVXYwMWVKcDNTUUhScVNqXzZmc0l4Vm1aZGtnRWZNZEFxbjd6QWdYMmxrX1VBMUcxck5GY2Y0bVk0V0NtZ24yZFNFMVpQcmVWZUFMbFBxVzZzYXJSVkdPSXp0QW5BbDVoYm05NUNzWEd2a0FrQUU5UUZRNjJlb2UwbjJCQTBCQ3NuZnQ4NjdlSG9DbFFhNHZIU2RGclZoSzhKdUdNYlRPVEtEYTNlUGMxcXFyUTYzdmg3Z3lPQ0QyczAyRUlsdS1fRGxqekM2ZnBGQmRRaHB1UVhTbWtsc0tGcTFzWWxxaXhHemduN3NTT3dwY1ZW?oc=5",
+   "t": "Dry Season Nears and Hydropower Prices Rise; November Average Primary Aluminum Industry Cost Moves Higher",
+   "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQTGFORDhOZlFfWHJFZjg1M1E1Zm9QYWhPOVRrcUZQdUVhcUZSQUl2TkZnUHdTMGlRX2JsR1ZWamNuMUNjd1YzbE9reUFNckFkNHpfTEctSzRpMjhGVG9FNFJ5TFpsWHg1aEFSci00TS10MTdBM3hmWmdLSktlZkk2R05uWEhpajNFajNDSjJkVldSMnREN3R2QnM3VmFOTWoyTmFpMjJ5QlNEQWhUV0VWdTFUTTFYbU5lRjJJTUlBQmZOcjA4b2Rmd0J3NDRSbVhSMlZ2VW1lT01ldjdyOHpmdHZsVmdlZHlJSGFraTNnaFhWQjJqR2NLMkU5cVdXX2twTEE4VEZjUklKOEFxb1J3?oc=5",
+   "k": "건기가 다가오고 수력발전 가격이 상승함에 따라 11월 평균 1차 알루미늄 산업 비용이 상승했습니다.",
    "d": "2026-11-30"
   },
   {
    "s": "Shanghai Metals Market",
-   "t": "China's Aluminum Ingot Inventory in Three Regions Rises on November 30",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZ2RfYS05c29QYWVEcTk3TXlUOS1iVkRKcGV4MkgwZ3BXNGlXSmZyNnQwdk51aFdnZ3NtTlFTQzMyMXFxWnVTTkxrSWZYdXVla3BJZm1tVXRKRWNodnVJcFh2alhfVHFYWTkxQW9JWmphRndaaHdQZXByUXBETzZvdVA1Z1VFSHpyQ3RHalZaRDhSb0pXV3FuYXhXRkFrZm51MkJBT2pjOHhCZ2VIMGRibmxlQlBIZFZCSWxkVUdHT05JZlk3a2U4TXZ5SWdKOGl3ZXNvU1FzblRoZEJOc3hEdQ?oc=5",
+   "t": "Price difference between A00 aluminum and aluminum scrap compressed again; short-term consolidation pattern continues [Aluminum Scrap Daily Review]",
+   "u": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQUXRXT3Fxbk5LZ3ByandDS3RiRXhZWWdNdTFJTkNJZjdGV1F4SC1mMmhtT3lpbWJodnVqcThnRHZXLWVvTUNibjFVUUthMXc3R2Jxc3FvSDBqQUpyQ1QxOURZbW9FWUhKN196UU94VE8yRW1ZRlNwM0NhQkRXWG14eDlNY0d6UkxPVUNzT0MxYmtNbFZmNW56ck5PYnZmS3JqNWhzb25qWVltVjJpaWRhQ29sbnJOV2J3WE43aFRmTDRULUVCSHEydkV1RDFCTnNfYlg3TmZ6YzN0NXg2TDdDcmNnRFRQTnVUOVpfRUNGbVgwazhSSmNlSkdoUVM4cVp0WDFHeUdKWlR6enUyMkpSOWpTci1oZXpWSktNaEYwcmlrT2VfRnlmd1RKc0NCLXpDQXFQeGMyTTMyaWp2R0F1X3pzczE?oc=5",
+   "k": "A00 알루미늄과 알루미늄 고철 간 가격 차이 다시 축소, 단기 조정 패턴 지속 [알루미늄 고철 일일 리뷰]",
    "d": "2026-11-30"
   },
   {
-   "s": "Shanghai Metals Market",
-   "t": "Precious metals rebound across the board, lifting LME zinc center higher [SMM Morning Meeting Minutes]",
-   "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcUVGQS0wYk10aEdDQldpZkhBSVVzNnBSTklfRWVjR3JlWVFxTzhWS0FGXzVVVWR2c3oyakFZUHRNakdiVkVScHdhSmdYbVoweDVCMElNQmFBVWszRUZCLVdyZGFxUzlKbVlQMW4wTnNLaVdKQ25mRDJ3YnlZNjlLX0M4UkQ0WkR6Q0tuQXRvQTRYcVpCTXNybnJsczRvaURXMG4wYTNjTERMUjF5dlVOSGlfV1I4ckZKY1dEdWZKbG5MUkNFVXd3VklKc28xZmtTYS1CVGl4VThUcUpEZnZyZjBhWFlGaHl6SWcteUZJTnNhZHRCcVRudWExcUEtWmpWWnQzeQ?oc=5",
+   "s": "RailFreight.com",
+   "t": "Ward recycling and GBRf restore Nottingham rail connection for steel industry",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb1hLVEo4X3pEU1RoZUxUOFBFWmZLUUhncFlrRG53Q2tEaHdGX0J4aFUxd2Fxcm92Q1NRb2w3c0o5WHJMQnhaQjFXdVFqUlpIOFEtQ2kyN0JMaGREX1ctX0ptTzRpUzFOa19xTVQ3aGxvbWFkNmpCdEZGNXlGaHFPaHM0bTJsTzVDdVVRV1BNOHlHTEpkeU1sdmNrUjE2bHI5RHM1WXZ5a0xEaVRaeDE4TGdqZDVScU1ialVkU2RMZTB2Rk9EbUNrTQ?oc=5",
+   "k": "Ward Recycling과 GBRf, 철강 산업을 위한 노팅엄 철도 연결 복원",
    "d": "2026-11-30"
   },
   {
-   "s": "Trinidad Guardian",
-   "t": "Scrap metal trade: How the industry operates",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbUtObTVDZHBjRDIyTUh4VE1weVNMVTdPdXR5YVRtSXA3TUpYVWFEdTVzTkw0Y1RZU3c4ZVVaUV9BQkZLaFVJTXFwa2c5dFVJUXBjd04xbkFRbnNlU1JIV1BxOUJ3bGNkNENEbnU0VXhCUDltZTJEMW1GWjYwN1JfR3RKdFM1TUsyZW53TlAzUEhrcmNkc2ItXzNNRmVQdE0?oc=5",
+   "s": "steelnews.biz",
+   "t": "Steel tariffs don’t make a single kilowatt-hour cheaper",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS0NLNkZCUlRzbVB5Nk9OMGwtQnhmVXVKdjBOM0llanU3ME1FSmtmLWRXZk9aTDY5OV9MR0QyNmVjd080VGdwWVV1bGdMX1czWXJaSXF3SDJBM0p5Y0tiWDhabzFVRmN3QVF1bDFuMnY1QmREWmhib0NHajBESjR0ag?oc=5",
+   "k": "철강 관세는 전력 단가를 단 1kWh라도 낮추지 못합니다.",
    "d": "2026-11-30"
-  },
-  {
-   "s": "Proactive Investors Australia",
-   "t": "Copper rallies as Beijing moves to restore investor confidence",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRE1oNEh3Zk00Rk9KNnMxb0VFUFJJQXM1YWF2OEtxbk5HaDBwTW9HMjllY09heHgxNXl6WTZvb2djTnp1eDQ2MzNWQ2FxMGlDalZITFZWQWxZMElsNllaS1IzbkN4cUJlQl9tNnlBcmdfWHowMElfUVJ2X0Rqek43Nm9rSmw1Z2NyS2doYVE1QTVNSFJNX05TNlR0cUt5STgyVEhLdGU5MXVpS1NQSkVnRg?oc=5",
-   "d": "2026-11-30"
-  },
-  {
-   "s": "Mining.com",
-   "t": "Indian recyclers seek zero import duty on aluminum scrap amid EU export curbs",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUVBTN3M3UnRKaHVtY3hzN25fVWFMYkFWTFZOVkVKRzM2SmdrcW1QMXZVNk9iRV9jeksydVA4T1dOZVVKbUMzTEFXSVhRLWVhQk1VVkdseElFcTMydmVSTGhfV19OTEk2dEdWdUtYVWluYUk3MkxSSmFCajM4dzEyWUxBekNrLTYzZENESEQ4aGV2ajBVM2NZNGhfcGtwLUdWaE4yX3dLaXc?oc=5",
-   "k": "인도 재활용 업체들, EU의 수출 제한 조치 속에서 알루미늄 고철에 대한 수입관세 면제 요구",
-   "d": "2026-11-30"
-  },
-  {
-   "s": "Simply Wall St",
-   "t": "How Investors Are Reacting To Freeport McMoRan Stock Copper Price Rebound",
-   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONmNOYWZSLWpUeC1ReG9tNUxpMl9fb1hIQmF4WW1EQ0pwQ3NNWHZ3Zmw3bXJIaDJMRjVaMDhIYjhabDBLMUh2VmZHbmR3clJaelFCcTlxNEdac3lRbjdLejVOZFBITFBYM0lvOXRjV2I2OE1hSGJ5d2FsNWltUjFwRmZLSFhDSFYzOUlHRmdyLXZrUU9MeFVyWF93SlJEYlJVSW02R0l4TGN2eGVCRHVWR2t6c25Eb1h1MGQ3NkRvUS1SbDg4aHNnZEw1QzLSAdIBQVVfeXFMTkExMXA0M2pHcEVLcUZoYnhWS2VmOGZUdk10TFI3dEw0VFkyOFNoMmhhVEp0UDhXRlJGRy1JZWFrUmNCZ05odS0yVWZSQkFNLWwtMmpvSDVrVXhSTnBleGdHQlZOeDFBUXltVV8tVVFrZVNDVmtEZjBXcjBWQ01pZjdTWTJpcUFtV2lXZHhOeEpIYUIySXpVemFuQWZlNFFMQ05aNXFYTW04YWJwbmFBNndiSnRmYm5zbzdTSVlzd3BYRUhoUVlWUmVrV1Qxd2xjd2pB?oc=5",
-   "d": "2026-11-30"
-  },
-  {
-   "s": "Shanghai Metals Market",
-   "t": "Copper Scrap Market Plunges, Supply Tightens Amid Falling Prices and Narrowing Spreads",
-   "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUWp3MU43cDlfTUFxLWlCVlF0Q002NnFKZ05XeElKbHBRbmdFc1BSU2s1WFFxVUw1SHpUem1ReS1XeXczN0tkUndKNnRCdUVBRFdic1RNakk3N0dtMl94T19vakc2U3U1Uld4WnVmNVpwc00wNXlJN0lfUXNtZ2JPM2hFRmhMUWVPSE8zbFRVRVAwQmlvbDk3V2NPa3BpNWkwVXdPb1gwZ0FxbTN6NUE5azBuMk12LTl0X09RMXFfWTNuV1p1NjliY05aZHhRajZFLTJmVlRXZXg2bzZ4czZucHI5Tm90aHNaZFU3YXFRM0NNZw?oc=5",
-   "k": "가격 하락 및 스프레드 축소로 인한 공급 감소 속 고철 시장 급락",
-   "d": "2026-11-29"
-  },
-  {
-   "s": "Autocar Professional",
-   "t": "MRAI Seeks Zero Duty on Aluminium Scrap Imports in Budget 2027-28",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNHpQLTZIb1YzUUI5RC1lcHVOd3padnhGbVlPLTN3QXdxYi14LUE5R19JbFZXY29NSUNBUlpxQmdKZEx3RDRWQ3dXRXVUMkVrMjVfS0lRdGpoc29wSW92U2I5VmZqWFppVUtnV2g3TXZ2d1ZQejlSNmtDZ0pUNE5kLVRFcHJSb25IVEgwZ3JDenhqWmhGMVJadEhPRnlwV1ZSSWx4Mk5R0gGuAUFVX3lxTFB6YzhRSXlqdDdRZXR2WURrOW53WTRaemdPaWlrMGpwMHRaN243UHpOU1ZxcUozZ0lteDNrRmtZYVBQWDJtUmxvczhaRTJsemlreUNiYVJuUGx6N1ZvN2pSejFOd1hRbGljYWdCX1dNM2w5TmlGRXk2T0JiM3JyUEZjNzZENWJkblYza1EyRFlId2Y5d3lMUG5mcWxjSmJEWnJxOEFUamJTQkkwRXBlQQ?oc=5",
-   "k": "MRAI, 2027~2028년 예산안에서 알루미늄 스크랩 수입에 대한 관세 철폐를 요구",
-   "d": "2026-11-29"
   }
  ]
 }
