@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-04T06:49+09:00",
+ "updated": "2026-12-04T20:16+09:00",
  "items": [
+  {
+   "s": "BBC",
+   "t": "OECD upgrades UK growth outlook but says inflation risks remain",
+   "u": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
+   "k": "OECD, 영국 성장 전망 상향 조정했지만 인플레이션 위험은 여전하다고 밝혀"
+  },
+  {
+   "s": "CNBC",
+   "t": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+   "u": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+   "k": "중국 최고급 골프장들이 '최대 규모'의 단속으로 갑자기 폐쇄"
+  },
+  {
+   "s": "Guardian",
+   "t": "‘You could die on your first day’: the miners on Bolivia’s ‘mountain that eats men’",
+   "u": "https://www.theguardian.com/global-development/2026/dec/03/you-could-die-on-your-first-day-the-miners-on-bolivias-mountain-that-eats-men",
+   "k": "‘첫날에 죽을 수도 있다’: 볼리비아의 ‘사람을 잡아먹는 산’에서 일하는 광부들"
+  },
+  {
+   "s": "MarketWatch",
+   "t": "Escaping mold, humidity and toxic metals: 6 celebrities talk about moving to save their health",
+   "u": "https://www.marketwatch.com/story/escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-about-moving-to-save-their-health-2ba814bf?mod=mw_rss_topstories",
+   "k": "곰팡이, 습기, 유독성 금속을 피해: 6명의 유명인이 건강을 지키기 위한 이사에 대해 이야기합니다"
+  },
+  {
+   "s": "DW",
+   "t": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies",
+   "u": "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-bus-2091-rdf",
+   "k": "EU 제재로 러시아 공급이 중단되면서 폴란드의 호박 산업이 생존을 위한 싸움에 직면하다"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Sembcorp unit enters agreement with Malaysia’s Petronas to trade LNG",
+   "u": "https://www.straitstimes.com/business/sembcorp-unit-enters-agreement-with-malaysias-petronas-to-trade-lng",
+   "k": "셈코프 자회사, 말레이시아 페트로나스와 LNG 거래 계약 체결"
+  },
+  {
+   "s": "Yonhap",
+   "t": "(2nd LD) Ambassador Kang says possibility of U.S.-N. Korea dialogue remains",
+   "u": "https://en.yna.co.kr/view/AEN20261204008952315",
+   "k": "(2차 LD) 강 대사, 한미 북한 대화 가능성 여전히 남아 있다고 밝혀"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "National Palace Museum exhibition revisits Korea’s debut on the world stage",
+   "u": "https://www.koreaherald.com/article/10959768",
+   "k": "국립고궁박물관 전시회, 한국의 세계 무대 데뷔를 다시 조명하다"
+  },
+  {
+   "s": "SCMP",
+   "t": "Next on the runway: Boeing could be on verge of new widebody aircraft orders in China",
+   "u": "https://www.scmp.com/economy/china-economy/article/3376821/next-runway-boeing-could-be-verge-new-widebody-aircraft-orders-china",
+   "k": "다음 차례: 보잉이 중국에서 새로운 광동체 항공기 주문을 받을 수 있을 전망"
+  },
+  {
+   "s": "Economic Times",
+   "t": "Pernod Ricard accuses India of breaching UK trade pact",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pernod-ricard-accuses-india-of-breaching-uk-trade-pact-as-britain-criticises-scotch-tariffs/articleshow/136448579.cms",
+   "k": "페르노리카, 인도 정부가 영국과의 무역 협정 위반했다고 비난"
+  },
   {
    "s": "BBC",
    "t": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
@@ -14,46 +74,40 @@
    "k": "중국 전기차 업체, \"1~2년 내 로봇이 가사일을 할 수 있을 것\"이라고 밝혀"
   },
   {
-   "s": "Guardian",
-   "t": "‘You could die on your first day’: the miners on Bolivia’s ‘mountain that eats men’",
-   "u": "https://www.theguardian.com/global-development/2026/dec/03/you-could-die-on-your-first-day-the-miners-on-bolivias-mountain-that-eats-men",
-   "k": "‘첫날에 죽을 수도 있다’: 볼리비아의 ‘사람을 잡아먹는 산’에서 일하는 광부들"
-  },
-  {
    "s": "DW",
-   "t": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies",
-   "u": "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-bus-2091-rdf",
-   "k": "EU 제재로 러시아 공급이 중단되면서 폴란드의 호박 산업이 생존을 위한 싸움에 직면하다"
+   "t": "EU-Indonesia trade deal opens new markets, but challenges remain",
+   "u": "https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-bus-2091-rdf",
+   "k": "EU-인도네시아 무역 협정으로 새로운 시장이 열렸지만, 여전히 과제가 남아 있습니다."
   },
   {
    "s": "Straits Times",
-   "t": "From Batam to China and Vietnam: How Sembcorp took Singapore’s industrial park playbook abroad",
-   "u": "https://www.straitstimes.com/business/from-batam-to-china-and-vietnam-how-sembcorp-took-singapores-industrial-park-playbook-abroad",
-   "k": "바탐에서 중국과 베트남으로: Sembcorp가 싱가포르의 산업 단지 전략을 해외로 전파한 방법"
+   "t": "Australia to see reduced government revenue as economy slows",
+   "u": "https://www.straitstimes.com/business/australia-to-see-reduced-government-revenue-as-economy-slows",
+   "k": "호주, 경기 둔화로 정부 수입 감소 전망"
   },
   {
    "s": "Yonhap",
-   "t": "N. Korean leader returns home after state visit to China: KCNA",
-   "u": "https://en.yna.co.kr/view/AEN20261204000452315",
-   "k": "북한 국무위원장, 중국 국빈 방문 후 귀국: 조선중앙통신"
+   "t": "OECD revises up S. Korea's economic growth outlook for 2026 to 3.8 pct",
+   "u": "https://en.yna.co.kr/view/AEN20261204007300320",
+   "k": "OECD, 2026년 한국 경제 성장률 전망치 3.8%로 상향 조정"
   },
   {
    "s": "Korea Herald",
-   "t": "[Lee Byung-jong] Waiting for Korea's James Bond",
-   "u": "https://www.koreaherald.com/article/10958482",
-   "k": "[이병종] 한국의 제임스 본드를 기다리며"
+   "t": "Cheong Wa Dae denies Korea was left in dark over $2.4b Texas investment",
+   "u": "https://www.koreaherald.com/article/10959651",
+   "k": "청와대, 한국이 24억 달러 규모의 텍사스 투자 건에 대해 어떠한 정보도 받지 못했다는 주장을 부인"
   },
   {
    "s": "SCMP",
-   "t": "China’s ‘national team’ buying limits stock losses but won’t reverse weak earnings: Fidelity",
-   "u": "https://www.scmp.com/business/banking-finance/article/3376687/chinas-national-team-buying-limits-stock-losses-wont-reverse-weak-earnings-fidelity",
-   "k": "중국의 '국가대표팀', 주식 손실을 제한하지만 부진한 실적은 반전시키지 못할 것 - 피델리티"
+   "t": "Chinese EV battery maker Eve Energy to fight Panasonic unit’s US patent claim",
+   "u": "https://www.scmp.com/business/china-evs/article/3376850/chinese-ev-battery-maker-eve-energy-fight-panasonic-units-us-patent-claim",
+   "k": "중국 전기차 배터리 제조업체 이브에너지, 파나소닉 자회사 미국 특허 청구에 맞서다"
   },
   {
    "s": "Economic Times",
-   "t": "Pulses industry calls for import duty waiver",
-   "u": "https://economictimes.indiatimes.com/news/economy/agriculture/el-nino-impact-pulses-industry-calls-for-import-duty-waiver/articleshow/136432653.cms",
-   "k": "콩류 업계, 수입관세 면제 요구"
+   "t": "Anil Agarwal's big gold mine proposal",
+   "u": "https://economictimes.indiatimes.com/news/new-updates/world-doesnt-want-india-to-produce-gold-anil-agarwal-says-india-imports-800-tonnes-of-gold-but-produces-barely-1-tonne-what-he-wants-govt-to-do/articleshow/136447179.cms",
+   "k": "아닐 아가왈의 대규모 금광 개발 제안"
   },
   {
    "s": "BBC",
@@ -69,96 +123,69 @@
   },
   {
    "s": "DW",
-   "t": "EU-Indonesia trade deal opens new markets, but challenges remain",
-   "u": "https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-bus-2091-rdf",
-   "k": "EU-인도네시아 무역 협정으로 새로운 시장이 열렸지만, 여전히 과제가 남아 있습니다."
-  },
-  {
-   "s": "Straits Times",
-   "t": "Oil rises for third day on report of intensified Hormuz clashes",
-   "u": "https://www.straitstimes.com/business/oil-rises-for-third-day-on-report-of-intensified-hormuz-clashes",
-   "k": "호르무즈 해협에서의 충돌 격화 소식에 유가 3일 연속 상승"
-  },
-  {
-   "s": "Yonhap",
-   "t": "N. Korean leader returns home early Friday after state visit to China: KCNA",
-   "u": "https://en.yna.co.kr/view/AEN20261204000400315",
-   "k": "북한 국무위원장, 중국 국빈 방문 후 금요일 이른 시간에 귀국: 조선중앙통신"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "Mistral AI sees physics AI as next competitive edge for Korean automakers",
-   "u": "https://www.koreaherald.com/article/10958013",
-   "k": "Mistral AI, 한국 자동차 제조업체의 차세대 경쟁 우위로 물리학 AI를 주목"
-  },
-  {
-   "s": "SCMP",
-   "t": "Hong Kong rises to No 2 destination globally for mainland Chinese investment: report",
-   "u": "https://www.scmp.com/business/china-business/article/3376686/hong-kong-rises-no-2-destination-globally-mainland-chinese-investment-report",
-   "k": "홍콩, 중국 본토 투자 유치 세계 2위로 부상: 보고서"
-  },
-  {
-   "s": "Economic Times",
-   "t": "US eyes to expand economic opportunities in Assam",
-   "u": "https://economictimes.indiatimes.com/news/india/us-ambassador-sergio-gor-wants-to-expand-economic-opportunities-in-assam-from-a-rs-27000-crore-semiconductor-plant-to-tea-exports-heres-what-the-state-offers/articleshow/136413692.cms",
-   "k": "미국, 아삼 지역의 경제적 기회 확대에 주목"
-  },
-  {
-   "s": "BBC",
-   "t": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-   "u": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo",
-   "k": "의심스러운 중국 스파이 앨리스 황이 젠슨 황에게 엔비디아 채용을 요청했다고 의원이 말함"
-  },
-  {
-   "s": "CNBC",
-   "t": "China restricts exports of humanoid robots — and underlying tech",
-   "u": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-   "k": "중국, 휴머노이드 로봇 및 관련 기술의 수출 제한"
-  },
-  {
-   "s": "DW",
    "t": "German firms eye Africa as global trade shocks hit traditional markets",
    "u": "https://www.dw.com/en/german-firms-eye-africa-as-global-trade-shocks-hit-traditional-markets/a-80047671?maca=en-rss-en-bus-2091-rdf",
    "k": "전 세계 무역 충격이 전통적인 시장에 타격을 주면서 독일 기업들이 아프리카에 주목"
   },
   {
    "s": "Straits Times",
-   "t": "Singapore factory activity rises in November as manufacturers push to fulfil higher orders",
-   "u": "https://www.straitstimes.com/business/spore-factory-activity-rises-in-november-as-manufacturers-push-to-fulfil-higher-orders",
-   "k": "제조업체들이 더 많은 주문을 소화하기 위해 노력하면서 11월 싱가포르의 공장 가동률이 상승"
+   "t": "From Batam to China and Vietnam: How Sembcorp took Singapore’s industrial park playbook abroad",
+   "u": "https://www.straitstimes.com/business/from-batam-to-china-and-vietnam-how-sembcorp-took-singapores-industrial-park-playbook-abroad",
+   "k": "바탐에서 중국과 베트남으로: Sembcorp가 싱가포르의 산업 단지 전략을 해외로 전파한 방법"
   },
   {
    "s": "Yonhap",
-   "t": "S. Korea, U.S. form joint team to counter China, Russia intervention in peninsula conflict: USFK commander",
-   "u": "https://en.yna.co.kr/view/AEN20261203005600315",
-   "k": "한미, 한반도 분쟁에 대한 중국·러시아 개입에 대응하기 위한 합동팀 구성: 주한미군 사령관"
+   "t": "Lee says to find ways to list taekwondo as joint Korean heritage at UNESCO",
+   "u": "https://en.yna.co.kr/view/AEN20261204009300320",
+   "k": "이재용, 유네스코에 태권도를 남북 공동 유산으로 등재할 방안 모색하라고 지시"
   },
   {
    "s": "Korea Herald",
-   "t": "S. Korea relaunches panel to reclaim assets of Japanese colonial-era collaborators",
-   "u": "https://www.koreaherald.com/article/10958567",
-   "k": "한국, 일제 강점기 친일파 재산 환수 위원회 재가동"
-  },
-  {
-   "s": "SCMP",
-   "t": "Mainland Chinese investors shield Hong Kong stocks from AI rout with US$1.5b of dip buying",
-   "u": "https://www.scmp.com/business/china-business/article/3376655/mainland-chinese-investors-shield-hong-kong-stocks-ai-rout-us15b-dip-buying",
-   "k": "중국 본토 투자자들이 15억 달러의 저가 매수로 홍콩 주식을 AI 폭락으로부터 보호하다"
+   "t": "Korean brokerages gear up for 23-hour Wall Street trading",
+   "u": "https://www.koreaherald.com/article/10959617",
+   "k": "한국 증권사, 월스트리트 23시간 거래 준비"
   }
  ],
  "metals": [
   {
-   "s": "Investing.com",
-   "t": "Dr. Copper Is Warning About 2027 – Is the Market Listening?",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTWViQlJYT0h0TGJsZEMzWWJXRDN0VWJkcm5XTENHUWp3eVh3WFhzaHRFWC1LVHJfSWhWdVF0N0d1WVNVUVBsNF81d0dvYzBadHB5SEQ0RmpkRDJtZ0plSWdHazJRbUxNWnhJWUlGQWdPV0szREMxblFrdVA2MHJZQnczWnhZU0R3M3BtbmdFRThMXzdjLU42RFVmYldmb2lwZ2xz?oc=5",
-   "k": "'닥터 구리'가 2027년에 대해 경고하고 있습니다. 시장은 경청하고 있을까요?",
+   "s": "African Mining Market",
+   "t": "Marula Mining begins preliminary work at Kinusi Copper Mine",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbFJ3ZW5CZDBoYnVpSFpZSFpZclRLbk9BUzV2bUpVeTgzYzZUdUVPUzQyQ043Ti1lM3g0cG02YjhremVNR0R5REl2NkluN2dPWVdKZ2Zsc1Jkdk5MTklsbDkyalZVcEZiTlNoRTQ2MWpCLUxtMWhIVXZTaER2Y0MtcHVScXEzeUxod0hMeEhtd3lYazhvSjE3dmlXdVNGTkU?oc=5",
+   "k": "Marula Mining, 키누시 구리 광산에서 예비 작업 개시",
    "d": "2026-12-04"
   },
   {
-   "s": "AL Circle",
-   "t": "A 16% drop in 2025, followed by another decline in Canada's aluminum FRP imports",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR1JTYnpSV19JMEp0c2RLMXlDUDhIWDIwSHhnaEtmc1pXc3RLeF84YkJuWEZ4cGpxX1VWM1Jub3hrRmpmeVo2VmRuMG9KYUxIalZZS0NGbnhsUzZrbVFFQWx6MDVTQUE1b3M1ZTRHclJEdk1wTUdyV1JpZHBPTzVUNTI0ZFQwbmtfWjZKbDNQNUNTU2Ezbm5vUVZCQXFRdG1LYzcxRkQxSVNyTFV2Yk5qSGhtcnlOZw?oc=5",
-   "k": "2025년에 16% 감소한 후 캐나다의 알루미늄 FRP 수입이 다시 감소할 것으로 예상됩니다.",
+   "s": "Business Wire",
+   "t": "WisdomTree Launches Efficient Copper Plus Copper Miners Fund (CPMN)",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcHl3RWUtaDNvbXZhTG10RlBLeUdtOElxWjVmQW1VU2loLXYyYW8yeTVaS3l4NWpjY2RnVE5OUzZjTVhZeWZJc3BCTzNqR095SGE0R2liSjRJVGFZeGtmTzd6TEszT0V2T2xoV2JBcExNV28wVmRwMnNsTFZoVVQ4ZjY3OGpXdFZOWmdRbHpMZjBTZnFuZE5hdHpqZ3U3X1ZXQUhEenVhMU5yWnpiMWpfZkZHRC1zZ2gwaEgtS3dDZw?oc=5",
+   "d": "2026-12-04"
+  },
+  {
+   "s": "Shanghai Metals Market",
+   "t": "[SMM Analysis] Assessing Africa’s Copper Export Costs: SMM Freight Benchmarks for Six Routes",
+   "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNa3F1YnFNMjBXWFJ0SFVhVnFkZGV5NjhJZEpDN2J4M0REMElhenBMYmlVcXRLUFAzdFhRQTdyV29udTVUTG1MNjdUMWk3MUs0RXdkSUpybFcxU0tzUVMzdVN6VXh6WmpkMzRCWGZ3TkRCZGNxSGd6MlpINFpSZWdvaER6M1ZaSWJldWpQYnpvZlV4aWFuanBtR0UyMEQ0dFlVb2ktUW1nYTdtSkxQSnQ1YTVTMmxsMUowamwwdlpGS1BYamJGU1RWM2hrUXRrOHhpR0ZOek04UFlwaHcyamZndjFKYVM4MWxhTmJKT0liWU54X0F2emlVa2p3?oc=5",
+   "k": "[SMM 분석] 아프리카의 구리 수출 비용 평가: 6개 경로에 대한 SMM 운임 벤치마크",
+   "d": "2026-12-04"
+  },
+  {
+   "s": "The Times of India",
+   "t": "Steel shines, aluminium struggles: What is happening in the metal market?",
+   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOUF5dEpEYUYza0dhWnlVR3FoNFRhdlFpVUxJdWRpcng3QlU3NG5vS1BuUHFrWmN2djNhT3p0U1g3ekt6OTJoajlsT3lRcGN1TjdUdGlUaThOSmV0WW9lUWVCMUc0aWliYkFieW9yVWhZLWg4N1NpMkx1TE5Rb1BIUHEwZGRTSldUMWpEVE9hQ21YWVItVm95WnlDcVpQSWlXRGJpZG8zR3lqc2xvQlpYMFY4Qjh6NTZKN0tCZjdhSWMySWRhcHBQNVAtOF9MMkJRNTI4eEhtWkV0angwWDBlSDRsVVRENW9kVnVnNdIB8gFBVV95cUxOV2lTS0N5d3lmZ0JyeEpUcVRQNmFFYjdQMEhMQ1pBYUN2cVNIOEs5bGV0Nm9jR2pjTU9VaWVaamtmNXM1TVFKM1lvLVpja1lGWUFLTnZLbnJyZVJxWnkwcWRCYlFtVFo5ZlVOTVd5bHZtaGRlRmVmMWFvWDdzQy1jcXJraGhjT3JuZkVPanp6RDE1QVpXakFEV1dvTWg3RTVYNk02X1p3RzdtdUVLVEdyRFJIWnQ5aGhvZmZrel9FWm1sUnVUY05jRzFyeUlMWTZaR1hwOFNJSEFjeGtVdUxNaXJoLW5qcGI4MDFBdzJGejdaQQ?oc=5",
+   "k": "철강은 호조, 알루미늄은 부진: 금속 시장에서 무슨 일이 일어나고 있나요?",
+   "d": "2026-12-04"
+  },
+  {
+   "s": "FXEmpire",
+   "t": "Copper Price Forecast: Strong Dollar Stalls the Rebound Toward $6",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNamF5LWpfd1RPVTBPVEliT2pVVGM2Q21OU2Y0eXkzNjVpY1hKODN0Nlk1UnZ5LXlfUWYwa2JDUmdkeVhxR051eS1rOWp3aldlU2tiM000WTdkV2tUUTl4bDVuY0YxV1piaHdLT2tCcTV4QllpOV9IbUwyZ2xNWVVObVA2cXg2a2x1d0dEUkM2Zzd6LVRkMkpvV05KQmZwSEVIUHJ5VHhBZWdab2gyZ2QySm9Ddnk?oc=5",
+   "k": "구리 가격 전망: 강달러로 인해 6달러 회복세가 주춤",
+   "d": "2026-12-04"
+  },
+  {
+   "s": "finance.biggo.com",
+   "t": "[E&E Recycling FY2026 Q3 Earnings Call] Recycling Cost Ratio Plunges 13 Percentage Points; E&E Recycling's First-Three-Quarter Profit Surges 14-Fold, EPS of NT$",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rTFlyTVRqb2RaSWdtNmhxOEh2UTZDNHNIRFU4cEM1em1HR0pCTW9sNHhUTDBrRWg3b3ZPdzlaekVNcUpnOFIyTTEtUlNPSjVnZldNT3BwdDVGMEI2M0lPdnBB?oc=5",
+   "k": "[E&E Recycling 2026 회계연도 3분기 실적 컨퍼런스 콜] 재활용 비용 비율 13%p 하락, E&E Recycling의 1~3분기 이익 14배 급증, 주당순이익(EPS) NT$",
    "d": "2026-12-04"
   },
   {
@@ -169,39 +196,11 @@
    "d": "2026-12-04"
   },
   {
-   "s": "Reuters",
-   "t": "EXCLUSIVE: Copper smelters encouraged to deal directly with miners at rare meeting",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOckNNdVo4eXZmdERPUUhSNGZBV01DRTFjQk03cG1KRUx6R1hKMy1MMm5Fbm5wQ0lvT1JoTDVmcDU2TTJzTVV0VHFqdi15Rlpsel9jbVlDdTEzSVhPVnNBejE0ZUU0R0pLaXlXeXJzdnRsMkxESnZrOGl4Y0hHQ0dUemRLbndpUTh3UExwTVk4bUI5WXJVZ0Z4ZTk1NDNtemlHZlJqME90SVJBMzVYT21vSHdoY1VSNHctY1dvZFJ3?oc=5",
-   "k": "단독: 이례적인 회의에서 구리 제련업체들이 광산업체와 직접 거래하도록 장려",
-   "d": "2026-12-04"
-  },
-  {
-   "s": "Mining Technology",
-   "t": "Resourcing Tomorrow: existing mines carry copper supply to 2030",
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaGZiM1p0X0Y1MXByRGZEeUZrLVpqR1oyWEg4eS1QamZvMk9FR1RneXVBQXA2TTUxVzFQRnRvT0h4M2pXU01iLWNZeHlVRHdka3ktbEI3WnRYeG9wVTdNdU5DaGVyWFBTUFFFTnJnTHFUd2FmS080NmFSOUZ1eE1teGJGY0dsb1N5eGpVLXc4Y1pscURnYXl5ZUl6ZkRuMUw0aDJ6d2tnS2xnQQ?oc=5",
-   "k": "미래 자원 확보: 기존 광산에서 2030년까지 구리 공급",
-   "d": "2026-12-04"
-  },
-  {
-   "s": "kalkine.ca",
-   "t": "Copper Supply Crunch: Why Mine Constraints and Electrification Keep the Metal in Focus",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQS3JScTU5U1JoQVg1dWZFT2dJRE95RWNpMTNrWDRSc0R1RjdiYndQbkg1aGpmb2wtRTBJOGRub1kzSFJYb1JrY2VPTXB0RXRwb0NVRmN1bC1wMDZvZkJNZlVUa0h0MWhBbGpqVVNjWGtORjl6ajU3Ri0yYTRDYWRudWktR1dLOWRaUmxOY1M4RldqRy14N0xKMEtrT3ZEYmhOTExMektIeTZDWjFBNktSb0VsM28wNk55Xzc4VlNBOA?oc=5",
-   "k": "구리 공급난: 광산 제약 및 전동화로 인해 구리가 주목받는 이유",
-   "d": "2026-12-04"
-  },
-  {
-   "s": "kalkine.ca",
-   "t": "Aluminium Prices Trend Higher as LME Market Tightness and Energy Costs Shape the Outlook",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYWVPMWxBcG5lZXU5QnlDUndIRVdIdVgzVXgxQkcxVTZrVTdtYTY1dFppeVRCbDRrUEtMMVlOckgxZ3Y0dzdsWWQtMzRLM25EazQ0V19VUXFzUnA0NWppdVRNcGVRZlA2NHM2NnQwOVM3T1ZuWlZYbG8xYldJWHZ1QklVc0s1TXVLaTVzSnBjTGhNdWJDeDQ2ZGdWS2xVai1kaVF5SzM0dmlRNW5DUFJtcTdzcXhpd1JEalFub3BURDZRcjA?oc=5",
-   "k": "LME 시장의 공급 부족과 에너지 비용이 전망을 좌우하면서 알루미늄 가격이 상승세를 보임",
-   "d": "2026-12-04"
-  },
-  {
    "s": "KSNT 27 News",
    "t": "Bailey Recycling ready to help clear up your scrap metal and old appliances",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmc1d3NTZ0dYaWV4bFJxT1hkNkc0c092WWh4WXdqNFdiVGpXM01USkJoYldfSk1oQnNmbjhjaWp4Q2lsWXJjYl9ybEszMy1RSWlUQ1pyTHEyT21mZ1ZJUWR0LUtwT1A1bVZXSnh6QmRxS2lMdlFpeFdTa3JxQW9WTmxrNWl5WnNrakhlM0VhZmU5VTh4Y2dWVEp1aVpHTVF5Y29mdk1XcHVWSXpr0gGsAUFVX3lxTE02ZzV3c1NnR1hpZXhsUnFPWGQ2RzRzT3ZZaHhZd2o0V2JUalczTVRKQmhiV19KTWhCc2ZuOGNpanhDaWxZcmNiX3JsSzMzLVFJaVRDWnJMcTJPbWZnVklRZHQtS3BPUDVtVldKeHpCZHFLaUx2UWl4V1NrcnFBb1ZObGs1aXlac2tqSGUzRWFmZTlVOHhjZ1ZUSnVpWkdNUXljb2Z2TVdwdVZJems?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0dLZjA4SlhJeHUwTzgwdjZMQk80TlR2NHFDLUhLQVZNSDdkSUM0VjV6MjZQZGhOM0o4NnpadjlDMjV1VGFMZ2xrYUplZnBRajZiQnZLR1ZxU05ETF80VEgwTF9qN3IyaDB3bDh6MW1WTlY0eEdubG90eEVRSUU1RXdXY2FzWUdwTjlueU5maUdfRkwySHJwa2hNRWpWQlBVSlliMXlUVdIBrAFBVV95cUxNNmc1d3NTZ0dYaWV4bFJxT1hkNkc0c092WWh4WXdqNFdiVGpXM01USkJoYldfSk1oQnNmbjhjaWp4Q2lsWXJjYl9ybEszMy1RSWlUQ1pyTHEyT21mZ1ZJUWR0LUtwT1A1bVZXSnh6QmRxS2lMdlFpeFdTa3JxQW9WTmxrNWl5WnNrakhlM0VhZmU5VTh4Y2dWVEp1aVpHTVF5Y29mdk1XcHVWSXpr?oc=5",
    "k": "Bailey Recycling이 고철과 오래된 가전제품을 치우는 데 도움을 드릴 준비가 되었습니다.",
-   "d": "2026-12-03"
+   "d": "2026-12-04"
   },
   {
    "s": "Shanghai Metals Market",
