@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T04:54+09:00",
+ "updated": "2026-12-05T11:39+09:00",
  "items": [
   {
    "s": "BBC",
-   "t": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "u": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
-   "k": "연준 금리 결정에 앞서 11월 미국 고용이 6,000명 감소하는 이변이 발생했습니다."
+   "t": "Chancellor confirms £1.2bn miners' pension cash move",
+   "u": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o",
+   "k": "재무장관, 광부 연금 자금 12억 파운드 이전 확정"
   },
   {
    "s": "CNBC",
@@ -18,6 +18,12 @@
    "t": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
    "u": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
    "k": "미국은 11월에 예상치 못하게 6,000개의 일자리를 잃었는데, 이는 경제학자들의 예측과 크게 대조되는 수치입니다."
+  },
+  {
+   "s": "MarketWatch",
+   "t": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+   "u": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+   "k": "곧 거의 하루 종일 주식을 거래할 수 있게 됩니다. 새로운 23/5 거래에 대해 알아두어야 할 사항."
   },
   {
    "s": "DW",
@@ -33,9 +39,9 @@
   },
   {
    "s": "Yonhap",
-   "t": "Trump again hints at possibility of meeting N. Korean leader",
-   "u": "https://en.yna.co.kr/view/AEN20261205000200315",
-   "k": "트럼프 대통령, 북한 지도자와의 만남 가능성 다시 시사"
+   "t": "S. Korea, Mercosur to resume FTA talks",
+   "u": "https://en.yna.co.kr/view/AEN20261205000700320",
+   "k": "한국, 메르코수르 FTA 협상 재개 예정"
   },
   {
    "s": "Korea Herald",
@@ -51,21 +57,27 @@
   },
   {
    "s": "Economic Times",
-   "t": "Rhenium, Tungsten to be banned in gold jewellery",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/bis-to-ban-rhenium-tungsten-in-gold-jewellery-amid-adulteration-concerns/articleshow/136455150.cms",
-   "k": "금 보석류에 레늄, 텅스텐 사용 금지 예정"
+   "t": "Another port in Adani's harbour as Karanja gets nod",
+   "u": "https://economictimes.indiatimes.com/industry/transportation/shipping-/-transport/adani-ports-gets-nclt-nod-for-karanja-terminal-resolution-plan/articleshow/136460656.cms",
+   "k": "카란자가 승인을 받으면서 아다니의 항구에 또 다른 항구가 생기다"
   },
   {
    "s": "BBC",
-   "t": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "u": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-   "k": "젠슨 황, 상원 청문회에서 AI 칩이 중국으로 밀수되었다고 증언"
+   "t": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "u": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
+   "k": "연준 금리 결정에 앞서 11월 미국 고용이 6,000명 감소하는 이변이 발생했습니다."
   },
   {
    "s": "Guardian",
    "t": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
    "u": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
    "k": "OECD, AI 주도 시장 붕괴 및 중동 전쟁 여파로 인한 세계 경제 위기 경고"
+  },
+  {
+   "s": "MarketWatch",
+   "t": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+   "u": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+   "k": "S&P 500 지수가 에너지 및 헬스케어 부문의 이러한 주식을 추가하며 순위를 뒤흔들고 있습니다."
   },
   {
    "s": "DW",
@@ -78,6 +90,12 @@
    "t": "OECD hikes global growth outlook despite energy shock",
    "u": "https://www.straitstimes.com/business/economy/oecd-hikes-global-growth-outlook-despite-energy-shock",
    "k": "OECD, 에너지 충격에도 불구하고 글로벌 성장 전망 상향 조정"
+  },
+  {
+   "s": "Yonhap",
+   "t": "Top headlines in major S. Korean newspapers",
+   "u": "https://en.yna.co.kr/view/AEN20261205000500315",
+   "k": "주요 한국 신문의 주요 헤드라인"
   },
   {
    "s": "Korea Herald",
@@ -93,15 +111,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "US loses 6K jobs; is it heading for a recession?",
-   "u": "https://economictimes.indiatimes.com/world/us/us-jobs-report-economy-loses-6000-jobs-despite-shrinking-workforce-as-unemployment-falls-to-4-what-it-signals-about-the-us-economy/articleshow/136456427.cms",
-   "k": "미국, 일자리 6천 개 감소... 경기 침체로 향하는 것일까?"
+   "t": "Rhenium, Tungsten to be banned in gold jewellery",
+   "u": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/bis-to-ban-rhenium-tungsten-in-gold-jewellery-amid-adulteration-concerns/articleshow/136455150.cms",
+   "k": "금 보석류에 레늄, 텅스텐 사용 금지 예정"
   },
   {
    "s": "BBC",
-   "t": "OECD upgrades UK growth outlook but says inflation risks remain",
-   "u": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
-   "k": "OECD, 영국 성장 전망 상향 조정했지만 인플레이션 위험은 여전하다고 밝혀"
+   "t": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "u": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+   "k": "젠슨 황, 상원 청문회에서 AI 칩이 중국으로 밀수되었다고 증언"
   },
   {
    "s": "Guardian",
@@ -123,30 +141,33 @@
   },
   {
    "s": "Yonhap",
-   "t": "(2nd LD) Ambassador Kang says possibility of U.S.-N. Korea dialogue remains",
-   "u": "https://en.yna.co.kr/view/AEN20261204008952315",
-   "k": "(2차 LD) 강 대사, 한미 북한 대화 가능성 여전히 남아 있다고 밝혀"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "Cheong Wa Dae denies Korea was left in dark over $2.4b Texas investment",
-   "u": "https://www.koreaherald.com/article/10959651",
-   "k": "청와대, 한국이 24억 달러 규모의 텍사스 투자 건에 대해 어떠한 정보도 받지 못했다는 주장을 부인"
-  },
-  {
-   "s": "SCMP",
-   "t": "Chinese EV battery maker Eve Energy to fight Panasonic unit’s US patent claim",
-   "u": "https://www.scmp.com/business/china-evs/article/3376850/chinese-ev-battery-maker-eve-energy-fight-panasonic-units-us-patent-claim",
-   "k": "중국 전기차 배터리 제조업체 이브에너지, 파나소닉 자회사 미국 특허 청구에 맞서다"
-  },
-  {
-   "s": "Economic Times",
-   "t": "Pernod Ricard accuses India of breaching UK trade pact",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pernod-ricard-accuses-india-of-breaching-uk-trade-pact-as-britain-criticises-scotch-tariffs/articleshow/136448579.cms",
-   "k": "페르노리카, 인도 정부가 영국과의 무역 협정 위반했다고 비난"
+   "t": "Trump again hints at possibility of meeting N. Korean leader",
+   "u": "https://en.yna.co.kr/view/AEN20261205000200315",
+   "k": "트럼프 대통령, 북한 지도자와의 만남 가능성 다시 시사"
   }
  ],
  "metals": [
+  {
+   "s": "Geomechanics.io",
+   "t": "$9.7bn copper bet reduction: what COMEX flows mean for mine project teams",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNHFEMGdmU0FsWVZyRmdfa2o4UEhEeDBvU1JJaldCRDVlZzJkYVRYeUlWMHBFUG1VZ2JFdDBPZ19rLURtVDEtZzVDdGZ6eHc5MEFTNUFqNWRMWEx1Zlh5eVUzczVIY251TFlNSEVBVGNsVzVZRm9TNVNoQlE5MjhMcUFQOU5QWWJObWRaTlRST09FM0pmZEVra0cwSzczMVZ1dHZtR3VmZ3kzeGhZSnZKOQ?oc=5",
+   "k": "97억 달러 규모의 구리 투자 감소: COMEX 자금 흐름이 광산 프로젝트 팀에 미치는 영향",
+   "d": "2026-12-05"
+  },
+  {
+   "s": "Shanghai Metals Market",
+   "t": "US November Nonfarm Payrolls Disappoint, Gold and Silver Rise for Two Consecutive Weeks, Base Metals Show Mixed Performance, SHFE Copper Rises and LME Tin Leads",
+   "u": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNblh6MEZQclRwaDgzZjlmQk4yMHBlOFNITzV2MmlvLWNjakcycnQyVVk4djZIeE5NRDFMS2swaEtiV1h1b0tUM0h6c2REZC1yMGFlQWF5bUd5b21WYzVGZjAxVi1jYVJrRVFnSDVLSGxZUmh2eVE3SXRFUC12a0JKdzljTmdWRF9nZFJUbHlQQ1hUeHpTXzRsSWp0ZHFsS1p3UHUwb05UdTdvc0hZdThfYkN1UUctV0hqMUZVbzdTZW1DMWJuMnIwQ1ZVbFJka2xOZ25CNW5ZTDFlb2pOeFBDZkpsTDNyZFJlU2U0b0RWNFpnZjI1VEtodk05NktXUEpZdWlRUkEwUG1hV3NXZ3Y4TXk3enFsQk93T09zN2VtcUZGSkl2RVNLYTNmOEI5TmEyQmNqOXdFUlZYVkJ2UVZQX0xGTHRjRjRVTjlwOTRUUlJfd3hkaDlPNWFZNUpGOEZlUGREZnNiN3pyMnBhQjdwS25sQlJ3Zw?oc=5",
+   "k": "미국 11월 비농업 부문 고용 지표 부진, 금과 은 2주 연속 상승, 비철금속 혼조세, 상하이선물거래소(SHFE) 구리 가격 상승, 런던금속거래소(LME) 주석 가격 선두",
+   "d": "2026-12-05"
+  },
+  {
+   "s": "Environment America",
+   "t": "New report spells out why we don’t need a new copper mine",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMlBmMG5MV0Rvb3NvWEV5RV9FMjBGVzJwbTR5NWJDQnhGRjR0cHotUVctbFdZNF9SUG5HcnFwbEdvcUt3Tm5aUFZZX1IydE84ZzFudDV4YngtY2VzVzhSRXZHSjZ2cDVmanc5UFFRRUN3c3pNY0FFbU5tVzRPdlB3TFFBTm4tM2xCbDA0MmRSWXQtVEhaUUhBdjJUQ3JXNW1KYVV1MU9ySjVoZDh1bklRVE5iOA?oc=5",
+   "k": "새로운 구리 광산이 필요 없는 이유를 명시한 새로운 보고서",
+   "d": "2026-12-05"
+  },
   {
    "s": "Mining.com",
    "t": "Copper price pares losses after US jobs data, set for weekly gain",
@@ -183,27 +204,6 @@
    "d": "2026-12-05"
   },
   {
-   "s": "Mining.com",
-   "t": "Copper price falls to one-week low as AI fears return to equities",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWnJ2U2dxcWdGcE5hX2lKamw0cVN2TzhSRU84OGN5N0JmbWxiTXVYMWp4ZnRnRko5U1JuZzA2N0xXVXhTTFBsWEtVMTlLdE9ZVFBCMm1HZkVfNi16Q051RUUySzluemplZHIyeTZDdHpsT3kxelp6NENFX3Zxd0RQQUZVcnZ1MVBUMnZWcXBnalFIS05mN1EtMw?oc=5",
-   "k": "AI에 대한 우려가 주식 시장에 다시 고개를 들면서 구리 가격이 1주일 만에 최저치로 하락했습니다.",
-   "d": "2026-12-05"
-  },
-  {
-   "s": "Supply Chain Digital",
-   "t": "Global Soft Round Copper Wire Market Report: Trends, Competitive Analysis, and Forecast 2027-2035 | Electrification and EV Demand Propel 6.6% CAGR to $762.5 Mil",
-   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BNktaTXRrOXNvWXVlVWVmdm9VcmtxejNMU3NCT3d2TzBvUkZWd3ZaYXhtWWF6NERRR2ZfTEdkZ2VWX2JQOHdNdWY4c3pmWkp5SzAzMjQ5ellmcHpfbE5fQmJR?oc=5",
-   "k": "글로벌 연질 동선 시장 보고서: 동향, 경쟁 분석 및 2027~2035년 전망 | 전동화 및 전기차 수요로 CAGR 6.6% 성장, 7억 6,250만 달러 규모로 확대",
-   "d": "2026-12-05"
-  },
-  {
-   "s": "The Northern Miner",
-   "t": "Funds cut copper exposure as prices retreat",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd2ZodFVmVlFFeWEwVGV2WlJjdHhZSDlCMGtlaEFOZ1RwUndXUlFxMG1HTDVxRlN4R19BMXBVZlIwM25CZDJSNk1EMllXWkZCQWlaQ1k5b3V0MlNyc3l5SVg4WGpGalgtRFpfT2F4bERRSmluZUZibTZNNW9YZ1BWOXUtSGNFbzVIYkdPOVl6MWVQNldt?oc=5",
-   "k": "가격 하락에 따라 펀드들이 구리 투자 비중을 축소",
-   "d": "2026-12-05"
-  },
-  {
    "s": "The Business Journals",
    "t": "Metal recycler Sun Metalon lands $39M as it eyes tripling output and a push into steel",
    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNblZiUTZ1QUlSRTd2c0RINFNlX1ZqSzlwejB1WDNSYlM0MGJuNEdBVnJiRlQyTHVoWUZZXzZWQ1BBeEtyR1Q1a3NzTDh6NENSLWE1S180a2cwU211UWs3alB6V09MMW1hR0tEdzN2V1kzeE04RkNLNS1tRDI5bm04LXFZbk41MTFNOTRNT1Q2YmxqZnloaGxrWEpZQQ?oc=5",
@@ -211,10 +211,10 @@
    "d": "2026-12-04"
   },
   {
-   "s": "Shanghai Metals Market",
-   "t": "Supply Shortage Drives China’s Copper Anode RCs to Record Low",
-   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPenF2TmlhVGdlb1BnWVpUTGFxaUt2UWI3OUl5cnRMSk0yWFpxM1kzWjZaR2tydVVuYlVWakl0NXlXQzdBcGtMb0ltRk5Dd3BmaUgwU1lIOERyQVNEZDB6VzBuOTZtS19lU2k5S2o1cFA5c2c3dWxzM3Y2RGROOHg3S2NKMjBadTA3NHVZU1dGV2Ywb0hvMVNtTG9EN3BUeG4tYjVRNFAwLUFBRjZkQUJMWmZlTUYwazRKRW1iT2Z2QWZWN3BrMmhxbVdCX1dfZERa?oc=5",
-   "k": "공급 부족으로 중국 양극 동 RCs가 사상 최저치 기록",
+   "s": "Wisevoter",
+   "t": "European Recyclers Urge EU to Shelve Scrap Export Ban",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM2l2dWdLanhfNDVSRW8xVllaM29Hb21sUG5iM3pGV25KTHR2b1FvTU5pelZSdldvVXZVWmpPc1VTcUM2T3VPaDhxd3JXZGZoSkQyaGxpZHZWbkhIcHBMdHJ2eHVJUWo4TmVXWHl2VGhvUldqeGhmeWxWdVZDTVdua2ZrTlhjb1d2aEhFRlRhOEczOVFy?oc=5",
+   "k": "유럽 재활용업체들, EU에 고철 수출 금지 유예 촉구",
    "d": "2026-12-04"
   }
  ]
