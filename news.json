@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:39+09:00",
+ "updated": "2026-12-05T20:12+09:00",
  "items": [
   {
    "s": "BBC",
@@ -39,27 +39,23 @@
   },
   {
    "s": "Yonhap",
-   "t": "S. Korea, Mercosur to resume FTA talks",
-   "u": "https://en.yna.co.kr/view/AEN20261205000700320",
-   "k": "한국, 메르코수르 FTA 협상 재개 예정"
+   "t": "Trump again hints at possibility of meeting N. Korean leader",
+   "u": "https://en.yna.co.kr/view/AEN20261205000251315"
   },
   {
    "s": "Korea Herald",
-   "t": "N. Korean leader believed to have child younger than his known daughter: NIS",
-   "u": "https://www.koreaherald.com/article/10959803",
-   "k": "국정원, 북한 지도자가 알려진 딸보다 어린 자녀를 둔 것으로 추정"
+   "t": "The snowy mountains are calling: Skiing in Korea",
+   "u": "https://www.koreaherald.com/article/10958528"
   },
   {
    "s": "SCMP",
-   "t": "As US, China clash over business risks, companies on the ground point to a calmer reality",
-   "u": "https://www.scmp.com/economy/policy/article/3376903/us-china-clash-over-business-risks-companies-ground-point-calmer-reality",
-   "k": "미국과 중국이 비즈니스 리스크를 놓고 대립하는 가운데, 현지의 기업들은 더 평온한 현실을 지적합니다."
+   "t": "EU battery passport rules raise costs, data security risks for Chinese makers: analysts",
+   "u": "https://www.scmp.com/business/china-evs/article/3376589/eu-battery-passport-rules-raise-costs-data-security-risks-chinese-makers-analysts"
   },
   {
    "s": "Economic Times",
-   "t": "Another port in Adani's harbour as Karanja gets nod",
-   "u": "https://economictimes.indiatimes.com/industry/transportation/shipping-/-transport/adani-ports-gets-nclt-nod-for-karanja-terminal-resolution-plan/articleshow/136460656.cms",
-   "k": "카란자가 승인을 받으면서 아다니의 항구에 또 다른 항구가 생기다"
+   "t": "Gold rates today: Check prices across brands",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-5-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/136471674.cms"
   },
   {
    "s": "BBC",
@@ -93,27 +89,24 @@
   },
   {
    "s": "Yonhap",
-   "t": "Top headlines in major S. Korean newspapers",
-   "u": "https://en.yna.co.kr/view/AEN20261205000500315",
-   "k": "주요 한국 신문의 주요 헤드라인"
+   "t": "Korean Series champions Lions lose ace Paddack to NPB club",
+   "u": "https://en.yna.co.kr/view/AEN20261205001700315"
   },
   {
    "s": "Korea Herald",
-   "t": "National Palace Museum exhibition revisits Korea’s debut on the world stage",
-   "u": "https://www.koreaherald.com/article/10959768",
-   "k": "국립고궁박물관 전시회, 한국의 세계 무대 데뷔를 다시 조명하다"
+   "t": "Who is the chief behind Korea's capital market reform drive?",
+   "u": "https://www.koreaherald.com/article/10958333"
   },
   {
    "s": "SCMP",
-   "t": "Next on the runway: Boeing could be on verge of new widebody aircraft orders in China",
-   "u": "https://www.scmp.com/economy/china-economy/article/3376821/next-runway-boeing-could-be-verge-new-widebody-aircraft-orders-china",
-   "k": "다음 차례: 보잉이 중국에서 새로운 광동체 항공기 주문을 받을 수 있을 전망"
+   "t": "As US, China clash over business risks, companies on the ground point to a calmer reality",
+   "u": "https://www.scmp.com/economy/policy/article/3376903/us-china-clash-over-business-risks-companies-ground-point-calmer-reality",
+   "k": "미국과 중국이 비즈니스 리스크를 놓고 대립하는 가운데, 현지의 기업들은 더 평온한 현실을 지적합니다."
   },
   {
    "s": "Economic Times",
-   "t": "Rhenium, Tungsten to be banned in gold jewellery",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/bis-to-ban-rhenium-tungsten-in-gold-jewellery-amid-adulteration-concerns/articleshow/136455150.cms",
-   "k": "금 보석류에 레늄, 텅스텐 사용 금지 예정"
+   "t": "Gold bond turns Rs 1L investment into Rs 2.66L",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/166-return-on-sgb-premature-redemption-date-gold-bond-turns-rs-1-lakh-investment-into-rs-2-66-lakh/articleshow/136469624.cms"
   },
   {
    "s": "BBC",
@@ -141,24 +134,47 @@
   },
   {
    "s": "Yonhap",
-   "t": "Trump again hints at possibility of meeting N. Korean leader",
-   "u": "https://en.yna.co.kr/view/AEN20261205000200315",
-   "k": "트럼프 대통령, 북한 지도자와의 만남 가능성 다시 시사"
+   "t": "S. Korea, Mercosur to resume FTA talks",
+   "u": "https://en.yna.co.kr/view/AEN20261205000700320",
+   "k": "한국, 메르코수르 FTA 협상 재개 예정"
   }
  ],
  "metals": [
+  {
+   "s": "BigMint",
+   "t": "India: Copper prices remain mixed; LME recovery supports domestic market",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVHd0Z3U4eE56YUwzcVdoYThvcVNvV256YjhyME1tVHhlVTgwVnpOWTNDVldyQnpUbW4tbHZsTFRXUFFjRUFOSFN6T2NTQ0x4M0Q1MEozYjBtR1IwUjREMy1yR25CTDAwWlhsQWNoZTJWaEFGMm5QRV90SnI0SUttaFdudDhIUFhuUFlTallkREoxMGhhbG82T1RLYXpZRG40VHZJaWlRbUZxV3F5dDlnNHA5RmU4aG8?oc=5",
+   "d": "2026-12-05"
+  },
+  {
+   "s": "IG",
+   "t": "Technical analysis of the DAX 40 as it slips to support while AUD/USD, copper price continue to slide.",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNGhSSmtDWUV5dHZmTF8xWW1hTXZSVmVwZjhkUjJQbkFKTFVuZE5YZEtEYU5iOHRYajh6MF9tVlBvMjRJSTQ5M1EtOXdod3hucVhkd29uTDBzN01Bb1ZPSHZqSTZhcFNKdzFja1hGYm1wMkRxaFpzQ1Q3OUR4RGNRV2xtQ0VNUkh0TVZ3cGhqcERfRzNKSFA2U2hkbktvM3M?oc=5",
+   "d": "2026-12-05"
+  },
+  {
+   "s": "ABNA English",
+   "t": "Israel loots Gaza’s rubble, ships scrap metal to Europe amid surge in exports and evidence-erasure reports",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWdkeWNKQ1hwR2cxbTQydzZnWFB3M1NlcmM5RFZLSnRGbGtvcHl4Q1hyOGxST2lhVVc4ZFpMWVJCNVNfNGMxeVZjdlV4VEFkOHJYSG56M25CTTBSdnFISmlWeVpvRmh2MDJ3Sk1vQV95M2NlQkJ5ZV9wWU10UEtvLUlzLWlObWJONHVRRFM3T0dfcHlfaTJqM1VB?oc=5",
+   "d": "2026-12-05"
+  },
+  {
+   "s": "Shanghai Metals Market",
+   "t": "US November nonfarm payrolls shock, gold and silver rise for two weeks, metals mixed, SHFE copper strengthens, tin weekly line closes positive [Overnight Market",
+   "u": "https://news.google.com/rss/articles/CBMizwJBVV95cUxObmxYSnMwZzhrZXRyOEtSZ2JTcmFGUkVFQW9qbE5MUXRVTG50X3FTS0plaE4zZWltUDQ0MEhaYUkxb1l0XzQ4bGo2M3JDZVNNSjVnN2FyaDQyT3MxRENGWXpLYm54c2U5WkdrTlFEZDBkTE1UdmwtaW9sUHdVejNVNXBZV3NJaGI0a0VwaFBGQ3FaUDYzeENnX0YtR3lBV1Q4akJQUF9DZDczNHhScldOamVsdXVkd2xuUE1tNlhxNkNnLUxRQ1JHVTREaHdRY3liUUZOVWV4WWk1c1VBUUlkNnJua01Ka09aNFlqd2JiSzVqZi1udzM0WVpEQnJsOHdoOHRreF8zX0F0QW96ajBidVdHQmY3QzNJMmtwVUJ4cUYxOENpd0dTcEVwSjFQbnBVczhGSTl0cURxZ0JZYjlqZUdJTDc1TWZYVUFuZDZsdw?oc=5",
+   "d": "2026-12-05"
+  },
+  {
+   "s": "Investing.com",
+   "t": "Why BHP is investing in copper smelting as the West retreats By Reuters",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTG12QjdKMG9oZ3BLSTVDNWlZN0xlTjQzWlRiVzdRaVNkV2U1Sy1UWkpDcUJYWHlBaUhlX2FtZlFkUy1SbERKM3Y2U3h6TU4zOEoyMkUtOWthX0dzZzJSY0lfSjdRSjd0dGRSWEc2NDlCUmRocVdOQ1V5WDhHSW9ON19UTGQzaXRmV1ItRmpucHlpbi1YUmltU0o1VURtUUpETlV5MExkek0yekZNYWpQbnotR0ZDTEdi?oc=5",
+   "d": "2026-12-05"
+  },
   {
    "s": "Geomechanics.io",
    "t": "$9.7bn copper bet reduction: what COMEX flows mean for mine project teams",
    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNHFEMGdmU0FsWVZyRmdfa2o4UEhEeDBvU1JJaldCRDVlZzJkYVRYeUlWMHBFUG1VZ2JFdDBPZ19rLURtVDEtZzVDdGZ6eHc5MEFTNUFqNWRMWEx1Zlh5eVUzczVIY251TFlNSEVBVGNsVzVZRm9TNVNoQlE5MjhMcUFQOU5QWWJObWRaTlRST09FM0pmZEVra0cwSzczMVZ1dHZtR3VmZ3kzeGhZSnZKOQ?oc=5",
    "k": "97억 달러 규모의 구리 투자 감소: COMEX 자금 흐름이 광산 프로젝트 팀에 미치는 영향",
-   "d": "2026-12-05"
-  },
-  {
-   "s": "Shanghai Metals Market",
-   "t": "US November Nonfarm Payrolls Disappoint, Gold and Silver Rise for Two Consecutive Weeks, Base Metals Show Mixed Performance, SHFE Copper Rises and LME Tin Leads",
-   "u": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNblh6MEZQclRwaDgzZjlmQk4yMHBlOFNITzV2MmlvLWNjakcycnQyVVk4djZIeE5NRDFMS2swaEtiV1h1b0tUM0h6c2REZC1yMGFlQWF5bUd5b21WYzVGZjAxVi1jYVJrRVFnSDVLSGxZUmh2eVE3SXRFUC12a0JKdzljTmdWRF9nZFJUbHlQQ1hUeHpTXzRsSWp0ZHFsS1p3UHUwb05UdTdvc0hZdThfYkN1UUctV0hqMUZVbzdTZW1DMWJuMnIwQ1ZVbFJka2xOZ25CNW5ZTDFlb2pOeFBDZkpsTDNyZFJlU2U0b0RWNFpnZjI1VEtodk05NktXUEpZdWlRUkEwUG1hV3NXZ3Y4TXk3enFsQk93T09zN2VtcUZGSkl2RVNLYTNmOEI5TmEyQmNqOXdFUlZYVkJ2UVZQX0xGTHRjRjRVTjlwOTRUUlJfd3hkaDlPNWFZNUpGOEZlUGREZnNiN3pyMnBhQjdwS25sQlJ3Zw?oc=5",
-   "k": "미국 11월 비농업 부문 고용 지표 부진, 금과 은 2주 연속 상승, 비철금속 혼조세, 상하이선물거래소(SHFE) 구리 가격 상승, 런던금속거래소(LME) 주석 가격 선두",
    "d": "2026-12-05"
   },
   {
@@ -169,17 +185,16 @@
    "d": "2026-12-05"
   },
   {
-   "s": "Mining.com",
-   "t": "Copper price pares losses after US jobs data, set for weekly gain",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaU5yOTFyV1pnTDRzU2dfQW83dGIySVNIeUdsTi1rT0t3Rk9ab0RreU91Qk1hYTlZbmpIUFNydV85dG1pSU8wVnpldXdERFBySHlxV1UzZXpUcmhxekpXc1l4SzZEUXkxdlpXYWNzell0TUV4MkpvM3MtRXdkYVJHSWNKclc2UXVNUEx2amZwR0hac1dkMXNj?oc=5",
-   "k": "미국 고용 지표 발표 후 구리 가격 하락폭 축소, 주간 상승세 전망",
-   "d": "2026-12-05"
-  },
-  {
    "s": "UA.NEWS",
    "t": "EU plans to restrict exports of scrap metal and waste containing critical raw materials — Politico",
    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOWg4cVpsNE5RRkszMmh0MW00Mzl2Y3I5S05QTGxXNjU2VF91NDZ3ZHp0MzJpcFVlVFc5TXE0UmtDUHdoN0xKejdzSEZtelJadVNleVlMbDA5U0FMckJCdVVWXzNzWE1JRElNSDVVVVRXdFVvTkhGWGdLNlV4ZXFZaUJyZnRkUTFhVnJlUTE5M1YxUVZ5RmpGQ2d3UjlJZDdOcTBqdGlaN0RuWm5yRzB6NlpSdXdvVUp2b3FnTjNIR0o?oc=5",
    "k": "EU, 핵심 원자재가 포함된 고철 및 폐기물 수출 제한 계획 — Politico",
+   "d": "2026-12-05"
+  },
+  {
+   "s": "upday News",
+   "t": "EU Plans Export Limits on Scrap Metal to Cut Reliance on China",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRTRtdWRrOGpIWEx6d0dwWHBGaUVYVTNVY0tuVlF5blJmSGtPN1ZiS1hhWGZmZl9lX2VVckZ1VEVHbTFXbkl5c19vV3h3R3lxbDAxTXNRREdaZVFkcm1taGxGdVFudXRqd2tuS1pxU09mUERwX1kxd3FhNEE5TW16NXNRUXN4czFIdVB3aElZRmp2dkpwUVVzSUVRcw?oc=5",
    "d": "2026-12-05"
   },
   {
@@ -188,34 +203,6 @@
    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX1pzVldGVXNlLV9QeGctZXdxSzNvc0Z1eUlCbW44YjZmQUVXdkRWM21ZSjVRTmVST245MDk1SUNRNXZtNzBxYllrb0k1YkhBWEozdmFNZzZpaHItNlNpTnAyQUI5Vm5sUlZDanBORXBWekdadS1acGREWldWOTBXQnJpbjFrMXROWnc2eEFobllkMHd5elNvVGlfYzJydndL?oc=5",
    "k": "EU, 중국 의존도 해소를 위해 핵심 광물 및 고철 수출 대폭 축소 계획",
    "d": "2026-12-05"
-  },
-  {
-   "s": "ETF Database",
-   "t": "Capital Efficiency Meets Copper: WisdomTree Debuts Leveraged Miner-&-Futures ETF",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5saTh2U0pXRmFWYkdFUFNmUC1MT2h5eUlZdkhXUVNKM2VkS1h5bE1UaFFOTDNtWVFxdWFIaG9QY0VwZi1zSmNDRnJfS2FLS1lFSU95Zkx3NXRPUjNoY2xqVzJHamYtWERUQjV3VGJIaXJQb0d4M0tBSGhad1A?oc=5",
-   "k": "자본 효율성과 구리의 만남: WisdomTree, 레버리지 채굴-선물 ETF 출시",
-   "d": "2026-12-05"
-  },
-  {
-   "s": "Benchmark Mineral Intelligence",
-   "t": "Copper’s Next Chapter: What Lies Ahead for Policy, Prices and AI in 2027?",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb0lueC1kaWhhcEp0X0hqU0RxTFhjaTV0b2EtWUk2UFJLNTVmeTY5bXVBeVpfRE9lUjVZcGl4aFhQZnpmdTVxOFhjYlBNVmVjdzVMYjc5Nzh5RkZoUUlUSEoyYlAtZllZLVBqVmtpV3B2eTZfN2ZMdjN2LUJhR2s4NTl2M0M4NnJuX3pwUDlLU29ZM3hNUTdhdFFfLVFRTHdZUHZkbzU4U1B5SURpanZDVkh3?oc=5",
-   "k": "구리의 다음 장: 2027년 정책, 가격, AI의 미래는?",
-   "d": "2026-12-05"
-  },
-  {
-   "s": "The Business Journals",
-   "t": "Metal recycler Sun Metalon lands $39M as it eyes tripling output and a push into steel",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNblZiUTZ1QUlSRTd2c0RINFNlX1ZqSzlwejB1WDNSYlM0MGJuNEdBVnJiRlQyTHVoWUZZXzZWQ1BBeEtyR1Q1a3NzTDh6NENSLWE1S180a2cwU211UWs3alB6V09MMW1hR0tEdzN2V1kzeE04RkNLNS1tRDI5bm04LXFZbk41MTFNOTRNT1Q2YmxqZnloaGxrWEpZQQ?oc=5",
-   "k": "금속 재활용 업체 Sun Metalon, 생산량 3배 증가 및 철강 부문 진출 목표로 3,900만 달러 투자 유치",
-   "d": "2026-12-04"
-  },
-  {
-   "s": "Wisevoter",
-   "t": "European Recyclers Urge EU to Shelve Scrap Export Ban",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM2l2dWdLanhfNDVSRW8xVllaM29Hb21sUG5iM3pGV25KTHR2b1FvTU5pelZSdldvVXZVWmpPc1VTcUM2T3VPaDhxd3JXZGZoSkQyaGxpZHZWbkhIcHBMdHJ2eHVJUWo4TmVXWHl2VGhvUldqeGhmeWxWdVZDTVdua2ZrTlhjb1d2aEhFRlRhOEczOVFy?oc=5",
-   "k": "유럽 재활용업체들, EU에 고철 수출 금지 유예 촉구",
-   "d": "2026-12-04"
   }
  ]
 }
