@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:12+09:00",
+ "updated": "2026-12-06T04:30+09:00",
  "items": [
   {
    "s": "BBC",
@@ -9,9 +9,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-   "u": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-   "k": "중국 최고급 골프장들이 '최대 규모'의 단속으로 갑자기 폐쇄"
+   "t": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+   "u": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "k": "트럼프 대통령이 에너지 프로젝트를 가속화하는 법안에 서명했습니다. 소비자와 기업에 미치는 영향"
   },
   {
    "s": "Guardian",
@@ -20,16 +20,10 @@
    "k": "미국은 11월에 예상치 못하게 6,000개의 일자리를 잃었는데, 이는 경제학자들의 예측과 크게 대조되는 수치입니다."
   },
   {
-   "s": "MarketWatch",
-   "t": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-   "u": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-   "k": "곧 거의 하루 종일 주식을 거래할 수 있게 됩니다. 새로운 23/5 거래에 대해 알아두어야 할 사항."
-  },
-  {
    "s": "DW",
-   "t": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies",
-   "u": "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-bus-2091-rdf",
-   "k": "EU 제재로 러시아 공급이 중단되면서 폴란드의 호박 산업이 생존을 위한 싸움에 직면하다"
+   "t": "AI and economic stagnation reshape employment prospects for youths",
+   "u": "https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686?maca=en-rss-en-bus-2091-rdf",
+   "k": "인공지능(AI)과 경제 침체가 청년층의 고용 전망을 변화시키고 있습니다."
   },
   {
    "s": "Straits Times",
@@ -39,23 +33,27 @@
   },
   {
    "s": "Yonhap",
-   "t": "Trump again hints at possibility of meeting N. Korean leader",
-   "u": "https://en.yna.co.kr/view/AEN20261205000251315"
+   "t": "N. Korea marks 80th founding anniversary of KCNA",
+   "u": "https://en.yna.co.kr/view/AEN20261205002300315",
+   "k": "북한, 조선중앙통신사 창립 80주년 기념"
   },
   {
    "s": "Korea Herald",
    "t": "The snowy mountains are calling: Skiing in Korea",
-   "u": "https://www.koreaherald.com/article/10958528"
+   "u": "https://www.koreaherald.com/article/10958528",
+   "k": "눈 덮인 산이 부릅니다: 한국에서 즐기는 스키"
   },
   {
    "s": "SCMP",
    "t": "EU battery passport rules raise costs, data security risks for Chinese makers: analysts",
-   "u": "https://www.scmp.com/business/china-evs/article/3376589/eu-battery-passport-rules-raise-costs-data-security-risks-chinese-makers-analysts"
+   "u": "https://www.scmp.com/business/china-evs/article/3376589/eu-battery-passport-rules-raise-costs-data-security-risks-chinese-makers-analysts",
+   "k": "EU 배터리 여권 규정으로 중국 제조업체의 비용 증가, 데이터 보안 위험 증가: 분석가들"
   },
   {
    "s": "Economic Times",
-   "t": "Gold rates today: Check prices across brands",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-5-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/136471674.cms"
+   "t": "Saudi urges civilians to evacuate oil facility",
+   "u": "https://economictimes.indiatimes.com/news/defence/saudi-led-coalition-urges-civilians-to-evacuate-oil-facility-in-houthi-controlled-sanaa/articleshow/136484469.cms",
+   "k": "사우디아라비아, 민간인에게 석유 시설 대피 촉구"
   },
   {
    "s": "BBC",
@@ -64,22 +62,22 @@
    "k": "연준 금리 결정에 앞서 11월 미국 고용이 6,000명 감소하는 이변이 발생했습니다."
   },
   {
+   "s": "CNBC",
+   "t": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+   "u": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+   "k": "중국 최고급 골프장들이 '최대 규모'의 단속으로 갑자기 폐쇄"
+  },
+  {
    "s": "Guardian",
    "t": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
    "u": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
    "k": "OECD, AI 주도 시장 붕괴 및 중동 전쟁 여파로 인한 세계 경제 위기 경고"
   },
   {
-   "s": "MarketWatch",
-   "t": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-   "u": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
-   "k": "S&P 500 지수가 에너지 및 헬스케어 부문의 이러한 주식을 추가하며 순위를 뒤흔들고 있습니다."
-  },
-  {
    "s": "DW",
-   "t": "EU-Indonesia trade deal opens new markets, but challenges remain",
-   "u": "https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-bus-2091-rdf",
-   "k": "EU-인도네시아 무역 협정으로 새로운 시장이 열렸지만, 여전히 과제가 남아 있습니다."
+   "t": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies",
+   "u": "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-bus-2091-rdf",
+   "k": "EU 제재로 러시아 공급이 중단되면서 폴란드의 호박 산업이 생존을 위한 싸움에 직면하다"
   },
   {
    "s": "Straits Times",
@@ -89,13 +87,15 @@
   },
   {
    "s": "Yonhap",
-   "t": "Korean Series champions Lions lose ace Paddack to NPB club",
-   "u": "https://en.yna.co.kr/view/AEN20261205001700315"
+   "t": "S. Korea, Mercosur to resume FTA talks",
+   "u": "https://en.yna.co.kr/view/AEN20261205000751320",
+   "k": "한국, 메르코수르 FTA 협상 재개 예정"
   },
   {
    "s": "Korea Herald",
    "t": "Who is the chief behind Korea's capital market reform drive?",
-   "u": "https://www.koreaherald.com/article/10958333"
+   "u": "https://www.koreaherald.com/article/10958333",
+   "k": "한국 자본시장 개혁 드라이브의 배후에 있는 수장은 누구인가?"
   },
   {
    "s": "SCMP",
@@ -105,8 +105,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Gold bond turns Rs 1L investment into Rs 2.66L",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/166-return-on-sgb-premature-redemption-date-gold-bond-turns-rs-1-lakh-investment-into-rs-2-66-lakh/articleshow/136469624.cms"
+   "t": "India, Canada discuss progress of trade pact talks",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-discuss-progress-of-cepa-talks-focus-on-market-access-investments/articleshow/136481336.cms",
+   "k": "인도와 캐나다, 무역 협정 협상 진척 상황 논의"
   },
   {
    "s": "BBC",
@@ -115,16 +116,10 @@
    "k": "젠슨 황, 상원 청문회에서 AI 칩이 중국으로 밀수되었다고 증언"
   },
   {
-   "s": "Guardian",
-   "t": "‘You could die on your first day’: the miners on Bolivia’s ‘mountain that eats men’",
-   "u": "https://www.theguardian.com/global-development/2026/dec/03/you-could-die-on-your-first-day-the-miners-on-bolivias-mountain-that-eats-men",
-   "k": "‘첫날에 죽을 수도 있다’: 볼리비아의 ‘사람을 잡아먹는 산’에서 일하는 광부들"
-  },
-  {
    "s": "DW",
-   "t": "German firms eye Africa as global trade shocks hit traditional markets",
-   "u": "https://www.dw.com/en/german-firms-eye-africa-as-global-trade-shocks-hit-traditional-markets/a-80047671?maca=en-rss-en-bus-2091-rdf",
-   "k": "전 세계 무역 충격이 전통적인 시장에 타격을 주면서 독일 기업들이 아프리카에 주목"
+   "t": "EU-Indonesia trade deal opens new markets, but challenges remain",
+   "u": "https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-bus-2091-rdf",
+   "k": "EU-인도네시아 무역 협정으로 새로운 시장이 열렸지만, 여전히 과제가 남아 있습니다."
   },
   {
    "s": "Straits Times",
@@ -134,40 +129,64 @@
   },
   {
    "s": "Yonhap",
-   "t": "S. Korea, Mercosur to resume FTA talks",
-   "u": "https://en.yna.co.kr/view/AEN20261205000700320",
-   "k": "한국, 메르코수르 FTA 협상 재개 예정"
+   "t": "Trump again hints at possibility of meeting N. Korean leader",
+   "u": "https://en.yna.co.kr/view/AEN20261205000251315",
+   "k": "트럼프 대통령, 북한 지도자과의 만남 가능성 다시 시사"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "Korean Series champions Lions lose ace Paddack to NPB club",
+   "u": "https://www.koreaherald.com/article/10960087",
+   "k": "한국시리즈 우승팀 삼성 라이온즈, 에이스 패댁을 일본 프로야구 구단에 내주다"
+  },
+  {
+   "s": "SCMP",
+   "t": "Next on the runway: Boeing could be on verge of new widebody aircraft orders in China",
+   "u": "https://www.scmp.com/economy/china-economy/article/3376821/next-runway-boeing-could-be-verge-new-widebody-aircraft-orders-china",
+   "k": "다음 차례: 보잉이 중국에서 새로운 광동체 항공기 주문을 받을 수 있을 전망"
   }
  ],
  "metals": [
   {
-   "s": "BigMint",
-   "t": "India: Copper prices remain mixed; LME recovery supports domestic market",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVHd0Z3U4eE56YUwzcVdoYThvcVNvV256YjhyME1tVHhlVTgwVnpOWTNDVldyQnpUbW4tbHZsTFRXUFFjRUFOSFN6T2NTQ0x4M0Q1MEozYjBtR1IwUjREMy1yR25CTDAwWlhsQWNoZTJWaEFGMm5QRV90SnI0SUttaFdudDhIUFhuUFlTallkREoxMGhhbG82T1RLYXpZRG40VHZJaWlRbUZxV3F5dDlnNHA5RmU4aG8?oc=5",
-   "d": "2026-12-05"
+   "s": "The Eastleigh Voice",
+   "t": "Surge in European scrap metal imports from Israel raises concerns over looting in Gaza",
+   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMENxNDJaU3VpR1NDb2NNQVAxRzhPZW1uZGw0LWlwandDUGVmdFowUzlmbU8yN1hKZTIwWVgxOUg5aldXNlRoYXlGRHBENXBMZlRJRFNkYjJRX2R4Ui1OelNWQi04NTYtajJkYW1aamVlMXJKakVpOFBxY2VKcUNRdGxwQXlrSmtGVWVkRm9YUGFEbTl3NEtwMFg4bHM5YmZtdnVtQW5MOXNNcnlpaUxoUjR5djFFR1dMcEFZd0R0ZG44Ukw5ZFFfeXVMSlZSczQ?oc=5",
+   "k": "이스라엘로부터의 유럽 고철 수입 급증으로 가자지구 약탈 우려 고조",
+   "d": "2026-12-06"
+  },
+  {
+   "s": "IndexBox",
+   "t": "Aluminum Alloy Fasteners Market to 2035: Aerospace and EV Lightweighting to Drive 4–6% CAGR",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkJEbTRDYlFzdzh0MHJZWEFIQVJuWHNtWERnNkltREM0Z0syTHlMNTdVMDhzeHZIdGRDX0gzZnF2V2NKNHR3Z1ppMV9KX3JMT0c1eXlNWkhpeklQM0ZYTU9vQ1ZfSDlfMVg3S1hTS0VDMGpGZy1ucmxGZWpPOGVzNEVmZ1pTZmZsdnJXa0pHRFpJeXF0aGk4dEJTT2JvQVVrYW9IczZISV9UY1ZKWUtZcWJxbWZZdjZHQUJv?oc=5",
+   "k": "2035년까지의 알루미늄 합금 체결 부품 시장: 항공우주 및 전기차 경량화로 CAGR 4~6% 달성 전망",
+   "d": "2026-12-06"
   },
   {
    "s": "IG",
    "t": "Technical analysis of the DAX 40 as it slips to support while AUD/USD, copper price continue to slide.",
    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNGhSSmtDWUV5dHZmTF8xWW1hTXZSVmVwZjhkUjJQbkFKTFVuZE5YZEtEYU5iOHRYajh6MF9tVlBvMjRJSTQ5M1EtOXdod3hucVhkd29uTDBzN01Bb1ZPSHZqSTZhcFNKdzFja1hGYm1wMkRxaFpzQ1Q3OUR4RGNRV2xtQ0VNUkh0TVZ3cGhqcERfRzNKSFA2U2hkbktvM3M?oc=5",
+   "k": "DAX 40이 지지선으로 하락하는 가운데 AUD/USD, 구리 가격이 계속 하락하는 상황에 대한 기술적 분석.",
+   "d": "2026-12-05"
+  },
+  {
+   "s": "AL Circle",
+   "t": "Aluminium Industry Outlook 2027: Supply, Prices and Global Market Trends",
+   "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTHNVdlJKcURfV0h5eXpuV3pqMEsxVE80S2RtT3NORnVYd2VBWktKeGhVMHdtZDlyVkMybVdrYUYzcC14X0xsRllFZ3lsTUtqUDBDWnJMV3JBYTNMX0lpRGF2LVIwTTRHOS1CYTZxUUdtcVVacFFZcVNRbEZtOWdfT3h3WGxpNmtTRFo1eHNOY2MzSVlqd0xnZTdOUWkzTmZ1bXNJM3NMSnZqMGZ2S2FIVWh2Uk12WFA0YkZEYXhjT1JNd1NFZV81a2k1WlBQWWxKVFdwVXN0LTEycWxlVFJrZ21kZndmYlozMjBWblpQS2lXOXBFMGtRU3REZzdhTkpnQkE?oc=5",
+   "k": "2027년 알루미늄 산업 전망: 공급, 가격 및 글로벌 시장 동향",
    "d": "2026-12-05"
   },
   {
    "s": "ABNA English",
    "t": "Israel loots Gaza’s rubble, ships scrap metal to Europe amid surge in exports and evidence-erasure reports",
    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWdkeWNKQ1hwR2cxbTQydzZnWFB3M1NlcmM5RFZLSnRGbGtvcHl4Q1hyOGxST2lhVVc4ZFpMWVJCNVNfNGMxeVZjdlV4VEFkOHJYSG56M25CTTBSdnFISmlWeVpvRmh2MDJ3Sk1vQV95M2NlQkJ5ZV9wWU10UEtvLUlzLWlObWJONHVRRFM3T0dfcHlfaTJqM1VB?oc=5",
-   "d": "2026-12-05"
-  },
-  {
-   "s": "Shanghai Metals Market",
-   "t": "US November nonfarm payrolls shock, gold and silver rise for two weeks, metals mixed, SHFE copper strengthens, tin weekly line closes positive [Overnight Market",
-   "u": "https://news.google.com/rss/articles/CBMizwJBVV95cUxObmxYSnMwZzhrZXRyOEtSZ2JTcmFGUkVFQW9qbE5MUXRVTG50X3FTS0plaE4zZWltUDQ0MEhaYUkxb1l0XzQ4bGo2M3JDZVNNSjVnN2FyaDQyT3MxRENGWXpLYm54c2U5WkdrTlFEZDBkTE1UdmwtaW9sUHdVejNVNXBZV3NJaGI0a0VwaFBGQ3FaUDYzeENnX0YtR3lBV1Q4akJQUF9DZDczNHhScldOamVsdXVkd2xuUE1tNlhxNkNnLUxRQ1JHVTREaHdRY3liUUZOVWV4WWk1c1VBUUlkNnJua01Ka09aNFlqd2JiSzVqZi1udzM0WVpEQnJsOHdoOHRreF8zX0F0QW96ajBidVdHQmY3QzNJMmtwVUJ4cUYxOENpd0dTcEVwSjFQbnBVczhGSTl0cURxZ0JZYjlqZUdJTDc1TWZYVUFuZDZsdw?oc=5",
+   "k": "이스라엘, 가자지구의 잔해를 약탈하고 수출 급증 및 증거 말살 보고 속에서 고철을 유럽으로 선적",
    "d": "2026-12-05"
   },
   {
    "s": "Investing.com",
    "t": "Why BHP is investing in copper smelting as the West retreats By Reuters",
    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTG12QjdKMG9oZ3BLSTVDNWlZN0xlTjQzWlRiVzdRaVNkV2U1Sy1UWkpDcUJYWHlBaUhlX2FtZlFkUy1SbERKM3Y2U3h6TU4zOEoyMkUtOWthX0dzZzJSY0lfSjdRSjd0dGRSWEc2NDlCUmRocVdOQ1V5WDhHSW9ON19UTGQzaXRmV1ItRmpucHlpbi1YUmltU0o1VURtUUpETlV5MExkek0yekZNYWpQbnotR0ZDTEdi?oc=5",
+   "k": "서방이 철수하는 가운데 BHP가 제련에 투자하는 이유 By Reuters",
    "d": "2026-12-05"
   },
   {
@@ -195,13 +214,7 @@
    "s": "upday News",
    "t": "EU Plans Export Limits on Scrap Metal to Cut Reliance on China",
    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRTRtdWRrOGpIWEx6d0dwWHBGaUVYVTNVY0tuVlF5blJmSGtPN1ZiS1hhWGZmZl9lX2VVckZ1VEVHbTFXbkl5c19vV3h3R3lxbDAxTXNRREdaZVFkcm1taGxGdVFudXRqd2tuS1pxU09mUERwX1kxd3FhNEE5TW16NXNRUXN4czFIdVB3aElZRmp2dkpwUVVzSUVRcw?oc=5",
-   "d": "2026-12-05"
-  },
-  {
-   "s": "POLITICO.eu",
-   "t": "EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX1pzVldGVXNlLV9QeGctZXdxSzNvc0Z1eUlCbW44YjZmQUVXdkRWM21ZSjVRTmVST245MDk1SUNRNXZtNzBxYllrb0k1YkhBWEozdmFNZzZpaHItNlNpTnAyQUI5Vm5sUlZDanBORXBWekdadS1acGREWldWOTBXQnJpbjFrMXROWnc2eEFobllkMHd5elNvVGlfYzJydndL?oc=5",
-   "k": "EU, 중국 의존도 해소를 위해 핵심 광물 및 고철 수출 대폭 축소 계획",
+   "k": "EU, 중국 의존도 낮추기 위해 고철 수출 제한 계획",
    "d": "2026-12-05"
   }
  ]
