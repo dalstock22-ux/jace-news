@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:30+09:00",
+ "updated": "2026-12-06T10:15+09:00",
  "items": [
   {
    "s": "BBC",
@@ -45,9 +45,9 @@
   },
   {
    "s": "SCMP",
-   "t": "EU battery passport rules raise costs, data security risks for Chinese makers: analysts",
-   "u": "https://www.scmp.com/business/china-evs/article/3376589/eu-battery-passport-rules-raise-costs-data-security-risks-chinese-makers-analysts",
-   "k": "EU 배터리 여권 규정으로 중국 제조업체의 비용 증가, 데이터 보안 위험 증가: 분석가들"
+   "t": "Amid live music, talk show boom in China, shopping centres attempt to cash in",
+   "u": "https://www.scmp.com/business/china-business/article/3376839/amid-live-music-talk-show-boom-china-shopping-centres-attempt-cash",
+   "k": "중국에서 라이브 음악과 토크쇼가 인기를 끌면서 쇼핑몰이 수익 창출에 나섭니다."
   },
   {
    "s": "Economic Times",
@@ -99,9 +99,9 @@
   },
   {
    "s": "SCMP",
-   "t": "As US, China clash over business risks, companies on the ground point to a calmer reality",
-   "u": "https://www.scmp.com/economy/policy/article/3376903/us-china-clash-over-business-risks-companies-ground-point-calmer-reality",
-   "k": "미국과 중국이 비즈니스 리스크를 놓고 대립하는 가운데, 현지의 기업들은 더 평온한 현실을 지적합니다."
+   "t": "EU battery passport rules raise costs, data security risks for Chinese makers: analysts",
+   "u": "https://www.scmp.com/business/china-evs/article/3376589/eu-battery-passport-rules-raise-costs-data-security-risks-chinese-makers-analysts",
+   "k": "EU 배터리 여권 규정으로 중국 제조업체의 비용 증가, 데이터 보안 위험 증가: 분석가들"
   },
   {
    "s": "Economic Times",
@@ -141,17 +141,45 @@
   },
   {
    "s": "SCMP",
-   "t": "Next on the runway: Boeing could be on verge of new widebody aircraft orders in China",
-   "u": "https://www.scmp.com/economy/china-economy/article/3376821/next-runway-boeing-could-be-verge-new-widebody-aircraft-orders-china",
-   "k": "다음 차례: 보잉이 중국에서 새로운 광동체 항공기 주문을 받을 수 있을 전망"
+   "t": "As US, China clash over business risks, companies on the ground point to a calmer reality",
+   "u": "https://www.scmp.com/economy/policy/article/3376903/us-china-clash-over-business-risks-companies-ground-point-calmer-reality",
+   "k": "미국과 중국이 비즈니스 리스크를 놓고 대립하는 가운데, 현지의 기업들은 더 평온한 현실을 지적합니다."
   }
  ],
  "metals": [
+  {
+   "s": "IndexBox",
+   "t": "TIG Filler Rods for Aluminum Market in Mexico: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLVNsMFdmSXp5WnBZeW1hQkhURFBYaUdEa052c2J3NjlIUlF6VF9ack1HOGFndnFsYTl1eFNVLXU5WDlhbGN4T0hHN0J4dGpXYjZzaWN0cHhrQjJHV0tWSkJ3X2xBZE9MVWFLbmNjaHRmVUhsUnFoWXZWTnBZWVR1WGxfMThIcnZqLUtIeXZpNDRyREtSd2RHdUVMMEVIRnJXQk9SZXVobDlndFRRNHBtWGV4dmg2c2c?oc=5",
+   "k": "멕시코 알루미늄용 TIG 필러 로드 시장: 규모, 동향 및 2035년까지의 전망",
+   "d": "2026-12-06"
+  },
+  {
+   "s": "Finviz",
+   "t": "CPMN - WisdomTree Efficient Copper Plus Copper Miners Fund Stock Price and Quote",
+   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8yMm9KRUZuRi1tQl9EcEI2aFZaSlQtVmhXTmRWak1nejRaVlJ2NG1jTE1qdFU4empUSlloNDFSWmE4dTJQNnc?oc=5",
+   "k": "CPMN - WisdomTree Efficient Copper Plus Copper Miners Fund 주가 및 시세",
+   "d": "2026-12-06"
+  },
+  {
+   "s": "Yahoo Finance Singapore",
+   "t": "Atalaya Mining Copper, S.A. (ATYM.L) stock price, news, quote and history",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SMkE0dWRWMFpnTVdFRGFSbWVjS3RycVJSS1NnODBQZzNtZXdocDRReGhkS25ualZ4WHdJdU1kZDBTeXA0QV91OWIyOWx6LW1LR084eg?oc=5",
+   "k": "Atalaya Mining Copper, S.A. (ATYM.L) 주가, 뉴스, 시세 및 내역",
+   "d": "2026-12-06"
+  },
   {
    "s": "The Eastleigh Voice",
    "t": "Surge in European scrap metal imports from Israel raises concerns over looting in Gaza",
    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMENxNDJaU3VpR1NDb2NNQVAxRzhPZW1uZGw0LWlwandDUGVmdFowUzlmbU8yN1hKZTIwWVgxOUg5aldXNlRoYXlGRHBENXBMZlRJRFNkYjJRX2R4Ui1OelNWQi04NTYtajJkYW1aamVlMXJKakVpOFBxY2VKcUNRdGxwQXlrSmtGVWVkRm9YUGFEbTl3NEtwMFg4bHM5YmZtdnVtQW5MOXNNcnlpaUxoUjR5djFFR1dMcEFZd0R0ZG44Ukw5ZFFfeXVMSlZSczQ?oc=5",
    "k": "이스라엘로부터의 유럽 고철 수입 급증으로 가자지구 약탈 우려 고조",
+   "d": "2026-12-06"
+  },
+  {
+   "s": "Howl.Link",
+   "t": "Israel’s scrap exports to Europe, possibly containing crushed bodies, surge amid suspected looting of Palestinian property",
+   "u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1vc3hYSTRyMzdyWkNVUEFqUlVIVjdoMU9DelFVSk52QVJFeXVGeFVKXy1JSDdRNWliYmIw?oc=5",
+   "k": "팔레스타인인들의 재산을 약탈한 것으로 의심되는 가운데, 이스라엘의 유럽행 고철 수출이 급증했습니다. 이 고철에는 분쇄된 시신이 포함되어 있을 가능성이 있습니다.",
    "d": "2026-12-06"
   },
   {
@@ -162,10 +190,10 @@
    "d": "2026-12-06"
   },
   {
-   "s": "IG",
-   "t": "Technical analysis of the DAX 40 as it slips to support while AUD/USD, copper price continue to slide.",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNGhSSmtDWUV5dHZmTF8xWW1hTXZSVmVwZjhkUjJQbkFKTFVuZE5YZEtEYU5iOHRYajh6MF9tVlBvMjRJSTQ5M1EtOXdod3hucVhkd29uTDBzN01Bb1ZPSHZqSTZhcFNKdzFja1hGYm1wMkRxaFpzQ1Q3OUR4RGNRV2xtQ0VNUkh0TVZ3cGhqcERfRzNKSFA2U2hkbktvM3M?oc=5",
-   "k": "DAX 40이 지지선으로 하락하는 가운데 AUD/USD, 구리 가격이 계속 하락하는 상황에 대한 기술적 분석.",
+   "s": "Yahoo Finance UK",
+   "t": "Sprott Junior Copper Miners ETF (COPJ) stock price, news, quote and history",
+   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92THo0Si1sNjNuZEdKRnVtSThZaWloenBNODFjbC11SnJCVVdhSUZ3U2YwXzQ0Wjk1WU9MVEtnVjRiZEV2MDkybEgySVZFYWR3c2c?oc=5",
+   "k": "Sprott Junior Copper Miners ETF(COPJ) 주가, 뉴스, 시세 및 내역",
    "d": "2026-12-05"
   },
   {
@@ -183,38 +211,10 @@
    "d": "2026-12-05"
   },
   {
-   "s": "Investing.com",
-   "t": "Why BHP is investing in copper smelting as the West retreats By Reuters",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTG12QjdKMG9oZ3BLSTVDNWlZN0xlTjQzWlRiVzdRaVNkV2U1Sy1UWkpDcUJYWHlBaUhlX2FtZlFkUy1SbERKM3Y2U3h6TU4zOEoyMkUtOWthX0dzZzJSY0lfSjdRSjd0dGRSWEc2NDlCUmRocVdOQ1V5WDhHSW9ON19UTGQzaXRmV1ItRmpucHlpbi1YUmltU0o1VURtUUpETlV5MExkek0yekZNYWpQbnotR0ZDTEdi?oc=5",
-   "k": "서방이 철수하는 가운데 BHP가 제련에 투자하는 이유 By Reuters",
-   "d": "2026-12-05"
-  },
-  {
-   "s": "Geomechanics.io",
-   "t": "$9.7bn copper bet reduction: what COMEX flows mean for mine project teams",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNHFEMGdmU0FsWVZyRmdfa2o4UEhEeDBvU1JJaldCRDVlZzJkYVRYeUlWMHBFUG1VZ2JFdDBPZ19rLURtVDEtZzVDdGZ6eHc5MEFTNUFqNWRMWEx1Zlh5eVUzczVIY251TFlNSEVBVGNsVzVZRm9TNVNoQlE5MjhMcUFQOU5QWWJObWRaTlRST09FM0pmZEVra0cwSzczMVZ1dHZtR3VmZ3kzeGhZSnZKOQ?oc=5",
-   "k": "97억 달러 규모의 구리 투자 감소: COMEX 자금 흐름이 광산 프로젝트 팀에 미치는 영향",
-   "d": "2026-12-05"
-  },
-  {
-   "s": "Environment America",
-   "t": "New report spells out why we don’t need a new copper mine",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMlBmMG5MV0Rvb3NvWEV5RV9FMjBGVzJwbTR5NWJDQnhGRjR0cHotUVctbFdZNF9SUG5HcnFwbEdvcUt3Tm5aUFZZX1IydE84ZzFudDV4YngtY2VzVzhSRXZHSjZ2cDVmanc5UFFRRUN3c3pNY0FFbU5tVzRPdlB3TFFBTm4tM2xCbDA0MmRSWXQtVEhaUUhBdjJUQ3JXNW1KYVV1MU9ySjVoZDh1bklRVE5iOA?oc=5",
-   "k": "새로운 구리 광산이 필요 없는 이유를 명시한 새로운 보고서",
-   "d": "2026-12-05"
-  },
-  {
    "s": "UA.NEWS",
    "t": "EU plans to restrict exports of scrap metal and waste containing critical raw materials — Politico",
    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOWg4cVpsNE5RRkszMmh0MW00Mzl2Y3I5S05QTGxXNjU2VF91NDZ3ZHp0MzJpcFVlVFc5TXE0UmtDUHdoN0xKejdzSEZtelJadVNleVlMbDA5U0FMckJCdVVWXzNzWE1JRElNSDVVVVRXdFVvTkhGWGdLNlV4ZXFZaUJyZnRkUTFhVnJlUTE5M1YxUVZ5RmpGQ2d3UjlJZDdOcTBqdGlaN0RuWm5yRzB6NlpSdXdvVUp2b3FnTjNIR0o?oc=5",
    "k": "EU, 핵심 원자재가 포함된 고철 및 폐기물 수출 제한 계획 — Politico",
-   "d": "2026-12-05"
-  },
-  {
-   "s": "upday News",
-   "t": "EU Plans Export Limits on Scrap Metal to Cut Reliance on China",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRTRtdWRrOGpIWEx6d0dwWHBGaUVYVTNVY0tuVlF5blJmSGtPN1ZiS1hhWGZmZl9lX2VVckZ1VEVHbTFXbkl5c19vV3h3R3lxbDAxTXNRREdaZVFkcm1taGxGdVFudXRqd2tuS1pxU09mUERwX1kxd3FhNEE5TW16NXNRUXN4czFIdVB3aElZRmp2dkpwUVVzSUVRcw?oc=5",
-   "k": "EU, 중국 의존도 낮추기 위해 고철 수출 제한 계획",
    "d": "2026-12-05"
   }
  ]
