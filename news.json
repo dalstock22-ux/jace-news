@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:15+09:00",
+ "updated": "2026-12-06T18:28+09:00",
  "items": [
   {
    "s": "BBC",
@@ -27,45 +27,39 @@
   },
   {
    "s": "Straits Times",
-   "t": "US economy unexpectedly shed jobs in November; unemployment rate falls to 4%",
-   "u": "https://www.straitstimes.com/business/economy/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-4-0",
-   "k": "미국 경제, 11월에 예상치 못하게 일자리 감소. 실업률 4%로 하락"
+   "t": "US Federal Reserve expected to raise rates as inflation bites",
+   "u": "https://www.straitstimes.com/business/us-federal-reserve-expected-to-raise-rates-as-inflation-bites",
+   "k": "인플레이션이 심화됨에 따라 미국 연방준비제도가 금리를 인상할 것으로 예상"
   },
   {
    "s": "Yonhap",
-   "t": "N. Korea marks 80th founding anniversary of KCNA",
-   "u": "https://en.yna.co.kr/view/AEN20261205002300315",
-   "k": "북한, 조선중앙통신사 창립 80주년 기념"
+   "t": "S. Korean medical institutions' overseas expansion reports up 4.5-fold in decade",
+   "u": "https://en.yna.co.kr/view/AEN20261206001400320",
+   "k": "한국 의료기관의 해외 진출 보고서, 10년 만에 4.5배 증가"
   },
   {
    "s": "Korea Herald",
-   "t": "The snowy mountains are calling: Skiing in Korea",
-   "u": "https://www.koreaherald.com/article/10958528",
-   "k": "눈 덮인 산이 부릅니다: 한국에서 즐기는 스키"
+   "t": "Ive's Rei misses China fan event amid strained China-Japan relations",
+   "u": "https://www.koreaherald.com/article/10960511",
+   "k": "중국-일본 관계 악화로 인해 아이브의 레이가 중국 팬 이벤트를 놓치다"
   },
   {
    "s": "SCMP",
-   "t": "Amid live music, talk show boom in China, shopping centres attempt to cash in",
-   "u": "https://www.scmp.com/business/china-business/article/3376839/amid-live-music-talk-show-boom-china-shopping-centres-attempt-cash",
-   "k": "중국에서 라이브 음악과 토크쇼가 인기를 끌면서 쇼핑몰이 수익 창출에 나섭니다."
+   "t": "Can Hong Kong’s industrial owners avoid losses as property values keep falling?",
+   "u": "https://www.scmp.com/business/article/3376842/can-hong-kongs-industrial-owners-avoid-losses-property-values-keep-falling",
+   "k": "홍콩의 산업용 부동산 소유주들은 부동산 가치가 계속 하락하는 상황에서 손실을 피할 수 있을까요?"
   },
   {
    "s": "Economic Times",
-   "t": "Saudi urges civilians to evacuate oil facility",
-   "u": "https://economictimes.indiatimes.com/news/defence/saudi-led-coalition-urges-civilians-to-evacuate-oil-facility-in-houthi-controlled-sanaa/articleshow/136484469.cms",
-   "k": "사우디아라비아, 민간인에게 석유 시설 대피 촉구"
+   "t": "China faces a fresh trade barrier in India",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-recommends-five-year-anti-dumping-duty-on-chinese-rubber-paper-imports/articleshow/136495727.cms",
+   "k": "중국, 인도에서 새로운 무역 장벽에 직면"
   },
   {
    "s": "BBC",
    "t": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
    "u": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
    "k": "연준 금리 결정에 앞서 11월 미국 고용이 6,000명 감소하는 이변이 발생했습니다."
-  },
-  {
-   "s": "CNBC",
-   "t": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-   "u": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-   "k": "중국 최고급 골프장들이 '최대 규모'의 단속으로 갑자기 폐쇄"
   },
   {
    "s": "Guardian",
@@ -81,33 +75,33 @@
   },
   {
    "s": "Straits Times",
-   "t": "OECD hikes global growth outlook despite energy shock",
-   "u": "https://www.straitstimes.com/business/economy/oecd-hikes-global-growth-outlook-despite-energy-shock",
-   "k": "OECD, 에너지 충격에도 불구하고 글로벌 성장 전망 상향 조정"
+   "t": "US economy unexpectedly shed jobs in November; unemployment rate falls to 4%",
+   "u": "https://www.straitstimes.com/business/economy/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-4-0",
+   "k": "미국 경제, 11월에 예상치 못하게 일자리 감소. 실업률 4%로 하락"
   },
   {
    "s": "Yonhap",
-   "t": "S. Korea, Mercosur to resume FTA talks",
-   "u": "https://en.yna.co.kr/view/AEN20261205000751320",
-   "k": "한국, 메르코수르 FTA 협상 재개 예정"
+   "t": "KITA forecasts S. Korea's exports to reach US$1.4 tln in 2027",
+   "u": "https://en.yna.co.kr/view/AEN20261206000900320",
+   "k": "KITA, 2027년 한국 수출액 1조 4천억 달러 전망"
   },
   {
    "s": "Korea Herald",
-   "t": "Who is the chief behind Korea's capital market reform drive?",
-   "u": "https://www.koreaherald.com/article/10958333",
-   "k": "한국 자본시장 개혁 드라이브의 배후에 있는 수장은 누구인가?"
+   "t": "Why has Korea's passport dropped in global ranking?",
+   "u": "https://www.koreaherald.com/article/10960509",
+   "k": "한국 여권의 글로벌 순위가 하락한 이유는 무엇인가요?"
   },
   {
    "s": "SCMP",
-   "t": "EU battery passport rules raise costs, data security risks for Chinese makers: analysts",
-   "u": "https://www.scmp.com/business/china-evs/article/3376589/eu-battery-passport-rules-raise-costs-data-security-risks-chinese-makers-analysts",
-   "k": "EU 배터리 여권 규정으로 중국 제조업체의 비용 증가, 데이터 보안 위험 증가: 분석가들"
+   "t": "Amid live music, talk show boom in China, shopping centres attempt to cash in",
+   "u": "https://www.scmp.com/business/china-business/article/3376839/amid-live-music-talk-show-boom-china-shopping-centres-attempt-cash",
+   "k": "중국에서 라이브 음악과 토크쇼가 인기를 끌면서 쇼핑몰이 수익 창출에 나섭니다."
   },
   {
    "s": "Economic Times",
-   "t": "India, Canada discuss progress of trade pact talks",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-discuss-progress-of-cepa-talks-focus-on-market-access-investments/articleshow/136481336.cms",
-   "k": "인도와 캐나다, 무역 협정 협상 진척 상황 논의"
+   "t": "China could take missile defence into space",
+   "u": "https://economictimes.indiatimes.com/news/defence/china-opens-new-front-in-space-warfare-with-missile-interception-test/articleshow/136495102.cms",
+   "k": "중국, 우주로 미사일 방어 체계 진출 가능성"
   },
   {
    "s": "BBC",
@@ -123,30 +117,43 @@
   },
   {
    "s": "Straits Times",
-   "t": "Sembcorp unit enters agreement with Malaysia’s Petronas to trade LNG",
-   "u": "https://www.straitstimes.com/business/sembcorp-unit-enters-agreement-with-malaysias-petronas-to-trade-lng",
-   "k": "셈코프 자회사, 말레이시아 페트로나스와 LNG 거래 계약 체결"
+   "t": "OECD hikes global growth outlook despite energy shock",
+   "u": "https://www.straitstimes.com/business/economy/oecd-hikes-global-growth-outlook-despite-energy-shock",
+   "k": "OECD, 에너지 충격에도 불구하고 글로벌 성장 전망 상향 조정"
   },
   {
    "s": "Yonhap",
-   "t": "Trump again hints at possibility of meeting N. Korean leader",
-   "u": "https://en.yna.co.kr/view/AEN20261205000251315",
-   "k": "트럼프 대통령, 북한 지도자과의 만남 가능성 다시 시사"
+   "t": "Global IB forecasts for S. Korea's 2027 growth range from 2.9 pct to 4.2 pct",
+   "u": "https://en.yna.co.kr/view/AEN20261206000600320",
+   "k": "글로벌 투자은행, 2027년 한국 경제성장률 전망치 2.9%~4.2%로 제시"
   },
   {
    "s": "Korea Herald",
-   "t": "Korean Series champions Lions lose ace Paddack to NPB club",
-   "u": "https://www.koreaherald.com/article/10960087",
-   "k": "한국시리즈 우승팀 삼성 라이온즈, 에이스 패댁을 일본 프로야구 구단에 내주다"
+   "t": "EU, Korea call for stronger human rights safeguards in AI era",
+   "u": "https://www.koreaherald.com/article/10960488",
+   "k": "EU와 한국, AI 시대에 인권 보호 강화 촉구"
   },
   {
    "s": "SCMP",
-   "t": "As US, China clash over business risks, companies on the ground point to a calmer reality",
-   "u": "https://www.scmp.com/economy/policy/article/3376903/us-china-clash-over-business-risks-companies-ground-point-calmer-reality",
-   "k": "미국과 중국이 비즈니스 리스크를 놓고 대립하는 가운데, 현지의 기업들은 더 평온한 현실을 지적합니다."
+   "t": "EU battery passport rules raise costs, data security risks for Chinese makers: analysts",
+   "u": "https://www.scmp.com/business/china-evs/article/3376589/eu-battery-passport-rules-raise-costs-data-security-risks-chinese-makers-analysts",
+   "k": "EU 배터리 여권 규정으로 중국 제조업체의 비용 증가, 데이터 보안 위험 증가: 분석가들"
+  },
+  {
+   "s": "Economic Times",
+   "t": "5 oil tankers exploded trying to transit Hormuz: Iran",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/iran-claims-5-oil-tankers-exploded-trying-to-transit-strait-of-hormuz/articleshow/136491837.cms",
+   "k": "호르무즈 해협을 통과하려던 유조선 5척 폭발: 이란"
   }
  ],
  "metals": [
+  {
+   "s": "IndexBox",
+   "t": "Aluminum Foil Refill Market To 2035: Convenience and Sustainability Drive Growth - News and Statistics",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdjdMak9MamNGbmJnQTJGLUN6cURCNE9MekdybXBKdDhDZC1UU3RUM2ZlbjVickZQXzBiNlZud2JrSmFZWVB0NzB2MVF4NndWOVJwTTZsUms4SmowRWVHQTQtMXhsMTU1REVWa1NURmtjek01V3VrcTlvSFhLR0NHZlFHd25pNjVUT1Z4TVk3SzYtZXJzSl9ocVZjVG5mR2ViSXFpWjBnMkh2UDRNRVEzcWRJcmxaSG00RWd2djRhTQ?oc=5",
+   "k": "2035년까지의 알루미늄 호일 리필 시장: 편리함과 지속 가능성이 성장을 주도 - 뉴스 및 통계",
+   "d": "2026-12-06"
+  },
   {
    "s": "IndexBox",
    "t": "TIG Filler Rods for Aluminum Market in Mexico: Size, Trends and Forecast to 2035",
@@ -194,13 +201,6 @@
    "t": "Sprott Junior Copper Miners ETF (COPJ) stock price, news, quote and history",
    "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92THo0Si1sNjNuZEdKRnVtSThZaWloenBNODFjbC11SnJCVVdhSUZ3U2YwXzQ0Wjk1WU9MVEtnVjRiZEV2MDkybEgySVZFYWR3c2c?oc=5",
    "k": "Sprott Junior Copper Miners ETF(COPJ) 주가, 뉴스, 시세 및 내역",
-   "d": "2026-12-05"
-  },
-  {
-   "s": "AL Circle",
-   "t": "Aluminium Industry Outlook 2027: Supply, Prices and Global Market Trends",
-   "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTHNVdlJKcURfV0h5eXpuV3pqMEsxVE80S2RtT3NORnVYd2VBWktKeGhVMHdtZDlyVkMybVdrYUYzcC14X0xsRllFZ3lsTUtqUDBDWnJMV3JBYTNMX0lpRGF2LVIwTTRHOS1CYTZxUUdtcVVacFFZcVNRbEZtOWdfT3h3WGxpNmtTRFo1eHNOY2MzSVlqd0xnZTdOUWkzTmZ1bXNJM3NMSnZqMGZ2S2FIVWh2Uk12WFA0YkZEYXhjT1JNd1NFZV81a2k1WlBQWWxKVFdwVXN0LTEycWxlVFJrZ21kZndmYlozMjBWblpQS2lXOXBFMGtRU3REZzdhTkpnQkE?oc=5",
-   "k": "2027년 알루미늄 산업 전망: 공급, 가격 및 글로벌 시장 동향",
    "d": "2026-12-05"
   },
   {
