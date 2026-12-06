@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:28+09:00",
+ "updated": "2026-12-07T03:15+09:00",
  "items": [
   {
    "s": "BBC",
@@ -15,9 +15,15 @@
   },
   {
    "s": "Guardian",
-   "t": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
-   "u": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
-   "k": "미국은 11월에 예상치 못하게 6,000개의 일자리를 잃었는데, 이는 경제학자들의 예측과 크게 대조되는 수치입니다."
+   "t": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+   "u": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+   "k": "'그냥 세금일 뿐': 연말연시 시즌이 다가오면서 중소 소매업체들이 트럼프의 관세로 어려움을 겪고 있습니다."
+  },
+  {
+   "s": "MarketWatch",
+   "t": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+   "u": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+   "k": "주식 시장은 새로운 AI 우려와 연준의 다음 금리 결정이라는 두 가지 큰 고민에 직면해 있습니다."
   },
   {
    "s": "DW",
@@ -39,9 +45,9 @@
   },
   {
    "s": "Korea Herald",
-   "t": "Ive's Rei misses China fan event amid strained China-Japan relations",
-   "u": "https://www.koreaherald.com/article/10960511",
-   "k": "중국-일본 관계 악화로 인해 아이브의 레이가 중국 팬 이벤트를 놓치다"
+   "t": "K-beauty M&A stays hot even years into export boom",
+   "u": "https://www.koreaherald.com/article/10960582",
+   "k": "수출 호황이 수년째 이어지는 가운데 K-뷰티 M&A 열기도 식지 않아"
   },
   {
    "s": "SCMP",
@@ -51,33 +57,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "China faces a fresh trade barrier in India",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-recommends-five-year-anti-dumping-duty-on-chinese-rubber-paper-imports/articleshow/136495727.cms",
-   "k": "중국, 인도에서 새로운 무역 장벽에 직면"
+   "t": "India-US trade deal may finally be turning the corner",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms",
+   "k": "인도-미국 무역 협상이 마침내 전환점을 맞이할 수 있을까"
   },
   {
-   "s": "BBC",
-   "t": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "u": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
-   "k": "연준 금리 결정에 앞서 11월 미국 고용이 6,000명 감소하는 이변이 발생했습니다."
-  },
-  {
-   "s": "Guardian",
-   "t": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
-   "u": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
-   "k": "OECD, AI 주도 시장 붕괴 및 중동 전쟁 여파로 인한 세계 경제 위기 경고"
+   "s": "MarketWatch",
+   "t": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+   "u": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+   "k": "미 연준과 주요 인플레이션 보고서 발표를 앞두고 미 달러화 강세가 큰 시험대에 직면하다"
   },
   {
    "s": "DW",
    "t": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies",
    "u": "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-bus-2091-rdf",
    "k": "EU 제재로 러시아 공급이 중단되면서 폴란드의 호박 산업이 생존을 위한 싸움에 직면하다"
-  },
-  {
-   "s": "Straits Times",
-   "t": "US economy unexpectedly shed jobs in November; unemployment rate falls to 4%",
-   "u": "https://www.straitstimes.com/business/economy/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-4-0",
-   "k": "미국 경제, 11월에 예상치 못하게 일자리 감소. 실업률 4%로 하락"
   },
   {
    "s": "Yonhap",
@@ -87,9 +81,9 @@
   },
   {
    "s": "Korea Herald",
-   "t": "Why has Korea's passport dropped in global ranking?",
-   "u": "https://www.koreaherald.com/article/10960509",
-   "k": "한국 여권의 글로벌 순위가 하락한 이유는 무엇인가요?"
+   "t": "Korea to offer free AI subscriptions to university students from March",
+   "u": "https://www.koreaherald.com/article/10960565",
+   "k": "한국, 3월부터 대학생에게 AI 구독 서비스 무료 제공"
   },
   {
    "s": "SCMP",
@@ -99,27 +93,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "China could take missile defence into space",
-   "u": "https://economictimes.indiatimes.com/news/defence/china-opens-new-front-in-space-warfare-with-missile-interception-test/articleshow/136495102.cms",
-   "k": "중국, 우주로 미사일 방어 체계 진출 가능성"
-  },
-  {
-   "s": "BBC",
-   "t": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "u": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-   "k": "젠슨 황, 상원 청문회에서 AI 칩이 중국으로 밀수되었다고 증언"
+   "t": "Steel min announces rally to celebrate women's quota",
+   "u": "https://economictimes.indiatimes.com/news/politics-and-nation/womens-quota-hd-kumaraswamy-announces-mega-jds-rally-in-bengaluru-on-december-20-to-thank-pm-modi/articleshow/136496547.cms",
+   "k": "철강부 장관, 여성 할당제 기념 랠리 개최 발표"
   },
   {
    "s": "DW",
    "t": "EU-Indonesia trade deal opens new markets, but challenges remain",
    "u": "https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-bus-2091-rdf",
    "k": "EU-인도네시아 무역 협정으로 새로운 시장이 열렸지만, 여전히 과제가 남아 있습니다."
-  },
-  {
-   "s": "Straits Times",
-   "t": "OECD hikes global growth outlook despite energy shock",
-   "u": "https://www.straitstimes.com/business/economy/oecd-hikes-global-growth-outlook-despite-energy-shock",
-   "k": "OECD, 에너지 충격에도 불구하고 글로벌 성장 전망 상향 조정"
   },
   {
    "s": "Yonhap",
@@ -129,9 +111,9 @@
   },
   {
    "s": "Korea Herald",
-   "t": "EU, Korea call for stronger human rights safeguards in AI era",
-   "u": "https://www.koreaherald.com/article/10960488",
-   "k": "EU와 한국, AI 시대에 인권 보호 강화 촉구"
+   "t": "LG Energy Solution shuts down global IT systems after cyberattack",
+   "u": "https://www.koreaherald.com/article/10960562",
+   "k": "LG에너지솔루션, 사이버 공격 후 글로벌 IT 시스템 가동 중단"
   },
   {
    "s": "SCMP",
@@ -141,38 +123,70 @@
   },
   {
    "s": "Economic Times",
-   "t": "5 oil tankers exploded trying to transit Hormuz: Iran",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/iran-claims-5-oil-tankers-exploded-trying-to-transit-strait-of-hormuz/articleshow/136491837.cms",
-   "k": "호르무즈 해협을 통과하려던 유조선 5척 폭발: 이란"
+   "t": "China faces a fresh trade barrier in India",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-recommends-five-year-anti-dumping-duty-on-chinese-rubber-paper-imports/articleshow/136495727.cms",
+   "k": "중국, 인도에서 새로운 무역 장벽에 직면"
+  },
+  {
+   "s": "DW",
+   "t": "German firms eye Africa as global trade shocks hit traditional markets",
+   "u": "https://www.dw.com/en/german-firms-eye-africa-as-global-trade-shocks-hit-traditional-markets/a-80047671?maca=en-rss-en-bus-2091-rdf",
+   "k": "전 세계 무역 충격이 전통적인 시장에 타격을 주면서 독일 기업들이 아프리카에 주목"
+  },
+  {
+   "s": "Yonhap",
+   "t": "N. Korea marks 80th founding anniversary of KCNA",
+   "u": "https://en.yna.co.kr/view/AEN20261205002300315",
+   "k": "북한, 조선중앙통신사 창립 80주년 기념"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "Ive's Rei misses China fan event amid strained China-Japan relations",
+   "u": "https://www.koreaherald.com/article/10960511",
+   "k": "중국-일본 관계 악화로 인해 아이브의 레이가 중국 팬 이벤트를 놓치다"
   }
  ],
  "metals": [
   {
-   "s": "IndexBox",
-   "t": "Aluminum Foil Refill Market To 2035: Convenience and Sustainability Drive Growth - News and Statistics",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdjdMak9MamNGbmJnQTJGLUN6cURCNE9MekdybXBKdDhDZC1UU3RUM2ZlbjVickZQXzBiNlZud2JrSmFZWVB0NzB2MVF4NndWOVJwTTZsUms4SmowRWVHQTQtMXhsMTU1REVWa1NURmtjek01V3VrcTlvSFhLR0NHZlFHd25pNjVUT1Z4TVk3SzYtZXJzSl9ocVZjVG5mR2ViSXFpWjBnMkh2UDRNRVEzcWRJcmxaSG00RWd2djRhTQ?oc=5",
-   "k": "2035년까지의 알루미늄 호일 리필 시장: 편리함과 지속 가능성이 성장을 주도 - 뉴스 및 통계",
+   "s": "BreakingNews.ie",
+   "t": "As copper prices surge, Ireland has a chance to ‘get ahead’ of a growing EV cable thefts problem",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSW9Cc1M2dS01VjlaQjJmd2lHbnltMC1tcjh2YVRjMWVzSkdfRXV3WmtDN3RoT0FNNl81M190RTZERHZzbUhQWHVON3NKS1pPWmRLVkduM0ZIRk1sUmhXVTdfZVFHMU04QWMxWE9GZDJFb1hQVVluQnhITWRMaTgwVUdPbWs1N0FyTkhsVHoyeVkxOFpDalYzVkFkOTE4MHRFeFJCTERPcWVnNWRqLUQwSGE4b0J1ejFVUUh0ZUwwZ2NyMXZWdlJLNkdBRTVXRU85OUdJbVRR?oc=5",
+   "k": "구리 가격이 급등함에 따라 아일랜드는 증가하는 전기차 케이블 절도 문제에 '선제 대응'할 수 있는 기회를 얻었습니다.",
+   "d": "2026-12-06"
+  },
+  {
+   "s": "The New Arab",
+   "t": "Israel likely looting Gaza's rubble for scrap metal exports: NGO",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFlzZVRmX09maktORzYwU0RPVUp4Y2l3N3JhbnB3dlk1a2VGbGEzdnZEa2hYd3JhYVZxUy1VVnprY0x6ekc3Z1B1THg2YWhXM1dPdkZQbzRKYkpNVjJkUnEyX0lNLUM2N2RTaVZBeFdGc1Qtc3g0VnpTZVo1emI2Y3IxTF9RVGRDRU00WklRZnrSAZYBQVVfeXFMUC0wOUtVMWxrUHNuQkVWVlRDOVRtbWg2bzl0MUtwMk0wQU05VzNPSC1NdUdxVnJuWGMyeC0yZmstTnpKSGlYbGVLTWl1ZjBMb1UwandxbFk0MHM5czMzQU5DT2JYMTVWUFBoWEdSWk1PRVlaYkV5aHBBOG84RTQ5eG1qOGdRcGFEWldnUkJOakZvU1pzU3BR?oc=5",
+   "k": "이스라엘, 가자지구의 잔해를 훑어 폐금속 수출에 이용했을 가능성: NGO",
    "d": "2026-12-06"
   },
   {
    "s": "IndexBox",
-   "t": "TIG Filler Rods for Aluminum Market in Mexico: Size, Trends and Forecast to 2035",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLVNsMFdmSXp5WnBZeW1hQkhURFBYaUdEa052c2J3NjlIUlF6VF9ack1HOGFndnFsYTl1eFNVLXU5WDlhbGN4T0hHN0J4dGpXYjZzaWN0cHhrQjJHV0tWSkJ3X2xBZE9MVWFLbmNjaHRmVUhsUnFoWXZWTnBZWVR1WGxfMThIcnZqLUtIeXZpNDRyREtSd2RHdUVMMEVIRnJXQk9SZXVobDlndFRRNHBtWGV4dmg2c2c?oc=5",
-   "k": "멕시코 알루미늄용 TIG 필러 로드 시장: 규모, 동향 및 2035년까지의 전망",
+   "t": "Copper Tabs Market in Brazil: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ1VHRnhrYTRaY3pJSTF3bGZ0SDRqYlpDYmtpQ0Y5ZmhGd0MtLUNlZUlEQlNHVVhiWFVsb2hXdGlqV0RkM0JwV1YwTDJEcE5sTWRfeS1ocW5xa25HTzZJV2hUVUdTdEVCNVdwOFZGZUdRTDZIZWFMZmlHRVdtZG5fU0syeUVsS0VhSjJ0NHFvNXl0NzA1QW9iaUd2Q3BMWVZ2?oc=5",
+   "k": "브라질의 동탭 시장: 규모, 동향 및 2035년까지의 전망",
    "d": "2026-12-06"
   },
   {
-   "s": "Finviz",
-   "t": "CPMN - WisdomTree Efficient Copper Plus Copper Miners Fund Stock Price and Quote",
-   "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8yMm9KRUZuRi1tQl9EcEI2aFZaSlQtVmhXTmRWak1nejRaVlJ2NG1jTE1qdFU4empUSlloNDFSWmE4dTJQNnc?oc=5",
-   "k": "CPMN - WisdomTree Efficient Copper Plus Copper Miners Fund 주가 및 시세",
+   "s": "IndexBox",
+   "t": "Copper Tabs Market in Mexico: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdWFYZkMtc2VDSmpjaHNCeGdjTERsTlBWYVZhTWFTOWlaVVZVYUFTQ2JSOU1sel8zbU5LbEEyYXl1S1ZURXVWc3ZoOHMtR1IzXzIwY0J3UVVKT0xaLWhjanA4cW4tSlluNWhRQXM5VTRIMEpXVEhTQkJKTENjanVWNDEteTdQWHVRdWpPb0FuUE5PV3BwUlk4ZlZtUXhaR29Z?oc=5",
+   "k": "멕시코의 동 탭 시장: 규모, 동향 및 2035년까지의 전망",
    "d": "2026-12-06"
   },
   {
-   "s": "Yahoo Finance Singapore",
-   "t": "Atalaya Mining Copper, S.A. (ATYM.L) stock price, news, quote and history",
-   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SMkE0dWRWMFpnTVdFRGFSbWVjS3RycVJSS1NnODBQZzNtZXdocDRReGhkS25ualZ4WHdJdU1kZDBTeXA0QV91OWIyOWx6LW1LR084eg?oc=5",
-   "k": "Atalaya Mining Copper, S.A. (ATYM.L) 주가, 뉴스, 시세 및 내역",
+   "s": "IndexBox",
+   "t": "Copper Tabs Market in Spain: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZkxrRV9ON21vYlZrSUdyWW13eVV1R1RXN3lCbThkUXV5bXFfOXEwMEp0ampnR3dqdFVaQUVrZ3ZsUWVrYkFXS0duYzl4RlFIRmJ3ZXZlNWdyVFNEZjFNMzBBazgzRFlrVnFiSlpVZXF4dEhMckxPTDZ5Z1N0Vk9KUWUtdDFpQ1ZDeFJPandkRm52TGVWUDZkY2FEeFJubnM?oc=5",
+   "k": "스페인 구리 탭 시장: 규모, 동향 및 2035년까지의 전망",
+   "d": "2026-12-06"
+  },
+  {
+   "s": "IndexBox",
+   "t": "Copper Tabs Market in Russia: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQy1weWN0R3N6OGNjeFZqTmpiM1lBbVAxMk9vZTUtVXBQUER0MDh4OFFsV0dwcjBZbmZaeURPNzVYZnhlcWtNUmRJQzRFRTVpRlVIemZnQ0V0WmFFUGt1aG9qemNVd2l0RndORWJqWGFVZkVJR1JJM1NfQzh4LThSQmdGYlFyMTN0N2E4bEZwVWkxTHI3NENlZ2p5dHNxMFJ1?oc=5",
+   "k": "러시아의 동 탭 시장: 규모, 동향 및 2035년까지의 전망",
    "d": "2026-12-06"
   },
   {
@@ -190,17 +204,10 @@
    "d": "2026-12-06"
   },
   {
-   "s": "IndexBox",
-   "t": "Aluminum Alloy Fasteners Market to 2035: Aerospace and EV Lightweighting to Drive 4–6% CAGR",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkJEbTRDYlFzdzh0MHJZWEFIQVJuWHNtWERnNkltREM0Z0syTHlMNTdVMDhzeHZIdGRDX0gzZnF2V2NKNHR3Z1ppMV9KX3JMT0c1eXlNWkhpeklQM0ZYTU9vQ1ZfSDlfMVg3S1hTS0VDMGpGZy1ucmxGZWpPOGVzNEVmZ1pTZmZsdnJXa0pHRFpJeXF0aGk4dEJTT2JvQVVrYW9IczZISV9UY1ZKWUtZcWJxbWZZdjZHQUJv?oc=5",
-   "k": "2035년까지의 알루미늄 합금 체결 부품 시장: 항공우주 및 전기차 경량화로 CAGR 4~6% 달성 전망",
-   "d": "2026-12-06"
-  },
-  {
-   "s": "Yahoo Finance UK",
-   "t": "Sprott Junior Copper Miners ETF (COPJ) stock price, news, quote and history",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92THo0Si1sNjNuZEdKRnVtSThZaWloenBNODFjbC11SnJCVVdhSUZ3U2YwXzQ0Wjk1WU9MVEtnVjRiZEV2MDkybEgySVZFYWR3c2c?oc=5",
-   "k": "Sprott Junior Copper Miners ETF(COPJ) 주가, 뉴스, 시세 및 내역",
+   "s": "Muscat Daily",
+   "t": "Oman now recycles 46% of its waste as circular economy expands",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlB5UTZtcGVUMUxkMUVuTXp5ZG5XWmpHYm16XzlWb1RnMjhsNVFSWTFQdWhJcjdFZUtQZzdxejg3bzlGZkpCMms2SUM5cHZmWmtNMzFoQ0ppR0FvZ3R1eXdrSmxKWjVCNjh3XzAzV1RWMTVNNURVVWZ1Z0lORENucWFtZjd3X3g0UmdjZ3Fwb0drVVVSbTdvZ3dyd1hYc2lJRHFj?oc=5",
+   "k": "순환 경제가 확대됨에 따라 오만, 현재 폐기물의 46% 재활용",
    "d": "2026-12-05"
   },
   {
@@ -208,13 +215,6 @@
    "t": "Israel loots Gaza’s rubble, ships scrap metal to Europe amid surge in exports and evidence-erasure reports",
    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWdkeWNKQ1hwR2cxbTQydzZnWFB3M1NlcmM5RFZLSnRGbGtvcHl4Q1hyOGxST2lhVVc4ZFpMWVJCNVNfNGMxeVZjdlV4VEFkOHJYSG56M25CTTBSdnFISmlWeVpvRmh2MDJ3Sk1vQV95M2NlQkJ5ZV9wWU10UEtvLUlzLWlObWJONHVRRFM3T0dfcHlfaTJqM1VB?oc=5",
    "k": "이스라엘, 가자지구의 잔해를 약탈하고 수출 급증 및 증거 말살 보고 속에서 고철을 유럽으로 선적",
-   "d": "2026-12-05"
-  },
-  {
-   "s": "UA.NEWS",
-   "t": "EU plans to restrict exports of scrap metal and waste containing critical raw materials — Politico",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOWg4cVpsNE5RRkszMmh0MW00Mzl2Y3I5S05QTGxXNjU2VF91NDZ3ZHp0MzJpcFVlVFc5TXE0UmtDUHdoN0xKejdzSEZtelJadVNleVlMbDA5U0FMckJCdVVWXzNzWE1JRElNSDVVVVRXdFVvTkhGWGdLNlV4ZXFZaUJyZnRkUTFhVnJlUTE5M1YxUVZ5RmpGQ2d3UjlJZDdOcTBqdGlaN0RuWm5yRzB6NlpSdXdvVUp2b3FnTjNIR0o?oc=5",
-   "k": "EU, 핵심 원자재가 포함된 고철 및 폐기물 수출 제한 계획 — Politico",
    "d": "2026-12-05"
   }
  ]
