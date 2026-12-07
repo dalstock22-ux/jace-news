@@ -1,12 +1,6 @@
 {
- "updated": "2026-12-07T03:15+09:00",
+ "updated": "2026-12-07T09:38+09:00",
  "items": [
-  {
-   "s": "BBC",
-   "t": "Chancellor confirms £1.2bn miners' pension cash move",
-   "u": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o",
-   "k": "재무장관, 광부 연금 자금 12억 파운드 이전 확정"
-  },
   {
    "s": "CNBC",
    "t": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
@@ -20,12 +14,6 @@
    "k": "'그냥 세금일 뿐': 연말연시 시즌이 다가오면서 중소 소매업체들이 트럼프의 관세로 어려움을 겪고 있습니다."
   },
   {
-   "s": "MarketWatch",
-   "t": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-   "u": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
-   "k": "주식 시장은 새로운 AI 우려와 연준의 다음 금리 결정이라는 두 가지 큰 고민에 직면해 있습니다."
-  },
-  {
    "s": "DW",
    "t": "AI and economic stagnation reshape employment prospects for youths",
    "u": "https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686?maca=en-rss-en-bus-2091-rdf",
@@ -33,21 +21,18 @@
   },
   {
    "s": "Straits Times",
-   "t": "US Federal Reserve expected to raise rates as inflation bites",
-   "u": "https://www.straitstimes.com/business/us-federal-reserve-expected-to-raise-rates-as-inflation-bites",
-   "k": "인플레이션이 심화됨에 따라 미국 연방준비제도가 금리를 인상할 것으로 예상"
+   "t": "Abu Dhabi energy giant well placed to boost crude oil supply to Singapore: Acting chief",
+   "u": "https://www.straitstimes.com/business/abu-dhabi-owned-energy-giant-says-it-plans-to-supply-more-crude-oil-and-gas-to-singapore-ceo"
   },
   {
    "s": "Yonhap",
-   "t": "S. Korean medical institutions' overseas expansion reports up 4.5-fold in decade",
-   "u": "https://en.yna.co.kr/view/AEN20261206001400320",
-   "k": "한국 의료기관의 해외 진출 보고서, 10년 만에 4.5배 증가"
+   "t": "Customs agency releases list of 258 defaulters owing 1.5 tln won in duties",
+   "u": "https://en.yna.co.kr/view/AEN20261207002000320"
   },
   {
    "s": "Korea Herald",
-   "t": "K-beauty M&A stays hot even years into export boom",
-   "u": "https://www.koreaherald.com/article/10960582",
-   "k": "수출 호황이 수년째 이어지는 가운데 K-뷰티 M&A 열기도 식지 않아"
+   "t": "N. Korean state media reports on listing of taekwondo on UNESCO heritage list",
+   "u": "https://www.koreaherald.com/article/10960830"
   },
   {
    "s": "SCMP",
@@ -57,15 +42,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "India-US trade deal may finally be turning the corner",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms",
-   "k": "인도-미국 무역 협상이 마침내 전환점을 맞이할 수 있을까"
-  },
-  {
-   "s": "MarketWatch",
-   "t": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-   "u": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
-   "k": "미 연준과 주요 인플레이션 보고서 발표를 앞두고 미 달러화 강세가 큰 시험대에 직면하다"
+   "t": "Open up banking to industrialists: Sanjiv Bajaj",
+   "u": "https://economictimes.indiatimes.com/industry/banking/finance/opening-up-banking-to-high-quality-industrialists-will-aid-indias-growth-sanjiv-bajaj-chairman-bajaj-finserv/articleshow/136507698.cms"
   },
   {
    "s": "DW",
@@ -74,16 +52,14 @@
    "k": "EU 제재로 러시아 공급이 중단되면서 폴란드의 호박 산업이 생존을 위한 싸움에 직면하다"
   },
   {
-   "s": "Yonhap",
-   "t": "KITA forecasts S. Korea's exports to reach US$1.4 tln in 2027",
-   "u": "https://en.yna.co.kr/view/AEN20261206000900320",
-   "k": "KITA, 2027년 한국 수출액 1조 4천억 달러 전망"
+   "s": "Straits Times",
+   "t": "Singapore mortgage rates may have further room to rise, with Fed widely expected to hike this week",
+   "u": "https://www.straitstimes.com/business/singapore-mortgage-rates-may-have-further-to-rise-with-fed-widely-expected-to-hike-this-week"
   },
   {
    "s": "Korea Herald",
-   "t": "Korea to offer free AI subscriptions to university students from March",
-   "u": "https://www.koreaherald.com/article/10960565",
-   "k": "한국, 3월부터 대학생에게 AI 구독 서비스 무료 제공"
+   "t": "[Graphic News] S. Korea’s rice production falls for 5th year in 2026",
+   "u": "https://www.koreaherald.com/article/10960596"
   },
   {
    "s": "SCMP",
@@ -93,9 +69,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "Steel min announces rally to celebrate women's quota",
-   "u": "https://economictimes.indiatimes.com/news/politics-and-nation/womens-quota-hd-kumaraswamy-announces-mega-jds-rally-in-bengaluru-on-december-20-to-thank-pm-modi/articleshow/136496547.cms",
-   "k": "철강부 장관, 여성 할당제 기념 랠리 개최 발표"
+   "t": "Bangladesh taps China, Turkiye for military upgrade",
+   "u": "https://economictimes.indiatimes.com/news/defence/bangladesh-taps-china-turkiye-to-build-military-capabilities/articleshow/136507618.cms"
   },
   {
    "s": "DW",
@@ -104,16 +79,20 @@
    "k": "EU-인도네시아 무역 협정으로 새로운 시장이 열렸지만, 여전히 과제가 남아 있습니다."
   },
   {
+   "s": "Straits Times",
+   "t": "US Federal Reserve expected to raise rates as inflation bites",
+   "u": "https://www.straitstimes.com/business/us-federal-reserve-expected-to-raise-rates-as-inflation-bites",
+   "k": "인플레이션이 심화됨에 따라 미국 연방준비제도가 금리를 인상할 것으로 예상"
+  },
+  {
    "s": "Yonhap",
-   "t": "Global IB forecasts for S. Korea's 2027 growth range from 2.9 pct to 4.2 pct",
-   "u": "https://en.yna.co.kr/view/AEN20261206000600320",
-   "k": "글로벌 투자은행, 2027년 한국 경제성장률 전망치 2.9%~4.2%로 제시"
+   "t": "(EDITORIAL from Korea JoongAng Daily on Dec. 7)",
+   "u": "https://en.yna.co.kr/view/AEN20261207000600315"
   },
   {
    "s": "Korea Herald",
-   "t": "LG Energy Solution shuts down global IT systems after cyberattack",
-   "u": "https://www.koreaherald.com/article/10960562",
-   "k": "LG에너지솔루션, 사이버 공격 후 글로벌 IT 시스템 가동 중단"
+   "t": "[Yoo Choon-sik] Drunk on chip boom, policies pull apart in South Korea",
+   "u": "https://www.koreaherald.com/article/10960516"
   },
   {
    "s": "SCMP",
@@ -123,9 +102,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "China faces a fresh trade barrier in India",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-recommends-five-year-anti-dumping-duty-on-chinese-rubber-paper-imports/articleshow/136495727.cms",
-   "k": "중국, 인도에서 새로운 무역 장벽에 직면"
+   "t": "India-US trade deal may finally be turning the corner",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms",
+   "k": "인도-미국 무역 협상이 마침내 전환점을 맞이할 수 있을까"
   },
   {
    "s": "DW",
@@ -135,24 +114,58 @@
   },
   {
    "s": "Yonhap",
-   "t": "N. Korea marks 80th founding anniversary of KCNA",
-   "u": "https://en.yna.co.kr/view/AEN20261205002300315",
-   "k": "북한, 조선중앙통신사 창립 80주년 기념"
+   "t": "(EDITORIAL from The Korea Times on Dec. 7)",
+   "u": "https://en.yna.co.kr/view/AEN20261207000500315"
   },
   {
    "s": "Korea Herald",
-   "t": "Ive's Rei misses China fan event amid strained China-Japan relations",
-   "u": "https://www.koreaherald.com/article/10960511",
-   "k": "중국-일본 관계 악화로 인해 아이브의 레이가 중국 팬 이벤트를 놓치다"
+   "t": "K-beauty M&A stays hot even years into export boom",
+   "u": "https://www.koreaherald.com/article/10960582",
+   "k": "수출 호황이 수년째 이어지는 가운데 K-뷰티 M&A 열기도 식지 않아"
+  },
+  {
+   "s": "Economic Times",
+   "t": "Steel min announces rally to celebrate women's quota",
+   "u": "https://economictimes.indiatimes.com/news/politics-and-nation/womens-quota-hd-kumaraswamy-announces-mega-jds-rally-in-bengaluru-on-december-20-to-thank-pm-modi/articleshow/136496547.cms",
+   "k": "철강부 장관, 여성 할당제 기념 랠리 개최 발표"
+  },
+  {
+   "s": "DW",
+   "t": "Nvidia reinstates Jensen Huang as CEO despite China scandal",
+   "u": "https://www.dw.com/en/nvidia-reinstates-jensen-huang-as-ceo-despite-china-scandal/a-80021926?maca=en-rss-en-bus-2091-rdf"
   }
  ],
  "metals": [
+  {
+   "s": "IndexBox",
+   "t": "High Strength Aluminum Alloys Market in Brazil: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQakV4d1l3SkxiVkpTLW5IdDBYZnRxQ29QNC1XREo2RGdHWFVMRm1MeTZaQ0s0a1lIcW9FYUJ2SldzS0hrRmQwaU5uQm9nQTZINkZzTW5aZF9XVUw0NEdscXhUVHdPNGUtOWdQMXA4U3FFZDVnYmZ3ZXUyU0pQU0FPMUl1UWJiOFNmTklmYkFEQkR0bnhORzNPUTJBU18ydEp0X291VGJuSXBnb29jeTFPbVhhbHFSRERo?oc=5",
+   "d": "2026-12-07"
+  },
+  {
+   "s": "IndexBox",
+   "t": "Copper Tabs Market in the United Kingdom: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbkRCTU5FMHV6aTBvZS1OMU4waFAtYlhrSG9rY0t5NjlEVUV6UVcwbFA5MzlBQjBFeE1rS25seV9FVXA0UVpxc3FSQmp5WWhYRW1DVGxWMVNtTVo4czN2RkdrN2hQM2x2UjhvSzFzU2xGblZ4QzBScEh4YW9Ra3FTanY4Mmpkc1lKZ3N0NEVVUkpYb2pXQkFSY3l1SE5oZzI4VGhZYWlLdTl0WEU?oc=5",
+   "d": "2026-12-07"
+  },
+  {
+   "s": "IndexBox",
+   "t": "High Strength Aluminum Alloys Market in Canada: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMGZZN1p6X2VYZGFCaVVxQTBJX09xdUVldHpCS2NiRnRmR2RKbVI4S0EtcHMyaEJpWGJ4SEpYQ19hTjJQby1yVlpxeENvVjFQUF9IdlU3Zm1YSHVJZHdBbWZ2bW9TUS1La1BObGZrb25sd2g4ekJGOC1zTjJrTWZ5MkduSUlWLXNEQ1FFdGp5S1ZRblNBcmZNdDdjVFdtMUJKNWxjeFN5eDZLR0pPZlU3NnZ4RzJhOGFE?oc=5",
+   "d": "2026-12-07"
+  },
+  {
+   "s": "IndexBox",
+   "t": "Copper Labels Market Forecast to 2035, Driven by Electrical Equipment Traceability and Industrial Asset Identification",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQS1NWUTZXU2dsZ1hXRVZQRmFPN3hXTWFKWHBDSHJ0TmZxQlpfSzBmUEZJRGloaTFXRnVRNTNGYnZ6Q0dWWHhlY25NZjVNQzFydlVCbkw0TE9yQWZJV2ZIcUE4bDNnVmktV09GRDh6eWpBajA3X2h4bE1nZTlRMUlqdzg1SVdXQzgyYktpRmo1d0F2c0EwbHo1OWZMNVYwRmpYTkFnNENPUmU5T0ZPVV8yRDZYTWtJc1dtRVk3WWg1ZkVlWnN2LVpvLWp5aGVEMWplNXlzRG1OeW90Q1NHSmJ5dw?oc=5",
+   "d": "2026-12-07"
+  },
   {
    "s": "BreakingNews.ie",
    "t": "As copper prices surge, Ireland has a chance to ‘get ahead’ of a growing EV cable thefts problem",
    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSW9Cc1M2dS01VjlaQjJmd2lHbnltMC1tcjh2YVRjMWVzSkdfRXV3WmtDN3RoT0FNNl81M190RTZERHZzbUhQWHVON3NKS1pPWmRLVkduM0ZIRk1sUmhXVTdfZVFHMU04QWMxWE9GZDJFb1hQVVluQnhITWRMaTgwVUdPbWs1N0FyTkhsVHoyeVkxOFpDalYzVkFkOTE4MHRFeFJCTERPcWVnNWRqLUQwSGE4b0J1ejFVUUh0ZUwwZ2NyMXZWdlJLNkdBRTVXRU85OUdJbVRR?oc=5",
    "k": "구리 가격이 급등함에 따라 아일랜드는 증가하는 전기차 케이블 절도 문제에 '선제 대응'할 수 있는 기회를 얻었습니다.",
-   "d": "2026-12-06"
+   "d": "2026-12-07"
   },
   {
    "s": "The New Arab",
@@ -162,31 +175,15 @@
    "d": "2026-12-06"
   },
   {
-   "s": "IndexBox",
-   "t": "Copper Tabs Market in Brazil: Size, Trends and Forecast to 2035",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ1VHRnhrYTRaY3pJSTF3bGZ0SDRqYlpDYmtpQ0Y5ZmhGd0MtLUNlZUlEQlNHVVhiWFVsb2hXdGlqV0RkM0JwV1YwTDJEcE5sTWRfeS1ocW5xa25HTzZJV2hUVUdTdEVCNVdwOFZGZUdRTDZIZWFMZmlHRVdtZG5fU0syeUVsS0VhSjJ0NHFvNXl0NzA1QW9iaUd2Q3BMWVZ2?oc=5",
-   "k": "브라질의 동탭 시장: 규모, 동향 및 2035년까지의 전망",
+   "s": "Shanghai Metals Market",
+   "t": "Guangxi Alumina Factory Reduces Caustic Soda Purchase Price by 100 Yuan/Ton in December",
+   "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaDJ6ODZER0I2aDhJYzRJYldRLVE2cGhOc1pROEZvZFVsaS1GNXQ1N1NKVmd3MFdjOEpsbnVaZlpNd2ltM3VkamVFU1JhdFBERzJTQm1SbWF3QTBKMGNsalFNd05nMTJ2d2cwa3MzcWZ3UVNoQ0tWV21xRjNXZk1GblRYMHFNTFpiOHR5N2VnRm9DOVdCRVliQlBra1cwRkZla1BuN1Y0R2IxejlySTBaSnBhaDluVUktclBUV3lUWk02Z19ZNE02T1N2bjQ4dWRKdTk0b09sNVhYYTllUDNIVXhyTGdJc2QtaGxOVWh4SndTaDQ?oc=5",
    "d": "2026-12-06"
   },
   {
-   "s": "IndexBox",
-   "t": "Copper Tabs Market in Mexico: Size, Trends and Forecast to 2035",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdWFYZkMtc2VDSmpjaHNCeGdjTERsTlBWYVZhTWFTOWlaVVZVYUFTQ2JSOU1sel8zbU5LbEEyYXl1S1ZURXVWc3ZoOHMtR1IzXzIwY0J3UVVKT0xaLWhjanA4cW4tSlluNWhRQXM5VTRIMEpXVEhTQkJKTENjanVWNDEteTdQWHVRdWpPb0FuUE5PV3BwUlk4ZlZtUXhaR29Z?oc=5",
-   "k": "멕시코의 동 탭 시장: 규모, 동향 및 2035년까지의 전망",
-   "d": "2026-12-06"
-  },
-  {
-   "s": "IndexBox",
-   "t": "Copper Tabs Market in Spain: Size, Trends and Forecast to 2035",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZkxrRV9ON21vYlZrSUdyWW13eVV1R1RXN3lCbThkUXV5bXFfOXEwMEp0ampnR3dqdFVaQUVrZ3ZsUWVrYkFXS0duYzl4RlFIRmJ3ZXZlNWdyVFNEZjFNMzBBazgzRFlrVnFiSlpVZXF4dEhMckxPTDZ5Z1N0Vk9KUWUtdDFpQ1ZDeFJPandkRm52TGVWUDZkY2FEeFJubnM?oc=5",
-   "k": "스페인 구리 탭 시장: 규모, 동향 및 2035년까지의 전망",
-   "d": "2026-12-06"
-  },
-  {
-   "s": "IndexBox",
-   "t": "Copper Tabs Market in Russia: Size, Trends and Forecast to 2035",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQy1weWN0R3N6OGNjeFZqTmpiM1lBbVAxMk9vZTUtVXBQUER0MDh4OFFsV0dwcjBZbmZaeURPNzVYZnhlcWtNUmRJQzRFRTVpRlVIemZnQ0V0WmFFUGt1aG9qemNVd2l0RndORWJqWGFVZkVJR1JJM1NfQzh4LThSQmdGYlFyMTN0N2E4bEZwVWkxTHI3NENlZ2p5dHNxMFJ1?oc=5",
-   "k": "러시아의 동 탭 시장: 규모, 동향 및 2035년까지의 전망",
+   "s": "Shanghai Metals Market",
+   "t": "30,000 mt Alumina Traded at $395.5/mt FOB Western Australia, Shipment Late Dec to Early Jan",
+   "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYnR6dzBKLXdwY2hQN1FnUzR5Z0dXMjMwTmQyNnVTNG44VDYxUmxmNUlydF9UUjVNd0hTY1hwWkk3cGNXY0gzb3doZVN4SHRzcjkyNDVDU1JHRl9ZM2o0VG5FOHVmVTVsX1A1U1JGNWpLSllZbU5SYlo3YkMzbll4SXpQMzhyQ2dQS2l5T2FpQmZEVm1MWk9oRklPMEtVUnFzMmtjZTBFTmYwVlpEWW8ya0JGOG4ycmU3WnRON3NsX1JzOEtNSkxxLV95aVZ3VFJzNjhna29zUC1VX04zbmpDSjlWVHlqQksyR0MtZHZGTDFrUnc?oc=5",
    "d": "2026-12-06"
   },
   {
@@ -197,24 +194,10 @@
    "d": "2026-12-06"
   },
   {
-   "s": "Howl.Link",
-   "t": "Israel’s scrap exports to Europe, possibly containing crushed bodies, surge amid suspected looting of Palestinian property",
-   "u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1vc3hYSTRyMzdyWkNVUEFqUlVIVjdoMU9DelFVSk52QVJFeXVGeFVKXy1JSDdRNWliYmIw?oc=5",
-   "k": "팔레스타인인들의 재산을 약탈한 것으로 의심되는 가운데, 이스라엘의 유럽행 고철 수출이 급증했습니다. 이 고철에는 분쇄된 시신이 포함되어 있을 가능성이 있습니다.",
-   "d": "2026-12-06"
-  },
-  {
    "s": "Muscat Daily",
    "t": "Oman now recycles 46% of its waste as circular economy expands",
    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlB5UTZtcGVUMUxkMUVuTXp5ZG5XWmpHYm16XzlWb1RnMjhsNVFSWTFQdWhJcjdFZUtQZzdxejg3bzlGZkpCMms2SUM5cHZmWmtNMzFoQ0ppR0FvZ3R1eXdrSmxKWjVCNjh3XzAzV1RWMTVNNURVVWZ1Z0lORENucWFtZjd3X3g0UmdjZ3Fwb0drVVVSbTdvZ3dyd1hYc2lJRHFj?oc=5",
    "k": "순환 경제가 확대됨에 따라 오만, 현재 폐기물의 46% 재활용",
-   "d": "2026-12-05"
-  },
-  {
-   "s": "ABNA English",
-   "t": "Israel loots Gaza’s rubble, ships scrap metal to Europe amid surge in exports and evidence-erasure reports",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWdkeWNKQ1hwR2cxbTQydzZnWFB3M1NlcmM5RFZLSnRGbGtvcHl4Q1hyOGxST2lhVVc4ZFpMWVJCNVNfNGMxeVZjdlV4VEFkOHJYSG56M25CTTBSdnFISmlWeVpvRmh2MDJ3Sk1vQV95M2NlQkJ5ZV9wWU10UEtvLUlzLWlObWJONHVRRFM3T0dfcHlfaTJqM1VB?oc=5",
-   "k": "이스라엘, 가자지구의 잔해를 약탈하고 수출 급증 및 증거 말살 보고 속에서 고철을 유럽으로 선적",
    "d": "2026-12-05"
   }
  ]
