@@ -1,12 +1,6 @@
 {
- "updated": "2026-12-08T08:17+09:00",
+ "updated": "2026-12-08T17:34+09:00",
  "items": [
-  {
-   "s": "BBC",
-   "t": "What this remote location reveals about your energy bills",
-   "u": "https://www.bbc.co.uk/news/videos/cqm25k82zgpdo",
-   "k": "이 원격 위치가 에너지 요금에 대해 알려주는 것"
-  },
   {
    "s": "CNBC",
    "t": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
@@ -27,33 +21,33 @@
   },
   {
    "s": "Straits Times",
-   "t": "Life as a ‘crane man’: A 55m-high game of shipping-container jigsaw",
-   "u": "https://www.straitstimes.com/singapore/jobs/life-as-a-crane-man-a-55m-high-game-of-shipping-container-jigsaw",
-   "k": "'크레인 기사'의 삶: 높이 55m에서 펼쳐지는 컨테이너 퍼즐 맞추기 게임"
+   "t": "Fewer Chinese businesses plan to increase investment in Singapore next year: Survey",
+   "u": "https://www.straitstimes.com/business/fewer-chinese-businesses-plan-to-invest-more-in-singapore-in-2027-survey",
+   "k": "내년에 싱가포르에 대한 투자 확대 계획을 세운 중국 기업 감소: 설문조사"
   },
   {
    "s": "Yonhap",
-   "t": "S. Korea posts current account surplus of US$50 bln in Oct. amid chip supercycle",
-   "u": "https://en.yna.co.kr/view/AEN20261208001100320",
-   "k": "반도체 슈퍼사이클 속 10월 경상수지 500억 달러 흑자 기록한 한국"
+   "t": "S. Korean won weakens against U.S. dollar on foreign outflows",
+   "u": "https://en.yna.co.kr/view/AEN20261208007600320",
+   "k": "외국인 매도세에 원/달러 환율 상승"
   },
   {
    "s": "Korea Herald",
-   "t": "Unseasonal winter downpours trigger evacuations in southeastern Korea",
-   "u": "https://www.koreaherald.com/article/10961796",
-   "k": "계절을 거스르는 겨울 폭우로 인해 한국 남동부 지역에서 주민 대피령 발령"
+   "t": "S. Korea reviews US request for 2nd payment for Texas energy project",
+   "u": "https://www.koreaherald.com/article/10962947",
+   "k": "한국, 텍사스 에너지 프로젝트에 대한 미국의 2차 지급 요청 검토"
   },
   {
    "s": "SCMP",
-   "t": "Trump fee, China strategy, security lapses: Nvidia CEO Jensen Huang’s closed-door grilling",
-   "u": "https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling",
-   "k": "트럼프 수수료, 중국 전략, 보안 허점: 엔비디아 CEO 젠슨 황의 비공개 질의응답"
+   "t": "China-built C909 jet to make Australian debut with new Darwin-Bali route",
+   "u": "https://www.scmp.com/economy/china-economy/article/3377256/china-built-c909-jet-make-australian-debut-new-darwin-bali-route",
+   "k": "중국산 C909 제트기, 새로운 다윈-발리 노선으로 호주에서 첫 선을 보일 예정"
   },
   {
    "s": "Economic Times",
-   "t": "Gold jewellery replacement: Do this to save tax",
-   "u": "https://economictimes.indiatimes.com/wealth/tax/gold-jewellery-replacement-exchanging-it-for-new-gold-can-attract-income-tax-but-you-can-save-this-tax-by-doing-this/articleshow/136522029.cms",
-   "k": "금 보석 교체: 세금을 절약하려면 이렇게 하세요"
+   "t": "Gold bond turns Rs 1L investment into Rs 2.63L",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/sovereign-gold-bond-delivers-163-return-rs-1-lakh-investment-grows-to-rs-2-63-lakh-on-premature-redemption/articleshow/136549547.cms",
+   "k": "금 채권, 10만 루피 투자액을 263만 루피로 불려"
   },
   {
    "s": "DW",
@@ -63,33 +57,27 @@
   },
   {
    "s": "Straits Times",
-   "t": "Anthropic CEO says US should pause AI development only if China does too",
-   "u": "https://www.straitstimes.com/business/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too",
-   "k": "앤트로픽 CEO, \"미국은 중국이 AI 개발을 중단하는 경우에만 중단해야 한다\"고 밝힘"
-  },
-  {
-   "s": "Yonhap",
-   "t": "S. Korea posts current account surplus of US$50.3 bln in Oct.",
-   "u": "https://en.yna.co.kr/view/AEN20261208000900320",
-   "k": "한국, 10월 경상수지 503억 달러 흑자 기록"
+   "t": "Aussie dollar slips to around 85 Singapore cents as Australia’s central bank holds rates",
+   "u": "https://www.straitstimes.com/business/companies-markets/aussie-dollar-slips-below-85-singapore-cents-as-australias-central-bank-holds-rates",
+   "k": "호주 중앙은행이 금리를 동결하면서 호주 달러가 싱가포르 달러 대비 약 85센트로 하락했습니다."
   },
   {
    "s": "Korea Herald",
-   "t": "Unpaid customs taxes top W1.5tr, 13 delinquents account for 78%",
-   "u": "https://www.koreaherald.com/article/10961666",
-   "k": "미납 관세 1조 5,000억 원 돌파, 13개 체납업체가 78% 차지"
+   "t": "Govt., Nvidia join hands to establish AI-RAN research and testing hub in S. Korea",
+   "u": "https://www.koreaherald.com/article/10962934",
+   "k": "정부, 엔비디아와 손잡고 한국에 AI-RAN 연구 및 테스트 허브 설립"
   },
   {
    "s": "SCMP",
-   "t": "US suppliers land bigger roles in China’s C929 widebody project despite tech-ban risks",
-   "u": "https://www.scmp.com/economy/policy/article/3377108/us-suppliers-land-bigger-roles-chinas-c929-widebody-project-despite-tech-ban-risks",
-   "k": "미국 공급업체, 기술 제재 위험에도 불구하고 중국의 C929 광동체기 프로젝트에서 더 큰 역할 확보"
+   "t": "Wealth hub bet: Citi bolsters team as Hong Kong, mainland China rich ranks grow",
+   "u": "https://www.scmp.com/business/banking-finance/article/3377246/wealth-hub-bet-citi-bolsters-team-hong-kong-mainland-china-rich-ranks-grow",
+   "k": "부의 허브에 대한 베팅: 홍콩과 중국 본토의 부유층이 증가함에 따라 Citi가 팀을 강화하다"
   },
   {
    "s": "Economic Times",
-   "t": "Pakistan's billion-dollar treasures face a nightmare",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/pakistans-billion-dollar-mineral-treasures-face-a-nightmare-as-deadly-attacks-mount-barrick-mining-gold-and-copper-project-reko-diq-balochistan-liberation-front-attack/articleshow/136515418.cms",
-   "k": "파키스탄의 수십억 달러 규모 보물이 직면한 악몽"
+   "t": "Gold and silver rates today across major cities",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-8-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136548549.cms",
+   "k": "오늘 주요 도시의 금과 은 시세"
   },
   {
    "s": "DW",
@@ -99,33 +87,27 @@
   },
   {
    "s": "Straits Times",
-   "t": "China property stocks jump as Politburo pledges support for housing, capital markets",
-   "u": "https://www.straitstimes.com/business/china-property-stocks-jump-as-politburo-pledges-support-for-housing-capital-markets",
-   "k": "중국 부동산 주가 급등, 정치국이 주택 및 자본 시장 지원 약속"
-  },
-  {
-   "s": "Yonhap",
-   "t": "S. Korean VP of top global hockey federation hopes to grow sport in Asia, inspire others",
-   "u": "https://en.yna.co.kr/view/AEN20261208001200315",
-   "k": "세계 최고 아이스하키 연맹의 한국인 부회장, 아시아에서 스포츠를 발전시키고 다른 사람들에게 영감을 주기를 희망"
+   "t": "DBS Bank launches tokenised physical gold in Singapore, starting from 1g",
+   "u": "https://www.straitstimes.com/business/dbs-bank-launches-tokenised-physical-gold-in-singapore-starting-from-1g",
+   "k": "DBS 은행, 싱가포르에서 1g부터 시작하는 토큰화된 실물 금 출시"
   },
   {
    "s": "Korea Herald",
-   "t": "Korea to put security officers in every school after fatal attack",
-   "u": "https://www.koreaherald.com/article/10961589",
-   "k": "한국, 치명적인 공격 사건 이후 모든 학교에 보안 요원 배치 예정"
+   "t": "US seeks $7.6b more from Korea for Texas power project by yearend",
+   "u": "https://www.koreaherald.com/article/10962810",
+   "k": "미국, 연말까지 텍사스 전력 프로젝트를 위해 한국에 76억 달러 추가 요청"
   },
   {
    "s": "SCMP",
-   "t": "Yuan bonds edge ahead of euro market to become second largest in world",
-   "u": "https://www.scmp.com/business/banking-finance/article/3377115/yuan-bonds-edge-ahead-euro-market-become-second-largest-world",
-   "k": "위안화 채권, 유로화 시장을 제치고 세계 2위 규모로 부상"
+   "t": "China’s second-richest man donates US$1.5 billion Nongfu Spring stake to build university",
+   "u": "https://www.scmp.com/business/china-business/article/3377223/chinas-second-richest-man-donates-us15-billion-nongfu-spring-stake-build-university",
+   "k": "중국에서 두 번째로 부유한 억만장자가 대학 설립을 위해 눙푸 스프링 지분 15억 달러를 기부했습니다."
   },
   {
    "s": "Economic Times",
-   "t": "Gold, Nifty, MFs: Biggest wealth creator since 2010?",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-vs-nifty-vs-mutual-funds-which-investment-created-the-most-wealth-between-2010-and-2026/articleshow/136468614.cms",
-   "k": "금, Nifty, 뮤추얼 펀드: 2010년 이후 가장 큰 부의 창출원은?"
+   "t": "Fed meet: Trump to be 'unhappy' if rates go up",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/trump-warns-fed-of-unhappy-response-if-it-raises-interest-rates/articleshow/136546294.cms",
+   "k": "연준 회의: 금리가 인상되면 트럼프 대통령은 '불만'을 표할 것"
   },
   {
    "s": "DW",
@@ -135,58 +117,83 @@
   },
   {
    "s": "Straits Times",
-   "t": "More S’pore manufacturers look to markets like Johor in ‘redesign of footprint’",
-   "u": "https://www.straitstimes.com/business/more-spore-manufacturers-look-to-markets-like-johor-in-redesign-of-footprint",
-   "k": "더 많은 싱가포르 제조업체들이 '사업 기반 재설계'를 위해 조호르와 같은 시장을 찾고 있습니다."
+   "t": "China’s trade surplus hits record US$1.16 trillion as exports stay strong",
+   "u": "https://www.straitstimes.com/business/chinas-trade-surplus-hits-record-us1-16-trillion-as-exports-stay-strong",
+   "k": "수출 호조에 힘입어 중국의 무역 흑자액이 사상 최고치인 1조 1,600억 달러를 기록했다."
   },
   {
-   "s": "Yonhap",
-   "t": "(EDITORIAL from Korea JoongAng Daily on Dec. 8)",
-   "u": "https://en.yna.co.kr/view/AEN20261208000800315",
-   "k": "(12월 8일자 중앙일보 사설)"
+   "s": "Korea Herald",
+   "t": "Korea's AI-led growth faces mounting risks: economist",
+   "u": "https://www.koreaherald.com/article/10962845",
+   "k": "경제학자, 한국의 AI 주도 성장, 위험 증가에 직면했다고 지적"
+  },
+  {
+   "s": "SCMP",
+   "t": "China’s tax crackdown could weigh on Hong Kong stock market in 2027: Morgan Stanley",
+   "u": "https://www.scmp.com/business/markets/article/3377203/chinas-tax-crackdown-weigh-hong-kong-stock-market-2027-morgan-stanley",
+   "k": "중국의 세금 단속이 2027년 홍콩 증시에 부담을 줄 수 있다: 모건 스탠리"
+  },
+  {
+   "s": "Economic Times",
+   "t": "No tax for wife for selling her gold & equity shares",
+   "u": "https://economictimes.indiatimes.com/wealth/tax/wife-sells-marriage-gold-and-shares-to-buy-rs-7-5-crore-bungalow-pays-no-tax-gets-income-tax-notice-but-wins-the-case-in-itat-for-this-reason/articleshow/136528204.cms",
+   "k": "아내가 금과 주식을 매도하는 경우 세금 없음"
+  },
+  {
+   "s": "DW",
+   "t": "Nvidia reinstates Jensen Huang as CEO despite China scandal",
+   "u": "https://www.dw.com/en/nvidia-reinstates-jensen-huang-as-ceo-despite-china-scandal/a-80021926?maca=en-rss-en-bus-2091-rdf",
+   "k": "엔비디아, 중국 스캔들에도 불구하고 젠슨 황을 CEO로 복귀시킴"
   }
  ],
  "metals": [
   {
-   "s": "The Globe and Mail",
-   "t": "Public market insider buying at Capstone Copper (CS)",
-   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOclBodURzSFRyNzliZndQNU1VZklNV2FiSThrTHpEek1rZEV0aVhzNi1jUEZ1M1hyVkJlcERyR1drd1VpMFFMd0hwM0gzVHRyYThmSF9SUG00eC1QMDF5S0xwaWJBdGowa3REQjRGOFFneVVOaE5xUGRCZHdRWU9UUnBvZDEzNEtBdnJld3lIQWNueDF1QXVpNWhVamNwbTIwOE1xUVJvSGtocW44VFVKZUNFSDRaeS1rM2hmVjNTOUg5UzlNQm1JeHhfdDdUTVFtSmc?oc=5",
-   "k": "Capstone Copper(CS)의 공개 시장 내부자 매수",
+   "s": "marketscreener.com",
+   "t": "Copper rises on China supply squeeze",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUjYwNnRIdWQzNE56UFprTUhuM2dfUDlJU1VFQXVwbTZYczVoeURGeG9rUUp5d1VNZDQtV1ZfR3RtYzRPTXkwY0txR1M5ZkhUYllOVXVuOXo4SFFHN1BwcksyelZHakwyVUJHNDc3amJTdUhILUVobnZnWnV6QVFGOXlkLTZNWmItN0k1eHJGR3h2VG8?oc=5",
+   "k": "중국의 공급 부족으로 구리 가격 상승",
    "d": "2026-12-08"
   },
   {
-   "s": "The Globe and Mail",
-   "t": "Public market insider buying at Pecoy Copper (PCU)",
-   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObmczSm1SWm5UQVBKOF84Y2JkNFZ5SE5oakwtUFRITFBOX2tCaUxZQVRRbG9EaGw2Q0lhMFV5SHl0c0tnczlZb0E3b1JyRXVSamstcWQtV1JPVVBKTkdTekRyRU80dlJwVXMyYWFCNnRPRWxmRDlWT2xTMjZfdFRUeXpuQWNiWlBOR1NVVjdid0QwWktPRkdUd3dWN3hmeFZJMk80NWVXV283SFJrb0ZtZEk1Q0VTWWh2LVJ6ZzF2RnZiYkE1dHpxRnQxT3J2Yk0?oc=5",
-   "k": "Pecoy Copper(PCU)의 공개 시장 내부자 매수",
+   "s": "FXEmpire",
+   "t": "Copper Price Forecast: AI Fears Cap Gains Despite Tight China Supply",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd1k5bnFJcEYwZFZnSEFhSm9qZloxS0RaMkVFb1hUamhfZHE4U3hJSWZXbUR1OXMxUjF1ZHU3bXBiVVBja0RhcGtTQnBBWGRDSVRYMXNrbnZBTXJVWkFlcHJfejhEWWIxQ2lTUnFJZE9rWTNzWV9tRjdXYW5YVVBBT3RucFh5YjBxTW9PYVhkNnBOY0FxUjVYZ2c4enpVekp4dFRVOWlvN0NBYWM3RWlaV3d5ejlob19uMlE?oc=5",
+   "k": "구리 가격 전망: 중국 공급 부족에도 불구하고 AI에 대한 우려로 인한 차익 제한",
    "d": "2026-12-08"
   },
   {
-   "s": "The Globe and Mail",
-   "t": "Public market insider buying at Western Copper & Gold (WRN)",
-   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR2NIRjM2UThvRHJVNFZYU0FJZVp3SUdEcWFMaUZiVlZ1bTRMS0RiRXFXd3lCX2J2WkVHOE9yU2VlOWFsNjhodHV5V21Jb09NVU9SY0FLVzdCa1AtNVJEMkNwT2djblN2Q1htX0JyVDJWdG5qVEgxUEF4T00tUHhMc2loM3dBOG1FNF9HMWF3LVQwa3ZhbjVNR2VNVzFuaGIybHdLM0RLbGlya3kyb0lheGcxVFRkcW1jVUFKLWhMaEVHTFN5X0NiVm92RUQ0YnpVSVVIMmpyd28?oc=5",
-   "k": "Western Copper & Gold(WRN)의 공개 시장 내부자 매수",
+   "s": "LinkedIn",
+   "t": "Polycab, KEI, RR Kabel shares rally up to 9%; Copper price rebound spurs wires and cable stocks - CNBC TV18",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUng1M1RSeWpQLTZhSHk1LVdFVGpiYVB0WERJWjlRdUlYS0NhdzhJSGJiRVE2MGc3RFJsN1JGZE5ieURBMFBOQVFXWDh2Rms4bmxMdXBxWGNMT3I0dUs4bU5kYkpTUHRoSjMxV2ZzX3RDOE1NZDFTaFRSWTJFeXk4V2ZraGVVRXlYT3RzZU5CYlNrT0RtZ0I0a290eVU4VTRnR3RkWjBxOEZIb0NqUmtwZDhsMmI?oc=5",
+   "k": "Polycab, KEI, RR Kabel 주가 최대 9% 상승; 구리 가격 반등으로 전선 및 케이블 주가 상승 - CNBC TV18",
    "d": "2026-12-08"
   },
   {
-   "s": "Australian Resources & Investment",
-   "t": "Loop Hydrometallurgy’s ‘elegant’ solution to the copper supply gap",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlB4b1phRW1qUi1Ob0NES2M0UFJlMWpCa0NKV3I1UldCT0F2R1BZYnltcVVuMXdHUG8wZGNFZWRUeWVYc2tKZ3J0UFBzX0luTVdaNnExRnVzak02cmF0VG5Tb3hmUk1kT25QTFVZOXVCR2sweEFOXzFHNTNzbjZoNW51WkxlUnUyRlVHTzMzSlp0RDZBeUVHd0lkUjk4LTYxS1FSTm4yQ09xRWxZdzdmOTBsNllldnM?oc=5",
-   "k": "구리 공급 부족 문제를 해결하는 Loop Hydrometallurgy의 '우아한' 솔루션",
+   "s": "www.marketscreener.com",
+   "t": "Glencore, First Quantum Minerals Reportedly in US Copper Smelter Talks",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQkJ5aGk5SHo2SnItalpvUEhzbWxhNDJtOGZfaWI2QS1Hbk5SOGR6UHNad3lGZ3NNZU9fUmlPYVY0SWxNdF9fQXdqTzMxaXRSN1lIbmJKY29CcHBZeVdLWV9KcHpJVkNzelgtSXhPNWFGeU4tS1I4dzNDaV9KQXJhME5XYXk3Y1FuRFlOM0xpcTd2WDNyNkRrUF9rRjdLU0Z2b1NWM3liX1ZOa0pldmEzODRfcDZGRlNIS2pucGg2WQ?oc=5",
+   "k": "글렌코어, 퍼스트 퀀텀 미네랄스가 미국 내 동 제련소 협상 중인 것으로 알려짐",
    "d": "2026-12-08"
   },
   {
-   "s": "BNamericas",
-   "t": "\"A technical standard does not make a market\": what's needed to scale up copper slag use in Chile",
-   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMHF5dXNmMjJqc1FpMk1vSUczLXpPM1NQSkZDdGZhRnA4UHZsNS1PYUctcU02dUpINUdnSXNJREdXTUhLR0FwVWtmdHQ4UlBkdFBnSWNoVVdTZnRIdFk3WUNMS2JVV09zRjFoQzV2NnRrd1VEMTRDek9tSWFOSkJBQlpzM0lxQ3hOU1Z4QThHTWw1VEtZc1F5TG1HM3dnQWxCX1VSc24xTXFhem5ucWFDZTZsMGFuZDlBR0FWelZ2c2NtaVk4YlphZWx5WHBPRm8?oc=5",
-   "k": "\"기술 표준만으로는 시장을 만들 수 없습니다\": 칠레에서 동 슬래그 사용을 확대하는 데 필요한 사항",
+   "s": "GuruFocus",
+   "t": "(FCX) US Eyes Third Copper Smelter in Alabama with Glencore, First Quantum",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa2ZKVmpBbkRtWW45eEdZdWctSnllS2w3bkczOUVsZjBsUjhQamNzZnNWSjFzRC1sOGVjY01mVm01RkhGNVJyMnlJcWpUMjltOGxZOUJ4dDNzajd4M01kRENqVWlJWGY4QldRM1h4eGJ3OUlwUmdIQnlyXzZWSWZ5NWlfNWk5RzM4REZfbFBZZ21vRlpMcGlkV3hqVFJGV3BKYXZGSHAwNE5VN1JNR3Zr?oc=5",
+   "k": "(FCX) 미국, 글렌코어 및 퍼스트 퀀텀과 함께 앨라배마에 세 번째 구리 제련소 건설 검토",
    "d": "2026-12-08"
   },
   {
-   "s": "IndexBox",
-   "t": "Froth Flotation Chemicals Market To 2035: Copper Processing Demand Supports Growth - News and Statistics",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2prWW81RnpWb0FaRXJNclJIWGZFekJUV2VmeXFXQmNRSElDcnpCa21QellldkVTT283MmR4OENLLUpnS1Z0SGJ1MlFKaEVCbU1qX1Zuam1HWFhCQnNJZnNfeVlidXhQaFdYZVkwQ2swQkpETm5menRHUS1lWEVKRXZmTm5NX3hRY05ZT2dPWk5ZczROWkpHUGl2MmI0V21UQXFPcnRtbkFVNUdwSGliY1NwLW9rRlh6Z3c?oc=5",
-   "k": "2035년까지의 거품 부유 선별용 화학물질 시장: 구리 가공 수요가 성장을 뒷받침 - 뉴스 및 통계",
+   "s": "CBC",
+   "t": "Montreal gives AIM recycling plant 24 hours to plan removal of accumulated scrap",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RV1BJUWZ3OXdtemhKVExYdkhiUXNTdEYzS0hLYXlmLXNMSXJpRlNPMzdGZ0tTS212SDM0aGZEczI1RE1CWVFzTDMxOXRIZlFURHo1TWE1RFdVNzZQOUFCNE12TkZ4a2l2SUVlRGU2NElTRWM1SmUxX25LeFZ5MkU?oc=5",
+   "k": "몬트리올, AIM 리사이클링 공장에 적재된 폐기물 제거 계획을 수립할 수 있도록 24시간의 시간을 부여",
+   "d": "2026-12-08"
+  },
+  {
+   "s": "Shanghai Metals Market",
+   "t": "Weak reality accelerates realization, pressuring short-term aluminum price center downward [SMM Aluminum Morning Meeting Summary]",
+   "u": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNT0VjSWN1UFhranE5aVNGTkREZkpFeWdfSV90cmRTS1hCQ04wRHpPd1JYU1lRTjBnU1JpcXVtaW01SUhMVEZGQXhGazlkV01rSzBXNlJ3b053M0xILWQ1ZUVZUnhHeFlkQjZBSm9fOFpaR3VvZFU1MF90MktMWDJiZl82Y05hbFN0cW91aXp1NjlTZFNFc0RkZWVvd2c4R3JPRlAzVWRDcEptQnRGaTlRWTVqUl91a0c3WVc0R0FvSEFWYVY1YVFFbW55d28weWs1WXlwZldaSDk2YnhSeHlRNk8zQ1phMkJqT0U1X2xOWmhvNUJwbW9DQ1ZtX1d5MjhITzVMY2Y0ZGZpR3RCaHpZMHAtbDAwTWt6d25kXzhWTVYtSnBPQjg1Uw?oc=5",
+   "k": "약한 현실감이 실현을 가속화하여 단기 알루미늄 가격 중심을 하락 압박 [SMM 알루미늄 모닝 미팅 요약]",
    "d": "2026-12-08"
   },
   {
@@ -197,24 +204,17 @@
    "d": "2026-12-08"
   },
   {
+   "s": "EWN",
+   "t": "ITAC under pressure as scrap export dispute deepens",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtbU0wczg3TGdpVWdsTV9Tb0ltY1Q5ck95Y1Z4NWZfcVF6R3Bsc1QzUU43N2V1UjUzSXE0Z05ua0xsMGw3S3VYeHM2MS10VkFqTlZIck12S3d3WnhnQ0JNU3ZvcDV3R0VEc2E3cGRsSTA5MnRSWWt1WHBERjNfRVU?oc=5",
+   "k": "고철 수출 분쟁이 심화되면서 압박을 받는 ITAC",
+   "d": "2026-12-08"
+  },
+  {
    "s": "letsrecycle.com",
    "t": "EA consults on new standard rules for metal recycling sites",
    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObk4zSmwzdjB6V1RqRGducnFHWmdNZFJOZkNlaTNQMTJ2UWZWZk9yQXoxdlY0NGRFUUgzNnFVT0E0VHdyakNsbUdvOElUMVdrb2NHYy01d2cxRGtCcnk2dmx5MUN6OEdzMjBqYWdQaHBkSWRzWXpKV1RrNHFad2ZjV1ZMd2hOeTh0LU5fR19SRUg3WWUyeDl5WA?oc=5",
    "k": "EA, 금속 재활용 현장에 대한 새로운 표준 규칙에 대해 자문",
-   "d": "2026-12-07"
-  },
-  {
-   "s": "Dealroom",
-   "t": "Sun Metalon lands $39M package to grow metal recycling network",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeVBHWHhEa1IwTktsV0J4QWRtbFNuRzlFVDNnd3d4Qzk4aXRQcndqZUsxaUdPaTQ0eC1sMW1kMDlRanByUW55SnRmeTJTU2dySnFCZDZmQkJOOTFUWUFiUXJfUkYwb2Nfam1ZUHFNZXg5SFJRbzFtR3B2Mnd1LVhhVVFKOXRKTW50ZkRxT2ZQUk8zeWFfeVNVdm0taw?oc=5",
-   "k": "Sun Metalon, 금속 재활용 네트워크 확장을 위한 3,900만 달러 규모의 패키지 유치",
-   "d": "2026-12-07"
-  },
-  {
-   "s": "American Recycler",
-   "t": "NextGen Alloy Recycling acquires historic facility to launch new stainless division",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ01XU2R5UDV5VkRJMXd2QVNDbDZIa192TnNJVlVwV3JrRHlWNGpadmFYMHA2U1lBT3pPZHM3a0VxTFRaTUhyUFBXbGlrMk1ITXB0UVhSRExtYXFneUxjcUxocG9EM2diMnk0NGMyNV9BeU5oa3JfcDBjSWtMcmZQb0NKRXpNbU0yMm1OcHRObEtrVzBhUmZGTnpzRlR1bHd6Y3J4dWlQVGNoeWd4cmNHYUt2cGJqOWZTdGxqMmF2MjhLOWNmaW8xSQ?oc=5",
-   "k": "NextGen Alloy Recycling, 새로운 스테인리스 부문 출범을 위해 유서 깊은 시설 인수",
    "d": "2026-12-07"
   }
  ]
