@@ -1,11 +1,65 @@
 {
- "updated": "2026-12-11T13:45+09:00",
+ "updated": "2026-12-12T07:24+09:00",
  "items": [
   {
    "s": "BBC",
-   "t": "US inflation steady at 3.7% - here's what is happening with prices",
-   "u": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
-   "k": "미국 인플레이션율 3.7%로 안정세 - 물가 동향은 다음과 같습니다."
+   "t": "Oil price falls to lowest since August on US-Iran war peace hopes",
+   "u": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
+   "k": "미-이란 전쟁 평화 협상 기대감에 유가, 8월 이후 최저치로 하락"
+  },
+  {
+   "s": "CNBC",
+   "t": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+   "u": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "k": "연준의 굴스비 이사, 인플레이션이 '악화'되고 있다고 우려. 월러 이사는 추가 금리 인상을 주장"
+  },
+  {
+   "s": "Guardian",
+   "t": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+   "u": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+   "k": "이란 전쟁의 긴장 완화 기대감 속에 유가가 8월 이후 최저 수준으로 하락"
+  },
+  {
+   "s": "DW",
+   "t": "How China's WTO membership changed global trade forever",
+   "u": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-bus-2091-rdf",
+   "k": "중국의 WTO 가입이 세계 무역을 영원히 바꾼 방식"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+   "u": "https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-higher-with-pause-in-tech-selling-decline-in-oil",
+   "k": "나스닥, S&P 500 지수 상승 마감. 기술주 매도세 주춤, 유가 하락"
+  },
+  {
+   "s": "Yonhap",
+   "t": "Over half of Americans back defense of S. Korea in simultaneous conflicts involving Taiwan: survey",
+   "u": "https://en.yna.co.kr/view/AEN20261212000300315",
+   "k": "미국인 절반 이상이 대만 관련 분쟁이 동시에 발생할 경우 한국 방어 지지: 여론조사"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "Iran declares fresh public holiday to save energy",
+   "u": "https://www.koreaherald.com/article/10967290",
+   "k": "이란, 에너지 절약을 위한 새로운 공휴일 선포"
+  },
+  {
+   "s": "SCMP",
+   "t": "Who wins a place on China’s C929? For Comac, supplier quality beats origin",
+   "u": "https://www.scmp.com/economy/china-economy/article/3377695/who-wins-place-chinas-c929-comac-supplier-quality-beats-origin",
+   "k": "중국의 C929에 자리를 차지하는 기업은 어디일까요? 코맥(Comac)에게는 공급업체의 품질이 원산지보다 중요합니다."
+  },
+  {
+   "s": "Economic Times",
+   "t": "Aluminium foil imports face fresh curbs",
+   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/aluminium-foil-imports-from-china-thailand-malaysia-indonesia-face-fresh-curbs-centre-extends-duties-for-5-years/articleshow/136664842.cms",
+   "k": "알루미늄 호일 수입에 새로운 규제 적용"
+  },
+  {
+   "s": "BBC",
+   "t": "UK economy stalls in October but overall growth robust",
+   "u": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
+   "k": "영국 경제, 10월에는 정체되었지만 전반적인 성장세는 견조"
   },
   {
    "s": "CNBC",
@@ -20,66 +74,6 @@
    "k": "연준, 인플레이션 억제를 위해 올해 두 번째로 금리 인상 결정"
   },
   {
-   "s": "MarketWatch",
-   "t": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-   "u": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-   "k": "코스트코는 관세 환급금을 활용해 스테이크와 커피 가격을 인하하고 있지만, 이러한 혜택이 곧 사라질 수 있다고 밝혔습니다."
-  },
-  {
-   "s": "DW",
-   "t": "How China's WTO membership changed global trade forever",
-   "u": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-bus-2091-rdf",
-   "k": "중국의 WTO 가입이 세계 무역을 영원히 바꾼 방식"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Nvidia chip prices jump in China black market after US curbs",
-   "u": "https://www.straitstimes.com/business/nvidia-chip-prices-jump-in-china-black-market-after-us-curbs",
-   "k": "미국 제재 이후 중국 암시장 내 엔비디아 칩 가격 급등"
-  },
-  {
-   "s": "Yonhap",
-   "t": "POSCO acquires 30 pct stake in Australian lithium mining subsidiary",
-   "u": "https://en.yna.co.kr/view/AEN20261211005100320",
-   "k": "포스코, 호주 리튬 광산 자회사 지분 30% 인수"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "Only 17% deem Korea's interior minister nominee fit amid mounting controversies",
-   "u": "https://www.koreaherald.com/article/10966706",
-   "k": "논란이 커지는 가운데 한국 내무부 장관 후보자 적합하다고 보는 사람은 17%에 불과"
-  },
-  {
-   "s": "SCMP",
-   "t": "China’s gold appetite vital to buck geopolitical headwinds, support 2027 prices: report",
-   "u": "https://www.scmp.com/business/commodities/article/3377671/chinas-gold-appetite-vital-buck-geopolitical-headwinds-support-2027-prices-report",
-   "k": "중국의 금 수요가 지정학적 역풍을 극복하고 2027년 금 가격을 지지하는 데 핵심적 역할을 할 것이라는 보고서"
-  },
-  {
-   "s": "Economic Times",
-   "t": "US wary as China showcases advanced arsenal",
-   "u": "https://economictimes.indiatimes.com/news/defence/chinas-expanding-arsenal-poses-challenge-to-us-pacific-command-says/articleshow/136641827.cms",
-   "k": "미국, 중국의 첨단 무기 공개에 경계심 고조"
-  },
-  {
-   "s": "CNBC",
-   "t": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-   "u": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-   "k": "트럼프 대통령이 에너지 프로젝트를 가속화하는 법안에 서명했습니다. 소비자와 기업에 미치는 영향"
-  },
-  {
-   "s": "Guardian",
-   "t": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
-   "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-   "k": "트럼프 대통령의 보좌관인 나탈리 하프가 '연준 관계자들에게 이메일을 보내 금리 인하를 촉구'"
-  },
-  {
-   "s": "MarketWatch",
-   "t": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-   "u": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-   "k": "연준이 금리 인상에 있어 너무 나아간 것일까요? AI 부채와 위험도가 높은 신용에 나타난 균열이 이를 시사합니다."
-  },
-  {
    "s": "DW",
    "t": "Soaring prices: Can central banks bring inflation under control?",
    "u": "https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-bus-2091-rdf",
@@ -87,45 +81,45 @@
   },
   {
    "s": "Straits Times",
-   "t": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
-   "u": "https://www.straitstimes.com/business/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings",
-   "k": "메가스피드는 기소된 중국인 임원을 부인했지만, 기록에는 비즈니스 거래가 나타나 있습니다."
+   "t": "US Fed’s Waller says he read email on rate demands from Trump, and ‘deleted it’",
+   "u": "https://www.straitstimes.com/business/economy/us-feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it",
+   "k": "미 연준의 월러 이사가 트럼프 전 대통령의 금리 인하 요구 이메일을 읽고 '삭제했다'고 밝혔다."
   },
   {
    "s": "Yonhap",
-   "t": "Foreigners sell Korean stocks for 3rd month in Nov.",
-   "u": "https://en.yna.co.kr/view/AEN20261211002100320",
-   "k": "외국인 투자자, 11월에도 3개월 연속 한국 주식 매도"
+   "t": "USTR accuses S. Korean auto firms of 'laundering' Chinese inputs in defense of targeted tariffs",
+   "u": "https://en.yna.co.kr/view/AEN20261212000200315",
+   "k": "미국 무역대표부(USTR), 한국 자동차 기업들이 표적 관세를 피하기 위해 중국산 부품을 '세탁'하고 있다고 비난"
   },
   {
    "s": "Korea Herald",
-   "t": "Exports up 83 pct in first 10 days of Dec.",
-   "u": "https://www.koreaherald.com/article/10966555",
-   "k": "12월 첫 10일간 수출 83% 증가"
+   "t": "Seoul cuts fuel price caps as oil prices ease",
+   "u": "https://www.koreaherald.com/article/10967231",
+   "k": "유가 하락에 따라 서울시, 연료 가격 상한선 인하"
   },
   {
    "s": "SCMP",
-   "t": "China quant funds get Abu Dhabi sovereign capital in diversification move",
-   "u": "https://www.scmp.com/business/china-business/article/3377661/china-quant-funds-get-abu-dhabi-sovereign-capital-diversification-move",
-   "k": "중국 퀀트 펀드, 다각화 조치로 아부다비 국부펀드 자금 유치"
+   "t": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
+   "u": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+   "k": "미국의 오픈 모델에 대한 '고객 확인(KYC)' 제안이 중국 AI 부문의 반발을 불러일으킴"
   },
   {
    "s": "Economic Times",
-   "t": "Fed rate hike exposes Trump's dimming influence",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/fed-rate-hike-exposes-trumps-dimming-influence-over-us-central-bank/articleshow/136640356.cms",
-   "k": "연준의 금리 인상으로 트럼프의 영향력 약화 드러나"
+   "t": "BofA flags 9 'Safe' stocks as recession risks loom",
+   "u": "https://economictimes.indiatimes.com/world/us/bank-of-america-warns-walmart-apple-costco-and-six-other-safe-haven-stocks-are-now-the-most-crowded-recession-trade-and-strategist-hartnett-says-investors-should-short-them-first/articleshow/136655835.cms",
+   "k": "BofA, 경기 침체 위험이 고조됨에 따라 9개의 '안전한' 주식에 대해 경고"
   },
   {
    "s": "BBC",
-   "t": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
-   "k": "Nvidia, 젠슨 황 CEO의 급여를 1달러로 삭감하고 중국 스파이 의혹 스캔들 이후 잠재적 벌금 부과 가능성 경고"
+   "t": "Construction jobs shielded as visa rules tightened further",
+   "u": "https://www.bbc.co.uk/news/articles/cw143yg8x843o",
+   "k": "비자 규정이 더욱 강화되면서 건설 일자리가 보호됨"
   },
   {
    "s": "CNBC",
-   "t": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-   "k": "더블라인(DoubleLine)의 건들라크, 연준이 향후 추가 금리 인상을 시사함에 따라 '신용 악화의 전형적인 징후'에 대해 경고"
+   "t": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+   "u": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "k": "트럼프 대통령이 에너지 프로젝트를 가속화하는 법안에 서명했습니다. 소비자와 기업에 미치는 영향"
   },
   {
    "s": "DW",
@@ -135,87 +129,93 @@
   },
   {
    "s": "Straits Times",
-   "t": "India hopes to become a hub for ship-to-ship transfers of oil",
-   "u": "https://www.straitstimes.com/business/india-hopes-to-become-a-hub-for-ship-to-ship-transfers-of-oil",
-   "k": "인도는 선박 간 석유 환적의 허브가 되기를 기대하고 있다."
+   "t": "HKEX plans to scrap scandal-ridden GEM market after 27 years",
+   "u": "https://www.straitstimes.com/business/companies-markets/hkex-plans-to-scrap-scandal-ridden-gem-market-after-27-years",
+   "k": "홍콩거래소, 27년 만에 스캔들로 얼룩진 GEM 시장 폐지 계획"
   },
   {
-   "s": "Yonhap",
-   "t": "S. Korea eyes resuming talks with U.S. on nuclear-powered subs, nuclear pact early next year",
-   "u": "https://en.yna.co.kr/view/AEN20261211003100315",
-   "k": "한국, 내년 초 미국과 핵추진 잠수함 및 핵 협정 관련 협상 재개 모색"
+   "s": "Korea Herald",
+   "t": "Impeached, but not removed: The legal battle ahead for Korea's chief justice",
+   "u": "https://www.koreaherald.com/article/10967182",
+   "k": "탄핵되었지만 파면되지 않은: 한국 대법원장의 향후 법적 다툼"
+  },
+  {
+   "s": "SCMP",
+   "t": "Hong Kong taps London bullion standards as gold hub ambitions gather pace",
+   "u": "https://www.scmp.com/business/commodities/article/3377768/hong-kong-taps-london-bullion-standards-gold-hub-ambitions-gather-pace",
+   "k": "홍콩, 금 거래 허브로서의 야망이 가속화됨에 따라 런던의 금괴 표준을 도입"
   }
  ],
  "metals": [
   {
-   "s": "Crux Investor",
-   "t": "Urban Growth Keeps Copper Demand Rising Through a 2027 Surplus",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHFzMVdONFVNMDlONkdVRk1QNDFiSGgteWlTcFJ4cV9LcHFkRDBDOVIxV0tTMktONEY1eU1FYjBJWHBlZktKTDdkVzhQbTdkcUNQc1lZSG1fbnJsRGtzbUp0RUFOZXNyeElTSmVWYkxKSlpEQkVfa3Z5OTRBb0VzUllTTUI5dXAzd2I3bTZ1VlA0V3FBNDVtYjhicG0xZw?oc=5",
-   "k": "도시 성장에 힘입어 2027년까지 구리 수요 증가세 지속",
-   "d": "2026-12-11"
+   "s": "Mining.com",
+   "t": "Lithium’s Price Rout | The battery material has shed more than a quarter of its value this year, dragging down producer shares",
+   "u": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPT2kwMUZDbzgyU0tIdXFUVGdqam5SMEVDSUlPQ2JhT3BFVXlQUWxQNzBFanIxV2Z1bjNDWE53TDhNZlZGTHlKTDVVTVQ1aGpuUV9rMWpsSk1ydGtZYW5WcWMycHBaWC1ldGlBTmZzS2RkSHhNZWFaX0hfQWdtVHhMZU0wNFpfaVJVQVVsVnZZRGRrNXlsdENjQi1OYk1td3hKTmFpU0FvRDR2TXlKZjllakhOenNWOUVCSlRVUEgtbHc0dDVReFI2RjJWWjhjOUlrUkE3YzFHRVNCV3g0dlZSQ0NBaDRLV1VJV2xmVjltN1pqZjZ4UW54SktCakRHUTlPV205YXU4WVVoU0swNkJyQ1VSbm9SZ0gwUTN3amVOdGc0VTYxRzZuT3ZFRC1OOXo2SDNXcmhMN000eFU?oc=5",
+   "k": "리튬 가격 폭락 | 배터리 소재인 리튬 가격이 올해 들어 25% 이상 하락하면서 리튬 생산 기업의 주가도 하락했습니다.",
+   "d": "2026-12-12"
   },
   {
-   "s": "www.ig.com",
-   "t": "DAX 40 Climbs as AUD/USD and Copper Trade Sideways",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFl3M0V4akVfSEhfQUJJZFQzeU5NLXR4Q3NYTXo0SnUtSjFWQjJMd1lxbE1DdkJSSS1KRGxNSVNVLThzSV92OWdWZzZJWWlHeGZka2VQbjZxcnprZkVKbFUzZWJrLWJyX19ZOTd6VTRtd0FWNUJPeEFvRkQ4UFZnUHBEQ3ZMYi1aU1VhaFZvanNoaDRsUEdkRnN3RG1MQ1U?oc=5",
-   "k": "DAX 40 지수 상승, 호주 달러/미국 달러 및 구리 가격은 횡보",
-   "d": "2026-12-11"
+   "s": "Startup Fortune",
+   "t": "LME copper price December 2026",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEYjdWMmdfSkgzSjFTcVlqbWhjb2tnOHpOeEJmcmk3dklteDZfUnFyUWc3MENBNVN4akhoWG9HLWMzWkVVZ0RyUXZCVDVQS1hlWWZVUjNrS2tmWlpvaFE0TGRwSTFTcHB2X2MxUkJuQQ?oc=5",
+   "k": "2026년 12월 LME 구리 가격",
+   "d": "2026-12-12"
   },
   {
-   "s": "Shanghai Metals Market",
-   "t": "US core inflation rises to a periodic high, copper prices fall under pressure [SMM Copper Morning Comment]",
-   "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUlZpZkpudjFMMUthdG4zTFlybTZoZm1hYkl0WDdWWXo5R3pQRmJRVks4U0djU3JiTDJPcUZSQW1Hc1lrTU9aNlVYbTlmVjFHWEtkZXktSVdUSUw0SGt1RklhN2tDblRxdW5WT1BLQ2VCVFhYLTBTRnRPRmRQWFJOTlAyTVhwNE1zS1R1WjdpbjJ3cURnNjVOc3NhV0dyejNvVXZaeng4eHU5UVR1cGVnbFlWTzhyVHNoMkVCa2cwRzZGejdHMzdYYTJVUWFjMG5oTW10Si1Gb3FlZ2F2czFHY21JS1J1SjU1clhvdnFOYW1XM2ZYZXJHZVBlbFRiREJScmgxQXNmc2xoUQ?oc=5",
-   "k": "미국 핵심 인플레이션, 주기적 고점으로 상승. 구리 가격, 하락 압력 받음 [SMM 구리 모닝 코멘트]",
-   "d": "2026-12-11"
+   "s": "TradingView",
+   "t": "UBS maintains Century Aluminum at Buy, lowers price target to $48 from $50",
+   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEp5eTItRzgtMUZXaXVBeVZ6T1RBc3JDaHY3UlN6Qk54U2htTFhIR0wzaUJ5a2E3aE1oVnlQUU5mcU1iNWJJWmo3THJwNGdseDdjODZiRTRVaXBiSWVVT1pJQzZoQUxyS0lSa3J6ZVFnN1BwTkIwQzJWcWVCWGRfeDRHbE1wTmFkMC1fUS1oOTU4WGluTHlQVkM1TzYyUXRNamZ5NFhrWkwzVjBuNnozcGQwTWtBbGpNeTNnZ3lKSXJVRndSQVdsWkNuVDBjQQ?oc=5",
+   "k": "UBS, Century Aluminum에 대한 매수 의견 유지, 목표 주가를 $50에서 $48로 하향 조정",
+   "d": "2026-12-12"
   },
   {
-   "s": "Shanghai Metals Market",
-   "t": "Primary aluminum continues to fall, dragging ADC12 into the doldrums [SMM cast aluminum alloy morning comment]",
-   "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPTnRVNVI0Rm9vRzdDVzZFa2hFdnlIc0w3U1lWZ2VvNGlncEtiLTBaaUJGaGdTTXctQlFzbHlZVC1sVnZMTGhILVM4eTJER1VyMGRDZWJBQTUwVlYxdjUzd0xOOUg4dzdkS2JiRnlNYmNwcEVXLUZCcnExblpKNHJ5N05ucF90WjZxYjR3SHFSWUFwajl5UVJtcm5ySVZvLW00WS1HSi1MSXgwYzZwcUdCWFFhZXdoWnFKVFByeF9hbzdIbTc0ZTZMUWdLenJ0ajJ0TGN5QVZZY0dKSm1OeXUxNjRFclJHaXJyc0ZHNDlYXzM0VVdrTExYd2pIdi1ONk81cWNXbjVVU2owLUdxQlJ3?oc=5",
-   "k": "1차 알루미늄 가격이 계속 하락하면서 ADC12도 침체 국면으로 빠져들고 있음 [SMM 주조 알루미늄 합금 모닝 코멘트]",
-   "d": "2026-12-11"
+   "s": "Robinhood",
+   "t": "Copper Price December 14 2026",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOFBOWk5GdnlQZExTOUdlR3g3R3lsUXVlVlFSS29YaU4zRld5WjNpdHFKRXBaSFRHNnlaSWkxS21hc0MwcmxWUFpYaUxpZmlTSmhIelhyVmYzX3docXBROC1BUjBOSUdtUnNyUjE4TnB6LXhEQXA4Mi0zelJnRi04LXFUa05MM2NOOWhfVndUNEhBUjBzNzhVbHB3aGs3R1BkSHdMcS1B?oc=5",
+   "k": "2026년 12월 14일 구리 가격",
+   "d": "2026-12-12"
   },
   {
-   "s": "Shanghai Metals Market",
-   "t": "Gold, silver plunge; metals mostly fall, with LME copper, LME zinc, SHFE aluminum, and LME tin leading declines [Overnight market]",
-   "u": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOWWxjaVNmbC1rZDluVEU2Mk1McnRHOHNsd25LYWJxWWEwTGozU0VmVm0zZ2t4NE1iTWNlb0dFUzVuQi1rVmVFbldpR280VTQyQTdlVTdkN1F4OGdwcHpfZTFGZUZGV2hpYUt5dEd2YmdpeHJLMC1aVXRDeFkzenlyYnhBTm5pY3VBaDJqbWNyejJzQ2Z1X1Zpcjl0SnZRekN4aGJoOGU5RkxSMEhvNnZMWWlEUjRtRkY2YUhQQ0hiZkRId25Xc2wwRkJrVGZJY1VucEx2ejlVTVplOHNENVF5b2VVdS1RVURXRlNRV1Z0QWR0M3lEa0ZtbzM3Znd4N0VGWnJlWUZNcXNRNkZWaHRSRk1Za09FYndKbHoyY3dZcklKZ2c?oc=5",
-   "k": "금, 은 가격 하락; LME 구리, LME 아연, SHFE 알루미늄, LME 주석 가격이 하락을 주도하며 대부분의 금속 가격이 하락 [야간 시장]",
-   "d": "2026-12-11"
+   "s": "Interfax-Ukraine",
+   "t": "Ukraine 11-month scrap exports hit 17,860 tonnes amid zero export duty",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhUUNZODBXRmFfQkVjV05VMjFSMFJ5a2xWbXNJX2tXUE9OcWlpdjhxRkVDdlVEbjFrUkxzakNJTFg1S1l0eTVEekxYdWFzUTMyLTBwbnZ2dFFfOHVqUzJhb2NB0gFnQVVfeXFMUGhtejEtVDFhM2xPWTZ0R3FWRlk3UnhYWjhfUHh1LVo3aGhDN3VHMGNGRHdldVZKN25EcTVHcmtnTG9aeEJmRXdpN2JWUWtFZTg3dkRiemlqZkFfX0Z5Qjc1SkhIY0lFSQ?oc=5",
+   "k": "수출 관세가 없는 가운데 우크라이나의 11개월간 고철 수출량 17,860톤 기록",
+   "d": "2026-12-12"
   },
   {
    "s": "Mining.com",
-   "t": "Codelco chair sees up to $800 million smelter cash loss in 2026, La Tercera reports",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONjg2eTNGLTlieVMyQzlEWkJhTl90cEJQMjdwRXlaZ0VyQ0lJWGY2SzFDbUoza2RYeFVwcnd3MEdSUWVwSEplc21sTGdhRWhRbDBQYXRxcFlLVDg4ZzByZmVCQzROaVh0RndvbFU4TDJNZWUzNV82aXB4RUtSY2gxR3BOSllKT05TUVJwYUhUVGFmRnk1Tm9LbmFnU3VpS3NuS1VYald6ajFFdmh4eXc?oc=5",
-   "k": "코델코 회장, 2026년 제련소 현금 손실이 최대 8억 달러에 이를 것으로 전망 - 라 테르세라 보도",
+   "t": "Op-Ed: Lithium has a double problem — price and pricing",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUGR0eVZab1pMZnppRzdmcEpoYjZMYmRGbk8zRHpwVFdBVFUtclM3QXhkREFNbWd6SWR3ZXRxdzhfaFpaenFYUHlJZWhvdlRjVWhaeDJ2S0Y5Y2N3VWZnbUNfNnlscFZSNlVWaWM3UTBFcWxrZHZrUGVtdEs3VDk5N2ZQYmFPRU0?oc=5",
+   "k": "칼럼: 리튬은 가격과 가격 책정이라는 이중 문제를 안고 있습니다.",
+   "d": "2026-12-12"
+  },
+  {
+   "s": "Mining.com",
+   "t": "LME aluminum market not functioning, execs say, after latest squeeze intervention",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLXQ3MkJJTzJBSld1eHladXNncnJfNVBodHFmV0dQNDJJSUE2QzhDcTRmQm1sRmFtS3NFdmtZTVRxWFBKRnl2dzItNEpqTGJEWjBLaE9mSDZBR3I2Ym51Q1JEYVZJQ2hmT1dZa2tkOTA3dFRIb1hkX0ZiN05PWlRlbXlrQXhBRldEWktYYzFFcldEZ0FRa2l1dURHUlRUaEMtbmFzR0xOMkgwT0k?oc=5",
+   "k": "최근의 쇼티지 스퀴즈 개입 이후 LME 알루미늄 시장이 제대로 작동하지 않고 있다고 임원들이 말함",
+   "d": "2026-12-12"
+  },
+  {
+   "s": "AL Circle",
+   "t": "EU’s 15% aluminium scrap export duty proposal returns to Commission’s consideration as circular economy act raises stakes",
+   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORmFUTFJoQTdTYTF6NGthcTNxSWtpaXZKam1ES3c1TFlkNFdDb1pjZVNHb2MtdFpZODdLbUEtNE1TUkJSdVhDaGVIUThDVk1YTkFSRWZJaFFLUGxIeHIwRGxROThETHBaUmlpaHVsQ014UGxOR0R2aWVBWEczTVJIVmZLVmIwQmRDWFNOQ2ROOC00MUtBMUdON1VBckdKWW9ZNEw2aHBLYm1JSm5Cb1ZJQnBXQl9YM2wyT09MRVlBSXd6Y3p1VnZsNS1HUFhTeFlpQ3AtWi1CdDNicjFIaEM0bmR2R082LWlBako4?oc=5",
+   "k": "순환 경제법으로 인해 이해관계가 커짐에 따라 EU의 알루미늄 고철 수출 관세 15% 부과 제안이 다시 유럽연합 집행위원회의 검토 대상이 됨",
    "d": "2026-12-11"
   },
   {
-   "s": "Daily Herald",
-   "t": "Woodstock offers holiday light recycling and tree collection",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc2JTUEZTZVV5dE4tNG9QQ09tT21ZbHZpZlJpcWdwekZwTGJmUXA4RFI4MGoxODIyaWRQY0FTSnBla0tXaFlWeXVyN3Z4Z2pDeVEyOVNVUk50TW1IaHVVamhjSWN2dFNFSC0tSHlsT3VrLVpVdE4wYnU2Tm5wTHV1ZXp1by00U0JwZmVFVjdJMGl6blRya3BaQg?oc=5",
-   "k": "우드스톡, 연말연시 조명 재활용 및 크리스마스트리 수거 서비스 제공",
-   "d": "2026-12-11"
-  },
-  {
-   "s": "Barron's",
-   "t": "LaCroix Maker Blames Aluminum Prices, Tariffs for Earnings Miss",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcTltYkFhUmJlQU95R0xURGJnWlhwcTY2cHlfelRnUGhqTGtyVUF4ai05c1U4ZGU5cGllbG8xT09KMzF1NC1RTmttV19KYjZhSmxRb3FibDNxOGQwMTNKSkREZ0tVWUZhSXJIZkVQdG1RdkVxRE9KdVZKY19yaEJnQ190RnFaOGc?oc=5",
-   "k": "LaCroix 제조업체, 실적 부진의 원인을 알루미늄 가격과 관세 탓으로 돌려",
-   "d": "2026-12-11"
-  },
-  {
-   "s": "foundry-planet.com",
-   "t": "European Commission Considers 15% Export Duty on Aluminium Scrap",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYUFncUlTVTN0WGlIeTJLeVRaSG1IM2E4dThTRWN6ZWZNOXBYLV9zWnVuWnJGU3A5MWRWbHVERFgxNjItUjJwZEQxMUdIVm1NUjlNaHhuTFJwamRGclduMVBDS1gtWVBXNzhreEV6OE94SFlzSnhpdXUyeHpyTkUxT0hSTkxlQVJVc1QxQWFPVzJoMW9YZzRWb3NUMUV1QQ?oc=5",
-   "k": "유럽연합 집행위원회, 알루미늄 스크랩에 15%의 수출관세 부과 검토",
+   "s": "Recycling International",
+   "t": "Former journalist to head Germany’s metal recycling body",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeTlrTzgyZ1kzM0tBUUJOZ29VazNabERzczl2cWpEQTVSUHJYYVN6QTFQOGN1ajg2OEtSbXJVc25rbFNMMUFlWXoxRGVyVW1RYlU2WFczcW43dDh0NmhPaXR2MW1lSVctUy1yOUpRTm1UMmtOeDZaQW9FSC15SDRKd0pwdVRiS3VBTjI4Q0RLRkJSUEUxbXVicTQ5MV92cFRLaDZOQ3BpdVgwYXhGRllnQ3V2VGF5TFRfa3ZWXw?oc=5",
+   "k": "독일 금속 재활용 단체 수장에 전직 언론인 선임",
    "d": "2026-12-11"
   },
   {
    "s": "Shanghai Metals Market",
-   "t": "Mismatch between finished product premiums over futures and copper anode \"futures minus RC\" drives capacity backflow, with limited rebound in operating rates [S",
-   "u": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNYVhKTk1oNWQwcU9hdE9tektUWmlWUU8wbzE5VkwyQ3hEWnBQbWVHOFhWZXo0RC1OeXRfZHhFVUVEdXRYTUVNeFVBNVkyc2tBNEJSMExQVng3TnltbHpqN1NiMWhHajlTTm5KNWZCZmZWTkdXeVo5cmJ4d2R5R0RxUmJneE9qYTFGTjRMNEV6bWR0cVA3TkZ6eVk4V1ktWDlmMXFXaHpXbFBobDVYUUVWSGQwdmhKalhTZXptU1R0emg4UEZkYVk3M2E1NUdqdzBHQnhyOF96ZWRPT1dIT1VoRDFtMzhKbmk2T19nMEwzLWNMUHBwQTZpa2NRSVRKN3haRU0xUjlhaXdQQTJnYmNlZ3drOUdUa2hGVm5qUU8yekNfNjlHak9QeThiVlZGZ1lWMW1TSnUzbTVPT1Z5Z1dueE9IVjh6V3FvdUxLMHg2OVphbENTWHQybnFMdW51MVU?oc=5",
-   "k": "완성품 프리미엄과 선물 가격 간의 불일치 및 '선물 가격 - RC'인 구리 양극 가격으로 인해 가동률의 반등이 제한적인 가운데 생산 능력 역류가 발생하고 있습니다[S",
-   "d": "2026-12-10"
+   "t": "Spot aluminum falls steadily, panic sentiment spreads among aluminum scrap traders [Daily aluminum scrap review]",
+   "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQNjdSb3I5UDYwZDNiYmV1OFVIUkw2RklONEZ1eG1JZFdabEI1WGVjSV81WU9FWnk4WktEVUtqS20xRlY5MjhwYkxaNnJGN0p0d2otcmhfSmJjbkJBbW1wbndUY3NxMmVoaEZNYXJKcllsN2dBWjNBR2dfZFdMYUJBTFJYVmkwRjVSY3E5SWwwckxjQVF5OUVLQmd1cE1UX3dyZUtCR1p0bHJSbkZsaWxWRjZ3REVBX1lzUGdJX0h2eTZUTFBrbjFqa0dFLUJNek5FUGtNZmdJM2x3U0s3Nlp6UUpfZ0JzYnIwX0xrWEJJc19IN3JjNnBZQ3Q2WHYzYkxiUTFaWG9RT2d2Z3R4dFFWMnl3?oc=5",
+   "k": "알루미늄 현물 가격이 꾸준히 하락하며 알루미늄 고철 거래자들 사이에 공포 심리가 확산 [일일 알루미늄 고철 동향]",
+   "d": "2026-12-11"
   }
  ]
 }
