@@ -1,15 +1,71 @@
 {
- "updated": "2026-12-10T19:48+09:00",
+ "updated": "2026-12-11T13:45+09:00",
  "items": [
   {
    "s": "BBC",
-   "t": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
+   "t": "US inflation steady at 3.7% - here's what is happening with prices",
+   "u": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
+   "k": "미국 인플레이션율 3.7%로 안정세 - 물가 동향은 다음과 같습니다."
   },
   {
    "s": "CNBC",
    "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
+   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+   "k": "미국 경쟁사들이 성능에서 우위를 점하고 비용 격차를 극복하면서 중국 AI 모델들이 입지를 잃고 있다"
+  },
+  {
+   "s": "Guardian",
+   "t": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+   "u": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+   "k": "연준, 인플레이션 억제를 위해 올해 두 번째로 금리 인상 결정"
+  },
+  {
+   "s": "MarketWatch",
+   "t": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+   "u": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+   "k": "코스트코는 관세 환급금을 활용해 스테이크와 커피 가격을 인하하고 있지만, 이러한 혜택이 곧 사라질 수 있다고 밝혔습니다."
+  },
+  {
+   "s": "DW",
+   "t": "How China's WTO membership changed global trade forever",
+   "u": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-bus-2091-rdf",
+   "k": "중국의 WTO 가입이 세계 무역을 영원히 바꾼 방식"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Nvidia chip prices jump in China black market after US curbs",
+   "u": "https://www.straitstimes.com/business/nvidia-chip-prices-jump-in-china-black-market-after-us-curbs",
+   "k": "미국 제재 이후 중국 암시장 내 엔비디아 칩 가격 급등"
+  },
+  {
+   "s": "Yonhap",
+   "t": "POSCO acquires 30 pct stake in Australian lithium mining subsidiary",
+   "u": "https://en.yna.co.kr/view/AEN20261211005100320",
+   "k": "포스코, 호주 리튬 광산 자회사 지분 30% 인수"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "Only 17% deem Korea's interior minister nominee fit amid mounting controversies",
+   "u": "https://www.koreaherald.com/article/10966706",
+   "k": "논란이 커지는 가운데 한국 내무부 장관 후보자 적합하다고 보는 사람은 17%에 불과"
+  },
+  {
+   "s": "SCMP",
+   "t": "China’s gold appetite vital to buck geopolitical headwinds, support 2027 prices: report",
+   "u": "https://www.scmp.com/business/commodities/article/3377671/chinas-gold-appetite-vital-buck-geopolitical-headwinds-support-2027-prices-report",
+   "k": "중국의 금 수요가 지정학적 역풍을 극복하고 2027년 금 가격을 지지하는 데 핵심적 역할을 할 것이라는 보고서"
+  },
+  {
+   "s": "Economic Times",
+   "t": "US wary as China showcases advanced arsenal",
+   "u": "https://economictimes.indiatimes.com/news/defence/chinas-expanding-arsenal-poses-challenge-to-us-pacific-command-says/articleshow/136641827.cms",
+   "k": "미국, 중국의 첨단 무기 공개에 경계심 고조"
+  },
+  {
+   "s": "CNBC",
+   "t": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+   "u": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "k": "트럼프 대통령이 에너지 프로젝트를 가속화하는 법안에 서명했습니다. 소비자와 기업에 미치는 영향"
   },
   {
    "s": "Guardian",
@@ -19,49 +75,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-   "u": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories"
-  },
-  {
-   "s": "DW",
-   "t": "How China's WTO membership changed global trade forever",
-   "u": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-bus-2091-rdf"
-  },
-  {
-   "s": "Straits Times",
-   "t": "India hopes to become a hub for ship-to-ship transfers of oil",
-   "u": "https://www.straitstimes.com/business/india-hopes-to-become-a-hub-for-ship-to-ship-transfers-of-oil"
-  },
-  {
-   "s": "Yonhap",
-   "t": "(3rd LD) N. Korea fires multiple short-range ballistic missiles ahead of G20 meeting",
-   "u": "https://en.yna.co.kr/view/AEN20261210009953315"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "Korean Air chairman takes a swipe at Hoban ahead of Asiana merger",
-   "u": "https://www.koreaherald.com/article/10965985"
-  },
-  {
-   "s": "SCMP",
-   "t": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
-   "u": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo"
-  },
-  {
-   "s": "Economic Times",
-   "t": "India's export dream has a 'short-term' problem",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-export-ambitions-cea-nageswaran-warns-businesses-short-term-thinking-rd-fta-updates/articleshow/136618265.cms"
-  },
-  {
-   "s": "BBC",
-   "t": "More teetotallers, more trade wars - the woes facing California's wine industry",
-   "u": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno"
-  },
-  {
-   "s": "CNBC",
-   "t": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-   "k": "더블라인(DoubleLine)의 건들라크, 연준이 향후 추가 금리 인상을 시사함에 따라 '신용 악화의 전형적인 징후'에 대해 경고"
+   "t": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+   "u": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+   "k": "연준이 금리 인상에 있어 너무 나아간 것일까요? AI 부채와 위험도가 높은 신용에 나타난 균열이 이를 시사합니다."
   },
   {
    "s": "DW",
@@ -71,38 +87,45 @@
   },
   {
    "s": "Straits Times",
-   "t": "Singaporean nominee director of firm linked to Chinese exec in US chips case plans to resign",
-   "u": "https://www.straitstimes.com/business/sporean-nominee-director-of-firm-linked-to-chinese-ceo-in-us-chips-case-to-resign-from-role"
+   "t": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+   "u": "https://www.straitstimes.com/business/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings",
+   "k": "메가스피드는 기소된 중국인 임원을 부인했지만, 기록에는 비즈니스 거래가 나타나 있습니다."
   },
   {
    "s": "Yonhap",
-   "t": "(2nd LD) N. Korea fires multiple short-range ballistic missiles ahead of G20 meeting",
-   "u": "https://en.yna.co.kr/view/AEN20261210009952315"
+   "t": "Foreigners sell Korean stocks for 3rd month in Nov.",
+   "u": "https://en.yna.co.kr/view/AEN20261211002100320",
+   "k": "외국인 투자자, 11월에도 3개월 연속 한국 주식 매도"
   },
   {
    "s": "Korea Herald",
-   "t": "Seoul stocks rise nearly 2% higher on eased uncertainties over AI trade, Fed",
-   "u": "https://www.koreaherald.com/article/10965845"
+   "t": "Exports up 83 pct in first 10 days of Dec.",
+   "u": "https://www.koreaherald.com/article/10966555",
+   "k": "12월 첫 10일간 수출 83% 증가"
   },
   {
    "s": "SCMP",
-   "t": "Eating out or travel? Most people prefer to spend on travel – except in China: Bain",
-   "u": "https://www.scmp.com/business/china-business/article/3377509/eating-out-or-travel-most-people-prefer-spend-travel-except-china-bain"
+   "t": "China quant funds get Abu Dhabi sovereign capital in diversification move",
+   "u": "https://www.scmp.com/business/china-business/article/3377661/china-quant-funds-get-abu-dhabi-sovereign-capital-diversification-move",
+   "k": "중국 퀀트 펀드, 다각화 조치로 아부다비 국부펀드 자금 유치"
   },
   {
    "s": "Economic Times",
-   "t": "Gold may rise 20% in 2027 if economy worsens",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/gold-may-gain-10-20-in-2027-if-economic-conditions-worsen-world-gold-council/articleshow/136618782.cms"
+   "t": "Fed rate hike exposes Trump's dimming influence",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/fed-rate-hike-exposes-trumps-dimming-influence-over-us-central-bank/articleshow/136640356.cms",
+   "k": "연준의 금리 인상으로 트럼프의 영향력 약화 드러나"
   },
   {
    "s": "BBC",
-   "t": "Chinese graduates are paying to secure office jobs - only to find they may have been scammed",
-   "u": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o"
+   "t": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+   "k": "Nvidia, 젠슨 황 CEO의 급여를 1달러로 삭감하고 중국 스파이 의혹 스캔들 이후 잠재적 벌금 부과 가능성 경고"
   },
   {
    "s": "CNBC",
-   "t": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-   "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+   "t": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+   "u": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+   "k": "더블라인(DoubleLine)의 건들라크, 연준이 향후 추가 금리 인상을 시사함에 따라 '신용 악화의 전형적인 징후'에 대해 경고"
   },
   {
    "s": "DW",
@@ -112,82 +135,87 @@
   },
   {
    "s": "Straits Times",
-   "t": "Honda’s new boss Mahito Shikama wants to restore ‘youthfulness’ at struggling automaker",
-   "u": "https://www.straitstimes.com/business/hondas-new-boss-mahito-shikama-wants-to-restore-youthfulness-at-struggling-automaker"
+   "t": "India hopes to become a hub for ship-to-ship transfers of oil",
+   "u": "https://www.straitstimes.com/business/india-hopes-to-become-a-hub-for-ship-to-ship-transfers-of-oil",
+   "k": "인도는 선박 간 석유 환적의 허브가 되기를 기대하고 있다."
   },
   {
    "s": "Yonhap",
-   "t": "Korean Air chief vows improved customer benefits following Asiana merger",
-   "u": "https://en.yna.co.kr/view/AEN20261210010700320"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "S. Korea, Finland sign deal paving way for Seoul's use of NATO artillery software",
-   "u": "https://www.koreaherald.com/article/10965786"
+   "t": "S. Korea eyes resuming talks with U.S. on nuclear-powered subs, nuclear pact early next year",
+   "u": "https://en.yna.co.kr/view/AEN20261211003100315",
+   "k": "한국, 내년 초 미국과 핵추진 잠수함 및 핵 협정 관련 협상 재개 모색"
   }
  ],
  "metals": [
   {
-   "s": "Vietnam.vn",
-   "t": "Scrap metal and recyclable materials also face taxation: Recycling businesses worry about lack of invoices and documents.",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT01aVmVzbVFDWnhER0Zmck0wejJDM2N4Vm5KZ1Q5cmFoeGsyVndwa0JoTHVKRjg4UHVmNVFGb3QydUhkUzBHRXVrNTZfTVU1c2M2Z0VSSHpoT0xkUVExekoza0M5bFhBcHpUWGRPT3VDWFpiUjNwOXlrOUd2VURwei1sSmRkMGZoYWV4Rm5qVlNmTDJCS2xrUEpNejJlN2JzTlhNd2I5eWg?oc=5",
-   "d": "2026-12-10"
+   "s": "Crux Investor",
+   "t": "Urban Growth Keeps Copper Demand Rising Through a 2027 Surplus",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHFzMVdONFVNMDlONkdVRk1QNDFiSGgteWlTcFJ4cV9LcHFkRDBDOVIxV0tTMktONEY1eU1FYjBJWHBlZktKTDdkVzhQbTdkcUNQc1lZSG1fbnJsRGtzbUp0RUFOZXNyeElTSmVWYkxKSlpEQkVfa3Z5OTRBb0VzUllTTUI5dXAzd2I3bTZ1VlA0V3FBNDVtYjhicG0xZw?oc=5",
+   "k": "도시 성장에 힘입어 2027년까지 구리 수요 증가세 지속",
+   "d": "2026-12-11"
+  },
+  {
+   "s": "www.ig.com",
+   "t": "DAX 40 Climbs as AUD/USD and Copper Trade Sideways",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFl3M0V4akVfSEhfQUJJZFQzeU5NLXR4Q3NYTXo0SnUtSjFWQjJMd1lxbE1DdkJSSS1KRGxNSVNVLThzSV92OWdWZzZJWWlHeGZka2VQbjZxcnprZkVKbFUzZWJrLWJyX19ZOTd6VTRtd0FWNUJPeEFvRkQ4UFZnUHBEQ3ZMYi1aU1VhaFZvanNoaDRsUEdkRnN3RG1MQ1U?oc=5",
+   "k": "DAX 40 지수 상승, 호주 달러/미국 달러 및 구리 가격은 횡보",
+   "d": "2026-12-11"
   },
   {
    "s": "Shanghai Metals Market",
-   "t": "Primary aluminum continued to weaken, aluminum scrap followed the decline, and the price difference between A00 aluminum and aluminum scrap inverted [Aluminum S",
-   "u": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQZTlab0QtTWdVX2xoeERpaTgyaDVYYVcwanl3WEhyeWdnZE82RzZrR1pxWTJNTVJSci1BRzJRcUxfeGk5M2VGRkY0aWlGU05wTVVhZUV1dl9ScTBhRlVqaERGUVhDbUVuTjFBUHhuZEdzU3ltV3pheTNSdEpqZHVrdGhOWGlUamdWdmxGYW9nMVhpSmU4dGN6TzJDdlNQM0pJa1lRZDBVTVVSTGRrRHFxaXZ2dEJ3R05qSmFteEpsRDJYblUzT21Qd0FKNXNaSlNXVy1YVUxFenFBaW1aOXhSaWI1a1ZpMm9hQmlxOVl0RW90aG9vNTdzTlA1RHNNZWcwRlFkTTR5dktOS1NXc0JfMm5GNGlXeTRMbWZWdEtlN2V3dmZKbEY0M1RkekFrLWZqRnd3TzR5UUZNTlhXNTFnaEZtdFhwMGpXaUVOeWd2eTdGRVp4cTRJaHV5VURIc3BUNkdXNVl2U3RwclVa?oc=5",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "finance.biggo.com",
-   "t": "[Hu Lane FY2026 Q3 Earnings Call] Revenue Surges to NT$2.937 Billion, Up 26% YoY, but 40% Copper Price Spike Eats Into Gross Margin; EPS Falls to NT$2.45",
-   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80aUM2aUE4OUFObFh5UjVTcGNoZ0JGUUxfUUVzS2EtMkg3R2NKaFAyVkV0Z1N3aEdCcVM5am54YUpWVHVpbzJ1R0VSWURnS0VCSlVrTTNOYmtEaW5wU0ZqclRn?oc=5",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "finance.biggo.com",
-   "t": "[Luhai Holding FY2026 Q3 Earnings Call] Copper Prices Surge 35%, Eroding Gross Margin; Luhai's First Three Quarters EPS Still Reaches NT$1.73, Up 17% Year-on-Ye",
-   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12eVdhS1NLa0dkODZtUjJlazh5UUJTc0tNME1JTkE0b1ZGRE5RWUtKMVplUlBBUGRodDNza1lqbTNPVXc0Y2dEc2xySThwNE5KRDVKUVdMNm1rcGNqTU9keDBR?oc=5",
-   "d": "2026-12-10"
+   "t": "US core inflation rises to a periodic high, copper prices fall under pressure [SMM Copper Morning Comment]",
+   "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUlZpZkpudjFMMUthdG4zTFlybTZoZm1hYkl0WDdWWXo5R3pQRmJRVks4U0djU3JiTDJPcUZSQW1Hc1lrTU9aNlVYbTlmVjFHWEtkZXktSVdUSUw0SGt1RklhN2tDblRxdW5WT1BLQ2VCVFhYLTBTRnRPRmRQWFJOTlAyTVhwNE1zS1R1WjdpbjJ3cURnNjVOc3NhV0dyejNvVXZaeng4eHU5UVR1cGVnbFlWTzhyVHNoMkVCa2cwRzZGejdHMzdYYTJVUWFjMG5oTW10Si1Gb3FlZ2F2czFHY21JS1J1SjU1clhvdnFOYW1XM2ZYZXJHZVBlbFRiREJScmgxQXNmc2xoUQ?oc=5",
+   "k": "미국 핵심 인플레이션, 주기적 고점으로 상승. 구리 가격, 하락 압력 받음 [SMM 구리 모닝 코멘트]",
+   "d": "2026-12-11"
   },
   {
    "s": "Shanghai Metals Market",
-   "t": "Aluminum Bonded Zone Inventory on December 10, 2026 [SMM Data]",
-   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR1JieHI3WGx0eE91M0x4N1ZuOXotTDFJNWNKRFZacGJ1Q00yck9TTFZBVEpiQnRxTG8wc09Bckx1QlhXNnlWZERfVEVtTjMyb0szQ0pUV3JRM3VaRms3WGUxR2M3MWZMeFpQMVRwLVFTM2M5bUFTNVhxM1N0Z1pvaGRsZzlMMHMzbmNwUExZSGFfQWx4TFJrcEh4RmVqMUszamR0cEpzWTNOTndzUTFHbWItODVWMWxMMnFHMmt5X3RlN1ZvcjdDeDAtb1ExcWNZNWhj?oc=5",
+   "t": "Primary aluminum continues to fall, dragging ADC12 into the doldrums [SMM cast aluminum alloy morning comment]",
+   "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPTnRVNVI0Rm9vRzdDVzZFa2hFdnlIc0w3U1lWZ2VvNGlncEtiLTBaaUJGaGdTTXctQlFzbHlZVC1sVnZMTGhILVM4eTJER1VyMGRDZWJBQTUwVlYxdjUzd0xOOUg4dzdkS2JiRnlNYmNwcEVXLUZCcnExblpKNHJ5N05ucF90WjZxYjR3SHFSWUFwajl5UVJtcm5ySVZvLW00WS1HSi1MSXgwYzZwcUdCWFFhZXdoWnFKVFByeF9hbzdIbTc0ZTZMUWdLenJ0ajJ0TGN5QVZZY0dKSm1OeXUxNjRFclJHaXJyc0ZHNDlYXzM0VVdrTExYd2pIdi1ONk81cWNXbjVVU2owLUdxQlJ3?oc=5",
+   "k": "1차 알루미늄 가격이 계속 하락하면서 ADC12도 침체 국면으로 빠져들고 있음 [SMM 주조 알루미늄 합금 모닝 코멘트]",
+   "d": "2026-12-11"
+  },
+  {
+   "s": "Shanghai Metals Market",
+   "t": "Gold, silver plunge; metals mostly fall, with LME copper, LME zinc, SHFE aluminum, and LME tin leading declines [Overnight market]",
+   "u": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOWWxjaVNmbC1rZDluVEU2Mk1McnRHOHNsd25LYWJxWWEwTGozU0VmVm0zZ2t4NE1iTWNlb0dFUzVuQi1rVmVFbldpR280VTQyQTdlVTdkN1F4OGdwcHpfZTFGZUZGV2hpYUt5dEd2YmdpeHJLMC1aVXRDeFkzenlyYnhBTm5pY3VBaDJqbWNyejJzQ2Z1X1Zpcjl0SnZRekN4aGJoOGU5RkxSMEhvNnZMWWlEUjRtRkY2YUhQQ0hiZkRId25Xc2wwRkJrVGZJY1VucEx2ejlVTVplOHNENVF5b2VVdS1RVURXRlNRV1Z0QWR0M3lEa0ZtbzM3Znd4N0VGWnJlWUZNcXNRNkZWaHRSRk1Za09FYndKbHoyY3dZcklKZ2c?oc=5",
+   "k": "금, 은 가격 하락; LME 구리, LME 아연, SHFE 알루미늄, LME 주석 가격이 하락을 주도하며 대부분의 금속 가격이 하락 [야간 시장]",
+   "d": "2026-12-11"
+  },
+  {
+   "s": "Mining.com",
+   "t": "Codelco chair sees up to $800 million smelter cash loss in 2026, La Tercera reports",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONjg2eTNGLTlieVMyQzlEWkJhTl90cEJQMjdwRXlaZ0VyQ0lJWGY2SzFDbUoza2RYeFVwcnd3MEdSUWVwSEplc21sTGdhRWhRbDBQYXRxcFlLVDg4ZzByZmVCQzROaVh0RndvbFU4TDJNZWUzNV82aXB4RUtSY2gxR3BOSllKT05TUVJwYUhUVGFmRnk1Tm9LbmFnU3VpS3NuS1VYald6ajFFdmh4eXc?oc=5",
+   "k": "코델코 회장, 2026년 제련소 현금 손실이 최대 8억 달러에 이를 것으로 전망 - 라 테르세라 보도",
+   "d": "2026-12-11"
+  },
+  {
+   "s": "Daily Herald",
+   "t": "Woodstock offers holiday light recycling and tree collection",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc2JTUEZTZVV5dE4tNG9QQ09tT21ZbHZpZlJpcWdwekZwTGJmUXA4RFI4MGoxODIyaWRQY0FTSnBla0tXaFlWeXVyN3Z4Z2pDeVEyOVNVUk50TW1IaHVVamhjSWN2dFNFSC0tSHlsT3VrLVpVdE4wYnU2Tm5wTHV1ZXp1by00U0JwZmVFVjdJMGl6blRya3BaQg?oc=5",
+   "k": "우드스톡, 연말연시 조명 재활용 및 크리스마스트리 수거 서비스 제공",
+   "d": "2026-12-11"
+  },
+  {
+   "s": "Barron's",
+   "t": "LaCroix Maker Blames Aluminum Prices, Tariffs for Earnings Miss",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcTltYkFhUmJlQU95R0xURGJnWlhwcTY2cHlfelRnUGhqTGtyVUF4ai05c1U4ZGU5cGllbG8xT09KMzF1NC1RTmttV19KYjZhSmxRb3FibDNxOGQwMTNKSkREZ0tVWUZhSXJIZkVQdG1RdkVxRE9KdVZKY19yaEJnQ190RnFaOGc?oc=5",
+   "k": "LaCroix 제조업체, 실적 부진의 원인을 알루미늄 가격과 관세 탓으로 돌려",
+   "d": "2026-12-11"
+  },
+  {
+   "s": "foundry-planet.com",
+   "t": "European Commission Considers 15% Export Duty on Aluminium Scrap",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYUFncUlTVTN0WGlIeTJLeVRaSG1IM2E4dThTRWN6ZWZNOXBYLV9zWnVuWnJGU3A5MWRWbHVERFgxNjItUjJwZEQxMUdIVm1NUjlNaHhuTFJwamRGclduMVBDS1gtWVBXNzhreEV6OE94SFlzSnhpdXUyeHpyTkUxT0hSTkxlQVJVc1QxQWFPVzJoMW9YZzRWb3NUMUV1QQ?oc=5",
+   "k": "유럽연합 집행위원회, 알루미늄 스크랩에 15%의 수출관세 부과 검토",
+   "d": "2026-12-11"
+  },
+  {
+   "s": "Shanghai Metals Market",
+   "t": "Mismatch between finished product premiums over futures and copper anode \"futures minus RC\" drives capacity backflow, with limited rebound in operating rates [S",
+   "u": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNYVhKTk1oNWQwcU9hdE9tektUWmlWUU8wbzE5VkwyQ3hEWnBQbWVHOFhWZXo0RC1OeXRfZHhFVUVEdXRYTUVNeFVBNVkyc2tBNEJSMExQVng3TnltbHpqN1NiMWhHajlTTm5KNWZCZmZWTkdXeVo5cmJ4d2R5R0RxUmJneE9qYTFGTjRMNEV6bWR0cVA3TkZ6eVk4V1ktWDlmMXFXaHpXbFBobDVYUUVWSGQwdmhKalhTZXptU1R0emg4UEZkYVk3M2E1NUdqdzBHQnhyOF96ZWRPT1dIT1VoRDFtMzhKbmk2T19nMEwzLWNMUHBwQTZpa2NRSVRKN3haRU0xUjlhaXdQQTJnYmNlZ3drOUdUa2hGVm5qUU8yekNfNjlHak9QeThiVlZGZ1lWMW1TSnUzbTVPT1Z5Z1dueE9IVjh6V3FvdUxLMHg2OVphbENTWHQybnFMdW51MVU?oc=5",
+   "k": "완성품 프리미엄과 선물 가격 간의 불일치 및 '선물 가격 - RC'인 구리 양극 가격으로 인해 가동률의 반등이 제한적인 가운데 생산 능력 역류가 발생하고 있습니다[S",
    "d": "2026-12-10"
-  },
-  {
-   "s": "NAI500",
-   "t": "Ivanhoe Mines Evaluates Copper Mine Investment Options and Prudently Engages Diverse Potential Investors",
-   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON3A3N19Ldmw0MkRLeFFPWFlOWWIwSFRzcGJ2bjFwYmZMZHR5NDJkZmpRZlFYUlpjXzRNQ1FOOXZDRDdjc1dQd3dpaFRsOUtiUjZnLWpFSHBjdXJyTV8zYVZxeXgwS1kyeUpzV3M4blRTOXoyYmtLXzlqb0RRZW03S2ltdk9GLS05OFJVWVRyMExKYXJEOXhQY0R3dnFjWkwxalQ4QVY1aWxnVHM0NUxnZEYxOUdNbHFpalpGaFBlOGJTN3c1ajN5VjdvRHhyUFh2dUZZ?oc=5",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "AL Circle",
-   "t": "Petros signs natural gas supply deal with Press Metal to support aluminium production at Samalaju",
-   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTWlSc09DTEpKMnBPMEozVlJnb2xBdDRjbzZVUjJrYjJOTnlVMGNHZG9tUmF2QXRlcV9raURISmtrdDR3NjM3WnNOV3R1M3E4UDhkUVI2OWRFQklpSk9TamtOa0tUamd0b3dQZkRCMDR3TUdpZzNIbUNBWGY1UkwteC1IdW5uS0J5bDJOXzk2V0wwSjVEOURYN3g2VU00Umc0c3hwR0ZZVjdGWHJyN1A1ejlDRWYyUzZwRWtVcW9Vc3ZucEdSOEdWanBjM1VPNXM?oc=5",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "GlobeNewswire",
-   "t": "Metro Group Celebrates 50 Years of Recycling, Growth and Family Legacy",
-   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNTJ3WW9zRkZpTW1Ed3lYUkJKeFA5dkFFSy1sYjJwVlZvVEk4RXVrT0xEZzUyTzYwWEdUNldJSUF5SVdBVEJINTZkNldRa09LaUxFVVlTWG9PRkNSRHcyOEFuM2dpTUJQUzJUNHNfTkpEZVRuWC1YcGRSWEhhVTM3UGF6V2NwaXFYaFVDX1A4N3lvR2l5T2tOVlRUeFBRVk9IakpZVEljZHh4WmxZTE9JZkpvU29OU0NzZUNpbGhGNlFlWmxJXzVmOW1KbWQ1cmVjTWlyTlBScm8?oc=5",
-   "d": "2026-12-10"
-  },
-  {
-   "s": "businessreport.co.za",
-   "t": "Scrap recyclers challenge government's steel roadmap over R4.9bn impact",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUjYyU19EVjhBRWV5TUZEZ1c0SW05SDl3ZTlZTkNXc1QtMGpLWUt5TzhYVFV0N0hGSVEteFkyVUlsRHhkSHowalNabEFHcFMxQ0pRUHcxdW1YQWl0RU0xM3l3dkJaVnNyTUdoR3JreDQza2ZDbE1haTI4MWhmYUFhOU15S0xDN2NndmlNaVZlS3d4aTc1SlRwcjdHengxYXd3bzkyeWozZUl2VWpuOTZ2aGtrSEFBMzBUZmhuZg?oc=5",
-   "k": "고철 재활용업체, 49억 랜드 규모의 영향에 대해 정부의 철강 로드맵에 이의 제기",
-   "d": "2026-12-09"
-  },
-  {
-   "s": "Multibagg AI",
-   "t": "Maruti Interior metal recycling supplies half-year profit",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOGoyMF9fRGZYRm5TOC00bnhJaVd6UXh3VkdDbk5UWTlnNTNyazY1WVozdjlselFGdGFnc3lDWlpzTFBGQndUeFYyajdDV1NVeVlkdWN0UVpYV2NYQldvUnY4cU1pOUwzb0tJTENWSXplYmpHUWNHQlhIdjRKOGdSanNReXo4WGk1THNpeGpTMWFjdlE2c3RoQWRsNUJvaXZudzNtRlZsNFlWdDVQa3ladnhaVm1ySVpwTThYUHBwMW1oUQ?oc=5",
-   "k": "Maruti Interior, 금속 재활용으로 반기 순이익 달성",
-   "d": "2026-12-09"
   }
  ]
 }
