@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:24+09:00",
+ "updated": "2026-12-12T20:58+09:00",
  "items": [
   {
    "s": "BBC",
@@ -33,15 +33,15 @@
   },
   {
    "s": "Yonhap",
-   "t": "Over half of Americans back defense of S. Korea in simultaneous conflicts involving Taiwan: survey",
-   "u": "https://en.yna.co.kr/view/AEN20261212000300315",
-   "k": "미국인 절반 이상이 대만 관련 분쟁이 동시에 발생할 경우 한국 방어 지지: 여론조사"
+   "t": "U.S. defense official makes unannounced visit to S. Korea amid OPCON focus",
+   "u": "https://en.yna.co.kr/view/AEN20261212001000315",
+   "k": "미 국방부 관계자, 전작권 문제에 초점을 맞춘 가운데 사전 통보 없이 한국 방문"
   },
   {
    "s": "Korea Herald",
-   "t": "Iran declares fresh public holiday to save energy",
-   "u": "https://www.koreaherald.com/article/10967290",
-   "k": "이란, 에너지 절약을 위한 새로운 공휴일 선포"
+   "t": "Why golf courses are becoming harder to sell in Korea",
+   "u": "https://www.koreaherald.com/article/10967153",
+   "k": "한국에서 골프장 매각이 어려워지고 있는 이유"
   },
   {
    "s": "SCMP",
@@ -51,9 +51,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Aluminium foil imports face fresh curbs",
-   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/aluminium-foil-imports-from-china-thailand-malaysia-indonesia-face-fresh-curbs-centre-extends-duties-for-5-years/articleshow/136664842.cms",
-   "k": "알루미늄 호일 수입에 새로운 규제 적용"
+   "t": "A flurry of deals is changing India's trade pitch",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pm-modi-eyes-key-trade-deals-in-global-trip-as-us-talks-drag-on/articleshow/136676718.cms",
+   "k": "쏟아지는 거래로 인도의 무역 판도가 변화하고 있습니다."
   },
   {
    "s": "BBC",
@@ -66,12 +66,6 @@
    "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
    "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
    "k": "미국 경쟁사들이 성능에서 우위를 점하고 비용 격차를 극복하면서 중국 AI 모델들이 입지를 잃고 있다"
-  },
-  {
-   "s": "Guardian",
-   "t": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-   "u": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
-   "k": "연준, 인플레이션 억제를 위해 올해 두 번째로 금리 인상 결정"
   },
   {
    "s": "DW",
@@ -87,15 +81,15 @@
   },
   {
    "s": "Yonhap",
-   "t": "USTR accuses S. Korean auto firms of 'laundering' Chinese inputs in defense of targeted tariffs",
-   "u": "https://en.yna.co.kr/view/AEN20261212000200315",
-   "k": "미국 무역대표부(USTR), 한국 자동차 기업들이 표적 관세를 피하기 위해 중국산 부품을 '세탁'하고 있다고 비난"
+   "t": "N. Korea leader touts regional development progress during visit to new industrial complex",
+   "u": "https://en.yna.co.kr/view/AEN20261212000900315",
+   "k": "북한 지도자, 신규 산업단지 방문 중 지역 개발 진척 상황 홍보"
   },
   {
    "s": "Korea Herald",
-   "t": "Seoul cuts fuel price caps as oil prices ease",
-   "u": "https://www.koreaherald.com/article/10967231",
-   "k": "유가 하락에 따라 서울시, 연료 가격 상한선 인하"
+   "t": "Iran declares fresh public holiday to save energy",
+   "u": "https://www.koreaherald.com/article/10967290",
+   "k": "이란, 에너지 절약을 위한 새로운 공휴일 선포"
   },
   {
    "s": "SCMP",
@@ -105,9 +99,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "BofA flags 9 'Safe' stocks as recession risks loom",
-   "u": "https://economictimes.indiatimes.com/world/us/bank-of-america-warns-walmart-apple-costco-and-six-other-safe-haven-stocks-are-now-the-most-crowded-recession-trade-and-strategist-hartnett-says-investors-should-short-them-first/articleshow/136655835.cms",
-   "k": "BofA, 경기 침체 위험이 고조됨에 따라 9개의 '안전한' 주식에 대해 경고"
+   "t": "Gold rates today: Check prices across brands",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-12-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/136672820.cms",
+   "k": "오늘의 금 시세: 브랜드별 가격 확인"
   },
   {
    "s": "BBC",
@@ -134,10 +128,16 @@
    "k": "홍콩거래소, 27년 만에 스캔들로 얼룩진 GEM 시장 폐지 계획"
   },
   {
+   "s": "Yonhap",
+   "t": "Top headlines in major S. Korean newspapers",
+   "u": "https://en.yna.co.kr/view/AEN20261212000600315",
+   "k": "주요 한국 신문의 주요 헤드라인"
+  },
+  {
    "s": "Korea Herald",
-   "t": "Impeached, but not removed: The legal battle ahead for Korea's chief justice",
-   "u": "https://www.koreaherald.com/article/10967182",
-   "k": "탄핵되었지만 파면되지 않은: 한국 대법원장의 향후 법적 다툼"
+   "t": "Seoul cuts fuel price caps as oil prices ease",
+   "u": "https://www.koreaherald.com/article/10967231",
+   "k": "유가 하락에 따라 서울시, 연료 가격 상한선 인하"
   },
   {
    "s": "SCMP",
@@ -148,31 +148,52 @@
  ],
  "metals": [
   {
+   "s": "Streetwise Reports",
+   "t": "Former Quebec Mine Yields High-Grade Zinc Gold Silver & Copper",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMndleFRPUkdaLV9wSHE0NG1lMERkcFVHenJzUVNyMjlCV045MHJ5ZnhuUnBPQUNzTVNNQURydVlvNmNMbkUyamN6S1VBcjJaOEZEMFNNMmU5ek9HZmpwTkhzcy1SU0dMZkYxTWt3RWpNTVhSRHh1Q19FZDNCNTNNcjZVaW44ME9WbkVnUElBTWtnZ0g2NGRMZmRfVk9NOERNeXljUmY1MElFNnZ4eWRBZTROMUd1Mlh2cEpTbGlrTQ?oc=5",
+   "k": "퀘벡의 폐광에서 고품위 아연, 금, 은, 구리 발견",
+   "d": "2026-12-12"
+  },
+  {
+   "s": "Industry Odisha",
+   "t": "Aluminium Import Duty Cut Could Hurt India's Smelter Investment, Kumar Warns",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbWJSSkJkRXRWUklVbjgzQ0VRSnpMVWg1R2w5OTZiaEpsdURJUDJNclVydHBQdmRBSGFfTHNaYWZDS2lTaURJZFAxcnFKdHVqQjVVRWo5QjROS2RlQ2JjdlgzbzdDMThBZUlheGpVZldEWXU4OXlZU1psZ3dIMWxSUGFlNVJSMzVIQWJoZXZ1QUhQRmxtVkJwYkhCamFqcFRtLVVZVE5XbmZiMFpoOWtvejVIQmFjZw?oc=5",
+   "k": "쿠마르, 알루미늄 수입관세 인하가 인도의 제련소 투자에 타격을 줄 수 있다고 경고",
+   "d": "2026-12-12"
+  },
+  {
+   "s": "AL Circle",
+   "t": "Century Aluminum's Oklahoma smelter could double US output: The $4 billion Inola project moves closer to FID",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSHFWa2dZbHc4LXlrYWxNZW1LcktzNjRORDQ5dC1CZjNtcnNCMVBZa0s2ZFNpSHo0ZGRmVUZ3dHFLdmhRcUVUMlE3SDJUbno4b3BFal9KYnoyQVBfMlhJc2RFU2ZyeXFPN2JaLWswT2lNWlF5eHhpWGw4bTZTWUFpNEFnMmtXbHFwRGhadGNmTktJd19RSUlnOGwyaG9RWU9KSDBrOWMyc2JKaDVTeHRkXy1uZ0hzNDBNQ1FwS1I0Zy14MTQ4cThmd3FrZVRtcjFfSWZka1hmSXlJTlE?oc=5",
+   "k": "센추리 알루미늄의 오클라호마 제련소가 미국 생산량을 두 배로 늘릴 수 있음: 40억 달러 규모의 이놀라 프로젝트가 최종 투자 결정(FID)에 한 걸음 더 가까워짐",
+   "d": "2026-12-12"
+  },
+  {
+   "s": "IndexBox",
+   "t": "Copper-Based Biocide Market in Brazil: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeTQzOU5JZHA1dGNqNHVaeXk0TmhLSUlwek91clFxT2JyelB5RUV1NUo5VExJNXdBdjdNZDNRTnFSSTJzTUFXUk93Ml9FODB4cFJoRlk4WUpoUlgwb0FMSXBFd29kYlJMSi1BcGcxTlFpd2xoUURyelFKVjNSc2EzcHJOWWJCc3RvSVNEQXVjdDNpcDZ1MGdqUUxGNHJwM1F1Yl9sYWhYX05NY29X?oc=5",
+   "k": "브라질의 구리계 살생제 시장: 규모, 동향 및 2035년까지의 전망",
+   "d": "2026-12-12"
+  },
+  {
+   "s": "BigMint",
+   "t": "India: Copper prices decline as LME weakens; scrap market remains resilient amid supply constraints",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU2NDTVF1ZjJOVkxuY25FUXprREpMQ2pCUlhJRzhaRVkxN1BDZkhOc1dvcmg3a0RzMjNtY0I0aEJjQmZHb1dvY2RKYV9GQkFCalFaVVF5UlBqWGs0ejJFWVpJeGhWSEVMeEdsQ1ZzRFlKZXNnSjdseVZQV29QX29jVnBlV281dXJIaXNrT0tDMmdqTFM4T1ZJdkZmUnczcVhIUHQydnVRRXdKR3RjOGhRdE9IME9waDEtWFNtd2hwX2FMSFFlSFVmNGpYdmdsOFNfZjlqdXlZMS05d0U?oc=5",
+   "k": "인도: LME 약세로 구리 가격 하락, 공급 제약 속에서도 고철 시장은 탄탄한 모습 유지",
+   "d": "2026-12-12"
+  },
+  {
+   "s": "EUWID Recycling and Waste Management",
+   "t": "Copper scrap prices continued to edge higher in Germany",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSGhlMkxuazlqa1ZJa1dTZVUtdnhyb09VYmRwYVFobGFKYkFlWU1vQkZFWVRPOFB6UXoxU290ZFFLWjdQZ1djOXlSZS1oaExfeFVRdFJxUU5SSmFUVkRWX1dHYmZkWFVhdTRvbVhXR0NCdzVLeS1VSXVoTkhKZEE3X2FjcXMtcVpmeTZDTQ?oc=5",
+   "k": "독일의 구리 스크랩 가격은 계속 상승세를 이어갔습니다.",
+   "d": "2026-12-12"
+  },
+  {
    "s": "Mining.com",
-   "t": "Lithium’s Price Rout | The battery material has shed more than a quarter of its value this year, dragging down producer shares",
-   "u": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPT2kwMUZDbzgyU0tIdXFUVGdqam5SMEVDSUlPQ2JhT3BFVXlQUWxQNzBFanIxV2Z1bjNDWE53TDhNZlZGTHlKTDVVTVQ1aGpuUV9rMWpsSk1ydGtZYW5WcWMycHBaWC1ldGlBTmZzS2RkSHhNZWFaX0hfQWdtVHhMZU0wNFpfaVJVQVVsVnZZRGRrNXlsdENjQi1OYk1td3hKTmFpU0FvRDR2TXlKZjllakhOenNWOUVCSlRVUEgtbHc0dDVReFI2RjJWWjhjOUlrUkE3YzFHRVNCV3g0dlZSQ0NBaDRLV1VJV2xmVjltN1pqZjZ4UW54SktCakRHUTlPV205YXU4WVVoU0swNkJyQ1VSbm9SZ0gwUTN3amVOdGc0VTYxRzZuT3ZFRC1OOXo2SDNXcmhMN000eFU?oc=5",
-   "k": "리튬 가격 폭락 | 배터리 소재인 리튬 가격이 올해 들어 25% 이상 하락하면서 리튬 생산 기업의 주가도 하락했습니다.",
-   "d": "2026-12-12"
-  },
-  {
-   "s": "Startup Fortune",
-   "t": "LME copper price December 2026",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEYjdWMmdfSkgzSjFTcVlqbWhjb2tnOHpOeEJmcmk3dklteDZfUnFyUWc3MENBNVN4akhoWG9HLWMzWkVVZ0RyUXZCVDVQS1hlWWZVUjNrS2tmWlpvaFE0TGRwSTFTcHB2X2MxUkJuQQ?oc=5",
-   "k": "2026년 12월 LME 구리 가격",
-   "d": "2026-12-12"
-  },
-  {
-   "s": "TradingView",
-   "t": "UBS maintains Century Aluminum at Buy, lowers price target to $48 from $50",
-   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEp5eTItRzgtMUZXaXVBeVZ6T1RBc3JDaHY3UlN6Qk54U2htTFhIR0wzaUJ5a2E3aE1oVnlQUU5mcU1iNWJJWmo3THJwNGdseDdjODZiRTRVaXBiSWVVT1pJQzZoQUxyS0lSa3J6ZVFnN1BwTkIwQzJWcWVCWGRfeDRHbE1wTmFkMC1fUS1oOTU4WGluTHlQVkM1TzYyUXRNamZ5NFhrWkwzVjBuNnozcGQwTWtBbGpNeTNnZ3lKSXJVRndSQVdsWkNuVDBjQQ?oc=5",
-   "k": "UBS, Century Aluminum에 대한 매수 의견 유지, 목표 주가를 $50에서 $48로 하향 조정",
-   "d": "2026-12-12"
-  },
-  {
-   "s": "Robinhood",
-   "t": "Copper Price December 14 2026",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOFBOWk5GdnlQZExTOUdlR3g3R3lsUXVlVlFSS29YaU4zRld5WjNpdHFKRXBaSFRHNnlaSWkxS21hc0MwcmxWUFpYaUxpZmlTSmhIelhyVmYzX3docXBROC1BUjBOSUdtUnNyUjE4TnB6LXhEQXA4Mi0zelJnRi04LXFUa05MM2NOOWhfVndUNEhBUjBzNzhVbHB3aGs3R1BkSHdMcS1B?oc=5",
-   "k": "2026년 12월 14일 구리 가격",
+   "t": "Bets on Trump tariff U-turn slash cost of aluminum for US buyers",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUhrQ0Y5ZkZPUTE5alY5bmtleDBrcTVDbVhaTVY2cUhaNGtTODlhT1FiY2dhRmQ5SjdBMFVpU0p6NVRTWVJhak94aFNGcUJzNVJ5d0I4SE5LcHV1TFZfcWRfbV9pWDhDUTAxVTdoTFJCYV9JODlhN09KSHBJcW1KenB6Z2kybFhIcEVDd2NULTJ1UHQ0enFJ?oc=5",
+   "k": "트럼프 대통령의 관세 정책 전환에 대한 베팅으로 미국 구매자의 알루미늄 비용 대폭 절감",
    "d": "2026-12-12"
   },
   {
@@ -180,20 +201,6 @@
    "t": "Ukraine 11-month scrap exports hit 17,860 tonnes amid zero export duty",
    "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhUUNZODBXRmFfQkVjV05VMjFSMFJ5a2xWbXNJX2tXUE9OcWlpdjhxRkVDdlVEbjFrUkxzakNJTFg1S1l0eTVEekxYdWFzUTMyLTBwbnZ2dFFfOHVqUzJhb2NB0gFnQVVfeXFMUGhtejEtVDFhM2xPWTZ0R3FWRlk3UnhYWjhfUHh1LVo3aGhDN3VHMGNGRHdldVZKN25EcTVHcmtnTG9aeEJmRXdpN2JWUWtFZTg3dkRiemlqZkFfX0Z5Qjc1SkhIY0lFSQ?oc=5",
    "k": "수출 관세가 없는 가운데 우크라이나의 11개월간 고철 수출량 17,860톤 기록",
-   "d": "2026-12-12"
-  },
-  {
-   "s": "Mining.com",
-   "t": "Op-Ed: Lithium has a double problem — price and pricing",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUGR0eVZab1pMZnppRzdmcEpoYjZMYmRGbk8zRHpwVFdBVFUtclM3QXhkREFNbWd6SWR3ZXRxdzhfaFpaenFYUHlJZWhvdlRjVWhaeDJ2S0Y5Y2N3VWZnbUNfNnlscFZSNlVWaWM3UTBFcWxrZHZrUGVtdEs3VDk5N2ZQYmFPRU0?oc=5",
-   "k": "칼럼: 리튬은 가격과 가격 책정이라는 이중 문제를 안고 있습니다.",
-   "d": "2026-12-12"
-  },
-  {
-   "s": "Mining.com",
-   "t": "LME aluminum market not functioning, execs say, after latest squeeze intervention",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLXQ3MkJJTzJBSld1eHladXNncnJfNVBodHFmV0dQNDJJSUE2QzhDcTRmQm1sRmFtS3NFdmtZTVRxWFBKRnl2dzItNEpqTGJEWjBLaE9mSDZBR3I2Ym51Q1JEYVZJQ2hmT1dZa2tkOTA3dFRIb1hkX0ZiN05PWlRlbXlrQXhBRldEWktYYzFFcldEZ0FRa2l1dURHUlRUaEMtbmFzR0xOMkgwT0k?oc=5",
-   "k": "최근의 쇼티지 스퀴즈 개입 이후 LME 알루미늄 시장이 제대로 작동하지 않고 있다고 임원들이 말함",
    "d": "2026-12-12"
   },
   {
@@ -208,13 +215,6 @@
    "t": "Former journalist to head Germany’s metal recycling body",
    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeTlrTzgyZ1kzM0tBUUJOZ29VazNabERzczl2cWpEQTVSUHJYYVN6QTFQOGN1ajg2OEtSbXJVc25rbFNMMUFlWXoxRGVyVW1RYlU2WFczcW43dDh0NmhPaXR2MW1lSVctUy1yOUpRTm1UMmtOeDZaQW9FSC15SDRKd0pwdVRiS3VBTjI4Q0RLRkJSUEUxbXVicTQ5MV92cFRLaDZOQ3BpdVgwYXhGRllnQ3V2VGF5TFRfa3ZWXw?oc=5",
    "k": "독일 금속 재활용 단체 수장에 전직 언론인 선임",
-   "d": "2026-12-11"
-  },
-  {
-   "s": "Shanghai Metals Market",
-   "t": "Spot aluminum falls steadily, panic sentiment spreads among aluminum scrap traders [Daily aluminum scrap review]",
-   "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQNjdSb3I5UDYwZDNiYmV1OFVIUkw2RklONEZ1eG1JZFdabEI1WGVjSV81WU9FWnk4WktEVUtqS20xRlY5MjhwYkxaNnJGN0p0d2otcmhfSmJjbkJBbW1wbndUY3NxMmVoaEZNYXJKcllsN2dBWjNBR2dfZFdMYUJBTFJYVmkwRjVSY3E5SWwwckxjQVF5OUVLQmd1cE1UX3dyZUtCR1p0bHJSbkZsaWxWRjZ3REVBX1lzUGdJX0h2eTZUTFBrbjFqa0dFLUJNek5FUGtNZmdJM2x3U0s3Nlp6UUpfZ0JzYnIwX0xrWEJJc19IN3JjNnBZQ3Q2WHYzYkxiUTFaWG9RT2d2Z3R4dFFWMnl3?oc=5",
-   "k": "알루미늄 현물 가격이 꾸준히 하락하며 알루미늄 고철 거래자들 사이에 공포 심리가 확산 [일일 알루미늄 고철 동향]",
    "d": "2026-12-11"
   }
  ]
