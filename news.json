@@ -1,29 +1,23 @@
 {
- "updated": "2026-12-13T13:54+09:00",
+ "updated": "2026-12-14T05:21+09:00",
  "items": [
   {
    "s": "BBC",
-   "t": "Oil price falls to lowest since August on US-Iran war peace hopes",
-   "u": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
-   "k": "미-이란 전쟁 평화 협상 기대감에 유가, 8월 이후 최저치로 하락"
-  },
-  {
-   "s": "CNBC",
-   "t": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-   "u": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-   "k": "연준의 굴스비 이사, 인플레이션이 '악화'되고 있다고 우려. 월러 이사는 추가 금리 인상을 주장"
+   "t": "Palace warning over Andrew bankers' North Korea links",
+   "u": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
+   "k": "앤드루 왕자의 은행가들이 북한과 연관되어 있다는 궁전의 경고"
   },
   {
    "s": "Guardian",
-   "t": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
-   "u": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
-   "k": "이란 전쟁의 긴장 완화 기대감 속에 유가가 8월 이후 최저 수준으로 하락"
+   "t": "Is the US economy struggling or booming? Depends on your subway stop",
+   "u": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
+   "k": "미국 경제는 침체기에 있나요, 아니면 호황을 누리고 있나요? 지하철역에 따라 다릅니다."
   },
   {
    "s": "MarketWatch",
-   "t": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-   "u": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-   "k": "이란 전쟁으로 인해 미국 가정당 2,340달러의 비용이 소요되고 있습니다. 연준의 금리 인상은 상황을 악화시킬 수 있습니다."
+   "t": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+   "u": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+   "k": "연준이 인플레이션에 대한 입장을 바꾸고 금리 인상에 대해 강경한 입장을 취하기 시작한 이유는 무엇인가요?"
   },
   {
    "s": "DW",
@@ -44,34 +38,34 @@
    "k": "한국 가구 중 상위 20%가 전체 가구 자산의 65.5% 보유: 통계청 자료"
   },
   {
+   "s": "Korea Herald",
+   "t": "South Korea's religious population falls 20% over a decade",
+   "u": "https://www.koreaherald.com/article/10967979",
+   "k": "한국의 종교 인구, 10년 새 20% 감소"
+  },
+  {
    "s": "SCMP",
-   "t": "Amid slow sales, Chinese carmakers steer around price-war scrutiny with aggressive perks",
-   "u": "https://www.scmp.com/business/china-business/article/3377258/amid-slow-sales-chinese-carmakers-steer-around-price-war-scrutiny-aggressive-perks",
-   "k": "판매 부진 속에서 중국 자동차 제조업체들이 공격적인 혜택을 제공하며 가격 경쟁에 대한 감시를 피하고 있습니다."
+   "t": "Beijing summons US carmakers over bill to ban Chinese cars, tech",
+   "u": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
+   "k": "중국, 중국산 자동차 및 기술 금지 법안과 관련해 미국 자동차 제조업체 소환"
   },
   {
    "s": "Economic Times",
-   "t": "'India-Canada trade pact to boost potash imports'",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-to-boost-potash-imports-ensure-reliable-supply-for-agri-piyush-goyal/articleshow/136692727.cms",
-   "k": "'염화칼륨 수입을 늘리기 위한 인도-캐나다 무역 협정'"
+   "t": "Volkswagen's next big India bet may not be an EV",
+   "u": "https://economictimes.indiatimes.com/industry/auto/cars-uvs/volkswagen-weighs-cng-entry-in-india-before-ev-push-plans-new-compact-suv-for-2027/articleshow/136694908.cms",
+   "k": "폭스바겐의 다음 인도 대형 베팅은 전기차가 아닐 수 있습니다."
   },
   {
-   "s": "BBC",
-   "t": "UK economy stalls in October but overall growth robust",
-   "u": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
-   "k": "영국 경제, 10월에는 정체되었지만 전반적인 성장세는 견조"
+   "s": "MarketWatch",
+   "t": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+   "u": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+   "k": "시장은 연준의 긴축 정책이 경제 성장을 저해할 것이라고 우려하고 있습니다. 이러한 지표들은 이미 그러한 일이 일어나고 있음을 보여줍니다."
   },
   {
    "s": "DW",
    "t": "Soaring prices: Can central banks bring inflation under control?",
    "u": "https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-bus-2091-rdf",
    "k": "치솟는 물가: 중앙은행이 인플레이션을 통제할 수 있을까?"
-  },
-  {
-   "s": "Straits Times",
-   "t": "US Fed’s Waller says he read email on rate demands from Trump, and ‘deleted it’",
-   "u": "https://www.straitstimes.com/business/economy/us-feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it",
-   "k": "미 연준의 월러 이사가 트럼프 전 대통령의 금리 인하 요구 이메일을 읽고 '삭제했다'고 밝혔다."
   },
   {
    "s": "Yonhap",
@@ -81,33 +75,27 @@
   },
   {
    "s": "Korea Herald",
-   "t": "Korean retailers reel as hacks expose 11.8m records",
-   "u": "https://www.koreaherald.com/article/10967830",
-   "k": "해킹으로 1,180만 건의 기록이 유출되면서 한국 소매업체들이 큰 타격을 입었습니다."
+   "t": "1 in 3 Korean workers fear job cuts within a year",
+   "u": "https://www.koreaherald.com/article/10967964",
+   "k": "한국 근로자 3명 중 1명, 1년 이내 인력 감축 우려"
   },
   {
    "s": "SCMP",
-   "t": "Who wins a place on China’s C929? For Comac, supplier quality beats origin",
-   "u": "https://www.scmp.com/economy/china-economy/article/3377695/who-wins-place-chinas-c929-comac-supplier-quality-beats-origin",
-   "k": "중국의 C929에 자리를 차지하는 기업은 어디일까요? 코맥(Comac)에게는 공급업체의 품질이 원산지보다 중요합니다."
+   "t": "Amid slow sales, Chinese carmakers steer around price-war scrutiny with aggressive perks",
+   "u": "https://www.scmp.com/business/china-business/article/3377258/amid-slow-sales-chinese-carmakers-steer-around-price-war-scrutiny-aggressive-perks",
+   "k": "판매 부진 속에서 중국 자동차 제조업체들이 공격적인 혜택을 제공하며 가격 경쟁에 대한 감시를 피하고 있습니다."
   },
   {
-   "s": "Economic Times",
-   "t": "Piyush Goyal on India-Canada trade pact",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-deal-70-billion-canadian-dollars-only-our-first-benchmark-says-piyush-goyal/articleshow/136692525.cms",
-   "k": "피유시 고얄 장관, 인도-캐나다 무역 협정에 대해 언급"
+   "s": "MarketWatch",
+   "t": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+   "u": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+   "k": "이란 전쟁으로 인해 미국 가정당 2,340달러의 비용이 소요되고 있습니다. 연준의 금리 인상은 상황을 악화시킬 수 있습니다."
   },
   {
    "s": "DW",
    "t": "AI and economic stagnation reshape employment prospects for youths",
    "u": "https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686?maca=en-rss-en-bus-2091-rdf",
    "k": "인공지능(AI)과 경제 침체가 청년층의 고용 전망을 변화시키고 있습니다."
-  },
-  {
-   "s": "Straits Times",
-   "t": "HKEX plans to scrap scandal-ridden GEM market after 27 years",
-   "u": "https://www.straitstimes.com/business/companies-markets/hkex-plans-to-scrap-scandal-ridden-gem-market-after-27-years",
-   "k": "홍콩거래소, 27년 만에 스캔들로 얼룩진 GEM 시장 폐지 계획"
   },
   {
    "s": "Yonhap",
@@ -117,21 +105,9 @@
   },
   {
    "s": "Korea Herald",
-   "t": "Naver readies Bird AI agent to defend its grip on Korean internet",
-   "u": "https://www.koreaherald.com/article/10967822",
-   "k": "네이버, 한국 인터넷 시장 지배력을 지키기 위해 Bird AI 에이전트 준비"
-  },
-  {
-   "s": "SCMP",
-   "t": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
-   "u": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
-   "k": "미국의 오픈 모델에 대한 '고객 확인(KYC)' 제안이 중국 AI 부문의 반발을 불러일으킴"
-  },
-  {
-   "s": "Economic Times",
-   "t": "Sugar imports get a free pass until July 2027",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/food/india-duty-free-raw-sugar-imports-without-quantity-cap-july-2027/articleshow/136684784.cms",
-   "k": "설탕 수입은 2027년 7월까지 관세 면제"
+   "t": "Opposition to chief justice's impeachment spreads across Korean campuses",
+   "u": "https://www.koreaherald.com/article/10967858",
+   "k": "대법원장 탄핵 반대 움직임, 한국 대학가로 확산"
   },
   {
    "s": "DW",
@@ -140,25 +116,91 @@
    "k": "EU 제재로 러시아 공급이 중단되면서 폴란드의 호박 산업이 생존을 위한 싸움에 직면하다"
   },
   {
-   "s": "Straits Times",
-   "t": "Thailand’s tourism recovery at risk in 2027 as safety fears deter Chinese visitors",
-   "u": "https://www.straitstimes.com/business/economy/thailands-tourism-recovery-at-risk-in-2027-as-safety-fears-deter-chinese-visitors",
-   "k": "안전에 대한 우려로 중국인 관광객이 감소하면서 2027년 태국의 관광 산업 회복이 위태로워짐"
+   "s": "Yonhap",
+   "t": "U.S. defense official makes unannounced visit to S. Korea amid OPCON focus",
+   "u": "https://en.yna.co.kr/view/AEN20261212001000315",
+   "k": "미 국방부 관계자, 전작권 문제에 초점을 맞춘 가운데 사전 통보 없이 한국 방문"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "Gold in Korea headed for biggest annual drop on record",
+   "u": "https://www.koreaherald.com/article/10967853",
+   "k": "한국의 금 가격, 사상 최대의 연간 하락폭을 기록할 전망"
+  },
+  {
+   "s": "DW",
+   "t": "EU-Indonesia trade deal opens new markets, but challenges remain",
+   "u": "https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-bus-2091-rdf",
+   "k": "EU-인도네시아 무역 협정으로 새로운 시장이 열렸지만, 여전히 과제가 남아 있습니다."
+  },
+  {
+   "s": "Yonhap",
+   "t": "N. Korea leader touts regional development progress during visit to new industrial complex",
+   "u": "https://en.yna.co.kr/view/AEN20261212000900315",
+   "k": "북한 지도자, 신규 산업단지 방문 중 지역 개발 진척 상황 홍보"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "Falling US stocks, strengthening won cut deep into Korean retail investors",
+   "u": "https://www.koreaherald.com/article/10967852",
+   "k": "미국 주식 하락, 원화 강세가 한국 개인 투자자들에게 큰 타격을 줄 것으로 예상됩니다."
   }
  ],
  "metals": [
   {
+   "s": "Daily Maverick",
+   "t": "Mozambique meltdown — closure of vital aluminium smelter leaves thousands destitute",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTm02TEl3MnJEejFOcHNSVmNWb21Kdlhpa3dtaGxTeEhmbjBXeWhCeTBMMUd0djljZFJkXzVNYVNFRk1RTkh0SkhwYmRIWkE2YWw4Z3R2a1Z5a3NEQUJzdXRRZ2NwVFZLazJDMTdUMFR1Y21mMXNHLUxyTFRMVFplX0hTNEIyQzBHcUdxWWxuZVBkdHBKclh6b2xzb1N4Tlp0OW40OUUwQzE0WDYydEE5UjRIdjRab1pYbTVIeXVhNkFsSDZibms0M2dvMkl0cVRFY2p3TA?oc=5",
+   "k": "모잠비크의 붕괴 — 필수적인 알루미늄 제련소 폐쇄로 수천 명이 궁핍에 처함",
+   "d": "2026-12-14"
+  },
+  {
+   "s": "TheBull.com.au",
+   "t": "Capstone Copper Shares Pull Back, As Relief Rally Takes Pause",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0pWMEgwdWR5YzBRZl90NXdWRndKVzNaTzYwV25EYVhMVHg3QWFTR3lnb01SRDFXei1IM2FIWk0yXzR5Q1gtY3RBNTZWMW0taHlDdHdXQm9PZmVSc3k2T05vRjA4cWpPV0pqa3l4a2xyaHVlZHZ2UmZfVGlaS3luRVRRUUNobUV0TWZzcXZaenlWNTA?oc=5",
+   "k": "반등 랠리가 잠시 소강 상태에 접어들면서 Capstone Copper 주가가 하락",
+   "d": "2026-12-14"
+  },
+  {
    "s": "IndexBox",
-   "t": "Gold Palladium Plated Copper Wire Market in Australia: Size, Trends and Forecast to 2035",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPblJlZHFxNUNaVFlHSXpLR3VWYnBEV3BNaDNRcjdnSE42cmNpUW90N1JJUHJNZ3E3cUpZUVI0NGtoWkR1a05UQXdla25DcVY3b3VuMzFqVk5EcGtZY05uMVJzbzZtaGkwT3V5bFVROWdKbGNnbXhvRmRkWnRTc19Pem5XTk83Mkc1UGppQU5TYldLQ2YwbkpKeERXMktiMmtVZWl2RWVWM2U2TlctOFNzX3ZSTVhZUGN3dnIySGpNclY2dw?oc=5",
-   "k": "호주 금-팔라듐 도금 동선 시장: 규모, 동향 및 2035년까지의 전망",
+   "t": "Solid Aluminium Cladding Panel Market in Australia: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc2FlNnBaSEFJN1Z0WHpDbjFobm96TUdkM2ZrRF9la0l4YmRXWkpFM1dmTElOTG1ueXJ2amNIaHpvdjdicWRzSkk3TVU1Tm9aYWxVeDBCdVUxR0NpS3k1U1VRUGdlZlBnMlRnazh2azZraUF6aldqT0ZOdXNkYXFEZXdiQS1XRDN5YXdDWnNVSG1xRXBVVHlTVWhjWG10VlFRazNIbmNWVDFuakhEY1NfeVdKZDVtcGZvNVdzQUhB?oc=5",
+   "k": "호주 고체 알루미늄 클래딩 패널 시장: 규모, 동향 및 2035년까지의 전망",
+   "d": "2026-12-14"
+  },
+  {
+   "s": "IndexBox",
+   "t": "Aluminum CVD Precursors Market Forecast to 2035: Sub-7nm Node Migration Drives 6–9% CAGR",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaFFTQ2RXY0puRGNLVVlKT2Z6TG1nb3M5N21iejFoeXRwNXpPREEtMGpJdUNqZEpkdjN0VzJMa1BUWTBCQS1HTDh5cFE0REI4ckpwT0NjVm9CSGd0SWlPdWxWRlVDQVRIdzRLM1VjUzg3a2llVmNwUVoyeUlOQW82eG81UmRlX2Vla3ZQc2dSSFdldUVzTTZibkhLblN2bnNXaTl4cXFnTGk1SGxuRnVWSjJxM2tfYzg?oc=5",
+   "k": "2035년까지의 알루미늄 CVD 전구체 시장 전망: 7nm 미만 노드 전환이 CAGR 6~9%를 견인",
+   "d": "2026-12-14"
+  },
+  {
+   "s": "IndexBox",
+   "t": "Crimped Aluminum Collars Market in South Korea: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY1dXWTFsTlJ0X3BtTlNVeGVaX2JRU2tCalYyaUhpN0EteXB0bklOYmJ1NlZaSm5RZzlSOXk0SS1TNTV3b211LUNtTllPMlRfOHN1aXllOW1TQjI0YW1NNTZkVHljZFJ4RGxPQWN1U1dOTkJNLUtjVUFyRlV0NFR6SzZQRW9jN3ZNRUJ4QURQVVdnZjBpY3dyOEtfVmpWaWFNeHV5MmtpZV9Ocl9QS2hpTFI1TFE5dDlZ?oc=5",
+   "k": "한국의 압착형 알루미늄 칼라 시장: 규모, 동향 및 2035년까지의 전망",
+   "d": "2026-12-14"
+  },
+  {
+   "s": "IndexBox",
+   "t": "Recycled Scrap Metal Market in Russia: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ2t0aEtXb2N3NjhDMjl2VjE4N2tKdnZURmlnYllZOExUckRPWFRYbHg0TGZNcGxlR2pZMFZSR0dKUlNNdk9lWk1vbzVKYURVeDlJbm5YZmFvRHRsTGx1NmxxN1BlQ2c1dXA0NVl1cENLVVhQeGJhVk1iQ2tLLVVaaXlxS1lNQWdRaklubktEZUtJa2Y0NTRPTzhIZERFNzNoaGtTaDdZXzJoWGtT?oc=5",
+   "k": "러시아의 재활용 고철 시장: 규모, 동향 및 2035년까지의 전망",
    "d": "2026-12-13"
   },
   {
    "s": "IndexBox",
-   "t": "Copper Removal Cartridges Market in Spain: Size, Trends and Forecast to 2035",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG1vMmZYM0NoSTNUUnBvS3JiU0pOZWh4TUliZG1FYzREZTFvTTVQeXU0UlVjZnJrUFJlOElOMEFzNzVVMW9qcmdSQ19JNWJ1eVlPR1h4MTNCSWYwRjNWMTFJaUdMSVVIQlBMcEsyMEpXRDBzdGtqcU5UajJjdWwtcUpydW00cGtwRmV2RFJnSUNWZ2xfY0ROUWVVd3RzaF91SlYzM2xqdGxRMkdDd3VFdDZ3?oc=5",
-   "k": "스페인 구리 제거 카트리지 시장: 규모, 동향 및 2035년까지 전망",
+   "t": "Recycled Scrap Metal Market in France: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORE8zV05Idk9IOWIyZE92VzVOQVZ4SDFBVWV6NmtfVkxkbDJMbnZUUGJiTVJRUUlBOERkeDVkUXNqdS1MSllDaU5NU2dxeHNtUGtRelBfbVAwaEdodDVpNWwyWDExc1FRZ0Z4ekNDNUpHNkNsMTBBNmJWbFA5NWREMENzR1daRUtLRGlyc2ttVHJnc3M0bXpJb3pfa3Frb3VBcVBwNDZDOVZOVlNX?oc=5",
+   "k": "프랑스 내 재활용 고철 시장: 규모, 동향 및 2035년까지의 전망",
+   "d": "2026-12-13"
+  },
+  {
+   "s": "Modern Ghana",
+   "t": "Copper price surge fuels thefts at Japanese temples and shrines",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93OUZCNFAyR2czeXZvS19iV2xXTlg0TG1tWFBEVGxBYVh6RkN4ZUNHXzlHcWtoNUlwQ2RiT2VKeS1KVEloNmRjbjRvaVNjUjVranhIeGhBS1h0SXlReXgwSkMzcjF0Q0nSAVxBVV95cUxOdl9ubE1xQkpmRzJ3Vk95bHRRQlNxTUt6b1Q3cFI3c2l2M2lHVmZWTEROUmdXUkNmZDZzcXdzeDNmaDhGM2FCM1UtMTM2VjVyQ2ZlVGY2QzNhUFhhbQ?oc=5",
+   "k": "일본 사찰과 신사에서 구리 가격 급등으로 인한 도난 사건이 잇따르고 있습니다.",
    "d": "2026-12-13"
   },
   {
@@ -169,53 +211,11 @@
    "d": "2026-12-13"
   },
   {
-   "s": "TradingView",
-   "t": "Price to earnings forward of Coyote Copper Mines Inc. – NEO:CCMM",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWhCMEV1b09oN20zbHFVc3BqSGFBOWlSNDJuaTBQU3Vob2syU1pyQjVMQkJtTG12YTZtMUhXOU8yR2xUWlFKYTJRWXA1QnZ4TlVON2NUNXFWdjFGTkdHbGs3V1VTREdkQzFjY0oweVp2czZFRXNLNEg2Sk9aOVkwdFdjVXd5UWQ2X3cxYzMxWU8tc2N5YTdUbU1Bc19JUQ?oc=5",
-   "k": "Coyote Copper Mines Inc.의 예상 주가수익비율 – NEO:CCMM",
-   "d": "2026-12-13"
-  },
-  {
-   "s": "AL Circle",
-   "t": "Macro hawkishness and deepening off-season resonance drive aluminium price center lower",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUVVNWW9RZ0s5a3VOT0FxR19OVG5XdE0tN291OHNCX01hU1lRei1IeDhYcGhKdlRzQlROaG56cnl1NWgxNjF6Q2pGSTdBTEJwd1psdXcwakpMNTJ4VW01NXdnQkJPX29mQ1hYSnZ5cU5qbmJFejlDbElXaWhEM3N1ZDZBUlJ0LV9kNXN5YnFCOExUUkFscFNMZlBmX25ERGFpQVZ5cTF3eW1GWWZlSmRWbnlKaDJENkZyWXBvRUNaV2VWRWxGUXpBb1RtZWpQNW9FZVh5MA?oc=5",
-   "k": "매파적 거시경제 정책과 비수기 영향 심화로 알루미늄 가격 중심 하락세",
-   "d": "2026-12-13"
-  },
-  {
    "s": "IndexBox",
    "t": "Recycled Scrap Metal Market in Canada: Size, Trends and Forecast to 2035",
    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGExN3A3SF9HT3FRbmd1eGkyV2xhUGtqSkZXTDZzVlJETDV6QmVVRm1OWHhnR2IzelE0bEhpdFNjNkNSNFhJdmFDNkwyODdvdnZySi1oYzJJYkdYRF9HU2Y0YlFNNGFxZHZRcmlOcnoyenlkeUZpMzhYVFBDN1RpUGJHRGlLM3JyWTZwMzI1NXJCa0lyaExRRmlRUzZFM3hxbEQ4ZFpYZTllNlhM?oc=5",
    "k": "캐나다의 재활용 고철 시장: 규모, 동향 및 2035년까지의 전망",
    "d": "2026-12-13"
-  },
-  {
-   "s": "IndexBox",
-   "t": "Aluminum Alloy Sacrificial Anode Market in Spain: Size, Trends and Forecast to 2035",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYmctNDJfMmJQYnFhbkgzcjFRZER1YlFSU0t3ZFNuampDTTQ5Tnh4OXBjRS01YjZKQm9aYlVnTE9ULU1pSzRjeWsza0xqTi1laEM3bUFJaG5kQ3U3aXJOYlJWTmxaRl9QZ0I5SlQ3bzVWMWxoV1pRVGdKRTEwV0RQVEdFYVR6NmJiMkZWazhkcXYwa0FpZkJzcjZzQks3aS1DUHV2UXpiN3N3R1VEeTZCbVhnNTE2cFpsejFB?oc=5",
-   "k": "스페인 알루미늄 합금 희생 양극 시장: 규모, 동향 및 2035년까지 전망",
-   "d": "2026-12-13"
-  },
-  {
-   "s": "Yahoo! Finance Canada",
-   "t": "Lundin Mining Corporation (LUN.TO) Stock Price, News, Quote & History",
-   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjZXdGTURtSDJNUF96blp3WmZ3Y1hTU1MzSTQ5M0hWZzg4MmEwWUQzWmpqU1g3THRxYVpRSm9LWGY2V29JZ0RFUmRXTHhqT1ZTb1hZQg?oc=5",
-   "k": "Lundin Mining Corporation(LUN.TO) 주가, 뉴스, 시세 및 내역",
-   "d": "2026-12-13"
-  },
-  {
-   "s": "EUWID Recycling and Waste Management",
-   "t": "Copper scrap prices continued to edge higher in Germany",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSGhlMkxuazlqa1ZJa1dTZVUtdnhyb09VYmRwYVFobGFKYkFlWU1vQkZFWVRPOFB6UXoxU290ZFFLWjdQZ1djOXlSZS1oaExfeFVRdFJxUU5SSmFUVkRWX1dHYmZkWFVhdTRvbVhXR0NCdzVLeS1VSXVoTkhKZEE3X2FjcXMtcVpmeTZDTQ?oc=5",
-   "k": "독일의 구리 스크랩 가격은 계속 상승세를 이어갔습니다.",
-   "d": "2026-12-12"
-  },
-  {
-   "s": "Interfax-Ukraine",
-   "t": "Ukraine 11-month scrap exports hit 17,860 tonnes amid zero export duty",
-   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhUUNZODBXRmFfQkVjV05VMjFSMFJ5a2xWbXNJX2tXUE9OcWlpdjhxRkVDdlVEbjFrUkxzakNJTFg1S1l0eTVEekxYdWFzUTMyLTBwbnZ2dFFfOHVqUzJhb2NB0gFnQVVfeXFMUGhtejEtVDFhM2xPWTZ0R3FWRlk3UnhYWjhfUHh1LVo3aGhDN3VHMGNGRHdldVZKN25EcTVHcmtnTG9aeEJmRXdpN2JWUWtFZTg3dkRiemlqZkFfX0Z5Qjc1SkhIY0lFSQ?oc=5",
-   "k": "수출 관세가 없는 가운데 우크라이나의 11개월간 고철 수출량 17,860톤 기록",
-   "d": "2026-12-12"
   }
  ]
 }
