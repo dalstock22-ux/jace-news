@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:58+09:00",
+ "updated": "2026-12-13T13:54+09:00",
  "items": [
   {
    "s": "BBC",
@@ -20,6 +20,12 @@
    "k": "이란 전쟁의 긴장 완화 기대감 속에 유가가 8월 이후 최저 수준으로 하락"
   },
   {
+   "s": "MarketWatch",
+   "t": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+   "u": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+   "k": "이란 전쟁으로 인해 미국 가정당 2,340달러의 비용이 소요되고 있습니다. 연준의 금리 인상은 상황을 악화시킬 수 있습니다."
+  },
+  {
    "s": "DW",
    "t": "How China's WTO membership changed global trade forever",
    "u": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-bus-2091-rdf",
@@ -33,39 +39,27 @@
   },
   {
    "s": "Yonhap",
-   "t": "U.S. defense official makes unannounced visit to S. Korea amid OPCON focus",
-   "u": "https://en.yna.co.kr/view/AEN20261212001000315",
-   "k": "미 국방부 관계자, 전작권 문제에 초점을 맞춘 가운데 사전 통보 없이 한국 방문"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "Why golf courses are becoming harder to sell in Korea",
-   "u": "https://www.koreaherald.com/article/10967153",
-   "k": "한국에서 골프장 매각이 어려워지고 있는 이유"
+   "t": "Richest 20 pct of S. Korean households hold 65.5 pct of total household wealth: data",
+   "u": "https://en.yna.co.kr/view/AEN20261213000800320",
+   "k": "한국 가구 중 상위 20%가 전체 가구 자산의 65.5% 보유: 통계청 자료"
   },
   {
    "s": "SCMP",
-   "t": "Who wins a place on China’s C929? For Comac, supplier quality beats origin",
-   "u": "https://www.scmp.com/economy/china-economy/article/3377695/who-wins-place-chinas-c929-comac-supplier-quality-beats-origin",
-   "k": "중국의 C929에 자리를 차지하는 기업은 어디일까요? 코맥(Comac)에게는 공급업체의 품질이 원산지보다 중요합니다."
+   "t": "Amid slow sales, Chinese carmakers steer around price-war scrutiny with aggressive perks",
+   "u": "https://www.scmp.com/business/china-business/article/3377258/amid-slow-sales-chinese-carmakers-steer-around-price-war-scrutiny-aggressive-perks",
+   "k": "판매 부진 속에서 중국 자동차 제조업체들이 공격적인 혜택을 제공하며 가격 경쟁에 대한 감시를 피하고 있습니다."
   },
   {
    "s": "Economic Times",
-   "t": "A flurry of deals is changing India's trade pitch",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pm-modi-eyes-key-trade-deals-in-global-trip-as-us-talks-drag-on/articleshow/136676718.cms",
-   "k": "쏟아지는 거래로 인도의 무역 판도가 변화하고 있습니다."
+   "t": "'India-Canada trade pact to boost potash imports'",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-to-boost-potash-imports-ensure-reliable-supply-for-agri-piyush-goyal/articleshow/136692727.cms",
+   "k": "'염화칼륨 수입을 늘리기 위한 인도-캐나다 무역 협정'"
   },
   {
    "s": "BBC",
    "t": "UK economy stalls in October but overall growth robust",
    "u": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
    "k": "영국 경제, 10월에는 정체되었지만 전반적인 성장세는 견조"
-  },
-  {
-   "s": "CNBC",
-   "t": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-   "k": "미국 경쟁사들이 성능에서 우위를 점하고 비용 격차를 극복하면서 중국 AI 모델들이 입지를 잃고 있다"
   },
   {
    "s": "DW",
@@ -81,39 +75,27 @@
   },
   {
    "s": "Yonhap",
-   "t": "N. Korea leader touts regional development progress during visit to new industrial complex",
-   "u": "https://en.yna.co.kr/view/AEN20261212000900315",
-   "k": "북한 지도자, 신규 산업단지 방문 중 지역 개발 진척 상황 홍보"
+   "t": "Saudi minister sees ties with S. Korea as 'great foundation' for defense localization goal",
+   "u": "https://en.yna.co.kr/view/AEN20261211005000315",
+   "k": "사우디아라비아 장관, 한국과의 관계를 방위 산업 국산화 목표 달성을 위한 '훌륭한 기반'으로 평가"
   },
   {
    "s": "Korea Herald",
-   "t": "Iran declares fresh public holiday to save energy",
-   "u": "https://www.koreaherald.com/article/10967290",
-   "k": "이란, 에너지 절약을 위한 새로운 공휴일 선포"
+   "t": "Korean retailers reel as hacks expose 11.8m records",
+   "u": "https://www.koreaherald.com/article/10967830",
+   "k": "해킹으로 1,180만 건의 기록이 유출되면서 한국 소매업체들이 큰 타격을 입었습니다."
   },
   {
    "s": "SCMP",
-   "t": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
-   "u": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
-   "k": "미국의 오픈 모델에 대한 '고객 확인(KYC)' 제안이 중국 AI 부문의 반발을 불러일으킴"
+   "t": "Who wins a place on China’s C929? For Comac, supplier quality beats origin",
+   "u": "https://www.scmp.com/economy/china-economy/article/3377695/who-wins-place-chinas-c929-comac-supplier-quality-beats-origin",
+   "k": "중국의 C929에 자리를 차지하는 기업은 어디일까요? 코맥(Comac)에게는 공급업체의 품질이 원산지보다 중요합니다."
   },
   {
    "s": "Economic Times",
-   "t": "Gold rates today: Check prices across brands",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-12-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/136672820.cms",
-   "k": "오늘의 금 시세: 브랜드별 가격 확인"
-  },
-  {
-   "s": "BBC",
-   "t": "Construction jobs shielded as visa rules tightened further",
-   "u": "https://www.bbc.co.uk/news/articles/cw143yg8x843o",
-   "k": "비자 규정이 더욱 강화되면서 건설 일자리가 보호됨"
-  },
-  {
-   "s": "CNBC",
-   "t": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-   "u": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-   "k": "트럼프 대통령이 에너지 프로젝트를 가속화하는 법안에 서명했습니다. 소비자와 기업에 미치는 영향"
+   "t": "Piyush Goyal on India-Canada trade pact",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-deal-70-billion-canadian-dollars-only-our-first-benchmark-says-piyush-goyal/articleshow/136692525.cms",
+   "k": "피유시 고얄 장관, 인도-캐나다 무역 협정에 대해 언급"
   },
   {
    "s": "DW",
@@ -129,58 +111,97 @@
   },
   {
    "s": "Yonhap",
-   "t": "Top headlines in major S. Korean newspapers",
-   "u": "https://en.yna.co.kr/view/AEN20261212000600315",
-   "k": "주요 한국 신문의 주요 헤드라인"
+   "t": "N. Korea criticizes Japan's deployment of long-range missiles in Hokkaido",
+   "u": "https://en.yna.co.kr/view/AEN20261212002100320",
+   "k": "북한, 일본의 홋카이도 장거리 미사일 배치 비판"
   },
   {
    "s": "Korea Herald",
-   "t": "Seoul cuts fuel price caps as oil prices ease",
-   "u": "https://www.koreaherald.com/article/10967231",
-   "k": "유가 하락에 따라 서울시, 연료 가격 상한선 인하"
+   "t": "Naver readies Bird AI agent to defend its grip on Korean internet",
+   "u": "https://www.koreaherald.com/article/10967822",
+   "k": "네이버, 한국 인터넷 시장 지배력을 지키기 위해 Bird AI 에이전트 준비"
   },
   {
    "s": "SCMP",
-   "t": "Hong Kong taps London bullion standards as gold hub ambitions gather pace",
-   "u": "https://www.scmp.com/business/commodities/article/3377768/hong-kong-taps-london-bullion-standards-gold-hub-ambitions-gather-pace",
-   "k": "홍콩, 금 거래 허브로서의 야망이 가속화됨에 따라 런던의 금괴 표준을 도입"
+   "t": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
+   "u": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+   "k": "미국의 오픈 모델에 대한 '고객 확인(KYC)' 제안이 중국 AI 부문의 반발을 불러일으킴"
+  },
+  {
+   "s": "Economic Times",
+   "t": "Sugar imports get a free pass until July 2027",
+   "u": "https://economictimes.indiatimes.com/industry/cons-products/food/india-duty-free-raw-sugar-imports-without-quantity-cap-july-2027/articleshow/136684784.cms",
+   "k": "설탕 수입은 2027년 7월까지 관세 면제"
+  },
+  {
+   "s": "DW",
+   "t": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies",
+   "u": "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-bus-2091-rdf",
+   "k": "EU 제재로 러시아 공급이 중단되면서 폴란드의 호박 산업이 생존을 위한 싸움에 직면하다"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Thailand’s tourism recovery at risk in 2027 as safety fears deter Chinese visitors",
+   "u": "https://www.straitstimes.com/business/economy/thailands-tourism-recovery-at-risk-in-2027-as-safety-fears-deter-chinese-visitors",
+   "k": "안전에 대한 우려로 중국인 관광객이 감소하면서 2027년 태국의 관광 산업 회복이 위태로워짐"
   }
  ],
  "metals": [
   {
-   "s": "Streetwise Reports",
-   "t": "Former Quebec Mine Yields High-Grade Zinc Gold Silver & Copper",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMndleFRPUkdaLV9wSHE0NG1lMERkcFVHenJzUVNyMjlCV045MHJ5ZnhuUnBPQUNzTVNNQURydVlvNmNMbkUyamN6S1VBcjJaOEZEMFNNMmU5ek9HZmpwTkhzcy1SU0dMZkYxTWt3RWpNTVhSRHh1Q19FZDNCNTNNcjZVaW44ME9WbkVnUElBTWtnZ0g2NGRMZmRfVk9NOERNeXljUmY1MElFNnZ4eWRBZTROMUd1Mlh2cEpTbGlrTQ?oc=5",
-   "k": "퀘벡의 폐광에서 고품위 아연, 금, 은, 구리 발견",
-   "d": "2026-12-12"
-  },
-  {
-   "s": "Industry Odisha",
-   "t": "Aluminium Import Duty Cut Could Hurt India's Smelter Investment, Kumar Warns",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbWJSSkJkRXRWUklVbjgzQ0VRSnpMVWg1R2w5OTZiaEpsdURJUDJNclVydHBQdmRBSGFfTHNaYWZDS2lTaURJZFAxcnFKdHVqQjVVRWo5QjROS2RlQ2JjdlgzbzdDMThBZUlheGpVZldEWXU4OXlZU1psZ3dIMWxSUGFlNVJSMzVIQWJoZXZ1QUhQRmxtVkJwYkhCamFqcFRtLVVZVE5XbmZiMFpoOWtvejVIQmFjZw?oc=5",
-   "k": "쿠마르, 알루미늄 수입관세 인하가 인도의 제련소 투자에 타격을 줄 수 있다고 경고",
-   "d": "2026-12-12"
-  },
-  {
-   "s": "AL Circle",
-   "t": "Century Aluminum's Oklahoma smelter could double US output: The $4 billion Inola project moves closer to FID",
-   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSHFWa2dZbHc4LXlrYWxNZW1LcktzNjRORDQ5dC1CZjNtcnNCMVBZa0s2ZFNpSHo0ZGRmVUZ3dHFLdmhRcUVUMlE3SDJUbno4b3BFal9KYnoyQVBfMlhJc2RFU2ZyeXFPN2JaLWswT2lNWlF5eHhpWGw4bTZTWUFpNEFnMmtXbHFwRGhadGNmTktJd19RSUlnOGwyaG9RWU9KSDBrOWMyc2JKaDVTeHRkXy1uZ0hzNDBNQ1FwS1I0Zy14MTQ4cThmd3FrZVRtcjFfSWZka1hmSXlJTlE?oc=5",
-   "k": "센추리 알루미늄의 오클라호마 제련소가 미국 생산량을 두 배로 늘릴 수 있음: 40억 달러 규모의 이놀라 프로젝트가 최종 투자 결정(FID)에 한 걸음 더 가까워짐",
-   "d": "2026-12-12"
+   "s": "IndexBox",
+   "t": "Gold Palladium Plated Copper Wire Market in Australia: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPblJlZHFxNUNaVFlHSXpLR3VWYnBEV3BNaDNRcjdnSE42cmNpUW90N1JJUHJNZ3E3cUpZUVI0NGtoWkR1a05UQXdla25DcVY3b3VuMzFqVk5EcGtZY05uMVJzbzZtaGkwT3V5bFVROWdKbGNnbXhvRmRkWnRTc19Pem5XTk83Mkc1UGppQU5TYldLQ2YwbkpKeERXMktiMmtVZWl2RWVWM2U2TlctOFNzX3ZSTVhZUGN3dnIySGpNclY2dw?oc=5",
+   "k": "호주 금-팔라듐 도금 동선 시장: 규모, 동향 및 2035년까지의 전망",
+   "d": "2026-12-13"
   },
   {
    "s": "IndexBox",
-   "t": "Copper-Based Biocide Market in Brazil: Size, Trends and Forecast to 2035",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeTQzOU5JZHA1dGNqNHVaeXk0TmhLSUlwek91clFxT2JyelB5RUV1NUo5VExJNXdBdjdNZDNRTnFSSTJzTUFXUk93Ml9FODB4cFJoRlk4WUpoUlgwb0FMSXBFd29kYlJMSi1BcGcxTlFpd2xoUURyelFKVjNSc2EzcHJOWWJCc3RvSVNEQXVjdDNpcDZ1MGdqUUxGNHJwM1F1Yl9sYWhYX05NY29X?oc=5",
-   "k": "브라질의 구리계 살생제 시장: 규모, 동향 및 2035년까지의 전망",
-   "d": "2026-12-12"
+   "t": "Copper Removal Cartridges Market in Spain: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG1vMmZYM0NoSTNUUnBvS3JiU0pOZWh4TUliZG1FYzREZTFvTTVQeXU0UlVjZnJrUFJlOElOMEFzNzVVMW9qcmdSQ19JNWJ1eVlPR1h4MTNCSWYwRjNWMTFJaUdMSVVIQlBMcEsyMEpXRDBzdGtqcU5UajJjdWwtcUpydW00cGtwRmV2RFJnSUNWZ2xfY0ROUWVVd3RzaF91SlYzM2xqdGxRMkdDd3VFdDZ3?oc=5",
+   "k": "스페인 구리 제거 카트리지 시장: 규모, 동향 및 2035년까지 전망",
+   "d": "2026-12-13"
   },
   {
-   "s": "BigMint",
-   "t": "India: Copper prices decline as LME weakens; scrap market remains resilient amid supply constraints",
-   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU2NDTVF1ZjJOVkxuY25FUXprREpMQ2pCUlhJRzhaRVkxN1BDZkhOc1dvcmg3a0RzMjNtY0I0aEJjQmZHb1dvY2RKYV9GQkFCalFaVVF5UlBqWGs0ejJFWVpJeGhWSEVMeEdsQ1ZzRFlKZXNnSjdseVZQV29QX29jVnBlV281dXJIaXNrT0tDMmdqTFM4T1ZJdkZmUnczcVhIUHQydnVRRXdKR3RjOGhRdE9IME9waDEtWFNtd2hwX2FMSFFlSFVmNGpYdmdsOFNfZjlqdXlZMS05d0U?oc=5",
-   "k": "인도: LME 약세로 구리 가격 하락, 공급 제약 속에서도 고철 시장은 탄탄한 모습 유지",
-   "d": "2026-12-12"
+   "s": "Seneweb",
+   "t": "Scrap metal sector crisis: Casamance scrap dealers demand the resignation of Serigne Guèye Diop",
+   "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMFpwSDlwMGhmbGxaRGsxMVQ3cVFjNlBVMGZ4MXBfNUhYaDlxT01OVWl0NmNId3pwa2JWRk9qbEVjNG9JX283S05TMFZQQlRPb295LVowTjdiTm9KZ1l1TjRRV3Q4SHZsc0xEX1lrTFl2Sy1tYmZqdmtaVE5VVTZuMi12LXF0elk5UWlVT1lYVll4UkhRNy1nd3lFcXJRV0sxQTBPWUVoMmJPcTVfOVNwYUx3UVhQMFI2Y29oU1dpZ0ZIZk5PSkFJNHZuSUx5VE5lU0JZVHNTdGk5RmFWU2FWMDRIaFEyY040cl9MVlExOE53cDFWYzRB?oc=5",
+   "k": "고철 부문 위기: 카사망스 고철상들이 세리뉴 게이 디옵(Serigne Guèye Diop)의 사임을 요구하다",
+   "d": "2026-12-13"
+  },
+  {
+   "s": "TradingView",
+   "t": "Price to earnings forward of Coyote Copper Mines Inc. – NEO:CCMM",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWhCMEV1b09oN20zbHFVc3BqSGFBOWlSNDJuaTBQU3Vob2syU1pyQjVMQkJtTG12YTZtMUhXOU8yR2xUWlFKYTJRWXA1QnZ4TlVON2NUNXFWdjFGTkdHbGs3V1VTREdkQzFjY0oweVp2czZFRXNLNEg2Sk9aOVkwdFdjVXd5UWQ2X3cxYzMxWU8tc2N5YTdUbU1Bc19JUQ?oc=5",
+   "k": "Coyote Copper Mines Inc.의 예상 주가수익비율 – NEO:CCMM",
+   "d": "2026-12-13"
+  },
+  {
+   "s": "AL Circle",
+   "t": "Macro hawkishness and deepening off-season resonance drive aluminium price center lower",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUVVNWW9RZ0s5a3VOT0FxR19OVG5XdE0tN291OHNCX01hU1lRei1IeDhYcGhKdlRzQlROaG56cnl1NWgxNjF6Q2pGSTdBTEJwd1psdXcwakpMNTJ4VW01NXdnQkJPX29mQ1hYSnZ5cU5qbmJFejlDbElXaWhEM3N1ZDZBUlJ0LV9kNXN5YnFCOExUUkFscFNMZlBmX25ERGFpQVZ5cTF3eW1GWWZlSmRWbnlKaDJENkZyWXBvRUNaV2VWRWxGUXpBb1RtZWpQNW9FZVh5MA?oc=5",
+   "k": "매파적 거시경제 정책과 비수기 영향 심화로 알루미늄 가격 중심 하락세",
+   "d": "2026-12-13"
+  },
+  {
+   "s": "IndexBox",
+   "t": "Recycled Scrap Metal Market in Canada: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGExN3A3SF9HT3FRbmd1eGkyV2xhUGtqSkZXTDZzVlJETDV6QmVVRm1OWHhnR2IzelE0bEhpdFNjNkNSNFhJdmFDNkwyODdvdnZySi1oYzJJYkdYRF9HU2Y0YlFNNGFxZHZRcmlOcnoyenlkeUZpMzhYVFBDN1RpUGJHRGlLM3JyWTZwMzI1NXJCa0lyaExRRmlRUzZFM3hxbEQ4ZFpYZTllNlhM?oc=5",
+   "k": "캐나다의 재활용 고철 시장: 규모, 동향 및 2035년까지의 전망",
+   "d": "2026-12-13"
+  },
+  {
+   "s": "IndexBox",
+   "t": "Aluminum Alloy Sacrificial Anode Market in Spain: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYmctNDJfMmJQYnFhbkgzcjFRZER1YlFSU0t3ZFNuampDTTQ5Tnh4OXBjRS01YjZKQm9aYlVnTE9ULU1pSzRjeWsza0xqTi1laEM3bUFJaG5kQ3U3aXJOYlJWTmxaRl9QZ0I5SlQ3bzVWMWxoV1pRVGdKRTEwV0RQVEdFYVR6NmJiMkZWazhkcXYwa0FpZkJzcjZzQks3aS1DUHV2UXpiN3N3R1VEeTZCbVhnNTE2cFpsejFB?oc=5",
+   "k": "스페인 알루미늄 합금 희생 양극 시장: 규모, 동향 및 2035년까지 전망",
+   "d": "2026-12-13"
+  },
+  {
+   "s": "Yahoo! Finance Canada",
+   "t": "Lundin Mining Corporation (LUN.TO) Stock Price, News, Quote & History",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjZXdGTURtSDJNUF96blp3WmZ3Y1hTU1MzSTQ5M0hWZzg4MmEwWUQzWmpqU1g3THRxYVpRSm9LWGY2V29JZ0RFUmRXTHhqT1ZTb1hZQg?oc=5",
+   "k": "Lundin Mining Corporation(LUN.TO) 주가, 뉴스, 시세 및 내역",
+   "d": "2026-12-13"
   },
   {
    "s": "EUWID Recycling and Waste Management",
@@ -190,32 +211,11 @@
    "d": "2026-12-12"
   },
   {
-   "s": "Mining.com",
-   "t": "Bets on Trump tariff U-turn slash cost of aluminum for US buyers",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUhrQ0Y5ZkZPUTE5alY5bmtleDBrcTVDbVhaTVY2cUhaNGtTODlhT1FiY2dhRmQ5SjdBMFVpU0p6NVRTWVJhak94aFNGcUJzNVJ5d0I4SE5LcHV1TFZfcWRfbV9pWDhDUTAxVTdoTFJCYV9JODlhN09KSHBJcW1KenB6Z2kybFhIcEVDd2NULTJ1UHQ0enFJ?oc=5",
-   "k": "트럼프 대통령의 관세 정책 전환에 대한 베팅으로 미국 구매자의 알루미늄 비용 대폭 절감",
-   "d": "2026-12-12"
-  },
-  {
    "s": "Interfax-Ukraine",
    "t": "Ukraine 11-month scrap exports hit 17,860 tonnes amid zero export duty",
    "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhUUNZODBXRmFfQkVjV05VMjFSMFJ5a2xWbXNJX2tXUE9OcWlpdjhxRkVDdlVEbjFrUkxzakNJTFg1S1l0eTVEekxYdWFzUTMyLTBwbnZ2dFFfOHVqUzJhb2NB0gFnQVVfeXFMUGhtejEtVDFhM2xPWTZ0R3FWRlk3UnhYWjhfUHh1LVo3aGhDN3VHMGNGRHdldVZKN25EcTVHcmtnTG9aeEJmRXdpN2JWUWtFZTg3dkRiemlqZkFfX0Z5Qjc1SkhIY0lFSQ?oc=5",
    "k": "수출 관세가 없는 가운데 우크라이나의 11개월간 고철 수출량 17,860톤 기록",
    "d": "2026-12-12"
-  },
-  {
-   "s": "AL Circle",
-   "t": "EU’s 15% aluminium scrap export duty proposal returns to Commission’s consideration as circular economy act raises stakes",
-   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORmFUTFJoQTdTYTF6NGthcTNxSWtpaXZKam1ES3c1TFlkNFdDb1pjZVNHb2MtdFpZODdLbUEtNE1TUkJSdVhDaGVIUThDVk1YTkFSRWZJaFFLUGxIeHIwRGxROThETHBaUmlpaHVsQ014UGxOR0R2aWVBWEczTVJIVmZLVmIwQmRDWFNOQ2ROOC00MUtBMUdON1VBckdKWW9ZNEw2aHBLYm1JSm5Cb1ZJQnBXQl9YM2wyT09MRVlBSXd6Y3p1VnZsNS1HUFhTeFlpQ3AtWi1CdDNicjFIaEM0bmR2R082LWlBako4?oc=5",
-   "k": "순환 경제법으로 인해 이해관계가 커짐에 따라 EU의 알루미늄 고철 수출 관세 15% 부과 제안이 다시 유럽연합 집행위원회의 검토 대상이 됨",
-   "d": "2026-12-11"
-  },
-  {
-   "s": "Recycling International",
-   "t": "Former journalist to head Germany’s metal recycling body",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeTlrTzgyZ1kzM0tBUUJOZ29VazNabERzczl2cWpEQTVSUHJYYVN6QTFQOGN1ajg2OEtSbXJVc25rbFNMMUFlWXoxRGVyVW1RYlU2WFczcW43dDh0NmhPaXR2MW1lSVctUy1yOUpRTm1UMmtOeDZaQW9FSC15SDRKd0pwdVRiS3VBTjI4Q0RLRkJSUEUxbXVicTQ5MV92cFRLaDZOQ3BpdVgwYXhGRllnQ3V2VGF5TFRfa3ZWXw?oc=5",
-   "k": "독일 금속 재활용 단체 수장에 전직 언론인 선임",
-   "d": "2026-12-11"
   }
  ]
 }
