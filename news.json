@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:21+09:00",
+ "updated": "2026-12-14T18:09+09:00",
  "items": [
   {
    "s": "BBC",
@@ -27,33 +27,33 @@
   },
   {
    "s": "Straits Times",
-   "t": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-   "u": "https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-higher-with-pause-in-tech-selling-decline-in-oil",
-   "k": "나스닥, S&P 500 지수 상승 마감. 기술주 매도세 주춤, 유가 하락"
+   "t": "Sembcorp to acquire minority stake in Thai energy company B Grimm Power for $441 million",
+   "u": "https://www.straitstimes.com/business/sembcorp-to-acquire-minority-stake-in-thai-energy-company-b-grimm-power-for-441-million",
+   "k": "셈코프, 태국 에너지 기업 B 그림 파워(B Grimm Power)의 소수 지분을 4억 4,100만 달러에 인수"
   },
   {
    "s": "Yonhap",
-   "t": "Richest 20 pct of S. Korean households hold 65.5 pct of total household wealth: data",
-   "u": "https://en.yna.co.kr/view/AEN20261213000800320",
-   "k": "한국 가구 중 상위 20%가 전체 가구 자산의 65.5% 보유: 통계청 자료"
+   "t": "BOK purchases 350 kg of domestically produced gold for 1st time",
+   "u": "https://en.yna.co.kr/view/AEN20261214009800320",
+   "k": "한국은행, 사상 최초로 국내 생산 금 350kg 매입"
   },
   {
    "s": "Korea Herald",
-   "t": "South Korea's religious population falls 20% over a decade",
-   "u": "https://www.koreaherald.com/article/10967979",
-   "k": "한국의 종교 인구, 10년 새 20% 감소"
+   "t": "US takes aim at Chinese batteries; Korean makers watch for spillover",
+   "u": "https://www.koreaherald.com/article/10969137",
+   "k": "미국, 중국산 배터리 겨냥... 한국 제조업체, 파급 효과 주시"
   },
   {
    "s": "SCMP",
-   "t": "Beijing summons US carmakers over bill to ban Chinese cars, tech",
-   "u": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
-   "k": "중국, 중국산 자동차 및 기술 금지 법안과 관련해 미국 자동차 제조업체 소환"
+   "t": "From APEC to action: Business leaders explore closer economic ties between Thailand and the Greater Bay Area",
+   "u": "https://www.scmp.com/presented/business/topics/c-suite-content-hub/article/3377985/apec-action-business-leaders-explore-closer-economic-ties-between-thailand-and-greater-bay-area",
+   "k": "APEC에서 실천으로: 태국과 광둥-홍콩-마카오 대만구 간의 경제적 유대 강화 방안을 모색하는 비즈니스 리더들"
   },
   {
    "s": "Economic Times",
-   "t": "Volkswagen's next big India bet may not be an EV",
-   "u": "https://economictimes.indiatimes.com/industry/auto/cars-uvs/volkswagen-weighs-cng-entry-in-india-before-ev-push-plans-new-compact-suv-for-2027/articleshow/136694908.cms",
-   "k": "폭스바겐의 다음 인도 대형 베팅은 전기차가 아닐 수 있습니다."
+   "t": "China Quake: Videos show aftermath in Gansu",
+   "u": "https://economictimes.indiatimes.com/news/new-updates/china-earthquake-shocking-videos-and-images-show-aftermath-of-5-8-magnitude-quake-that-killed-39-in-gansu/articleshow/136716602.cms",
+   "k": "중국 지진: 간쑤성 지진 피해 상황을 보여주는 동영상"
   },
   {
    "s": "MarketWatch",
@@ -68,22 +68,34 @@
    "k": "치솟는 물가: 중앙은행이 인플레이션을 통제할 수 있을까?"
   },
   {
+   "s": "Straits Times",
+   "t": "Doubt abounds in Asia’s once-hot AI trade as governments step in",
+   "u": "https://www.straitstimes.com/business/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in",
+   "k": "정부의 개입으로 한때 호황을 누렸던 아시아의 AI 산업에 의구심이 고조되고 있습니다."
+  },
+  {
    "s": "Yonhap",
-   "t": "Saudi minister sees ties with S. Korea as 'great foundation' for defense localization goal",
-   "u": "https://en.yna.co.kr/view/AEN20261211005000315",
-   "k": "사우디아라비아 장관, 한국과의 관계를 방위 산업 국산화 목표 달성을 위한 '훌륭한 기반'으로 평가"
+   "t": "Industry minister to meet Lutnick for trade talks",
+   "u": "https://en.yna.co.kr/view/AEN20261214009400320",
+   "k": "산업통상자원부 장관, 무역 협상을 위해 럿닉과 회담 예정"
   },
   {
    "s": "Korea Herald",
-   "t": "1 in 3 Korean workers fear job cuts within a year",
-   "u": "https://www.koreaherald.com/article/10967964",
-   "k": "한국 근로자 3명 중 1명, 1년 이내 인력 감축 우려"
+   "t": "Korea Herald Gala brings four artists together for year-end healing concert",
+   "u": "https://www.koreaherald.com/article/10969112",
+   "k": "코리아헤럴드 갈라, 연말 힐링 콘서트를 위해 4명의 아티스트를 한자리에 모으다"
   },
   {
    "s": "SCMP",
-   "t": "Amid slow sales, Chinese carmakers steer around price-war scrutiny with aggressive perks",
-   "u": "https://www.scmp.com/business/china-business/article/3377258/amid-slow-sales-chinese-carmakers-steer-around-price-war-scrutiny-aggressive-perks",
-   "k": "판매 부진 속에서 중국 자동차 제조업체들이 공격적인 혜택을 제공하며 가격 경쟁에 대한 감시를 피하고 있습니다."
+   "t": "Great Wall Motor’s US$624 million rebate sends shares in Chinese carmakers higher",
+   "u": "https://www.scmp.com/business/china-business/article/3377963/great-wall-motors-us624-million-rebate-sends-shares-chinese-carmakers-higher",
+   "k": "그레이트월 모터의 6억 2,400만 달러 규모의 리베이트로 중국 자동차 제조업체들의 주가가 상승했습니다."
+  },
+  {
+   "s": "Economic Times",
+   "t": "Gold rates today: Check prices across cities",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-14-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136715221.cms",
+   "k": "오늘의 금 시세: 여러 도시의 가격 확인하기"
   },
   {
    "s": "MarketWatch",
@@ -98,88 +110,90 @@
    "k": "인공지능(AI)과 경제 침체가 청년층의 고용 전망을 변화시키고 있습니다."
   },
   {
+   "s": "Straits Times",
+   "t": "Oil rebounds from four-month lows on fear of more Houthi attacks",
+   "u": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+   "k": "후티 반군 공격 증가 우려로 4개월 만에 최저치에서 반등한 유가"
+  },
+  {
    "s": "Yonhap",
-   "t": "N. Korea criticizes Japan's deployment of long-range missiles in Hokkaido",
-   "u": "https://en.yna.co.kr/view/AEN20261212002100320",
-   "k": "북한, 일본의 홋카이도 장거리 미사일 배치 비판"
+   "t": "(2nd LD) Seoul stocks rebound on tech gains, falling oil prices",
+   "u": "https://en.yna.co.kr/view/AEN20261214006552320",
+   "k": "(2차 LD) 기술주 상승, 유가 하락에 힘입어 서울 증시 반등"
   },
   {
    "s": "Korea Herald",
-   "t": "Opposition to chief justice's impeachment spreads across Korean campuses",
-   "u": "https://www.koreaherald.com/article/10967858",
-   "k": "대법원장 탄핵 반대 움직임, 한국 대학가로 확산"
+   "t": "Son Heung-min named top S. Korean athlete in natl. poll for 10th straight year",
+   "u": "https://www.koreaherald.com/article/10969023",
+   "k": "손흥민, 전국 여론조사에서 10년 연속 한국 최고 스포츠 선수로 선정"
+  },
+  {
+   "s": "SCMP",
+   "t": "Buy Chinese gold miners’ shares, as metal will return to record levels, Goldman Sachs says",
+   "u": "https://www.scmp.com/business/markets/article/3377958/buy-chinese-gold-miners-shares-metal-will-return-record-levels-goldman-sachs-says",
+   "k": "골드만삭스, \"금속 가격이 사상 최고 수준으로 회복될 것이므로 중국 금광 기업의 주식을 매수하라\"고 조언"
+  },
+  {
+   "s": "Economic Times",
+   "t": "Trump sets the tone for G20 with trade, war & peace",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-trade-war-and-peace-will-dominate-g20-summit-in-miami-as-modi-meets-global-leaders/articleshow/136714372.cms",
+   "k": "트럼프 대통령, 무역, 전쟁 및 평화 문제로 G20 회의 분위기 조성"
   },
   {
    "s": "DW",
    "t": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies",
    "u": "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-bus-2091-rdf",
    "k": "EU 제재로 러시아 공급이 중단되면서 폴란드의 호박 산업이 생존을 위한 싸움에 직면하다"
-  },
-  {
-   "s": "Yonhap",
-   "t": "U.S. defense official makes unannounced visit to S. Korea amid OPCON focus",
-   "u": "https://en.yna.co.kr/view/AEN20261212001000315",
-   "k": "미 국방부 관계자, 전작권 문제에 초점을 맞춘 가운데 사전 통보 없이 한국 방문"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "Gold in Korea headed for biggest annual drop on record",
-   "u": "https://www.koreaherald.com/article/10967853",
-   "k": "한국의 금 가격, 사상 최대의 연간 하락폭을 기록할 전망"
-  },
-  {
-   "s": "DW",
-   "t": "EU-Indonesia trade deal opens new markets, but challenges remain",
-   "u": "https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-bus-2091-rdf",
-   "k": "EU-인도네시아 무역 협정으로 새로운 시장이 열렸지만, 여전히 과제가 남아 있습니다."
-  },
-  {
-   "s": "Yonhap",
-   "t": "N. Korea leader touts regional development progress during visit to new industrial complex",
-   "u": "https://en.yna.co.kr/view/AEN20261212000900315",
-   "k": "북한 지도자, 신규 산업단지 방문 중 지역 개발 진척 상황 홍보"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "Falling US stocks, strengthening won cut deep into Korean retail investors",
-   "u": "https://www.koreaherald.com/article/10967852",
-   "k": "미국 주식 하락, 원화 강세가 한국 개인 투자자들에게 큰 타격을 줄 것으로 예상됩니다."
   }
  ],
  "metals": [
   {
-   "s": "Daily Maverick",
-   "t": "Mozambique meltdown — closure of vital aluminium smelter leaves thousands destitute",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTm02TEl3MnJEejFOcHNSVmNWb21Kdlhpa3dtaGxTeEhmbjBXeWhCeTBMMUd0djljZFJkXzVNYVNFRk1RTkh0SkhwYmRIWkE2YWw4Z3R2a1Z5a3NEQUJzdXRRZ2NwVFZLazJDMTdUMFR1Y21mMXNHLUxyTFRMVFplX0hTNEIyQzBHcUdxWWxuZVBkdHBKclh6b2xzb1N4Tlp0OW40OUUwQzE0WDYydEE5UjRIdjRab1pYbTVIeXVhNkFsSDZibms0M2dvMkl0cVRFY2p3TA?oc=5",
-   "k": "모잠비크의 붕괴 — 필수적인 알루미늄 제련소 폐쇄로 수천 명이 궁핍에 처함",
+   "s": "SNS Insider",
+   "t": "Scrap Metal Recycling Market Growth, Decarbonization and Trends",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhbkI1Z1U0VVhIcjhXalZrUTY3UG4tYzVfVVpmYk5qSGtpX0F1R0pqbFpXam5VbkxGTklfNWREOVVlNUZJRXJTeXpNUHhIenhZVVpwOFN5RHFYQ1d4RGRMMjJKakljTmI5ZE9oeVl5aTI?oc=5",
+   "k": "고철 재활용 시장 성장, 탈탄소화 및 동향",
    "d": "2026-12-14"
   },
   {
-   "s": "TheBull.com.au",
-   "t": "Capstone Copper Shares Pull Back, As Relief Rally Takes Pause",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0pWMEgwdWR5YzBRZl90NXdWRndKVzNaTzYwV25EYVhMVHg3QWFTR3lnb01SRDFXei1IM2FIWk0yXzR5Q1gtY3RBNTZWMW0taHlDdHdXQm9PZmVSc3k2T05vRjA4cWpPV0pqa3l4a2xyaHVlZHZ2UmZfVGlaS3luRVRRUUNobUV0TWZzcXZaenlWNTA?oc=5",
-   "k": "반등 랠리가 잠시 소강 상태에 접어들면서 Capstone Copper 주가가 하락",
+   "s": "TradingView",
+   "t": "Copper slips as China supply squeeze shows signs of easing",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZEUzZXBSR28tWFZHbHBfQXFVUUJLMzZjUnZZUEVoVng2WDQ2RXFQVGY0V0tWVVpqc3N2Y0cwalVMQi1BT1p3Q0w3VjVjMWxOdVBUSVNmQTBOcmplaDRGaFlGZXBHa1NFNGo5Tm1yS1c0NXpra0RPQ2tiQllIbmYwRUY3UnJNOEl2UW5td1pfWV96bE42Y0xNV2hqZFNaNGtRblNldDFpbnVrN01ONHJpR3JUSFlDc244akcyU3ZoalVUZG9aMlBR?oc=5",
+   "k": "중국의 공급 부족이 완화될 조짐을 보이면서 구리 가격 하락",
    "d": "2026-12-14"
   },
   {
-   "s": "IndexBox",
-   "t": "Solid Aluminium Cladding Panel Market in Australia: Size, Trends and Forecast to 2035",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc2FlNnBaSEFJN1Z0WHpDbjFobm96TUdkM2ZrRF9la0l4YmRXWkpFM1dmTElOTG1ueXJ2amNIaHpvdjdicWRzSkk3TVU1Tm9aYWxVeDBCdVUxR0NpS3k1U1VRUGdlZlBnMlRnazh2azZraUF6aldqT0ZOdXNkYXFEZXdiQS1XRDN5YXdDWnNVSG1xRXBVVHlTVWhjWG10VlFRazNIbmNWVDFuakhEY1NfeVdKZDVtcGZvNVdzQUhB?oc=5",
-   "k": "호주 고체 알루미늄 클래딩 패널 시장: 규모, 동향 및 2035년까지의 전망",
-   "d": "2026-12-14"
-  },
-  {
-   "s": "IndexBox",
-   "t": "Aluminum CVD Precursors Market Forecast to 2035: Sub-7nm Node Migration Drives 6–9% CAGR",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaFFTQ2RXY0puRGNLVVlKT2Z6TG1nb3M5N21iejFoeXRwNXpPREEtMGpJdUNqZEpkdjN0VzJMa1BUWTBCQS1HTDh5cFE0REI4ckpwT0NjVm9CSGd0SWlPdWxWRlVDQVRIdzRLM1VjUzg3a2llVmNwUVoyeUlOQW82eG81UmRlX2Vla3ZQc2dSSFdldUVzTTZibkhLblN2bnNXaTl4cXFnTGk1SGxuRnVWSjJxM2tfYzg?oc=5",
-   "k": "2035년까지의 알루미늄 CVD 전구체 시장 전망: 7nm 미만 노드 전환이 CAGR 6~9%를 견인",
+   "s": "FlipItMoney",
+   "t": "Copper falls 20% from peak: Could tariffs and rates drive prices lower?",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3Q1Q21tTVpTcmFJdDlqWHFZY20tU0RseUdDeEIxOXItLUxPZFYxUUptWmZMVldUSDctb0Fvek5oYV9LY0ZRdWpoSXV3LXlBb1JUc0tubDFSUFZqWVpKNlhkZjQ1UTN2TjEwdXBHVW9aOFRzVjF1b2RKcjZOYXNhVTl0Wnp4NWhMeU5WbHBkMUJOWjNmNndYSFh0dw?oc=5",
+   "k": "구리 가격, 최고가 대비 20% 하락: 관세와 금리가 가격 하락을 주도할 수 있을까?",
    "d": "2026-12-14"
   },
   {
    "s": "IndexBox",
-   "t": "Crimped Aluminum Collars Market in South Korea: Size, Trends and Forecast to 2035",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY1dXWTFsTlJ0X3BtTlNVeGVaX2JRU2tCalYyaUhpN0EteXB0bklOYmJ1NlZaSm5RZzlSOXk0SS1TNTV3b211LUNtTllPMlRfOHN1aXllOW1TQjI0YW1NNTZkVHljZFJ4RGxPQWN1U1dOTkJNLUtjVUFyRlV0NFR6SzZQRW9jN3ZNRUJ4QURQVVdnZjBpY3dyOEtfVmpWaWFNeHV5MmtpZV9Ocl9QS2hpTFI1TFE5dDlZ?oc=5",
-   "k": "한국의 압착형 알루미늄 칼라 시장: 규모, 동향 및 2035년까지의 전망",
+   "t": "Aluminum Tear-Away Flip Caps Market in the United Kingdom: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYW1ZeWtSaUVWejg5bnROSmdDWUU4VFhCWlFvWnkxbkdsR1RCQTEwVTV2bHNvX1Q3d2treHI2RUx6Tm9ONHFUbUhKVy1uUGNXallhcHY5TDEzSnVJV0NlZUhoQTE1TFlUUC13RHUwWERhUFNiRjJseXNaalpjd0toX1FoWEZpOFZERnBfY0l6RXdSOXdHT2MzX0NjZjdQOUl1NkJ3aEVWSmRrdjRwUzNvX0d0NTRNU3RQSWVKakZzRC1vdw?oc=5",
+   "k": "영국 알루미늄 뜯어내기식 플립 캡 시장: 규모, 동향 및 2035년까지 전망",
+   "d": "2026-12-14"
+  },
+  {
+   "s": "AL Circle",
+   "t": "Arnest reports over 40% recycled aluminium use amid $2.8m expansion of Russian can operations",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRTlDQlFPYjc5bjBsQkxpeTd5QXNYNktHY00tQmdOczJlQmNQVlB5MTNKNnZTV0dmcU1iaEUwb1FHWHhfNnBqdmx2NTJEenc0TEVoRFdMdm9FVjItamE0UHFmUVFCbjJCZGlOcHR2X0JFOGdNMkMxYXJIRU5DcnVXU1NxZjhnWFVmZGNycWxnZlR0NnZUdU1TWmF1SlBRbnJGX1ltYXVYb014d3Y5UzNDcnJwMXQyQ3d5V2NlY2JuR3lTSHlLeDIw?oc=5",
+   "k": "Arnest, 러시아 캔 사업 확장 280만 달러 투자 속에서 재활용 알루미늄 사용률 40% 이상 기록",
+   "d": "2026-12-14"
+  },
+  {
+   "s": "IndexBox",
+   "t": "Aluminum Oxide Feedstock Market in Brazil: Size, Trends and Forecast to 2035",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZVNFWS1nVlllUHhhb05UcjlOZ1otaVVwcDlLUWw0dVM4X1paWDl3UkpDTXVabVRGNTZyTGRYeWEyWHB2dUdKYjhxN0FJZ3NoUWN0RlBlQnlQQWJtREJHNEpTdmkyVGl2eXphbV9odDhlNnNwcS15NkNlVURKRGZBNEFXenEyMnRlMnJiM0NUaXFwV1dlaVdZalNxd1NmdndGbkg0cWp3LVoxV3JCT1NvZ0dB?oc=5",
+   "k": "브라질 산화알루미늄 원료 시장: 규모, 동향 및 2035년까지의 전망",
+   "d": "2026-12-14"
+  },
+  {
+   "s": "Mining Weekly",
+   "t": "Chinese copper smelters propose trimming output by 10%, SMM says",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFZseEtBelg2SDNFc2puOWw1bGE3bEVQenMxQmlfVXVBck1xLWJIaXpLbWpMT1pGNFJDY0g2cXBaRTBXekdCMmV2bG9JWHhZR0NvR1F0XzJGT0RUdWN6TUNoSUR3amJPNGJMTXlvZEZxZ3BMQUwwXy00TmVrRzI3bUxmcVp1M2ZDaklBY18tYVZEcUp3Z2FLSFFuTHNuTlppazdhQ0VnUTBqcW5DV0hJ?oc=5",
+   "k": "SMM, 중국 제련소들이 생산량 10% 감축을 제안했다고 밝혀",
    "d": "2026-12-14"
   },
   {
@@ -197,24 +211,10 @@
    "d": "2026-12-13"
   },
   {
-   "s": "Modern Ghana",
-   "t": "Copper price surge fuels thefts at Japanese temples and shrines",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93OUZCNFAyR2czeXZvS19iV2xXTlg0TG1tWFBEVGxBYVh6RkN4ZUNHXzlHcWtoNUlwQ2RiT2VKeS1KVEloNmRjbjRvaVNjUjVranhIeGhBS1h0SXlReXgwSkMzcjF0Q0nSAVxBVV95cUxOdl9ubE1xQkpmRzJ3Vk95bHRRQlNxTUt6b1Q3cFI3c2l2M2lHVmZWTEROUmdXUkNmZDZzcXdzeDNmaDhGM2FCM1UtMTM2VjVyQ2ZlVGY2QzNhUFhhbQ?oc=5",
-   "k": "일본 사찰과 신사에서 구리 가격 급등으로 인한 도난 사건이 잇따르고 있습니다.",
-   "d": "2026-12-13"
-  },
-  {
    "s": "Seneweb",
    "t": "Scrap metal sector crisis: Casamance scrap dealers demand the resignation of Serigne Guèye Diop",
    "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMFpwSDlwMGhmbGxaRGsxMVQ3cVFjNlBVMGZ4MXBfNUhYaDlxT01OVWl0NmNId3pwa2JWRk9qbEVjNG9JX283S05TMFZQQlRPb295LVowTjdiTm9KZ1l1TjRRV3Q4SHZsc0xEX1lrTFl2Sy1tYmZqdmtaVE5VVTZuMi12LXF0elk5UWlVT1lYVll4UkhRNy1nd3lFcXJRV0sxQTBPWUVoMmJPcTVfOVNwYUx3UVhQMFI2Y29oU1dpZ0ZIZk5PSkFJNHZuSUx5VE5lU0JZVHNTdGk5RmFWU2FWMDRIaFEyY040cl9MVlExOE53cDFWYzRB?oc=5",
    "k": "고철 부문 위기: 카사망스 고철상들이 세리뉴 게이 디옵(Serigne Guèye Diop)의 사임을 요구하다",
-   "d": "2026-12-13"
-  },
-  {
-   "s": "IndexBox",
-   "t": "Recycled Scrap Metal Market in Canada: Size, Trends and Forecast to 2035",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGExN3A3SF9HT3FRbmd1eGkyV2xhUGtqSkZXTDZzVlJETDV6QmVVRm1OWHhnR2IzelE0bEhpdFNjNkNSNFhJdmFDNkwyODdvdnZySi1oYzJJYkdYRF9HU2Y0YlFNNGFxZHZRcmlOcnoyenlkeUZpMzhYVFBDN1RpUGJHRGlLM3JyWTZwMzI1NXJCa0lyaExRRmlRUzZFM3hxbEQ4ZFpYZTllNlhM?oc=5",
-   "k": "캐나다의 재활용 고철 시장: 규모, 동향 및 2035년까지의 전망",
    "d": "2026-12-13"
   }
  ]
