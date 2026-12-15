@@ -1,23 +1,25 @@
 {
- "updated": "2026-12-14T18:09+09:00",
+ "updated": "2026-12-15T16:03+09:00",
  "items": [
   {
    "s": "BBC",
-   "t": "Palace warning over Andrew bankers' North Korea links",
-   "u": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
-   "k": "앤드루 왕자의 은행가들이 북한과 연관되어 있다는 궁전의 경고"
+   "t": "US signs trade deals with Vietnam and India at G20",
+   "u": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o"
+  },
+  {
+   "s": "CNBC",
+   "t": "China's economy shows continued weakness in November as key economic indicators disappoint",
+   "u": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
   },
   {
    "s": "Guardian",
-   "t": "Is the US economy struggling or booming? Depends on your subway stop",
-   "u": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
-   "k": "미국 경제는 침체기에 있나요, 아니면 호황을 누리고 있나요? 지하철역에 따라 다릅니다."
+   "t": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+   "u": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
   },
   {
    "s": "MarketWatch",
-   "t": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-   "u": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-   "k": "연준이 인플레이션에 대한 입장을 바꾸고 금리 인상에 대해 강경한 입장을 취하기 시작한 이유는 무엇인가요?"
+   "t": "Why Oracle’s earnings beat could bring good news for the AI trade",
+   "u": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories"
   },
   {
    "s": "DW",
@@ -27,39 +29,43 @@
   },
   {
    "s": "Straits Times",
-   "t": "Sembcorp to acquire minority stake in Thai energy company B Grimm Power for $441 million",
-   "u": "https://www.straitstimes.com/business/sembcorp-to-acquire-minority-stake-in-thai-energy-company-b-grimm-power-for-441-million",
-   "k": "셈코프, 태국 에너지 기업 B 그림 파워(B Grimm Power)의 소수 지분을 4억 4,100만 달러에 인수"
+   "t": "Economists lift Singapore’s 2027 GDP forecast to 3.8% as AI-driven growth holds: MAS survey",
+   "u": "https://www.straitstimes.com/business/economists-lift-singapores-2027-gdp-forecast-to-3-8-as-ai-driven-growth-holds-mas-survey"
   },
   {
    "s": "Yonhap",
-   "t": "BOK purchases 350 kg of domestically produced gold for 1st time",
-   "u": "https://en.yna.co.kr/view/AEN20261214009800320",
-   "k": "한국은행, 사상 최초로 국내 생산 금 350kg 매입"
+   "t": "Eastar Jet seeks to boost sales through expansion in China",
+   "u": "https://en.yna.co.kr/view/AEN20261215007300320"
   },
   {
    "s": "Korea Herald",
-   "t": "US takes aim at Chinese batteries; Korean makers watch for spillover",
-   "u": "https://www.koreaherald.com/article/10969137",
-   "k": "미국, 중국산 배터리 겨냥... 한국 제조업체, 파급 효과 주시"
+   "t": "Impeachment battle reaches Korea’s campuses",
+   "u": "https://www.koreaherald.com/article/10970187"
   },
   {
    "s": "SCMP",
-   "t": "From APEC to action: Business leaders explore closer economic ties between Thailand and the Greater Bay Area",
-   "u": "https://www.scmp.com/presented/business/topics/c-suite-content-hub/article/3377985/apec-action-business-leaders-explore-closer-economic-ties-between-thailand-and-greater-bay-area",
-   "k": "APEC에서 실천으로: 태국과 광둥-홍콩-마카오 대만구 간의 경제적 유대 강화 방안을 모색하는 비즈니스 리더들"
+   "t": "Ningbo joins trillion-yuan export club as China’s trade machine defies Western pushback",
+   "u": "https://www.scmp.com/economy/china-economy/article/3378108/ningbo-joins-trillion-yuan-export-club-chinas-trade-machine-defies-western-pushback"
   },
   {
    "s": "Economic Times",
-   "t": "China Quake: Videos show aftermath in Gansu",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/china-earthquake-shocking-videos-and-images-show-aftermath-of-5-8-magnitude-quake-that-killed-39-in-gansu/articleshow/136716602.cms",
-   "k": "중국 지진: 간쑤성 지진 피해 상황을 보여주는 동영상"
+   "t": "Gold rates today: Check prices across cities",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-15-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136747450.cms"
   },
   {
-   "s": "MarketWatch",
-   "t": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
-   "u": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
-   "k": "시장은 연준의 긴축 정책이 경제 성장을 저해할 것이라고 우려하고 있습니다. 이러한 지표들은 이미 그러한 일이 일어나고 있음을 보여줍니다."
+   "s": "BBC",
+   "t": "Trade wars, real wars and the economics of the G20",
+   "u": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o"
+  },
+  {
+   "s": "CNBC",
+   "t": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+   "u": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+  },
+  {
+   "s": "Guardian",
+   "t": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer"
   },
   {
    "s": "DW",
@@ -69,39 +75,33 @@
   },
   {
    "s": "Straits Times",
-   "t": "Doubt abounds in Asia’s once-hot AI trade as governments step in",
-   "u": "https://www.straitstimes.com/business/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in",
-   "k": "정부의 개입으로 한때 호황을 누렸던 아시아의 AI 산업에 의구심이 고조되고 있습니다."
+   "t": "In rare move, Australia’s central bank sells 36 metric tons of gold reserves",
+   "u": "https://www.straitstimes.com/business/in-rare-move-australias-central-bank-sells-36-metric-tons-of-gold-reserves"
   },
   {
    "s": "Yonhap",
-   "t": "Industry minister to meet Lutnick for trade talks",
-   "u": "https://en.yna.co.kr/view/AEN20261214009400320",
-   "k": "산업통상자원부 장관, 무역 협상을 위해 럿닉과 회담 예정"
+   "t": "EV subsidy applications in Seoul jump over 40 pct from last year",
+   "u": "https://en.yna.co.kr/view/AEN20261215006000315"
   },
   {
    "s": "Korea Herald",
-   "t": "Korea Herald Gala brings four artists together for year-end healing concert",
-   "u": "https://www.koreaherald.com/article/10969112",
-   "k": "코리아헤럴드 갈라, 연말 힐링 콘서트를 위해 4명의 아티스트를 한자리에 모으다"
+   "t": "Why E-visa holders in Korea need permission to change jobs",
+   "u": "https://www.koreaherald.com/article/10970178"
   },
   {
    "s": "SCMP",
-   "t": "Great Wall Motor’s US$624 million rebate sends shares in Chinese carmakers higher",
-   "u": "https://www.scmp.com/business/china-business/article/3377963/great-wall-motors-us624-million-rebate-sends-shares-chinese-carmakers-higher",
-   "k": "그레이트월 모터의 6억 2,400만 달러 규모의 리베이트로 중국 자동차 제조업체들의 주가가 상승했습니다."
+   "t": "Hong Kong stocks near 3-week low on AI investment angst and slow China economy",
+   "u": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy"
   },
   {
    "s": "Economic Times",
-   "t": "Gold rates today: Check prices across cities",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-14-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136715221.cms",
-   "k": "오늘의 금 시세: 여러 도시의 가격 확인하기"
+   "t": "India-US trade deal: 20 key takeaways",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-20-key-takeaways-on-tariffs-farm-protections-export-opportunities-jobs-and-investment/articleshow/136746547.cms"
   },
   {
-   "s": "MarketWatch",
-   "t": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-   "u": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-   "k": "이란 전쟁으로 인해 미국 가정당 2,340달러의 비용이 소요되고 있습니다. 연준의 금리 인상은 상황을 악화시킬 수 있습니다."
+   "s": "Guardian",
+   "t": "‘Vitamin Valley’: the European firm taking a stand against Chinese dominance",
+   "u": "https://www.theguardian.com/business/2026/dec/13/vitamin-valley-european-china-germany-switzerland-imports"
   },
   {
    "s": "DW",
@@ -111,111 +111,80 @@
   },
   {
    "s": "Straits Times",
-   "t": "Oil rebounds from four-month lows on fear of more Houthi attacks",
-   "u": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
-   "k": "후티 반군 공격 증가 우려로 4개월 만에 최저치에서 반등한 유가"
+   "t": "Relief for business costs, rents top Singapore manufacturers’ wish list for Budget 2027",
+   "u": "https://www.straitstimes.com/business/business-cost-rental-reliefs-top-singapore-manufacturers-wish-list-for-budget-2027"
   },
   {
    "s": "Yonhap",
-   "t": "(2nd LD) Seoul stocks rebound on tech gains, falling oil prices",
-   "u": "https://en.yna.co.kr/view/AEN20261214006552320",
-   "k": "(2차 LD) 기술주 상승, 유가 하락에 힘입어 서울 증시 반등"
+   "t": "Watchdog probes Korea Zinc over refusal to renew contract with Young Poong: sources",
+   "u": "https://en.yna.co.kr/view/AEN20261215006700320"
   },
   {
    "s": "Korea Herald",
-   "t": "Son Heung-min named top S. Korean athlete in natl. poll for 10th straight year",
-   "u": "https://www.koreaherald.com/article/10969023",
-   "k": "손흥민, 전국 여론조사에서 10년 연속 한국 최고 스포츠 선수로 선정"
-  },
-  {
-   "s": "SCMP",
-   "t": "Buy Chinese gold miners’ shares, as metal will return to record levels, Goldman Sachs says",
-   "u": "https://www.scmp.com/business/markets/article/3377958/buy-chinese-gold-miners-shares-metal-will-return-record-levels-goldman-sachs-says",
-   "k": "골드만삭스, \"금속 가격이 사상 최고 수준으로 회복될 것이므로 중국 금광 기업의 주식을 매수하라\"고 조언"
-  },
-  {
-   "s": "Economic Times",
-   "t": "Trump sets the tone for G20 with trade, war & peace",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-trade-war-and-peace-will-dominate-g20-summit-in-miami-as-modi-meets-global-leaders/articleshow/136714372.cms",
-   "k": "트럼프 대통령, 무역, 전쟁 및 평화 문제로 G20 회의 분위기 조성"
-  },
-  {
-   "s": "DW",
-   "t": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies",
-   "u": "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-bus-2091-rdf",
-   "k": "EU 제재로 러시아 공급이 중단되면서 폴란드의 호박 산업이 생존을 위한 싸움에 직면하다"
+   "t": "Twin pandas leave Everland for China",
+   "u": "https://www.koreaherald.com/article/10970176"
   }
  ],
  "metals": [
   {
-   "s": "SNS Insider",
-   "t": "Scrap Metal Recycling Market Growth, Decarbonization and Trends",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhbkI1Z1U0VVhIcjhXalZrUTY3UG4tYzVfVVpmYk5qSGtpX0F1R0pqbFpXam5VbkxGTklfNWREOVVlNUZJRXJTeXpNUHhIenhZVVpwOFN5RHFYQ1d4RGRMMjJKakljTmI5ZE9oeVl5aTI?oc=5",
-   "k": "고철 재활용 시장 성장, 탈탄소화 및 동향",
-   "d": "2026-12-14"
+   "s": "Sahi",
+   "t": "CMR Green Technologies Expands Recycled Metal Production For Hindalco Beverage Cans",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ2VhLVlNSTRVZ3RQLWFTakJHel9MVkNXdnJ0RWdPMjNmZnNweEtoSHBiUWZLUFFXSi1qbmNsV2I1R0w1SW0ydUdaU1dFRGczVzQya0NjcjNtTDRlX180ekVhNUNvQ1g3YVNuS2F0eG5xMGVlckphSGcyd195Y0hteDlUT2loa3JWZk1ERzhHb3ZJazFFVDNWa3NqZElsWmZjbmczd0lWSEtmUmk3V2c?oc=5",
+   "d": "2026-12-15"
   },
   {
-   "s": "TradingView",
-   "t": "Copper slips as China supply squeeze shows signs of easing",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZEUzZXBSR28tWFZHbHBfQXFVUUJLMzZjUnZZUEVoVng2WDQ2RXFQVGY0V0tWVVpqc3N2Y0cwalVMQi1BT1p3Q0w3VjVjMWxOdVBUSVNmQTBOcmplaDRGaFlGZXBHa1NFNGo5Tm1yS1c0NXpra0RPQ2tiQllIbmYwRUY3UnJNOEl2UW5td1pfWV96bE42Y0xNV2hqZFNaNGtRblNldDFpbnVrN01ONHJpR3JUSFlDc244akcyU3ZoalVUZG9aMlBR?oc=5",
-   "k": "중국의 공급 부족이 완화될 조짐을 보이면서 구리 가격 하락",
-   "d": "2026-12-14"
+   "s": "AL Circle",
+   "t": "LME aluminium cash offer price rises 3.2% to $3,071/t as opening stocks fall to 209,425t",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTXJJbWVXZDd1dXc3ak9iN0N6X2thT203dnBtdUtpaUpudWlhXzV1UExPbFA5dUFpeEl6OF8zeUgydXA4ZGJkOG5vYXY5M3o2aUVJbXhTMzFMNE1OWFhueEp6M3FVOXVydWNfdXItcDlPQVhaOUswVmVtRDNmTEU5VFdmRTZoZmUxUmw0dWxQbFQzeU5VUFhiMFV2eWVIdDF2NEdYbkh3V3ZVa3k3VGFuMnViZHdmNEtFUl80WWgxZkg?oc=5",
+   "d": "2026-12-15"
   },
   {
-   "s": "FlipItMoney",
-   "t": "Copper falls 20% from peak: Could tariffs and rates drive prices lower?",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3Q1Q21tTVpTcmFJdDlqWHFZY20tU0RseUdDeEIxOXItLUxPZFYxUUptWmZMVldUSDctb0Fvek5oYV9LY0ZRdWpoSXV3LXlBb1JUc0tubDFSUFZqWVpKNlhkZjQ1UTN2TjEwdXBHVW9aOFRzVjF1b2RKcjZOYXNhVTl0Wnp4NWhMeU5WbHBkMUJOWjNmNndYSFh0dw?oc=5",
-   "k": "구리 가격, 최고가 대비 20% 하락: 관세와 금리가 가격 하락을 주도할 수 있을까?",
-   "d": "2026-12-14"
+   "s": "Economies.com",
+   "t": "Copper price attacks the support– Forecast today – 15-12-2026",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaFBPYkNHQ3VQdUh0a04yVy1WclplNUwtNDFSb09KZnpBd2JsdGI2TUwwaGF1X05hcF9yVFZqOGVrWE1aUHExNDV6cllmOEhvODdYRHV1SEJkQzdDNFN5a0sxTUN0UG1Jc0NvcHFmRnFHLW5vMmdrbV9BYlZOejEyTk5TTDJwTEJndTRWcEZxcm8wbE0xSms1SzdkT1Z0MmlveUtnUmxwbTRnQ016V2Ezc0gtU0M2ekpGSDFzNFc5LWZBelh0UHVraENJS1lTaEQydjN1Sg?oc=5",
+   "d": "2026-12-15"
   },
   {
-   "s": "IndexBox",
-   "t": "Aluminum Tear-Away Flip Caps Market in the United Kingdom: Size, Trends and Forecast to 2035",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYW1ZeWtSaUVWejg5bnROSmdDWUU4VFhCWlFvWnkxbkdsR1RCQTEwVTV2bHNvX1Q3d2treHI2RUx6Tm9ONHFUbUhKVy1uUGNXallhcHY5TDEzSnVJV0NlZUhoQTE1TFlUUC13RHUwWERhUFNiRjJseXNaalpjd0toX1FoWEZpOFZERnBfY0l6RXdSOXdHT2MzX0NjZjdQOUl1NkJ3aEVWSmRrdjRwUzNvX0d0NTRNU3RQSWVKakZzRC1vdw?oc=5",
-   "k": "영국 알루미늄 뜯어내기식 플립 캡 시장: 규모, 동향 및 2035년까지 전망",
+   "s": "Mining.com.au",
+   "t": "Copper smelter cuts in China expose global supply chain risks",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM0hTYWRjRnZxMUhpaElrOEtqR2IybHBWajFPMExGWG5kMDlLdVhYdGF6TlBhcGhWRDVrdnJFQ3haYXYyNVZlbkIwR0ZPLURzc3lqMkdIa1duV2tiYkp2NV9NWnN3QWNPbWUxRzlxVU9naUdQc1k4ZGR0TV95NjZrbDRNV3h4eXFhMEdRTA?oc=5",
+   "d": "2026-12-15"
+  },
+  {
+   "s": "24.KG",
+   "t": "Kyrgyzstan to ban aluminium scrap exports for six months",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdjZrTm1ZZGxuN1BqWXFuRkVXN180MGhrbkcza1J1TGtKOUthd3N0ejVzdnI0TkNJUmtXVXVLQ1owVjJ1MGtUbUpwZklDc2llMVFVUExHQlI3eHBvSUNWUXY5Z2tEanJfdC1NU1FrNHJ0VFM0VEVSZHJQMVZEOTNveG5IMEtsSHFE?oc=5",
+   "d": "2026-12-15"
+  },
+  {
+   "s": "AAstocks",
+   "t": "LME Intervenes for Third Time in Attempt to Ease Historic Short Squeeze Pressure in Aluminum Market",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ3RMdkE5ZlBod1B0RGIyd20xVDJfSnRtRk40ampDbzdTLWFvMzVXQTJiNkpfQUNaS1pvME4yUHVpTzN3TGJQcmVwTmN5dnc1NVUzZHVSdE5WUnRoallZcVRqZHZsSWhTRldfcnNkOE5aclYxejBSdkNTTDJCWThIRHdHeE1FZw?oc=5",
+   "d": "2026-12-15"
+  },
+  {
+   "s": "Bloomberg",
+   "t": "Copper Falls to One-Year Low on AI Spending Doubts, Fed Hikes",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVJUOHBlZ0QzTi1IVXVfaktod05WUjdSRng2ZEtvek8waUNQUi1lQzl5bHg0OTlNMlRZdDJfODJvZWtERHl5Q0J4Y3R0ck9sR09Gcy1WdWNGQUFxWTlBTVJRWjNsSFJOQmVoRmlNRGhGb1pfeXJWSnlCMEJWaTZDYkJ1S0llT29wTEpHczA3LTNIUEpuVzdoTlgyMnVXWmdqc0ZkTGhZQmI2S0JPd3BnUw?oc=5",
+   "d": "2026-12-15"
+  },
+  {
+   "s": "Moomoo",
+   "t": "Hong Kong Stocks in Focus | Copper stocks extend losses as COMEX copper accumulates a nearly 20% drop in Q4",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdkdkd2U1T2c1dWwzdm1DSTB6bXFVRVI3amdxLVF0bFBkMjA0Z0dyalp6M1p4ZjdHV05zSnlSQVk3czRNTlU2T09BZEw4X0xBcWhYSFNrbEZjU19YamUzaDlId25JT0RONUFpdl8tZlRyenBfREstYnJWblEyQW9kSWM5SExzSHNmTXZ6cl9QTUxqMHNDYnlQU0JjaExPVVFPX0E?oc=5",
+   "d": "2026-12-15"
+  },
+  {
+   "s": "American Recycler",
+   "t": "EPA begins lead cleanup at former Northern Indiana Steel Supply Co.",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNkpXQ2Vqa3BXYk8xOUd2N0xnT3d5Z29pRy1JY0pSRzVqVlZkZjMyMTBma3B2dXo2SVhaTkw0TTdOd0ZUeG5BY1FtVHgyTXA2UnNnaVBVWmxUbFBmUEFwRktvNEJpaUd1Q2pKUDNIbF9MLTh5MUJ4WjVJaHNZamQxTGVSaE9SSFJYalExanB1a1MwZFVteWlCVVU0UFU0R21kRnZJdGgteVNodUt2QTMwRmFn?oc=5",
    "d": "2026-12-14"
   },
   {
    "s": "AL Circle",
-   "t": "Arnest reports over 40% recycled aluminium use amid $2.8m expansion of Russian can operations",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRTlDQlFPYjc5bjBsQkxpeTd5QXNYNktHY00tQmdOczJlQmNQVlB5MTNKNnZTV0dmcU1iaEUwb1FHWHhfNnBqdmx2NTJEenc0TEVoRFdMdm9FVjItamE0UHFmUVFCbjJCZGlOcHR2X0JFOGdNMkMxYXJIRU5DcnVXU1NxZjhnWFVmZGNycWxnZlR0NnZUdU1TWmF1SlBRbnJGX1ltYXVYb014d3Y5UzNDcnJwMXQyQ3d5V2NlY2JuR3lTSHlLeDIw?oc=5",
-   "k": "Arnest, 러시아 캔 사업 확장 280만 달러 투자 속에서 재활용 알루미늄 사용률 40% 이상 기록",
+   "t": "Aluminium and steel tariffs remain key obstacles in uncertain US-Canada trade negotiations",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORWlCWnVRVGlnWGVzdFczZUtqUkNORXdnd3V3U3FwNUxVcDB1R09oalE0bUpvOC1mTHB2U3RWWHFOVzdKdVBTeGdIUnBBNTg3ejJKb3I4czNOQnJ2U2RDbGFfSUtUX0tBRi1NdVNxSmFlc2FheFdKNXdZeEE4a254dzFzT3N4OVRqTmxzWFBZSW0zamZRMm5rcTJsZlNDSExhbFRDejFkTVE0dERyMTBvZlNnV0ZwbFpxb3FtOGU3UE1kNEVfM0E?oc=5",
    "d": "2026-12-14"
-  },
-  {
-   "s": "IndexBox",
-   "t": "Aluminum Oxide Feedstock Market in Brazil: Size, Trends and Forecast to 2035",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZVNFWS1nVlllUHhhb05UcjlOZ1otaVVwcDlLUWw0dVM4X1paWDl3UkpDTXVabVRGNTZyTGRYeWEyWHB2dUdKYjhxN0FJZ3NoUWN0RlBlQnlQQWJtREJHNEpTdmkyVGl2eXphbV9odDhlNnNwcS15NkNlVURKRGZBNEFXenEyMnRlMnJiM0NUaXFwV1dlaVdZalNxd1NmdndGbkg0cWp3LVoxV3JCT1NvZ0dB?oc=5",
-   "k": "브라질 산화알루미늄 원료 시장: 규모, 동향 및 2035년까지의 전망",
-   "d": "2026-12-14"
-  },
-  {
-   "s": "Mining Weekly",
-   "t": "Chinese copper smelters propose trimming output by 10%, SMM says",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFZseEtBelg2SDNFc2puOWw1bGE3bEVQenMxQmlfVXVBck1xLWJIaXpLbWpMT1pGNFJDY0g2cXBaRTBXekdCMmV2bG9JWHhZR0NvR1F0XzJGT0RUdWN6TUNoSUR3amJPNGJMTXlvZEZxZ3BMQUwwXy00TmVrRzI3bUxmcVp1M2ZDaklBY18tYVZEcUp3Z2FLSFFuTHNuTlppazdhQ0VnUTBqcW5DV0hJ?oc=5",
-   "k": "SMM, 중국 제련소들이 생산량 10% 감축을 제안했다고 밝혀",
-   "d": "2026-12-14"
-  },
-  {
-   "s": "IndexBox",
-   "t": "Recycled Scrap Metal Market in Russia: Size, Trends and Forecast to 2035",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ2t0aEtXb2N3NjhDMjl2VjE4N2tKdnZURmlnYllZOExUckRPWFRYbHg0TGZNcGxlR2pZMFZSR0dKUlNNdk9lWk1vbzVKYURVeDlJbm5YZmFvRHRsTGx1NmxxN1BlQ2c1dXA0NVl1cENLVVhQeGJhVk1iQ2tLLVVaaXlxS1lNQWdRaklubktEZUtJa2Y0NTRPTzhIZERFNzNoaGtTaDdZXzJoWGtT?oc=5",
-   "k": "러시아의 재활용 고철 시장: 규모, 동향 및 2035년까지의 전망",
-   "d": "2026-12-13"
-  },
-  {
-   "s": "IndexBox",
-   "t": "Recycled Scrap Metal Market in France: Size, Trends and Forecast to 2035",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORE8zV05Idk9IOWIyZE92VzVOQVZ4SDFBVWV6NmtfVkxkbDJMbnZUUGJiTVJRUUlBOERkeDVkUXNqdS1MSllDaU5NU2dxeHNtUGtRelBfbVAwaEdodDVpNWwyWDExc1FRZ0Z4ekNDNUpHNkNsMTBBNmJWbFA5NWREMENzR1daRUtLRGlyc2ttVHJnc3M0bXpJb3pfa3Frb3VBcVBwNDZDOVZOVlNX?oc=5",
-   "k": "프랑스 내 재활용 고철 시장: 규모, 동향 및 2035년까지의 전망",
-   "d": "2026-12-13"
-  },
-  {
-   "s": "Seneweb",
-   "t": "Scrap metal sector crisis: Casamance scrap dealers demand the resignation of Serigne Guèye Diop",
-   "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMFpwSDlwMGhmbGxaRGsxMVQ3cVFjNlBVMGZ4MXBfNUhYaDlxT01OVWl0NmNId3pwa2JWRk9qbEVjNG9JX283S05TMFZQQlRPb295LVowTjdiTm9KZ1l1TjRRV3Q4SHZsc0xEX1lrTFl2Sy1tYmZqdmtaVE5VVTZuMi12LXF0elk5UWlVT1lYVll4UkhRNy1nd3lFcXJRV0sxQTBPWUVoMmJPcTVfOVNwYUx3UVhQMFI2Y29oU1dpZ0ZIZk5PSkFJNHZuSUx5VE5lU0JZVHNTdGk5RmFWU2FWMDRIaFEyY040cl9MVlExOE53cDFWYzRB?oc=5",
-   "k": "고철 부문 위기: 카사망스 고철상들이 세리뉴 게이 디옵(Serigne Guèye Diop)의 사임을 요구하다",
-   "d": "2026-12-13"
   }
  ]
 }
