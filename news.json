@@ -1,17 +1,23 @@
 {
- "updated": "2026-12-17T12:31+09:00",
+ "updated": "2026-12-17T19:31+09:00",
  "items": [
   {
    "s": "BBC",
-   "t": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-   "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
-   "k": "연료 가격 하락이 식료품 가격 상승을 상쇄하면서 영국 물가상승률이 안정세를 유지하다"
+   "t": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "u": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
+   "k": "트럼프 대통령이 세계 무역 질서를 재편하는 가운데 인도와 EU가 '모든 거래의 어머니'에 서명하다"
   },
   {
    "s": "CNBC",
    "t": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
    "u": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
    "k": "은행의 사상 최장기 하락세로 인해 은행 섹터가 약세장으로 진입했습니다. 업계를 괴롭히는 두 가지 주요 우려 사항"
+  },
+  {
+   "s": "MarketWatch",
+   "t": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+   "u": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+   "k": "주식 시장은 월스트리트 경제학자들이 예상하는 경기 침체 위험의 거의 두 배를 반영하고 있습니다."
   },
   {
    "s": "DW",
@@ -21,33 +27,39 @@
   },
   {
    "s": "Straits Times",
-   "t": "China’s welfare crackdown risks squeezing the consumers it needs",
-   "u": "https://www.straitstimes.com/business/chinas-welfare-crackdown-risks-squeezing-the-consumers-it-needs",
-   "k": "중국의 복지 단속, 필요한 소비자를 위축시킬 위험이 있다"
+   "t": "Most Japanese firms with regional HQs in S’pore keep headcount despite Chinese competition: Survey",
+   "u": "https://www.straitstimes.com/business/japanese-firms-with-regional-hqs-in-spore-keep-headcount-despite-chinese-competition-survey",
+   "k": "싱가포르에 지역 본사를 둔 일본 기업 대부분, 중국의 경쟁에도 불구하고 직원 수 유지: 설문조사"
   },
   {
    "s": "Yonhap",
-   "t": "Construction companies' sales fall for 2nd yr in 2025: data",
-   "u": "https://en.yna.co.kr/view/AEN20261217002900320",
-   "k": "2025년 건설사 매출, 2년 연속 감소: 데이터"
+   "t": "(2nd LD) Seoul stocks soar over 2 pct on renewed AI trade optimism",
+   "u": "https://en.yna.co.kr/view/AEN20261217006752320",
+   "k": "(2차 LD) 인공지능(AI) 관련주에 대한 기대감 재고조에 힘입어 서울 증시 2% 이상 급등"
   },
   {
    "s": "Korea Herald",
-   "t": "Industry minister urges US to maintain 15 pct tariff rate",
-   "u": "https://www.koreaherald.com/article/10972517",
-   "k": "산업통상자원부 장관, 미국에 15% 관세율 유지 촉구"
+   "t": "“Admit you worked for a failed airline”: Korean Air employees mock former Asiana staff",
+   "u": "https://www.koreaherald.com/article/10973127",
+   "k": "\"실패한 항공사에서 일했다고 인정하세요\": 대한항공 직원들이 전 아시아나 직원들을 조롱하다"
   },
   {
    "s": "SCMP",
-   "t": "Bridgewater’s flagship China fund may post first annual loss amid stock rout",
-   "u": "https://www.scmp.com/business/china-business/article/3378398/bridgewaters-flagship-china-fund-may-post-first-annual-loss-amid-stock-rout",
-   "k": "브리지워터의 대표 중국 펀드, 주가 폭락으로 첫 연간 손실 기록할 듯"
+   "t": "China’s Geely Holding explores 2 Volvo factory deals to widen global footprint",
+   "u": "https://www.scmp.com/business/china-business/article/3378416/chinas-geely-holding-explores-two-volvo-factory-deals-widen-global-footprint",
+   "k": "중국의 지리 홀딩, 글로벌 입지 확대를 위해 볼보 공장 2곳 인수 검토"
   },
   {
    "s": "Economic Times",
-   "t": "Chinese cos hunt AI chips access in game with US",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/articleshow/136807066.cms",
-   "k": "중국 기업, 미국과 경쟁하며 AI 칩 접근권 확보에 총력"
+   "t": "Modi's trade hat-trick after years of hurdles",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pm-modis-trade-hat-trick-india-advances-major-trade-deals-with-the-us-eu-and-canada/articleshow/136814565.cms",
+   "k": "수년간의 난관 끝에 이룬 모디 총리의 무역 해트트릭"
+  },
+  {
+   "s": "BBC",
+   "t": "How Trump's tariffs are reshaping the Irish whiskey sales market",
+   "u": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo",
+   "k": "트럼프의 관세가 아일랜드 위스키 판매 시장을 어떻게 변화시키고 있는지"
   },
   {
    "s": "CNBC",
@@ -63,33 +75,39 @@
   },
   {
    "s": "Straits Times",
-   "t": "Singapore’s key exports growth slows to 28.3% in November despite surge in electronics shipments",
-   "u": "https://www.straitstimes.com/business/economy/singapores-key-exports-slows-to-28-3-in-november",
-   "k": "전자제품 수출 급증에도 불구하고 11월 싱가포르의 주요 수출 증가율이 28.3%로 둔화"
+   "t": "Korean Air’s Asiana merger positions South Korea to compete for global aviation dominance",
+   "u": "https://www.straitstimes.com/business/korean-airs-asiana-merger-positions-south-korea-to-compete-for-global-aviation-dominance",
+   "k": "대한항공의 아시아나항공 인수합병으로 한국이 글로벌 항공업계 주도권 경쟁에 뛰어들게 되었습니다."
   },
   {
    "s": "Yonhap",
-   "t": "Number of S. Korean workers taking parental leave hits fresh high in 2025",
-   "u": "https://en.yna.co.kr/view/AEN20261217003200320",
-   "k": "2025년 육아휴직을 사용하는 한국인 근로자 수, 사상 최고치 경신"
+   "t": "S. Korea to deploy 3,000 self-driving vehicles for nationwide trials in 2027",
+   "u": "https://en.yna.co.kr/view/AEN20261217008400320",
+   "k": "한국, 2027년 전국 시범 운행을 위해 자율주행 차량 3,000대 배치 예정"
   },
   {
    "s": "Korea Herald",
-   "t": "More pay or shorter hours? 7 in 10 Korean workers choose money",
-   "u": "https://www.koreaherald.com/article/10972403",
-   "k": "더 많은 급여 또는 더 짧은 근무 시간? 한국인 근로자 10명 중 7명이 돈을 선택"
+   "t": "S. Korea targets offshore landing of reusable rocket booster by 2035",
+   "u": "https://www.koreaherald.com/article/10973058",
+   "k": "한국, 2035년까지 재사용 가능한 로켓 부스터의 해상 착륙 목표"
   },
   {
    "s": "SCMP",
-   "t": "Scaling a ‘crown jewel’: China pushes cruise ship serial production with Shanghai base",
-   "u": "https://www.scmp.com/economy/china-economy/article/3378303/scaling-crown-jewel-china-pushes-cruise-ship-serial-production-shanghai-base",
-   "k": "'보석 중의 보석' 규모 확대: 중국, 상하이 기지를 중심으로 크루즈 선박 대량 생산 추진"
+   "t": "AI drives office demand in China’s tech hubs – but only in certain districts",
+   "u": "https://www.scmp.com/business/article/3378415/ai-drives-office-demand-chinas-tech-hubs-only-certain-districts",
+   "k": "AI가 중국의 테크 허브에서 사무실 수요를 견인하고 있지만, 이는 특정 지역에만 해당됩니다."
   },
   {
    "s": "Economic Times",
-   "t": "India Inc sees big gains from EU trade pact",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-to-boost-exports-investments-and-technology-partnerships-industry/articleshow/136798002.cms",
-   "k": "인도 기업, EU 무역 협정으로 큰 이익 기대"
+   "t": "Budget 2027: What is India's GDP growth rate?",
+   "u": "https://economictimes.indiatimes.com/news/economy/indicators/budget-2027-india-gdp-growth-rate-economic-growth-forecast-nirmala-sitharaman-budget-expectations/articleshow/136814402.cms",
+   "k": "2027년 예산: 인도의 GDP 성장률은 얼마인가요?"
+  },
+  {
+   "s": "BBC",
+   "t": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+   "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
+   "k": "연료 가격 하락이 식료품 가격 상승을 상쇄하면서 영국 물가상승률이 안정세를 유지하다"
   },
   {
    "s": "DW",
@@ -99,123 +117,34 @@
   },
   {
    "s": "Straits Times",
-   "t": "From Asia to Latin America, small merchants are riding the cashless boom across emerging economies",
-   "u": "https://www.straitstimes.com/business/from-asia-to-latin-america-small-merchants-are-riding-the-cashless-boom-across-emerging-economies",
-   "k": "아시아에서 라틴 아메리카에 이르기까지, 소규모 상인들은 신흥 경제권 전반에 걸쳐 캐시리스(현금 없는) 결제 붐을 타고 있습니다."
+   "t": "China’s welfare crackdown risks squeezing the consumers it needs",
+   "u": "https://www.straitstimes.com/business/chinas-welfare-crackdown-risks-squeezing-the-consumers-it-needs",
+   "k": "중국의 복지 단속, 필요한 소비자를 위축시킬 위험이 있다"
   },
   {
    "s": "Yonhap",
-   "t": "N. Korea complete more regional facilities ahead of key party meeting",
-   "u": "https://en.yna.co.kr/view/AEN20261217004000315",
-   "k": "북한, 중요한 당 회의를 앞두고 더 많은 지역 시설 완공"
+   "t": "Seoul to continue necessary talks with Beijing after conviction of S. Korean engineer in China",
+   "u": "https://en.yna.co.kr/view/AEN20261217002751315",
+   "k": "한국 엔지니어 중국에서 유죄 판결 후 서울, 베이징과 필요한 협의 계속할 것"
   },
   {
    "s": "Korea Herald",
-   "t": "S. Korean economy growing at solid pace, while consumption slows: finance ministry",
-   "u": "https://www.koreaherald.com/article/10972318",
-   "k": "한국 경제, 소비 둔화 속에서도 견조한 성장세 유지: 기획재정부"
+   "t": "Riot Games pledges W800m to preserve Korean cultural heritage",
+   "u": "https://www.koreaherald.com/article/10973051",
+   "k": "라이엇 게임즈, 한국 문화유산 보존을 위해 8억 원 기부 약속"
   },
   {
    "s": "SCMP",
-   "t": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
-   "u": "https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital",
-   "k": "2026년 중국의 AI 투자액이 4배 증가하며 자본 투자 1위 부문으로 금융을 제칠 전망"
+   "t": "Bridgewater’s flagship China fund may post first annual loss amid stock rout",
+   "u": "https://www.scmp.com/business/china-business/article/3378398/bridgewaters-flagship-china-fund-may-post-first-annual-loss-amid-stock-rout",
+   "k": "브리지워터의 대표 중국 펀드, 주가 폭락으로 첫 연간 손실 기록할 듯"
   },
   {
-   "s": "DW",
-   "t": "AI and economic stagnation reshape employment prospects for youths",
-   "u": "https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686?maca=en-rss-en-bus-2091-rdf",
-   "k": "인공지능(AI)과 경제 침체가 청년층의 고용 전망을 변화시키고 있습니다."
-  },
-  {
-   "s": "Straits Times",
-   "t": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
-   "u": "https://www.straitstimes.com/business/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl",
-   "k": "AI 관련 거래 및 미국 금리 인상 우려로 아시아 증시 급락"
-  },
-  {
-   "s": "Yonhap",
-   "t": "Seoul stocks up late Thurs. morning on AI trade optimism",
-   "u": "https://en.yna.co.kr/view/AEN20261217004300320",
-   "k": "목요일 늦은 아침, AI 거래 낙관론에 힘입어 서울 증시 상승"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "Seoul to continue necessary talks with Beijing after conviction of S. Korean engineer in China",
-   "u": "https://www.koreaherald.com/article/10972309",
-   "k": "한국 엔지니어 중국에서 유죄 판결 후 서울, 베이징과 필요한 협의 계속할 것"
+   "s": "Economic Times",
+   "t": "Has the oil industry cracked the Hormuz chokepoint?",
+   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/iran-us-war-has-the-oil-industry-cracked-the-hormuz-chokepoint-iran-oil-attacks-global-crude-supply/articleshow/136813906.cms",
+   "k": "석유 산업은 호르무즈 해협의 병목 현상을 해결했는가?"
   }
  ],
- "metals": [
-  {
-   "s": "Reuters",
-   "t": "Thailand approves 50% export duty on some scrap metal",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWdlZjNpOWhueFV5RWdzcTNqRGFHVTQ3UTRPRC02bnIta1Rud2Z2ZVBxN1NzQUtBeGJBZ0I3bERFY0hickJVRnRyMW9WRjRxcEQtQ3BpM21jTXVVOU50NTcybW9jM0NVRmhXSTRSVlBUcXJtdVJ5Znh0TXVQVmwweXd5dnZvVW1Md2NINV9NdGlBenpZVFBfQV84emlQSG5lR08wOElVMVAwa0JGQlZKbXNvWnJSZw?oc=5",
-   "k": "태국, 일부 고철에 50% 수출관세 부과 승인",
-   "d": "2026-12-17"
-  },
-  {
-   "s": "investingLive",
-   "t": "Copper rises from a one-year low: is 'Dr Copper' still warning of a slowdown?",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObHJueHkxN3AxQ2dzVEZlOTNCdWRlYjBLVjNlMFlfbW1UTkNCWDNRd3QwbEtRYU1ITkVsX2Z6SlhBN29ZQjVad0RYUVZRck4tSlh0UHhwTmFWYzFMdk9SVmVVQ2k0ZnVJSUZhcUtoMjdCUnl6U2NLR2pfZHBESzZjWVBpU295YUFGaWU1STg5TVZHSlloTExsay1yWFJoSUlaT28xZGxSUGJGdXNESl9sLXZR?oc=5",
-   "k": "1년 만에 최저치를 기록했던 구리 가격이 상승세: '닥터 구리'가 여전히 경기 둔화를 경고하고 있는 것일까요?",
-   "d": "2026-12-17"
-  },
-  {
-   "s": "Mining.com",
-   "t": "CHARTS: What is left of the 2026 mining rally in 2027",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTXNIa2RNbTZPWmtLcG42SEp6dllYdzdOR2xJbmlmUFhrS1MtbEdrZnBDaDdLUlpvVFByZ1VDdjBoMEhyV3hjeUVrQ01RbER5RTEyb1JxTnFRQlJjeE40UHlSd1d0cllZT3gtVGxNWFhsSlhManZKVVdVTHZGX2Nteld3?oc=5",
-   "k": "차트: 2027년에 남은 2026년 광업 랠리",
-   "d": "2026-12-17"
-  },
-  {
-   "s": "BigGo Finance",
-   "t": "China's Northern Copper subsidiary to sign three-year copper concentrate purchase agreement, locking in raw material supply for 2027-2029",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fcVA4S3M0V2JabmEwaFdBUFhiVERHLWRBcDMzdGM1R3dGVGcxTy0temJvc3hRTlViMURpWUJOWHlEbVlpMVR1SXFVQmxUSFRuOGNJU20tMWFibF9jWkRnSXVsUVlQVk9veWNUaUd1b19kYldBQlE?oc=5",
-   "k": "중국의 Northern Copper 자회사가 3년 간의 구리 정광 구매 계약을 체결하고 2027~2029년 원자재 공급을 확보할 예정",
-   "d": "2026-12-17"
-  },
-  {
-   "s": "Shanghai Metals Market",
-   "t": "China's Aluminum Ingot Inventory Falls on December 17",
-   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcWlCczEybHg5ZHlhMl9aMVJvMU9lVFo3dXQ4VHFvZktrM2ctYU1qcnFOQmJYOG9RRVRxTlljOVpFMWN0YkNwSzc4c0JGejNhR2dqWnlFZnI1MG15NXZDbk1fVHFxQW8teTdhZGhWNlVBaXJzenZhSV8yMWJ3SC1PVW9oVkY3Vm1sSG9OT0dCVE9tMzJxOVFobUZEZ3N5LWpGNXA1UGZuYlNKUVNXYktBeDMzc0pkYmd2UTMyLTBRem1WRW5OVkE?oc=5",
-   "k": "중국 알루미늄 잉곳 재고, 12월 17일 감소",
-   "d": "2026-12-17"
-  },
-  {
-   "s": "China Daily",
-   "t": "EU, UK aim to strike deal on steel tariffs by year-end",
-   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FbDgtWHRQa0FxU2pHU3FEZ0g4TE1kRkNYRkZ5SjhEYWtKaDdkR3NiZURjZ1Nfdk9CMHBXQUVFY3BPT3BMaFI2QTFxcUVxODNzbERTS1lEQW5TMExDQmVUUjljVVZsV2d0YVlJdWNnR25ORHhzNEo5Nm10Z0ljZw?oc=5",
-   "k": "EU, 영국, 연말까지 철강 관세 협상 타결 목표",
-   "d": "2026-12-17"
-  },
-  {
-   "s": "Shanghai Metals Market",
-   "t": "Metals show mixed performance, with gold and silver leading declines, LME aluminum and iron ore posting the largest drops, while crude oil rallies notably [Over",
-   "u": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQQVd4ajZXWExWWW0yalVJZDltYlZjVGdYTU9xYkx0b2RzNU9LUXRJN0M2SWViOHktLTJOejBzQmdIeTR2cERmQVBDWm4zTWM1NFZVOFptVWY1U2MwSmZCMTNHOTRKcWhSWTNCeEJMcmdINEktX0pRTU02TVItVnIzbnA5TDhOeG16Q1Q1N253ZzAzdlZ5dDVsdUZMRk1tVUV3TjZhWkd1NklZcFl2VGFobHM3R2dfY3FoSzEwZUJlY1dyYzBkYUVzbHJ3MjVoT04wY3ZDNFJ3SGloUmt6QWhqWXIzeGFZUF9RbHpVOGJEYmp6djNnb3VycTg5VUZTVUQyUXdfR1JINDBCVnJKbFNxWWhUbk12Zl82aElkZVlCVVdmOGZ1bzNRQnM1T3JJcklOcWJPMmlSb2NoOW9WRHZXaXVHR2U3WlpMazdibWRhSW5fanpLZU9DUm5hWFVjcXJs?oc=5",
-   "k": "금속 부문은 혼조세를 보였으며, 금과 은이 하락을 주도했고, LME 알루미늄과 철광석이 가장 큰 하락폭을 기록한 반면, 원유는 두드러진 상승세를 보였습니다[이상",
-   "d": "2026-12-17"
-  },
-  {
-   "s": "Mining.com.au",
-   "t": "Copper steadies on AI optimism and Congo supply concerns",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcWNpZTFLaTcyQXhwSi1NZ19yUElnNGFNZmRPQkRYb216cVlGQW5PZkdJWDkyZ0UwVlJKRXVqZkxpOXZKdTVSLTNMLXNQSWhTeG5ZNzVjNV9hMUY4Sl9ZdUtTakNqeFJjLXRnZUZwOGJsdU9JNHY0Mzg0REZLT19KWVRUb2tGdw?oc=5",
-   "k": "AI 낙관론과 콩고 공급 우려로 구리 가격 안정",
-   "d": "2026-12-17"
-  },
-  {
-   "s": "Nature",
-   "t": "Neglected carbon leakage across global metal recycling supply chains",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wV0hWem5kNk5ZOVZnem1ialhhZU80ZDVMbGhwY3JNNWw5bjY4UTlGZ0lwNVNVeWhKNklrb095VnFENVdCYkg5MXNWX19NZDFXLUs5X3g5bENlOHdySko0?oc=5",
-   "k": "글로벌 금속 재활용 공급망 전반에 걸친 간과된 탄소 누출",
-   "d": "2026-12-17"
-  },
-  {
-   "s": "Tomorrow's Affairs",
-   "t": "A ban on copper scrap exports will not be enough for European factories",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWUFHQ19nNEhzc1pSZldfU0ZraHJrSlpBY2hHdGRreDVlcXVNc0tINFVqY2dmcHZ3RU5LOUtHSDZHdGVWbzh1RlB5WHJXSjgwT2ZDYjc5TFluYU5odmRsMjBDcGVwT3FIQ0hocmhIRktsNnhCTmxTZHFyWXlsbmFjaXo2RkEwUFc3SF92NFR0WUU5U2VjX3doY2Q3MC01aVZzZEE?oc=5",
-   "k": "구리 스크랩 수출 금지는 유럽 공장들에 충분하지 않을 것입니다.",
-   "d": "2026-12-17"
-  }
- ]
+ "metals": []
 }
