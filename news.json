@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:15+09:00",
+ "updated": "2026-12-19T08:04+09:00",
  "items": [
   {
    "s": "BBC",
@@ -9,15 +9,21 @@
   },
   {
    "s": "CNBC",
-   "t": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "k": "연준이 금리 신호 방식을 재고하고 있습니다. '닷 플롯'을 대체할 수 있는 것은 무엇일까요?"
+   "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "k": "뉴욕 연방준비은행의 윌리엄스 총재는 AI 주도 인플레이션이 더 높은 금리를 요구할 가능성이 높다고 말합니다."
   },
   {
    "s": "Guardian",
-   "t": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-   "u": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-   "k": "미국 상무부 장관, 중국 내 엔비디아 칩 관련 양당의 격렬한 질타에 직면"
+   "t": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
+   "u": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work",
+   "k": "폭로: 중국계 소유 창고에서 일하는 영국 근로자들, 임금을 받지 못하고 무급 노동을 요구받음"
+  },
+  {
+   "s": "MarketWatch",
+   "t": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+   "u": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+   "k": "BofA에 따르면, 사이버 보안 주식이 거의 모든 시나리오에서 승리하도록 설계된 ‘반(反) AI 거래’인 이유"
   },
   {
    "s": "DW",
@@ -33,21 +39,21 @@
   },
   {
    "s": "Yonhap",
-   "t": "S. Korean trade minister visits U.S. for talks on non-tariff barriers",
-   "u": "https://en.yna.co.kr/view/AEN20261219000200315",
-   "k": "한국 통상부 장관, 비관세 장벽 협의를 위해 미국 방문"
+   "t": "(2nd LD) Trump says he may meet Kim Jong-un next year, calls trade with S. Korea 'unfair'",
+   "u": "https://en.yna.co.kr/view/AEN20261219001352315",
+   "k": "(2차 LD) 트럼프 대통령, 내년 김정은 위원장과의 만남 가능성 시사, 한국과의 무역을 '불공정'하다고 비판"
   },
   {
    "s": "Korea Herald",
-   "t": "Korean man charged with secretly filming woman in Alabama hospital restroom",
-   "u": "https://www.koreaherald.com/article/10974380",
-   "k": "한국인 남성, 앨라배마주 병원 화장실에서 여성 몰카 촬영 혐의로 기소"
+   "t": "‘We’ll have to leave’: Trump ties future of US troops in Korea to trade deficit",
+   "u": "https://www.koreaherald.com/article/10974551",
+   "k": "'우리는 떠나야 할 것이다': 트럼프 대통령, 주한미군의 미래를 무역 적자와 연계"
   },
   {
    "s": "SCMP",
-   "t": "Chinese chipmaker Rayson soars as much as 53% in Hong Kong debut after raising US$129m",
-   "u": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
-   "k": "중국 반도체 제조업체 레이슨, 홍콩 상장 후 1억 2,900만 달러 조달하며 주가 52% 급등"
+   "t": "A star is born? Pop Mart’s Twinkle Twinkle chases Labubu’s success with China gala role",
+   "u": "https://www.scmp.com/business/china-business/article/3378647/star-born-pop-marts-twinkle-twinkle-chases-labubus-success-china-gala-role",
+   "k": "스타의 탄생? Pop Mart의 Twinkle Twinkle, 중국 갈라 공연 출연으로 Labubu의 성공을 뒤쫓다"
   },
   {
    "s": "Economic Times",
@@ -63,9 +69,21 @@
   },
   {
    "s": "CNBC",
-   "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "k": "뉴욕 연방준비은행의 윌리엄스 총재는 AI 주도 인플레이션이 더 높은 금리를 요구할 가능성이 높다고 말합니다."
+   "t": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "k": "연준이 금리 신호 방식을 재고하고 있습니다. '닷 플롯'을 대체할 수 있는 것은 무엇일까요?"
+  },
+  {
+   "s": "Guardian",
+   "t": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+   "u": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+   "k": "미국 상무부 장관, 중국 내 엔비디아 칩 관련 양당의 격렬한 질타에 직면"
+  },
+  {
+   "s": "MarketWatch",
+   "t": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+   "u": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+   "k": "Nvidia 주가가 시장에서 가장 인기 있는 AI 거래에서 가장 부진한 종목 중 하나로 전락한 이유"
   },
   {
    "s": "DW",
@@ -81,21 +99,21 @@
   },
   {
    "s": "Yonhap",
-   "t": "S. Korea, IAEA review safeguard issues tied to Seoul's push for nuclear subs",
-   "u": "https://en.yna.co.kr/view/AEN20261218011900315",
-   "k": "한국, 서울의 핵잠수함 추진과 관련된 안전조치 문제를 검토하는 국제원자력기구(IAEA)"
+   "t": "(2nd LD) Lee says will discuss with Trump what S. Korea can do more for economy, security",
+   "u": "https://en.yna.co.kr/view/AEN20261219000652315",
+   "k": "(2차 LD) 이재용 삼성전자 부회장, 한국이 경제와 안보를 위해 더 할 수 있는 일이 무엇인지 트럼프 대통령과 논의할 것이라고 밝혀"
   },
   {
    "s": "Korea Herald",
-   "t": "Homeplus fallout hobbles Korean private equity",
-   "u": "https://www.koreaherald.com/article/10974360",
-   "k": "홈플러스 사태로 한국 사모펀드 시장 위축"
+   "t": "Korean man charged with secretly filming woman in Alabama hospital restroom",
+   "u": "https://www.koreaherald.com/article/10974380",
+   "k": "한국인 남성, 앨라배마주 병원 화장실에서 여성 몰카 촬영 혐의로 기소"
   },
   {
    "s": "SCMP",
-   "t": "China, Poland central banks lead gold purchases as some nations offload reserves",
-   "u": "https://www.scmp.com/business/commodities/article/3378504/china-poland-central-banks-lead-purchases-gold-even-some-nations-offload-reserves",
-   "k": "일부 국가가 보유량을 줄이는 가운데 중국, 폴란드 중앙은행이 금 매수를 주도"
+   "t": "Chinese chipmaker Rayson soars as much as 53% in Hong Kong debut after raising US$129m",
+   "u": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
+   "k": "중국 반도체 제조업체 레이슨, 홍콩 상장 후 1억 2,900만 달러 조달하며 주가 52% 급등"
   },
   {
    "s": "Economic Times",
@@ -126,27 +144,16 @@
    "t": "China stocks lose their lustre as AI euphoria gives way to hard reality",
    "u": "https://www.straitstimes.com/business/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality",
    "k": "AI 열풍이 냉혹한 현실로 바뀌면서 중국 주식의 매력이 감소하고 있습니다."
-  },
-  {
-   "s": "Yonhap",
-   "t": "(2nd LD) S. Korea calls on Japan to align defense policy with war-renouncing constitution after security document revisions",
-   "u": "https://en.yna.co.kr/view/AEN20261218007152315",
-   "k": "(2차 LD) 한국, 일본에 안보 문서 개정 후 전쟁 포기 헌법에 부합하는 방위 정책 수립 촉구"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "What North Korea's first Kim Jong-il memorial in five years signals",
-   "u": "https://www.koreaherald.com/article/10974306",
-   "k": "5년 만에 세워진 북한 최초의 김정일 추모비가 시사하는 바"
-  },
-  {
-   "s": "SCMP",
-   "t": "C919 jet supplier Zhejiang Xizi paves way for IPO amid China aviation boom",
-   "u": "https://www.scmp.com/business/china-business/article/3378537/c919-jet-supplier-zhejiang-xizi-paves-way-ipo-amid-china-aviation-boom",
-   "k": "C919 제트기 공급업체 저장성 시지, 중국 항공 산업 호황 속 IPO 준비"
   }
  ],
  "metals": [
+  {
+   "s": "Howl.link",
+   "t": "London Metal Exchange aluminum shortage drives prices higher",
+   "u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jblJ2MHI1OUtuUHJ5b09GbDhnc1NlTHBKRUVuRkpEdHRwc2Q5QVlYbGNVc2FlOGhrQW5J?oc=5",
+   "k": "런던금속거래소(LME)의 알루미늄 부족으로 가격 상승",
+   "d": "2026-12-19"
+  },
   {
    "s": "Reuters",
    "t": "Canada slaps tariff on some imports containing Russian steel, aluminum",
@@ -166,20 +173,6 @@
    "t": "Investigating copper, aluminium and zinc market volatility",
    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZnRfa3E2QWNVLXRidXpWTFVtbHpmR0xNc0Rqd0xsWU9iY1drWUFnZmgwUEdtOGtfMEozcVFhbUdSeU9zUk9pWFFKSFI4SXFwMkFHRXNYUmIzUUJLb2NXN2RmTms5MDJiMTV0S2p0VFlDZUlFWHI5R01Ec2Zxd2ZqeUcwNmhoRXJFMmpLSnNTOS1WdDVrV3VBYUtKYnI0c1lscWJxMWoxRlJGbThrcmZmMmx5Q2F0N1VFamlPQmJZR2ZTSXhFVElZSFg1bV9VYk16aVU4U2phdDB2QQ?oc=5",
    "k": "구리, 알루미늄, 아연 시장 변동성 조사",
-   "d": "2026-12-19"
-  },
-  {
-   "s": "Newsquawk",
-   "t": "Canada working toward expansion of steel and aluminium tariffs",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2ZhVGl5NXFHekQ4WHdsdmVMNUpibHRfVG9hTFRicnlKc3hyaF9Kazh4TnBWVXVwY1otclZ5UGw4SHpPYmlhZ3NNZzBlVFkxNzFDU3NHelgzT3RNWmJEVzVUY1VQMjQ4RkRyR0ZNV0dvcjhGTkI5eVU1NlhyU056MUFMNHFmT0x3N1NENDAxMjFTNUpKMS1lQ010d1owYUk?oc=5",
-   "k": "캐나다, 철강 및 알루미늄 관세 확대 추진",
-   "d": "2026-12-19"
-  },
-  {
-   "s": "Mining.com.au",
-   "t": "Copper price set for uncertain 2027 after AI-fuelled round trip",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHBwR2V6ZVZ6OGVITEVHNFkya2NvR09WeWZmb2hoOXBMV2JROFRPRURNSmxSSFFMUkZUSktDVkg4Z0NWRFZ3TFFBMzd0VmUtX2FDSEIzSlFLWUNDS0c5M3QyVVhwc0F4eUx6cFNDMkMtZEVHWXJKbldEcFdMaHhnMVJCWW1PYk4xSWNvVGFXbw?oc=5",
-   "k": "AI에 힘입은 급등락 후 2027년 불확실한 구리 가격 전망",
    "d": "2026-12-19"
   },
   {
@@ -215,6 +208,13 @@
    "t": "Thailand imposes 50% export duty on aluminium scrap to retain domestic supplies",
    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTkh3cXRHWk9rY3BJTF9iQXZ5MFRLR2h2MlhpMzQ3SEZwZXFtZ3FtRU90WFpKTlhYXzlldTRwdEFlVlBfZGxUQy1pcW9Cd3gyTU1JNDFrTm93eDhwRFBmNnhtcHZVMjRFQ0phYzRZd0lPVGZFcHJWbWl3ZjFCc0ExcVU5QWZRMVB4b1lrYlBTNFoySi0tY1M4VHdSSU9PaXktaXVqbTJtSG15alk5N2NpcFR6UVpIUQ?oc=5",
    "k": "태국, 국내 공급을 유지하기 위해 알루미늄 스크랩에 50%의 수출관세 부과",
+   "d": "2026-12-18"
+  },
+  {
+   "s": "Table.Briefings",
+   "t": "Scrap metal: EU allows exports only to a few non-OECD countries",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkl2MkgtZ3ZnbGZHdUtfU3lrTmRyOUoyQmpIV0VJaW9PVVFjYmRxbFFlZkhMN21HUmZFQ2NlSXp2YlhmLW1aUF92ZW1Lc0ZzRFY5X1hFX21DMVQ5YTROUnp0bTU5U29IUWpMUGVfM3g1UlFXcWk4eWx5OU9pMW9SZmEwZlVKd3hLWWVTWUZiN3FNLWZGY004R0dn?oc=5",
+   "k": "고철: EU는 OECD 비회원국 중 일부 국가에 대해서만 수출을 허용합니다.",
    "d": "2026-12-18"
   }
  ]
