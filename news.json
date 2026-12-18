@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:23+09:00",
+ "updated": "2026-12-19T04:15+09:00",
  "items": [
   {
    "s": "BBC",
@@ -9,9 +9,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 가하고 있다고 경고"
+   "t": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "k": "연준이 금리 신호 방식을 재고하고 있습니다. '닷 플롯'을 대체할 수 있는 것은 무엇일까요?"
   },
   {
    "s": "Guardian",
@@ -27,15 +27,15 @@
   },
   {
    "s": "Straits Times",
-   "t": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
-   "u": "https://www.straitstimes.com/business/malaysias-november-exports-rise-75-4-on-year-largest-monthly-gain-in-decades",
-   "k": "말레이시아 11월 수출, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
+   "t": "China’s Geely takes over two Volvo Cars factories, expanding European production",
+   "u": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
+   "k": "중국의 지리, 볼보 자동차 공장 2곳 인수하며 유럽 생산 확대"
   },
   {
    "s": "Yonhap",
-   "t": "S. Korea, IAEA review safeguard issues tied to Seoul's push for nuclear subs",
-   "u": "https://en.yna.co.kr/view/AEN20261218011900315",
-   "k": "한국, 서울의 핵잠수함 추진과 관련된 안전조치 문제를 검토하는 국제원자력기구(IAEA)"
+   "t": "S. Korean trade minister visits U.S. for talks on non-tariff barriers",
+   "u": "https://en.yna.co.kr/view/AEN20261219000200315",
+   "k": "한국 통상부 장관, 비관세 장벽 협의를 위해 미국 방문"
   },
   {
    "s": "Korea Herald",
@@ -51,9 +51,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "RBI rules out rate cuts as inflation tops 4% target",
-   "u": "https://economictimes.indiatimes.com/news/economy/policy/rbi-governor-sanjay-malhotra-rules-out-rate-cuts-for-now-says-inflation-to-remain-above-4-target/articleshow/136852394.cms",
-   "k": "인플레이션이 목표치인 4%를 초과함에 따라 인도중앙은행(RBI)이 금리 인하 가능성을 배제"
+   "t": "Gold prices slide: Is more pain ahead?",
+   "u": "https://economictimes.indiatimes.com/world/business/gold-price-today-will-precious-metal-prices-fall-further-as-us-dollar-strengthens-and-fed-rate-hike-fears-mount/articleshow/136855766.cms",
+   "k": "금값 하락: 더 큰 고통이 기다리고 있을까?"
   },
   {
    "s": "BBC",
@@ -63,9 +63,9 @@
   },
   {
    "s": "CNBC",
-   "t": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-   "u": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "k": "은행의 사상 최장기 하락세로 인해 은행 섹터가 약세장으로 진입했습니다. 업계를 괴롭히는 두 가지 주요 우려 사항"
+   "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "k": "뉴욕 연방준비은행의 윌리엄스 총재는 AI 주도 인플레이션이 더 높은 금리를 요구할 가능성이 높다고 말합니다."
   },
   {
    "s": "DW",
@@ -75,15 +75,15 @@
   },
   {
    "s": "Straits Times",
-   "t": "China stocks lose their lustre as AI euphoria gives way to hard reality",
-   "u": "https://www.straitstimes.com/business/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality",
-   "k": "AI 열풍이 냉혹한 현실로 바뀌면서 중국 주식의 매력이 감소하고 있습니다."
+   "t": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
+   "u": "https://www.straitstimes.com/business/malaysias-november-exports-rise-75-4-on-year-largest-monthly-gain-in-decades",
+   "k": "말레이시아 11월 수출, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
   },
   {
    "s": "Yonhap",
-   "t": "(2nd LD) S. Korea calls on Japan to align defense policy with war-renouncing constitution after security document revisions",
-   "u": "https://en.yna.co.kr/view/AEN20261218007152315",
-   "k": "(2차 LD) 한국, 일본에 안보 문서 개정 후 전쟁 포기 헌법에 부합하는 방위 정책 수립 촉구"
+   "t": "S. Korea, IAEA review safeguard issues tied to Seoul's push for nuclear subs",
+   "u": "https://en.yna.co.kr/view/AEN20261218011900315",
+   "k": "한국, 서울의 핵잠수함 추진과 관련된 안전조치 문제를 검토하는 국제원자력기구(IAEA)"
   },
   {
    "s": "Korea Herald",
@@ -99,15 +99,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "Gold rate today: Check 24k, 22k, 20k & 18k prices",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-silver-rate-price-today-friday-december-18-2026-check-24k-22-20-18-jewellery-prices-from-malabar-gold-diamonds-tanishq-joyalukkas-kalyan-jewellers-ibja/articleshow/136840093.cms",
-   "k": "오늘의 금 시세: 24K, 22K, 20K 및 18K 가격 확인"
+   "t": "RBI rules out rate cuts as inflation tops 4% target",
+   "u": "https://economictimes.indiatimes.com/news/economy/policy/rbi-governor-sanjay-malhotra-rules-out-rate-cuts-for-now-says-inflation-to-remain-above-4-target/articleshow/136852394.cms",
+   "k": "인플레이션이 목표치인 4%를 초과함에 따라 인도중앙은행(RBI)이 금리 인하 가능성을 배제"
   },
   {
    "s": "BBC",
    "t": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
    "u": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
    "k": "트럼프 대통령이 세계 무역 질서를 재편하는 가운데 인도와 EU가 '모든 거래의 어머니'에 서명하다"
+  },
+  {
+   "s": "CNBC",
+   "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 가하고 있다고 경고"
   },
   {
    "s": "DW",
@@ -117,15 +123,15 @@
   },
   {
    "s": "Straits Times",
-   "t": "Nike faces uphill battle in China to regain appeal in shifting sportswear market",
-   "u": "https://www.straitstimes.com/business/nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market",
-   "k": "나이키, 변화하는 스포츠웨어 시장에서 매력 회복을 위한 중국 내 어려운 싸움에 직면"
+   "t": "China stocks lose their lustre as AI euphoria gives way to hard reality",
+   "u": "https://www.straitstimes.com/business/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality",
+   "k": "AI 열풍이 냉혹한 현실로 바뀌면서 중국 주식의 매력이 감소하고 있습니다."
   },
   {
    "s": "Yonhap",
-   "t": "Korea University students adopt resolution condemning chief justice's impeachment",
-   "u": "https://en.yna.co.kr/view/AEN20261218003552315",
-   "k": "고려대학교 학생들이 대법원장 탄핵을 규탄하는 결의안을 채택했습니다."
+   "t": "(2nd LD) S. Korea calls on Japan to align defense policy with war-renouncing constitution after security document revisions",
+   "u": "https://en.yna.co.kr/view/AEN20261218007152315",
+   "k": "(2차 LD) 한국, 일본에 안보 문서 개정 후 전쟁 포기 헌법에 부합하는 방위 정책 수립 촉구"
   },
   {
    "s": "Korea Herald",
@@ -138,41 +144,49 @@
    "t": "C919 jet supplier Zhejiang Xizi paves way for IPO amid China aviation boom",
    "u": "https://www.scmp.com/business/china-business/article/3378537/c919-jet-supplier-zhejiang-xizi-paves-way-ipo-amid-china-aviation-boom",
    "k": "C919 제트기 공급업체 저장성 시지, 중국 항공 산업 호황 속 IPO 준비"
-  },
-  {
-   "s": "Economic Times",
-   "t": "India, Russia plan to move beyond trade to factories",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-and-russia-plan-joint-factories-and-ai-technology-push-beyond-61-billion-trade/articleshow/136839878.cms",
-   "k": "인도와 러시아, 무역을 넘어 공장 설립까지 계획"
   }
  ],
  "metals": [
   {
-   "s": "CNBC",
-   "t": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54amNMa0poY1ZabTBKcnkxQVlFOUJkdzhPdFdRMHNZVlp5bUE1SjhpSGZONzYyUjN1QkxGcWJzYWdSWXh5X2dwS2owYWVyV2ZlNmFRQUpud1JZQjN5MURxS241aVRrbXY3X1HSAW9BVV95cUxPc21vOGVDMXdDSDNoVnlhSGpIZk1jRWZOajAwV0tiZUlsS05yZVpCZHNoREVQSnc5bDZOclJOTWJqU1VqZXZyeG40dEhrcjUzdThUVFhuM3dIaDJBY1hhZGp2d253Zk5EVlJtQ0t1Yk0?oc=5",
-   "k": "2027년 구리 가격 전망: 금속 시장의 AI 관련 거래 랠리가 둔화될 수 있을까요?",
-   "d": "2026-12-18"
+   "s": "Reuters",
+   "t": "Canada slaps tariff on some imports containing Russian steel, aluminum",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19wbDczeVNMeFRBWjBkQmRSMlNsNDRNN0tnTVVEWmdaeDlIcWVrVjVCcHJZV1N4bzhNVkoweG8zcnNMMlMyWlNPVUloR0gxTmROVHhyNk9KTU1pZzdZVDV3SWFaV1ZzeFo5T1FGTkpUVTVfMGFleVZnQUdJaVdTTG5RVGZXeEg5RHRZVUpiQURab1BUTTZOSDE0X09iOUd1X05HbkIzZTJRU2hEVmF3bTd6TUVHSXU3VEJQdWNldw?oc=5",
+   "k": "캐나다, 러시아산 철강 및 알루미늄이 포함된 일부 수입품에 관세 부과",
+   "d": "2026-12-19"
+  },
+  {
+   "s": "Breakingthenews.net",
+   "t": "Canada sets 25% tariff on Russian-origin steel, aluminum",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWVPVTkwR2R1TnRBM2s1dDNMZU1KbmVJWFlsN3JTbFlWak1wSDVNN3dZN3BaYWlfaEZkV0JPTVRFN09qYk40dy11eWJMZ1E1SDhZX0JIMHN4cjJCUHNCdkNkUEVGM01KenlMVTdzSE40QUIyc1VSbmpCWGlueVYxWmFoRUlWekNTbW83aXFWNmNjeVRuQUl3cUlERlRpNnpJ?oc=5",
+   "k": "캐나다, 러시아산 철강 및 알루미늄에 25% 관세 부과",
+   "d": "2026-12-19"
+  },
+  {
+   "s": "CRU Group",
+   "t": "Investigating copper, aluminium and zinc market volatility",
+   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZnRfa3E2QWNVLXRidXpWTFVtbHpmR0xNc0Rqd0xsWU9iY1drWUFnZmgwUEdtOGtfMEozcVFhbUdSeU9zUk9pWFFKSFI4SXFwMkFHRXNYUmIzUUJLb2NXN2RmTms5MDJiMTV0S2p0VFlDZUlFWHI5R01Ec2Zxd2ZqeUcwNmhoRXJFMmpLSnNTOS1WdDVrV3VBYUtKYnI0c1lscWJxMWoxRlJGbThrcmZmMmx5Q2F0N1VFamlPQmJZR2ZTSXhFVElZSFg1bV9VYk16aVU4U2phdDB2QQ?oc=5",
+   "k": "구리, 알루미늄, 아연 시장 변동성 조사",
+   "d": "2026-12-19"
+  },
+  {
+   "s": "Newsquawk",
+   "t": "Canada working toward expansion of steel and aluminium tariffs",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2ZhVGl5NXFHekQ4WHdsdmVMNUpibHRfVG9hTFRicnlKc3hyaF9Kazh4TnBWVXVwY1otclZ5UGw4SHpPYmlhZ3NNZzBlVFkxNzFDU3NHelgzT3RNWmJEVzVUY1VQMjQ4RkRyR0ZNV0dvcjhGTkI5eVU1NlhyU056MUFMNHFmT0x3N1NENDAxMjFTNUpKMS1lQ010d1owYUk?oc=5",
+   "k": "캐나다, 철강 및 알루미늄 관세 확대 추진",
+   "d": "2026-12-19"
+  },
+  {
+   "s": "Mining.com.au",
+   "t": "Copper price set for uncertain 2027 after AI-fuelled round trip",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHBwR2V6ZVZ6OGVITEVHNFkya2NvR09WeWZmb2hoOXBMV2JROFRPRURNSmxSSFFMUkZUSktDVkg4Z0NWRFZ3TFFBMzd0VmUtX2FDSEIzSlFLWUNDS0c5M3QyVVhwc0F4eUx6cFNDMkMtZEVHWXJKbldEcFdMaHhnMVJCWW1PYk4xSWNvVGFXbw?oc=5",
+   "k": "AI에 힘입은 급등락 후 2027년 불확실한 구리 가격 전망",
+   "d": "2026-12-19"
   },
   {
    "s": "Materials Recycling World",
    "t": "EU expands list of eligible non-OECD markets for scrap metal exports",
    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYWJHZW1CRXc1bGhlRGxJQWZIZjZQZk1SVkZpZ0lHeW95QmowZjhyRV9lYnpvZjQ2bDBsb0xOc0lmZlNReXhqUXdWTEZpNDJ1WEpKcUh2Zk5fOWxyZENrU3JaMnZja2hWbjdxemFfYVlYdlJqQWxxeG9iX0JQWXJxelBzeFRsZE4wakt5TVJ6RDQ?oc=5",
    "k": "EU, 고철 수출 대상 OECD 비가입국 시장 목록 확대",
-   "d": "2026-12-18"
-  },
-  {
-   "s": "Finimize",
-   "t": "Copper’s AI Trade Is Fading, And 2027 Looks Wide Open",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRGprOHZZMk8zSGtSenNUdjlBYWpMcnVsWmxlQ3hjM2ptejg3dnZsQ3MycXBGYXhPX0NNU3hhYmRoTVNpUWFSZXpFRXVzSk1SbzlyNHc3OGw3bms1SUg3aktLTlhKcXJDVmpWeDhPTVVUOWZ0dmJJUFQ5eGtJRkZqYlRMOXVqX0k?oc=5",
-   "k": "구리 가격 상승세가 꺾이고 있으며, 2027년 전망은 불확실합니다.",
-   "d": "2026-12-18"
-  },
-  {
-   "s": "TradingView",
-   "t": "JP Morgan upgrades Southern Copper to Neutral from Underweight, sets price target at $151",
-   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV2I3Y2JROC1xOC1iY3BlbkJHSUZ3MG5wZkJyaXBQel9yRHFhZkt3Y0s2QUdBbEt3NHB1eHZ0d1JBM0FqR1JURzZxUTVJcUcySHVUQ0lHamR4eVhqU2tlRXZ3V2xDczNoMlRYQnExY0hFcUJ0ZmhndlZ2b05SNFgzRmxDbVBDMlFnVGhOUlVhUTZEV3V2WmJidDNsc2o5em9kbFlkLVZiV1k1QjJCNXJmblpJSVVlZVhJeWE1S0c3UEszZ190bU1MYzQwbnpOUDZRQ3hrR29FUUY1Qy0tRXRjclA3SQ?oc=5",
-   "k": "JP Morgan, Southern Copper의 투자 의견을 '비중 축소'에서 '중립'으로 상향 조정하고 목표 주가를 151달러로 설정",
    "d": "2026-12-18"
   },
   {
@@ -183,17 +197,10 @@
    "d": "2026-12-18"
   },
   {
-   "s": "Financial Times",
-   "t": "Historic aluminium squeeze on the LME drives up costs for manufacturers",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWdXS1hQSWF4RlVHYTQ1MktnWnpyMS1mRFFheE1GSS1wMlc5WVhFSHU2UHF3Sm1ES2xHTjZHeHFtWU9oUmhOMnY4eWNXNGdfbmhGLVlBdmVsRTNBaVpkN1VLNDd5M0oya0lvMTI4NUdOZUFiWlJXdWY3cEQtd0h1ZmZYbjQ?oc=5",
-   "k": "LME의 사상 초유의 알루미늄 공급 부족으로 제조업체 비용 상승",
-   "d": "2026-12-18"
-  },
-  {
-   "s": "www.marketscreener.com",
-   "t": "BRO: Static price chart | Arizona Standard Copper Inc. | CA04058A1003",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN3Z5dUVJS1JaaFJrUXpFQ2NNczRyZUNnbkdjNWF0Ujdnb2tfazVEZndrRGlQdlBLRTNCbDl5ZGY5aEpiRklIYzRUcV9uNGlBdGdvclpzLVBoY2RGX0tPY1hQUVVQR1AwQVVzeDJ0M1hVOHRvQTNCNk52c3MzdmxHVWIxYWxSd2I1YlBOektibi1yazF1QV9lV09DWG5rMlMy?oc=5",
-   "k": "BRO: 정적 가격 차트 | Arizona Standard Copper Inc. | CA04058A1003",
+   "s": "Shanghai Metals Market",
+   "t": "SMM Aluminum Flash News | Kyrgyzstan Approves Six-Month Aluminum Scrap Export Ban",
+   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYjRKZ0tnV2tFUWJvU1Q4anJpVDdHazBreG5nZG1Sa2tHMElBRVA2UnNjbWowbmxmTzduQ01FYS03R1g2VDlCaW4xcFE3eFg4bHhUUVZLWWlYVDdWdFg2YmVTYThJRjU2S2xlOVFJczU1amVfLUwtaGRzRENpN3dlZkc0ei1ZbjNCSmRDb2tLZDMwM2V0U2VHbkZlQ0lJVHJ3VWdIdzY5TzdiWUNIWmlHOXJmZktyNDJYaHRlUXlmMGJxb3dHdk9vbHNlWk5Ia05uYnZSd2NGYWNIa0oxNzRCanVwSndHeW5HelE?oc=5",
+   "k": "SMM 알루미늄 플래시 뉴스 | 키르기스스탄, 6개월간 알루미늄 스크랩 수출 금지 승인",
    "d": "2026-12-18"
   },
   {
@@ -201,13 +208,6 @@
    "t": "Italy faces calls to investigate Israeli scrap metal imports over possible Gaza human remains",
    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeUhoXzNoVDNkOVY3akFnQU5KUzBFcDV4MllaVU1fOXRSelhfTUN2d3dWcWo4R08ySndybXBJM3FPb2t5aXlvendJWlkybDZYLWRDUEJFc1kwOVNqRVAxYm00cFVtYVUxQWZMc21xMXdjUWpxdGpqWUJPclFXLVNQc0dzbm9nWm4yMEk5MmVGVi1xUF96REpvX2laQXQzX0w0VWVMUzIwd2R1Z25aUFhmd0hHR2VsY2x1dUZWMFJnSDRjODRoY3lqUWR4X1VoVmhwVmtZ0gHYAUFVX3lxTE5DZ3Mwakotd2JFak9EWTc3bGZ2bl9HdDJwMGRQaEVVb3BMQjAtaURmWHJ1LXFwUUpZemtESmk1Ym53emNfSk95TWRhUnFQRFlSUVFndTZHRThBaW5FMk1UNFpOUnFGbVFKU3VGRG1oUFY5LTBKVXhNMjNSTWtjdGJ4UkV4c2Z4M1I0SGdLbUpKTzhWMVBwVjBlUnVTd01FMEM0akhBTHNVRVdjVjgwRTdJU2V1V2hWZFdTclU2TFFRWDVGRDFLMWRUZERwdWZNYmQwOUtabFk2OA?oc=5",
    "k": "이탈리아, 가자지구 유해 가능성으로 이스라엘 고철 수입 조사 요구에 직면",
-   "d": "2026-12-18"
-  },
-  {
-   "s": "FlipItMoney",
-   "t": "Motilal forecasts 42% upside in this cable stock despite copper price dip",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUjFFaXlOd3pUcVFvbXlIU1RERDhlRUtnRk5lanYzUWRRbmNobE1HODE2dzE1RWlSRnFUcWdreEJsZTEtZVV6TVk5d09rWHBONVJhY3VQY2ZoMzFLU1hxZUVJRThGM1FLWFJSaUU4cVJNYl8yNXRJQ2xzMm9NcFpUYUNfLWpqa19aZnRyeVZ6UkxTMy1QVWo3SE1kNnhxYXF2?oc=5",
-   "k": "모틸랄, 구리 가격 하락에도 불구하고 이 케이블 주식의 42% 상승을 전망",
    "d": "2026-12-18"
   },
   {
