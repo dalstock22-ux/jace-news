@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:29+09:00",
+ "updated": "2026-12-18T09:59+09:00",
  "items": [
   {
    "s": "BBC",
@@ -16,13 +16,8 @@
   {
    "s": "Guardian",
    "t": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-   "u": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
-  },
-  {
-   "s": "MarketWatch",
-   "t": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-   "u": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-   "k": "AI 붐으로 인해 미국 주요 수입품의 가격이 사상 최고 속도로 상승하고 있습니다."
+   "u": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+   "k": "미국 상무부 장관, 중국 내 엔비디아 칩 관련 양당의 격렬한 질타에 직면"
   },
   {
    "s": "DW",
@@ -32,30 +27,33 @@
   },
   {
    "s": "Straits Times",
-   "t": "Most Japanese firms with regional HQs in S’pore keep headcount despite Chinese competition: Survey",
-   "u": "https://www.straitstimes.com/business/japanese-firms-with-regional-hqs-in-spore-keep-headcount-despite-chinese-competition-survey",
-   "k": "싱가포르에 지역 본사를 둔 일본 기업 대부분, 중국의 경쟁에도 불구하고 직원 수 유지: 설문조사"
+   "t": "Micron flags pressure on chip demand from export controls, China weakness",
+   "u": "https://www.straitstimes.com/business/micron-flags-pressure-on-chip-demand-from-export-controls-china-weakness",
+   "k": "마이크론, 수출 통제 및 중국 경기 부진으로 인한 칩 수요 압박 경고"
   },
   {
    "s": "Yonhap",
-   "t": "Foreigners offload Korean stocks for 3rd month in Nov.",
-   "u": "https://en.yna.co.kr/view/AEN20261217006400320"
+   "t": "S. Korea completes deployment of new wheeled CBRN reconnaissance vehicle",
+   "u": "https://en.yna.co.kr/view/AEN20261218002800315",
+   "k": "한국, 신형 CBRN(화생방) 정찰 차량 배치 완료"
   },
   {
    "s": "Korea Herald",
-   "t": "[Lee Byung-jong] Hard look at Korea's soft power",
-   "u": "https://www.koreaherald.com/article/10973100"
+   "t": "S. Korea to launch consultative group to neutralize hackers, raise penalties for cyberattacks",
+   "u": "https://www.koreaherald.com/article/10973650",
+   "k": "한국, 해커 대응 및 사이버 공격에 대한 처벌 강화 논의를 위한 협의체 출범 예정"
   },
   {
    "s": "SCMP",
-   "t": "China’s Geely Holding explores 2 Volvo factory deals to widen global footprint",
-   "u": "https://www.scmp.com/business/china-business/article/3378416/chinas-geely-holding-explores-two-volvo-factory-deals-widen-global-footprint",
-   "k": "중국의 지리 홀딩, 글로벌 입지 확대를 위해 볼보 공장 2곳 인수 검토"
+   "t": "C919 jet supplier Zhejiang Xizi paves way for IPO amid China aviation boom",
+   "u": "https://www.scmp.com/business/china-business/article/3378537/c919-jet-supplier-zhejiang-xizi-paves-way-ipo-amid-china-aviation-boom",
+   "k": "C919 제트기 공급업체 저장성 시지, 중국 항공 산업 호황 속 IPO 준비"
   },
   {
    "s": "Economic Times",
    "t": "LPG imports at new high in November",
-   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/lpg-imports-at-new-high-in-november-since-start-of-iran-war-in-february/articleshow/136831477.cms"
+   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/lpg-imports-at-new-high-in-november-since-start-of-iran-war-in-february/articleshow/136831477.cms",
+   "k": "11월 LPG 수입, 사상 최고치 경신"
   },
   {
    "s": "BBC",
@@ -77,31 +75,33 @@
   },
   {
    "s": "Straits Times",
-   "t": "Korean Air’s Asiana merger positions South Korea to compete for global aviation dominance",
-   "u": "https://www.straitstimes.com/business/korean-airs-asiana-merger-positions-south-korea-to-compete-for-global-aviation-dominance",
-   "k": "대한항공의 아시아나항공 인수합병으로 한국이 글로벌 항공업계 주도권 경쟁에 뛰어들게 되었습니다."
+   "t": "Japan's core consumer inflation jumps in November",
+   "u": "https://www.straitstimes.com/business/japans-core-consumer-inflation-jumps-in-november",
+   "k": "일본의 핵심 소비자 물가 상승률, 11월 급등"
   },
   {
    "s": "Yonhap",
-   "t": "U.N. chief says N. Korea spared when compared with Iran in nonproliferation, cites 'double standards'",
-   "u": "https://en.yna.co.kr/view/AEN20261218000400315"
+   "t": "S. Korea's Lee visits Peruvian naval base, pledges support for joint submarine construction",
+   "u": "https://en.yna.co.kr/view/AEN20261218002151315",
+   "k": "이재명 경기지사, 페루 해군 기지 방문해 공동 잠수함 건조 지원 약속"
   },
   {
    "s": "Korea Herald",
-   "t": "At year-end awards, foreign creators reflect on building a life in Korea",
-   "u": "https://www.koreaherald.com/article/10973303",
-   "k": "연말 시상식에서 외국인 크리에이터들이 한국에서 삶을 꾸려가는 것에 대해 이야기합니다."
+   "t": "US should rule out sanctions exemptions for NK economic zones amid forced labor practices",
+   "u": "https://www.koreaherald.com/article/10973623",
+   "k": "미국은 강제 노동 관행이 있는 북한 경제 구역에 대한 제재 면제를 배제해야 한다"
   },
   {
    "s": "SCMP",
-   "t": "AI drives office demand in China’s tech hubs – but only in certain districts",
-   "u": "https://www.scmp.com/business/article/3378415/ai-drives-office-demand-chinas-tech-hubs-only-certain-districts",
-   "k": "AI가 중국의 테크 허브에서 사무실 수요를 견인하고 있지만, 이는 특정 지역에만 해당됩니다."
+   "t": "Bessent renews push to cut US pharmaceutical reliance on China despite industry pushback",
+   "u": "https://www.scmp.com/business/china-business/article/3378511/bessent-renews-push-cut-us-pharmaceutical-reliance-china-despite-industry-pushback",
+   "k": "베센트, 업계의 반발에도 불구하고 중국에 대한 미국 제약 산업의 의존도를 낮추기 위한 노력 재개"
   },
   {
    "s": "Economic Times",
    "t": "Trade deals are in place; real test begins now",
-   "u": "https://economictimes.indiatimes.com/opinion/et-commentary/trade-deals-have-opened-the-door-indian-industry-must-now-walk-through-it/articleshow/136829690.cms"
+   "u": "https://economictimes.indiatimes.com/opinion/et-commentary/trade-deals-have-opened-the-door-indian-industry-must-now-walk-through-it/articleshow/136829690.cms",
+   "k": "무역 협정이 체결되었으며, 이제 실제 시험이 시작됩니다."
   },
   {
    "s": "BBC",
@@ -117,33 +117,55 @@
   },
   {
    "s": "Straits Times",
-   "t": "China’s welfare crackdown risks squeezing the consumers it needs",
-   "u": "https://www.straitstimes.com/business/chinas-welfare-crackdown-risks-squeezing-the-consumers-it-needs",
-   "k": "중국의 복지 단속, 필요한 소비자를 위축시킬 위험이 있다"
-  },
-  {
-   "s": "Yonhap",
-   "t": "(3rd LD) S. Korea, Peru agree to strengthen cooperation in shipbuilding, critical minerals",
-   "u": "https://en.yna.co.kr/view/AEN20261218000253315"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "“Admit you worked for a failed airline”: Korean Air employees mock former Asiana staff",
-   "u": "https://www.koreaherald.com/article/10973127",
-   "k": "\"실패한 항공사에서 일했다고 인정하세요\": 대한항공 직원들이 전 아시아나 직원들을 조롱하다"
+   "t": "Nvidia shares jump as Lutnick defends China chip controls",
+   "u": "https://www.straitstimes.com/business/nvidia-shares-jump-as-lutnick-defends-china-chip-controls",
+   "k": "럿닉 장관이 중국 반도체 규제를 옹호하자 엔비디아 주가가 급등했습니다."
   },
   {
    "s": "SCMP",
-   "t": "Bridgewater’s flagship China fund may post first annual loss amid stock rout",
-   "u": "https://www.scmp.com/business/china-business/article/3378398/bridgewaters-flagship-china-fund-may-post-first-annual-loss-amid-stock-rout",
-   "k": "브리지워터의 대표 중국 펀드, 주가 폭락으로 첫 연간 손실 기록할 듯"
+   "t": "China’s Geely Holding explores 2 Volvo factory deals to widen global footprint",
+   "u": "https://www.scmp.com/business/china-business/article/3378416/chinas-geely-holding-explores-two-volvo-factory-deals-widen-global-footprint",
+   "k": "중국의 지리 홀딩, 글로벌 입지 확대를 위해 볼보 공장 2곳 인수 검토"
+  },
+  {
+   "s": "Economic Times",
+   "t": "'India may import up to 3 million tonnes of sugar'",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-may-import-up-to-3-million-tonnes-of-sugar-as-output-falls-short-of-demand-prices-may-ease-food-secretary/articleshow/136821698.cms",
+   "k": "'인도, 최대 300만 톤의 설탕 수입 가능'"
+  },
+  {
+   "s": "BBC",
+   "t": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+   "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
+   "k": "연료 가격 하락이 식료품 가격 상승을 상쇄하면서 영국 물가상승률이 안정세를 유지하다"
+  },
+  {
+   "s": "DW",
+   "t": "EVs are booming in Europe, but German carmakers are falling behind",
+   "u": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-bus-2091-rdf",
+   "k": "유럽에서 전기차 인기가 급증하고 있지만, 독일 자동차 제조업체들은 뒤처지고 있습니다."
   }
  ],
  "metals": [
   {
+   "s": "PCMag",
+   "t": "Verizon: No Price Increase for 2 Years for Those Losing Copper Landlines",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZkRPMGNBUHR1TmtkWlUyUzRCYWFlVFpaV2dHTURSNzBTLXNoSnZSZy1IcDRnS2hTeU5XbU8zczhvby1XUEZ2aTdTWlBvQTFhQlNMY1dCSnB6Qk9peEdJXzRGWTZKZjVyay00NXBBbDllSi1nUjZzckZRbGdqZFd3VEdXTld2SDczWUlNem1wSVc0X0c1dmNXUW5yZTdvTlU?oc=5",
+   "k": "Verizon: 구리선 유선전화를 이용할 수 없게 되는 고객에 대해 2년간 요금 인상 없음",
+   "d": "2026-12-18"
+  },
+  {
+   "s": "Mining.com",
+   "t": "Copper price surges back above $12,000 as short sellers retreat",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTFdaTl9RTGFXZnpkUHpiVmpjcEFnakFON3BQVHhLU1FsLUktemhrV1YyUE1FV0VkQ29laVZ0a296YXZycVdISk1DQml3TUVqWmVNM2hkSDRMU1I0RFFoLVRZZTlKLVk2ckVtSVhQZ0tmc3NLRlFRc2dibFYwY2pqaEQxVFpNcXJIeUU0LWp3?oc=5",
+   "k": "공매도자들이 물러나면서 구리 가격이 다시 12,000달러를 상회함",
+   "d": "2026-12-18"
+  },
+  {
    "s": "Mitchell Now",
    "t": "Construction Costs Surge 11.5% Nationwide as Fuel and Metal Prices Remain High",
    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOODFodzFwWXlRcXBReXd0OGVNZFQ1Y3JVUGRmRlFCZzJVZVQ0aktYRTRYZ3UxVGdtT3hwOGJWX3BFOVJWUUxwSHJBNUlEQlMwa3pNMGxkWVJyNnhtdTVvQ0tMeVJhMzBGZ1VuNkhzTzdQelE1bWpjMFNwcUFpdmlySmx6WHdVbmQ1ZzdqdjVUVU4?oc=5",
+   "k": "연료 및 금속 가격이 여전히 높은 수준을 유지하면서 전국적으로 건설 비용이 11.5% 급등",
    "d": "2026-12-18"
   },
   {
@@ -154,39 +176,24 @@
    "d": "2026-12-18"
   },
   {
+   "s": "PrimeXBT",
+   "t": "Copper Rebounds From One-Year Low as Supply Disruptions Tighten Stocks",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ0pjLS1TRUdMMGtlZ2VBTHZBdUhCT1ZnbmF6WGJFb1FkWlVDVURRTVphS0kzVkRrOVYxamFfbnZiWEktRWlNM0V4SC1lWFZsWVZKQWhuN0p6RFkxU3RLTGxfekJXMVJXN201V3Mta2lxZ00yLTNRUkxaXzRfRnlkajBJSUhIaFZlUU1TSmNhUy1XeVJrV0g5UkpuLUFLUQ?oc=5",
+   "k": "공급 차질로 재고가 감소하면서 1년 만에 최저치를 기록했던 구리 가격이 반등했습니다.",
+   "d": "2026-12-18"
+  },
+  {
    "s": "Investing.com",
    "t": "Copper rebounds from one-year low on supply fears",
    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQmRUSFhmNlA4Y1YzVVBCM19BSFNRQ0REX1dmSGk1SUZoUGpDLWxBV2owRC1tN1hROGhWbTVKUUlvRW1oZkNCZ0FnUFpZZ0w0UzRndV9DdTFMb2lEZGpYNVRqMW9jcHJraFRieVQwQUNuVGlkTkM2c1JsR2c1ckt4U1kyODg0RVNSWGVrWTh2QW0yVzVkclF1cUMwNmZTSy1RUE9hbk92UjRPdFNzWHc?oc=5",
-   "d": "2026-12-18"
-  },
-  {
-   "s": "Bloomberg.com",
-   "t": "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGxBYWVMMXZDX3FGOFRheDFJRnZaZEdRRDZZTGNJb1hlRFlzTzdDZDhpdm5EUE1VTEVONzViaWJraThYLXRuVzQ3M1diMHY0eWJ3ZGVSdlZpcmRBS0lianF6aXpnX2hzS2RSb3hzMjAtVDB1M3FpUllKSVRsS3pUVlFaQnY1VGNrWmRBZi15QVNEeTZBZEJpYUYtRHp2cVVwUFVnZTNzZkRMdlVFLU4wS3lDdw?oc=5",
-   "d": "2026-12-18"
-  },
-  {
-   "s": "Mining.com",
-   "t": "Copper price surges back above $12,000 as short sellers retreat",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTFdaTl9RTGFXZnpkUHpiVmpjcEFnakFON3BQVHhLU1FsLUktemhrV1YyUE1FV0VkQ29laVZ0a296YXZycVdISk1DQml3TUVqWmVNM2hkSDRMU1I0RFFoLVRZZTlKLVk2ckVtSVhQZ0tmc3NLRlFRc2dibFYwY2pqaEQxVFpNcXJIeUU0LWp3?oc=5",
-   "d": "2026-12-18"
-  },
-  {
-   "s": "AL Circle",
-   "t": "Alcoa’s PORTLAND aluminium brand gains a new LME listed Shape",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTEJVUTk1NDlfT25KQnNlTXdsS29abE50SzR1YXAzMmltc1VlMG5OZHE4WGx5TG85dkZkWlVidEFlaF9kQ1h4S2xlNWd1bVpMRUpMOFVsS1NITDZHREdtZ0NsVGRzelVQazdrLUlVelU1RG5VeUpua05qSkZCOEFYSnBpaDdsbHFpLXR5RWtVRnJFY25QX0p0d3AwOEhzQQ?oc=5",
-   "d": "2026-12-18"
-  },
-  {
-   "s": "Mining.com",
-   "t": "Ivanhoe shares rebound with copper price despite Congo order to scrap Kamoa-Kakula tender",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOek9HbjZacjN1MkcyZHdvTkFSamtLVFp0anZTX2V0QjRKTEZrMWFqOFQ3blZyWVJybEoyQnU1b1FQNkZSVFUxLTU1Ry1xRWdwT1pmR2x4WE1Md0xNQkRaQWZhZ05zeTk5Zng4YVczcnBjUzlNQ2s1a0lYYmNURFdSVzZGbDdna3BJRWs1QjJoYmIwY3ZORDk4NlpLNkRnUUxLaGhRdUM3aDBuXzROLXQ1SVhBWQ?oc=5",
+   "k": "공급 우려로 1년 만에 최저치에서 반등한 구리 가격",
    "d": "2026-12-18"
   },
   {
    "s": "The Chartered Institute of Export & Inte",
    "t": "The Day in Trade: Burnham unveils ‘new direction for Britain’, EU and UK close to steel tariffs deal and CPTPP concerns over SPS agreement - The Chartered Insti",
    "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQmdiQXNhNVljZk11c0RLSkdiaEU4TXFwSUZEdVBQa0FJMWFKZUE2akh6eExXRmVRcmJUU0pZSlQ2UThZUXBHTDlhY3hBRDIxM2JfLWpGQ0xIRVVKOHFoR1NlY0xHdWJkMmI2ZWdHM3NyVzdDTS1ZQ2QzLVV3ZHRlSkIwdGRMeERldGhSTGRWRlpYSWducjlRX3pvSGxOa2VfVnhFb0hqVFc3RGpvcVJ0cXdyamh6bDg2SThDekU1aEhEMjQwS1JudlpYYnRhS2RZUTlkZlQ1QjFkR1JoTkVFX1ppM1FCbEhQQV9FUzllYXlzUHVZbWZhM1pEN3JOdmtkenBLaGN3d29jLWUtOWc?oc=5",
+   "k": "무역 동향: 버넘 장관, '영국의 새로운 방향' 발표, EU와 영국, 철강 관세 협상 타결 임박, CPTPP, SPS 협정에 대한 우려 - 영국 공인 무역연구소(The Chartered Institute)",
    "d": "2026-12-17"
   },
   {
@@ -201,6 +208,13 @@
    "t": "India Keeps Access to EU Aluminium Scrap Under New Waste Export Rules",
    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wMlFZcWxGOVhhVGVyV0xwTmZGNUNNMklJQ19nbTR3cGlZSU1XS3gySGFTdzFLQ0RCQnBlVjdWdFBMNEpjWjNxNkpIcmZkZFRHVmFNWE4wYWlxZEdOTE5hWlF3TUNiV3lka1prTUdvZ2dBTkJYcWpj?oc=5",
    "k": "인도, 새로운 폐기물 수출 규정에도 불구하고 EU 알루미늄 스크랩에 대한 접근권 유지",
+   "d": "2026-12-17"
+  },
+  {
+   "s": "chinadailyhk",
+   "t": "EU, UK aim to strike deal on steel tariffs by year-end",
+   "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGNWRaZ1h6STd1ZFpVSEJJMlZjSXVNUWNwMmVPUTlCUXBTT3dNdWVkclBtR290ZmUyeTl4djd3bTRRTDBlbEJxMnhQdEM1RmZzSGlDWWxoUUM?oc=5",
+   "k": "EU, 영국, 연말까지 철강 관세 협상 타결 목표",
    "d": "2026-12-17"
   }
  ]
