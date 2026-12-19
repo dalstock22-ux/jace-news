@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:37+09:00",
+ "updated": "2026-12-20T03:49+09:00",
  "items": [
   {
    "s": "BBC",
@@ -57,15 +57,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Dalai Lama link puts Dune in a bind in China",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/china-cancels-dune-part-three-previews-over-reported-dalai-lama-costume-link/articleshow/136869376.cms",
-   "k": "달라이 라마와의 연관성으로 인해 중국에서 '듄'이 곤경에 처하다"
-  },
-  {
-   "s": "BBC",
-   "t": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-   "u": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko",
-   "k": "미국 의회, 2042년까지 중국산 차량 판매 금지안 가결"
+   "t": "India's export ambitions to meet Europe's realities",
+   "u": "https://economictimes.indiatimes.com/small-biz/trade/exports/insights/india-eu-fta-export-ambitions-meet-europes-carbon-and-compliance-realities/articleshow/136841468.cms",
+   "k": "유럽의 현실에 부응하는 인도의 수출 야망"
   },
   {
    "s": "CNBC",
@@ -110,22 +104,10 @@
    "k": "에버그란데부터 어자일(Agile)까지, PAG는 위기에 처한 부동산 부문에서 금맥을 찾기 위해 심도 있게 조사합니다."
   },
   {
-   "s": "Economic Times",
-   "t": "2 Indian firms, 3 officials caught in US Iran sanctions",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms",
-   "k": "미국, 이란 제재로 인도 기업 2곳과 공무원 3명 적발"
-  },
-  {
    "s": "CNBC",
    "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
    "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 가하고 있다고 경고"
-  },
-  {
-   "s": "MarketWatch",
-   "t": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-   "u": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-   "k": "BofA에 따르면, 사이버 보안 주식이 거의 모든 시나리오에서 승리하도록 설계된 ‘반(反) AI 거래’인 이유"
   },
   {
    "s": "DW",
@@ -144,15 +126,68 @@
    "t": "Lee asks for U.S. cooperation on nuclear-powered submarines, nuclear energy issues",
    "u": "https://en.yna.co.kr/view/AEN20261219000655315",
    "k": "이재명, 핵추진 잠수함 및 원자력 에너지 문제에 대한 미국의 협조 요청"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "Embrace the cold: Ways to make the most of Korea's winter",
+   "u": "https://www.koreaherald.com/article/10972751",
+   "k": "추위를 즐기는 법: 한국의 겨울을 최대한 즐기는 방법"
+  },
+  {
+   "s": "SCMP",
+   "t": "A star is born? Pop Mart’s Twinkle Twinkle chases Labubu’s success with China gala role",
+   "u": "https://www.scmp.com/business/china-business/article/3378647/star-born-pop-marts-twinkle-twinkle-chases-labubus-success-china-gala-role",
+   "k": "스타의 탄생? Pop Mart의 Twinkle Twinkle, 중국 갈라 공연 출연으로 Labubu의 성공을 뒤쫓다"
+  },
+  {
+   "s": "DW",
+   "t": "EVs are booming in Europe, but German carmakers are falling behind",
+   "u": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-bus-2091-rdf",
+   "k": "유럽에서 전기차 인기가 급증하고 있지만, 독일 자동차 제조업체들은 뒤처지고 있습니다."
   }
  ],
  "metals": [
   {
-   "s": "Bloomberg",
-   "t": "Anglo Faces Copper-Mine Shutdown After Fresh Spill in Chile",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObC1lOGFJX19vLWxiT05KVWZrTkF5bUF2N0U3eWNNNi13NHJQT1liNnJzemlVSzg5dWh5MHE1d0VQRENSeW41aFhuOEIyZk1zWVJfNVhNb1FiZjRwZURvd1REcTJSM0g2Y1o3Z2V0V3FieGRHMVl3N010MzctZUU5dzFId1gyMEN5WTZoVlBqTS1CQXRPTWRDTnlQNXQtSVQyd3g1d2FkQW9zYjFBWktn?oc=5",
-   "k": "칠레에서 새로운 유출 사고가 발생한 후 Anglo가 구리 광산 가동 중단에 직면하다",
-   "d": "2026-12-19"
+   "s": "Around Prague",
+   "t": "Metal Recycling Emits Nearly as Much Greenhouse Gas as Japan, Nature Study Finds",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcG8ycmNSX0lld0lKdzkteE1yVExOaDdiUlB4OVRkaF84RmJjTEJBTGJEM2NNWkYwVXF4QVRTNlhNLWJ0WUtORGVrUWtDcVdOdXg1ay0wZ0thN2h2bFBTaFdDU1BpYThRNUJyZWZZa3ltdnZHN1VqcFlpTVpiYzVKT2NBOXpFQVRFVk9pbVdsQXlvTVI1ZW5RSVN3eE1MeFd1WGJXVXVLbVpGQm1MM2Y2a0hKUDhLU1BjOWFz?oc=5",
+   "k": "네이처 연구에 따르면 금속 재활용으로 배출되는 온실가스량이 일본의 배출량과 거의 맞먹는 것으로 나타났습니다.",
+   "d": "2026-12-20"
+  },
+  {
+   "s": "AL Circle",
+   "t": "Canada expands 25% aluminium tariff to non-US goods with Russian inputs",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGhaUEJpek5nWFBIQWVXbHR4ZEJMYVVRcUFkcnN0OGVwakdNWTd6c3dOcC1lMUZOZVRyemZSWlRKNzNnbVFSNldQTTUyNWZGd1c0UkJjYlZZX0ExRTU3a0ZOU0lxRTg5eF9ZQlBoU0doaDloQk5MMUFuUC14RlBWSjFOUWMyaTJ3ZndkVXpJMWU1aDAtZGgxYjVoeWprSDUtNFE1djRHQmtJbWM?oc=5",
+   "k": "캐나다, 러시아산 원자재를 사용한 비미국산 제품에 대한 알루미늄 관세 25%로 확대",
+   "d": "2026-12-20"
+  },
+  {
+   "s": "GuruFocus",
+   "t": "(NGLOY) Chile Halts Anglo American Copper Mine for 10 Days",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOFFiUUo5NUROc0FDWEJhUjRQc3BtOGpWMFVDSFlveklyM0NrN29LU182ZnpGVzU0T2lGVXQ4VTBfYTRBcjIyUkMzbGZjaXhuY2V3Ym50SUItQzAzbjNVOTM4SVV3bGZiQklRXzlqZ21uakxQN1RyS24teTloelFrSFRtamstcHdULVM3RkYyX05CTWozWmNSLWFqQQ?oc=5",
+   "k": "(NGLOY) 칠레, 앵글로 아메리칸 구리 광산 10일간 가동 중단",
+   "d": "2026-12-20"
+  },
+  {
+   "s": "MLQ.ai",
+   "t": "Global metal recycling emits 1.17B tons of CO2 a year, Nature study finds",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcjFwaV9ZY0F5dDJZQ0Z0NFlqaGhCcm1CX3hmZVIwLUE4OEo1MWJLb2o0cTNwaWlMMzhYb1ZzMGVDRVFZajNXRjVFUXgxbFAwMFM2RUx4aU5lcW1MLUlVNHFpWmJrTFV6SDBqU19BcnJCSm5pZUl1NVFjTGxiOUV5ek03Y3o1MTBxYUtzSFE1djZMNWcyN3hr?oc=5",
+   "k": "네이처 연구에 따르면 전 세계 금속 재활용으로 연간 11억 7천만 톤의 CO2가 배출되는 것으로 나타났습니다.",
+   "d": "2026-12-20"
+  },
+  {
+   "s": "UA.NEWS",
+   "t": "Metal recycling causes 1.17 billion tonnes of emissions annually — ScienceAlert",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaUxIcWJVN2Rmak84d0lDOEVmT08xUktDUl9PeDNGWkw5TjBYTTdSVzJGQ0szdDA1R3BvTWZMNUl5XzU2eThzODNDSTh2YUp1WjJjWFlENE1BVkhDM09QcHdpQkdReHR5NFQwOU5HZnFrdnFCT0lseU4xdkcyY3RtWktJWjlqckNYQU5QUXM3NW5VUTZpZGwyc1V0eUk3UkJCY1FhdnNuMWU4cnNSUFE?oc=5",
+   "k": "금속 재활용으로 연간 11억 7천만 톤의 배출 발생 — ScienceAlert",
+   "d": "2026-12-20"
+  },
+  {
+   "s": "ScienceAlert",
+   "t": "Metal Recycling Has a Staggering Carbon Footprint Almost as Big as Japan's, Global Study Finds",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ09hajR4SFdoUmNWTElSamJZS3VkQmVyNzh6NDJXX0ctR3R5QjNHak5XZ2Rva1pxRDdjbEl6amRsYURPSDBLYmdJUVFkVWxJVUhldWduNi15aEY4WThkamV4bUNtS3pldV9SaWY4SGl5WE15TjJWUklaaERVU2I1SGJMXzN0OGJPV3NOdXhLcklKd2FLLTVDUjRmMHVOUHpXallXZWlVVlhIbnpJTExGaVBXREZCRXlRNE9QbVBR?oc=5",
+   "k": "금속 재활용의 탄소 발자국이 일본의 탄소 발자국과 거의 비슷한 수준이라는 놀라운 사실이 글로벌 연구에서 밝혀졌습니다.",
+   "d": "2026-12-20"
   },
   {
    "s": "Kyiv Post",
@@ -181,41 +216,6 @@
    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX0xKaHA1MHFCbElEQUpEdUhVejd0R2hxTHRoRElqOG0xN3NiLWpYZFpaVGRWNmtRNG9SOV80WllRdlI2R3NOS3UxRkh4ZEJuWGk1MHd6T0NVSmZuSlBKc1I4OXl0Sm0xUG9LRXVucEtnSzFnM0l6TC10WWRneEJQQWxCaVp4SXl1R1UtQWlPYU9HbXpBS1lfYlNTSklfcXQ4d0pHWDdXQ0toNGhTby1JdzA1YlU2TkIzakdsVzFDNDN5Zw?oc=5",
    "k": "앵글로 아메리칸, 최대 1,380만 달러의 벌금 부과 가능성... 구리 생산량 및 비용 평가 대기 중",
    "d": "2026-12-19"
-  },
-  {
-   "s": "Robinhood",
-   "t": "Copper Price December 21 2026",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3dlWmw4eHJVYmY3ZVd4clk0aEpRT29vaWZDRDUxeFBIWXd0OVluRklKeFh1UXpHa2FZS2h4WWZMa3JWZC1rbkZhemdOQ1Rud3k5aWdkdHdsMGNFQWZjUTNMUlpQY0lxakppampYdXBnQ3BCY09JRHQwaHpOcFNUMHlLWlpHVkJwZHBVSDZ0dUZmcGhYZ0NreGpBWmpmcERBTTZaSmVB?oc=5",
-   "k": "2026년 12월 21일 구리 가격",
-   "d": "2026-12-19"
-  },
-  {
-   "s": "Materials Recycling World",
-   "t": "EU expands list of eligible non-OECD markets for scrap metal exports",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYWJHZW1CRXc1bGhlRGxJQWZIZjZQZk1SVkZpZ0lHeW95QmowZjhyRV9lYnpvZjQ2bDBsb0xOc0lmZlNReXhqUXdWTEZpNDJ1WEpKcUh2Zk5fOWxyZENrU3JaMnZja2hWbjdxemFfYVlYdlJqQWxxeG9iX0JQWXJxelBzeFRsZE4wakt5TVJ6RDQ?oc=5",
-   "k": "EU, 고철 수출 대상 OECD 비가입국 시장 목록 확대",
-   "d": "2026-12-18"
-  },
-  {
-   "s": "Yieh Corp.",
-   "t": "EU & UK aim for year-end deal on steel tariffs and quotas",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3ZpRnRBQkxPZzZQNV9OUjJwOG5UUXQyWjFKUmt4R1dwYWE2ZkRpcHdNUDhvOVc0SkZyU3FVTFE3QnpSYW0tWnJQY2ZYZ2lkdGo4dXpZQm1qdk90NEdMNnB6cENadzBZSFNMRm1wNmIyZ1BRQzQ4TWRxZG1rX3NoTDhtMDBRX09sTllwWnVOOFRQdmdxaUE?oc=5",
-   "k": "EU 및 영국, 철강 관세 및 할당량에 대한 연말 합의 목표",
-   "d": "2026-12-18"
-  },
-  {
-   "s": "Shanghai Metals Market",
-   "t": "SMM Aluminum Flash News | Kyrgyzstan Approves Six-Month Aluminum Scrap Export Ban",
-   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYjRKZ0tnV2tFUWJvU1Q4anJpVDdHazBreG5nZG1Sa2tHMElBRVA2UnNjbWowbmxmTzduQ01FYS03R1g2VDlCaW4xcFE3eFg4bHhUUVZLWWlYVDdWdFg2YmVTYThJRjU2S2xlOVFJczU1amVfLUwtaGRzRENpN3dlZkc0ei1ZbjNCSmRDb2tLZDMwM2V0U2VHbkZlQ0lJVHJ3VWdIdzY5TzdiWUNIWmlHOXJmZktyNDJYaHRlUXlmMGJxb3dHdk9vbHNlWk5Ia05uYnZSd2NGYWNIa0oxNzRCanVwSndHeW5HelE?oc=5",
-   "k": "SMM 알루미늄 플래시 뉴스 | 키르기스스탄, 6개월간 알루미늄 스크랩 수출 금지 승인",
-   "d": "2026-12-18"
-  },
-  {
-   "s": "Middle East Monitor",
-   "t": "Italy faces calls to investigate Israeli scrap metal imports over possible Gaza human remains",
-   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeUhoXzNoVDNkOVY3akFnQU5KUzBFcDV4MllaVU1fOXRSelhfTUN2d3dWcWo4R08ySndybXBJM3FPb2t5aXlvendJWlkybDZYLWRDUEJFc1kwOVNqRVAxYm00cFVtYVUxQWZMc21xMXdjUWpxdGpqWUJPclFXLVNQc0dzbm9nWm4yMEk5MmVGVi1xUF96REpvX2laQXQzX0w0VWVMUzIwd2R1Z25aUFhmd0hHR2VsY2x1dUZWMFJnSDRjODRoY3lqUWR4X1VoVmhwVmtZ0gHYAUFVX3lxTE5DZ3Mwakotd2JFak9EWTc3bGZ2bl9HdDJwMGRQaEVVb3BMQjAtaURmWHJ1LXFwUUpZemtESmk1Ym53emNfSk95TWRhUnFQRFlSUVFndTZHRThBaW5FMk1UNFpOUnFGbVFKU3VGRG1oUFY5LTBKVXhNMjNSTWtjdGJ4UkV4c2Z4M1I0SGdLbUpKTzhWMVBwVjBlUnVTd01FMEM0akhBTHNVRVdjVjgwRTdJU2V1V2hWZFdTclU2TFFRWDVGRDFLMWRUZERwdWZNYmQwOUtabFk2OA?oc=5",
-   "k": "이탈리아, 가자지구 유해 가능성으로 이스라엘 고철 수입 조사 요구에 직면",
-   "d": "2026-12-18"
   }
  ]
 }
