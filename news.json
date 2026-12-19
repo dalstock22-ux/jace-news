@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:36+09:00",
+ "updated": "2026-12-19T23:37+09:00",
  "items": [
   {
    "s": "BBC",
@@ -21,9 +21,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-   "u": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-   "k": "BofA에 따르면, 사이버 보안 주식이 거의 모든 시나리오에서 승리하도록 설계된 ‘반(反) AI 거래’인 이유"
+   "t": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+   "u": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+   "k": "경제는 높은 인플레이션과 AI에 대한 반발로 어려움을 겪고 있습니다. 새해에는 더 나아질까요?"
   },
   {
    "s": "DW",
@@ -39,15 +39,15 @@
   },
   {
    "s": "Yonhap",
-   "t": "BTS expresses condolences over killing of Chinese man in New York",
-   "u": "https://en.yna.co.kr/view/AEN20261219003500315",
-   "k": "BTS, 뉴욕에서 중국인 남성 살해 사건에 대해 애도 표명"
+   "t": "Senior S. Korean, U.S. diplomats meet to discuss N.K. nuclear issue",
+   "u": "https://en.yna.co.kr/view/AEN20261219004300315",
+   "k": "한국 고위급, 미국 외교관들이 북한 핵 문제를 논의하기 위해 회담"
   },
   {
    "s": "Korea Herald",
-   "t": "Lee, Trump seek to reset ties, but trade deficit casts long shadow",
-   "u": "https://www.koreaherald.com/article/10974787",
-   "k": "이재용 삼성전자 부회장과 트럼프 대통령, 관계 개선 모색... 하지만 무역 적자가 걸림돌"
+   "t": "BTS expresses condolences over killing of Chinese man in New York",
+   "u": "https://www.koreaherald.com/article/10974838",
+   "k": "BTS, 뉴욕에서 중국인 남성 살해 사건에 대해 애도 표명"
   },
   {
    "s": "SCMP",
@@ -81,9 +81,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-   "u": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-   "k": "Nvidia 주가가 시장에서 가장 인기 있는 AI 거래에서 가장 부진한 종목 중 하나로 전락한 이유"
+   "t": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
+   "u": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+   "k": "월스트리트의 새로운 ‘칩달러’ 이론 — AI가 달러를 부양하고 있다는 이론 — 에는 치명적인 결함이 있습니다."
   },
   {
    "s": "DW",
@@ -98,16 +98,10 @@
    "k": "말레이시아 11월 수출, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
   },
   {
-   "s": "Yonhap",
-   "t": "Lee asks for U.S. cooperation on nuclear-powered submarines, nuclear energy issues",
-   "u": "https://en.yna.co.kr/view/AEN20261219000655315",
-   "k": "이재명, 핵추진 잠수함 및 원자력 에너지 문제에 대한 미국의 협조 요청"
-  },
-  {
    "s": "Korea Herald",
-   "t": "Embrace the cold: Ways to make the most of Korea's winter",
-   "u": "https://www.koreaherald.com/article/10972751",
-   "k": "추위를 즐기는 법: 한국의 겨울을 최대한 즐기는 방법"
+   "t": "Lee, Trump seek to reset ties, but trade deficit casts long shadow",
+   "u": "https://www.koreaherald.com/article/10974787",
+   "k": "이재용 삼성전자 부회장과 트럼프 대통령, 관계 개선 모색... 하지만 무역 적자가 걸림돌"
   },
   {
    "s": "SCMP",
@@ -117,15 +111,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "Carney sees US tariff deal in sight, but not signed",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/almost-there-but-not-yet-carney-keeps-us-tariff-deal-within-reach-but-not-in-the-bag/articleshow/136867739.cms",
-   "k": "카니 총재, 미 관세 협상 타결 임박했으나 아직 서명되지 않았다고 밝혀"
+   "t": "2 Indian firms, 3 officials caught in US Iran sanctions",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms",
+   "k": "미국, 이란 제재로 인도 기업 2곳과 공무원 3명 적발"
   },
   {
    "s": "CNBC",
    "t": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "u": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
    "k": "시카고 연방준비은행의 굴스비 총재, AI가 '위험한' 인플레이션 위협을 가하고 있다고 경고"
+  },
+  {
+   "s": "MarketWatch",
+   "t": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+   "u": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+   "k": "BofA에 따르면, 사이버 보안 주식이 거의 모든 시나리오에서 승리하도록 설계된 ‘반(反) AI 거래’인 이유"
   },
   {
    "s": "DW",
@@ -141,17 +141,24 @@
   },
   {
    "s": "Yonhap",
-   "t": "(4th LD) Lee asks for U.S. cooperation on nuclear-powered submarines, nuclear energy issues",
-   "u": "https://en.yna.co.kr/view/AEN20261219000654315",
-   "k": "(4번째 LD) 이재명, 미국에 원자력 잠수함 및 원자력 에너지 문제에 대한 협력 요청"
+   "t": "Lee asks for U.S. cooperation on nuclear-powered submarines, nuclear energy issues",
+   "u": "https://en.yna.co.kr/view/AEN20261219000655315",
+   "k": "이재명, 핵추진 잠수함 및 원자력 에너지 문제에 대한 미국의 협조 요청"
   }
  ],
  "metals": [
   {
-   "s": "AL Circle",
-   "t": "AL Circle Analysis: From 183Mt Guinea bauxite, $403/t alumina to 750kt Inola smelter, forces shape aluminium for 2027",
-   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX0RWajNEd1JPUmtheU1PT3dRMEJmc05CcTlsQ25IdXNMc2wwV2NyY0U3NkN1MGdBcExZRUZQblRJaWZRdW9ScUZDUkdmWXlrUEV1elk1WVNsR2FwMXIybXhJUUxrdDlEN1NjaEVPME5jaUV1d1p0VjJ5N2IwaXBfWXNqZmZzWi1fZ0VkaTFfdzZseTlxaXRMbXMxZEFxV3FROWNUdUVGQTBaLTc3TG1oVHpyT1F4WTBqeE0zdlNOYVlmdWJvck1IbWVUcVNNcG5Bd1NkMnZIVVRhUXkyR0dybXdITVE?oc=5",
-   "k": "AL Circle 분석: 1억 8,300만 톤의 기니산 보크사이트, 톤당 403달러의 알루미나, 75만 톤의 이놀라 제련소까지, 다양한 요인이 2027년 알루미늄 시장을 형성할 전망",
+   "s": "Bloomberg",
+   "t": "Anglo Faces Copper-Mine Shutdown After Fresh Spill in Chile",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObC1lOGFJX19vLWxiT05KVWZrTkF5bUF2N0U3eWNNNi13NHJQT1liNnJzemlVSzg5dWh5MHE1d0VQRENSeW41aFhuOEIyZk1zWVJfNVhNb1FiZjRwZURvd1REcTJSM0g2Y1o3Z2V0V3FieGRHMVl3N010MzctZUU5dzFId1gyMEN5WTZoVlBqTS1CQXRPTWRDTnlQNXQtSVQyd3g1d2FkQW9zYjFBWktn?oc=5",
+   "k": "칠레에서 새로운 유출 사고가 발생한 후 Anglo가 구리 광산 가동 중단에 직면하다",
+   "d": "2026-12-19"
+  },
+  {
+   "s": "Kyiv Post",
+   "t": "Canada Imposes 25% Tariff on Select Imports Containing Russian Steel or Aluminum",
+   "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWc1ZfNGZ4NmVOSDVObDdXeXJUTHJXTkFrRjB1RnBOR1pJamQ0SjhMNzdWN25ENEVJeWZ5WDZvWnc2ZzN4Ul9vZXYyVQ?oc=5",
+   "k": "캐나다, 러시아산 철강 또는 알루미늄이 포함된 일부 수입품에 25% 관세 부과",
    "d": "2026-12-19"
   },
   {
@@ -162,31 +169,24 @@
    "d": "2026-12-19"
   },
   {
-   "s": "Vietnam.vn",
-   "t": "The aluminum market is experiencing a severe shortage, driving up production costs.",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcjRLUDJmS3NrUTVOR05vNGVBTEpxaW5CV0JWMzdCZHFod2RyWFVuOHp6MThicHg3dUJnQ2IteTZrd2J3MDZjSDlLaXN5Q1Bjalh3VF9SMU8zcWt1NTh1LVhvWDZsYVlJQUM1SFdhcTVCZklnWHVwS2syck44MHkyQ1ozdUUtbXdhNmg2YkVOOTF1SXNJRGdfazRn?oc=5",
-   "k": "알루미늄 시장은 심각한 공급 부족을 겪고 있으며, 이로 인해 생산 비용이 상승하고 있습니다.",
+   "s": "BigMint",
+   "t": "Market projections for 2027 copper prices diverge amid volatile fundamentals",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV05ERDdkZ1d1Yk80TzVWRGJmNEljUjlRLVFkWTZibVc5RktsVDh3TjhuYkliQ2FaNi1yOVFhMmZHLWVFeVpGak1Kd2g1Nm1nXzNIOUR5TG0xaU5OVlBBb1JmUkpaX2hiNGNOdVhqVUVneXl5bGJNVWwwMGxBLUJ3WjJZSWpFeTBGWnI4VjFEanRETkhWMldGRndNb1ZTb21uZlQwUHRieUV1MS1RLWhOQUZmZkRsbUxLeXNSMWFxdw?oc=5",
+   "k": "변동성이 큰 기초 지표 속에서 2027년 구리 가격에 대한 시장 전망은 엇갈리고 있습니다.",
    "d": "2026-12-19"
   },
   {
-   "s": "Mining.com.au",
-   "t": "Copper price set for uncertain 2027 after AI-fuelled round trip",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHBwR2V6ZVZ6OGVITEVHNFkya2NvR09WeWZmb2hoOXBMV2JROFRPRURNSmxSSFFMUkZUSktDVkg4Z0NWRFZ3TFFBMzd0VmUtX2FDSEIzSlFLWUNDS0c5M3QyVVhwc0F4eUx6cFNDMkMtZEVHWXJKbldEcFdMaHhnMVJCWW1PYk4xSWNvVGFXbw?oc=5",
-   "k": "AI에 힘입은 급등락 후 2027년 불확실한 구리 가격 전망",
+   "s": "NAI500",
+   "t": "Anglo American Faces Fine of Up to $13.8 Million as Copper Output and Costs Await Assessment",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX0xKaHA1MHFCbElEQUpEdUhVejd0R2hxTHRoRElqOG0xN3NiLWpYZFpaVGRWNmtRNG9SOV80WllRdlI2R3NOS3UxRkh4ZEJuWGk1MHd6T0NVSmZuSlBKc1I4OXl0Sm0xUG9LRXVucEtnSzFnM0l6TC10WWRneEJQQWxCaVp4SXl1R1UtQWlPYU9HbXpBS1lfYlNTSklfcXQ4d0pHWDdXQ0toNGhTby1JdzA1YlU2TkIzakdsVzFDNDN5Zw?oc=5",
+   "k": "앵글로 아메리칸, 최대 1,380만 달러의 벌금 부과 가능성... 구리 생산량 및 비용 평가 대기 중",
    "d": "2026-12-19"
   },
   {
-   "s": "The News International",
-   "t": "Canada imposes 25% tariff on imports containing Russian steel and aluminum",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTB2NXdsLVp1NmwteDhGQmYwU084Rm1VOVF6ZDRlY3dYVGxWV0xuVG9QQWpGUnNWZHlEQldFTGNyeUtQWEVLR05TVUh1eC1tOWw0em9GWEJzXzk1SzBSaHJrbkI1YTBrX3hpOUdHY01Dd3daS21rblNSNVBYRzNmdEdIaFBqX2htOEl0M2xaY0RTeURhaHpzTEVvUVBTcTNUcFp3MXV0ZjBadlNKNHJCMnZ4MFlDZ9IBsgFBVV95cUxQSkx6ZjZsdUhRcmVhajBlcWpwbl9jU0R2M0hkYVlXc3k0b2VxWXBxb3pTSzFGcG1QVllwcllYRFNiWmJqYXpjLTdscEZLRENsd18wT0FRTkhYbjdZeUVMa1loWlUyQlZPQzNhNndiTTdjTFljalhDSTJIemR3cWFzak1kZElxanItQUZfUU0tLXU0ODdobHctRXZlZDc2UHRHc0FlZHFJNVN3aENnOUdRNmRB?oc=5",
-   "k": "캐나다, 러시아산 철강 및 알루미늄이 포함된 수입품에 25% 관세 부과",
-   "d": "2026-12-19"
-  },
-  {
-   "s": "Mining.com",
-   "t": "Iron ore price set for second weekly loss as hot metal output hits nine-month low",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeXg2VHdvZkc5WFNjT21FRnJnSEZXbUxFSmd2ZmM0aHBzU0FKdmt5MXVHYzBoU1IwN1dwNm95X2dVQUJxcERaUnhkMWxiRjVMdW9NTGxfRW5PNF9fQUVtdUxxcEtheFlWVXQ4WGNxbmdqMUR6QXU2Z2RySTdIOWcxWmtETGN6T3ZnSHN2UVRmbDhmbnVUaXBkOG5fTm1WQlhkTldMUTFHV0tvdWVDckE?oc=5",
-   "k": "용선 생산량이 9개월 만에 최저치를 기록하면서 철광석 가격이 2주 연속 하락할 것으로 예상됩니다.",
+   "s": "Robinhood",
+   "t": "Copper Price December 21 2026",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3dlWmw4eHJVYmY3ZVd4clk0aEpRT29vaWZDRDUxeFBIWXd0OVluRklKeFh1UXpHa2FZS2h4WWZMa3JWZC1rbkZhemdOQ1Rud3k5aWdkdHdsMGNFQWZjUTNMUlpQY0lxakppampYdXBnQ3BCY09JRHQwaHpOcFNUMHlLWlpHVkJwZHBVSDZ0dUZmcGhYZ0NreGpBWmpmcERBTTZaSmVB?oc=5",
+   "k": "2026년 12월 21일 구리 가격",
    "d": "2026-12-19"
   },
   {
