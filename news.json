@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:38+09:00",
+ "updated": "2026-12-19T17:36+09:00",
  "items": [
   {
    "s": "BBC",
@@ -39,25 +39,27 @@
   },
   {
    "s": "Yonhap",
-   "t": "Top headlines in major S. Korean newspapers",
-   "u": "https://en.yna.co.kr/view/AEN20261219001800315"
+   "t": "BTS expresses condolences over killing of Chinese man in New York",
+   "u": "https://en.yna.co.kr/view/AEN20261219003500315",
+   "k": "BTS, 뉴욕에서 중국인 남성 살해 사건에 대해 애도 표명"
   },
   {
    "s": "Korea Herald",
-   "t": "‘We’ll have to leave’: Trump ties future of US troops in Korea to trade deficit",
-   "u": "https://www.koreaherald.com/article/10974551",
-   "k": "'우리는 떠나야 할 것이다': 트럼프 대통령, 주한미군의 미래를 무역 적자와 연계"
+   "t": "Lee, Trump seek to reset ties, but trade deficit casts long shadow",
+   "u": "https://www.koreaherald.com/article/10974787",
+   "k": "이재용 삼성전자 부회장과 트럼프 대통령, 관계 개선 모색... 하지만 무역 적자가 걸림돌"
   },
   {
    "s": "SCMP",
-   "t": "A star is born? Pop Mart’s Twinkle Twinkle chases Labubu’s success with China gala role",
-   "u": "https://www.scmp.com/business/china-business/article/3378647/star-born-pop-marts-twinkle-twinkle-chases-labubus-success-china-gala-role",
-   "k": "스타의 탄생? Pop Mart의 Twinkle Twinkle, 중국 갈라 공연 출연으로 Labubu의 성공을 뒤쫓다"
+   "t": "China’s blingiest car? Zeekr turns heads with diamond-studded US$200,000 minivan",
+   "u": "https://www.scmp.com/business/china-business/article/3378655/chinas-blingiest-car-zeekr-turns-heads-diamond-studded-us200000-minivan",
+   "k": "중국에서 가장 화려한 자동차? 지커, 다이아몬드로 장식된 20만 달러짜리 미니밴으로 이목 집중"
   },
   {
    "s": "Economic Times",
-   "t": "2 Indian firms, 3 officials caught in US Iran sanctions",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms"
+   "t": "Dalai Lama link puts Dune in a bind in China",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/china-cancels-dune-part-three-previews-over-reported-dalai-lama-costume-link/articleshow/136869376.cms",
+   "k": "달라이 라마와의 연관성으로 인해 중국에서 '듄'이 곤경에 처하다"
   },
   {
    "s": "BBC",
@@ -97,31 +99,27 @@
   },
   {
    "s": "Yonhap",
-   "t": "(3rd LD) Lee says will discuss with Trump what S. Korea can do more for economy, security",
-   "u": "https://en.yna.co.kr/view/AEN20261219000653315"
+   "t": "Lee asks for U.S. cooperation on nuclear-powered submarines, nuclear energy issues",
+   "u": "https://en.yna.co.kr/view/AEN20261219000655315",
+   "k": "이재명, 핵추진 잠수함 및 원자력 에너지 문제에 대한 미국의 협조 요청"
   },
   {
    "s": "Korea Herald",
-   "t": "Korean man charged with secretly filming woman in Alabama hospital restroom",
-   "u": "https://www.koreaherald.com/article/10974380",
-   "k": "한국인 남성, 앨라배마주 병원 화장실에서 여성 몰카 촬영 혐의로 기소"
+   "t": "Embrace the cold: Ways to make the most of Korea's winter",
+   "u": "https://www.koreaherald.com/article/10972751",
+   "k": "추위를 즐기는 법: 한국의 겨울을 최대한 즐기는 방법"
   },
   {
    "s": "SCMP",
-   "t": "Chinese chipmaker Rayson soars as much as 53% in Hong Kong debut after raising US$129m",
-   "u": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
-   "k": "중국 반도체 제조업체 레이슨, 홍콩 상장 후 1억 2,900만 달러 조달하며 주가 52% 급등"
+   "t": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector",
+   "u": "https://www.scmp.com/business/article/3378649/evergrande-agile-pag-digs-deep-gold-distressed-property-sector",
+   "k": "에버그란데부터 어자일(Agile)까지, PAG는 위기에 처한 부동산 부문에서 금맥을 찾기 위해 심도 있게 조사합니다."
   },
   {
    "s": "Economic Times",
-   "t": "A 39-km strait punched above its weight in oil game",
-   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/strait-of-hormuz-crisis-india-crude-oil-imports-russia-middle-east-energy-security-global-oil-prices-import-bill-supply-diversification-us-iran-conflict/articleshow/136858284.cms"
-  },
-  {
-   "s": "BBC",
-   "t": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-   "u": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
-   "k": "트럼프 대통령이 세계 무역 질서를 재편하는 가운데 인도와 EU가 '모든 거래의 어머니'에 서명하다"
+   "t": "Carney sees US tariff deal in sight, but not signed",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/almost-there-but-not-yet-carney-keeps-us-tariff-deal-within-reach-but-not-in-the-bag/articleshow/136867739.cms",
+   "k": "카니 총재, 미 관세 협상 타결 임박했으나 아직 서명되지 않았다고 밝혀"
   },
   {
    "s": "CNBC",
@@ -140,19 +138,34 @@
    "t": "China stocks lose their lustre as AI euphoria gives way to hard reality",
    "u": "https://www.straitstimes.com/business/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality",
    "k": "AI 열풍이 냉혹한 현실로 바뀌면서 중국 주식의 매력이 감소하고 있습니다."
+  },
+  {
+   "s": "Yonhap",
+   "t": "(4th LD) Lee asks for U.S. cooperation on nuclear-powered submarines, nuclear energy issues",
+   "u": "https://en.yna.co.kr/view/AEN20261219000654315",
+   "k": "(4번째 LD) 이재명, 미국에 원자력 잠수함 및 원자력 에너지 문제에 대한 협력 요청"
   }
  ],
  "metals": [
   {
+   "s": "AL Circle",
+   "t": "AL Circle Analysis: From 183Mt Guinea bauxite, $403/t alumina to 750kt Inola smelter, forces shape aluminium for 2027",
+   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX0RWajNEd1JPUmtheU1PT3dRMEJmc05CcTlsQ25IdXNMc2wwV2NyY0U3NkN1MGdBcExZRUZQblRJaWZRdW9ScUZDUkdmWXlrUEV1elk1WVNsR2FwMXIybXhJUUxrdDlEN1NjaEVPME5jaUV1d1p0VjJ5N2IwaXBfWXNqZmZzWi1fZ0VkaTFfdzZseTlxaXRMbXMxZEFxV3FROWNUdUVGQTBaLTc3TG1oVHpyT1F4WTBqeE0zdlNOYVlmdWJvck1IbWVUcVNNcG5Bd1NkMnZIVVRhUXkyR0dybXdITVE?oc=5",
+   "k": "AL Circle 분석: 1억 8,300만 톤의 기니산 보크사이트, 톤당 403달러의 알루미나, 75만 톤의 이놀라 제련소까지, 다양한 요인이 2027년 알루미늄 시장을 형성할 전망",
+   "d": "2026-12-19"
+  },
+  {
    "s": "Shanghai Metals Market",
    "t": "Crude oil weekly gain exceeds 4%, metals mixed, LME aluminum and LME zinc strengthen, coking coal and coke decline, gold and silver fall for two consecutive wee",
    "u": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSkd5NUN3cDl1MUpWV3JFYkx2OHVqdExSYjF5b3VxX3Z6cFp1MnV6VUxiT1B2U2puLWRvLW9vQmp5aHhWdHVWMnh6WGNqVGxUWDdLYnIyWmo3M3Y1TlZZSnVRRHBHaWYzd3dWNGh2SUF2RTVnWDh5OTVhcWE1WlYwSGxVNlhhbTRsY3dNQlhmN0ZmaktZbWV0VmhZNkdzeTZhZUY2M3ZodGVBZW5QYzFCWHhmM1NlT1Z1bGVMYVo3Wk1WbjVmWEE1RnlYWndrb2RuOFdhMVNYdnpQNVVhSFAxM2xxRUhEeHQ5Z3FZSElmNmdPcnVkODN4Nnc1bkRxWW5oelpBTHNlV0NLOTlSUWdGdVhldU1HWmYxSWRIMFZEcDZSbmdXTW96Mi1td2FyZVV3Q0g5Z2RSNGNNc3A4ZU01eVJRdkdNWkduNVNlOG5admM3RGhkZi1yQmNfUlFsQTJRallSdi1najBlQ2tZNEZmSm1zelBuOXRs?oc=5",
+   "k": "원유 주간 상승률 4% 초과, 금속 가격은 혼조세, LME 알루미늄 및 LME 아연 강세, 고철 및 코크스 하락, 금 및 은 2주 연속 하락",
    "d": "2026-12-19"
   },
   {
    "s": "Vietnam.vn",
    "t": "The aluminum market is experiencing a severe shortage, driving up production costs.",
    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcjRLUDJmS3NrUTVOR05vNGVBTEpxaW5CV0JWMzdCZHFod2RyWFVuOHp6MThicHg3dUJnQ2IteTZrd2J3MDZjSDlLaXN5Q1Bjalh3VF9SMU8zcWt1NTh1LVhvWDZsYVlJQUM1SFdhcTVCZklnWHVwS2syck44MHkyQ1ozdUUtbXdhNmg2YkVOOTF1SXNJRGdfazRn?oc=5",
+   "k": "알루미늄 시장은 심각한 공급 부족을 겪고 있으며, 이로 인해 생산 비용이 상승하고 있습니다.",
    "d": "2026-12-19"
   },
   {
@@ -166,12 +179,14 @@
    "s": "The News International",
    "t": "Canada imposes 25% tariff on imports containing Russian steel and aluminum",
    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTB2NXdsLVp1NmwteDhGQmYwU084Rm1VOVF6ZDRlY3dYVGxWV0xuVG9QQWpGUnNWZHlEQldFTGNyeUtQWEVLR05TVUh1eC1tOWw0em9GWEJzXzk1SzBSaHJrbkI1YTBrX3hpOUdHY01Dd3daS21rblNSNVBYRzNmdEdIaFBqX2htOEl0M2xaY0RTeURhaHpzTEVvUVBTcTNUcFp3MXV0ZjBadlNKNHJCMnZ4MFlDZ9IBsgFBVV95cUxQSkx6ZjZsdUhRcmVhajBlcWpwbl9jU0R2M0hkYVlXc3k0b2VxWXBxb3pTSzFGcG1QVllwcllYRFNiWmJqYXpjLTdscEZLRENsd18wT0FRTkhYbjdZeUVMa1loWlUyQlZPQzNhNndiTTdjTFljalhDSTJIemR3cWFzak1kZElxanItQUZfUU0tLXU0ODdobHctRXZlZDc2UHRHc0FlZHFJNVN3aENnOUdRNmRB?oc=5",
+   "k": "캐나다, 러시아산 철강 및 알루미늄이 포함된 수입품에 25% 관세 부과",
    "d": "2026-12-19"
   },
   {
    "s": "Mining.com",
    "t": "Iron ore price set for second weekly loss as hot metal output hits nine-month low",
    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeXg2VHdvZkc5WFNjT21FRnJnSEZXbUxFSmd2ZmM0aHBzU0FKdmt5MXVHYzBoU1IwN1dwNm95X2dVQUJxcERaUnhkMWxiRjVMdW9NTGxfRW5PNF9fQUVtdUxxcEtheFlWVXQ4WGNxbmdqMUR6QXU2Z2RySTdIOWcxWmtETGN6T3ZnSHN2UVRmbDhmbnVUaXBkOG5fTm1WQlhkTldMUTFHV0tvdWVDckE?oc=5",
+   "k": "용선 생산량이 9개월 만에 최저치를 기록하면서 철광석 가격이 2주 연속 하락할 것으로 예상됩니다.",
    "d": "2026-12-19"
   },
   {
@@ -200,13 +215,6 @@
    "t": "Italy faces calls to investigate Israeli scrap metal imports over possible Gaza human remains",
    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeUhoXzNoVDNkOVY3akFnQU5KUzBFcDV4MllaVU1fOXRSelhfTUN2d3dWcWo4R08ySndybXBJM3FPb2t5aXlvendJWlkybDZYLWRDUEJFc1kwOVNqRVAxYm00cFVtYVUxQWZMc21xMXdjUWpxdGpqWUJPclFXLVNQc0dzbm9nWm4yMEk5MmVGVi1xUF96REpvX2laQXQzX0w0VWVMUzIwd2R1Z25aUFhmd0hHR2VsY2x1dUZWMFJnSDRjODRoY3lqUWR4X1VoVmhwVmtZ0gHYAUFVX3lxTE5DZ3Mwakotd2JFak9EWTc3bGZ2bl9HdDJwMGRQaEVVb3BMQjAtaURmWHJ1LXFwUUpZemtESmk1Ym53emNfSk95TWRhUnFQRFlSUVFndTZHRThBaW5FMk1UNFpOUnFGbVFKU3VGRG1oUFY5LTBKVXhNMjNSTWtjdGJ4UkV4c2Z4M1I0SGdLbUpKTzhWMVBwVjBlUnVTd01FMEM0akhBTHNVRVdjVjgwRTdJU2V1V2hWZFdTclU2TFFRWDVGRDFLMWRUZERwdWZNYmQwOUtabFk2OA?oc=5",
    "k": "이탈리아, 가자지구 유해 가능성으로 이스라엘 고철 수입 조사 요구에 직면",
-   "d": "2026-12-18"
-  },
-  {
-   "s": "AL Circle",
-   "t": "Thailand imposes 50% export duty on aluminium scrap to retain domestic supplies",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTkh3cXRHWk9rY3BJTF9iQXZ5MFRLR2h2MlhpMzQ3SEZwZXFtZ3FtRU90WFpKTlhYXzlldTRwdEFlVlBfZGxUQy1pcW9Cd3gyTU1JNDFrTm93eDhwRFBmNnhtcHZVMjRFQ0phYzRZd0lPVGZFcHJWbWl3ZjFCc0ExcVU5QWZRMVB4b1lrYlBTNFoySi0tY1M4VHdSSU9PaXktaXVqbTJtSG15alk5N2NpcFR6UVpIUQ?oc=5",
-   "k": "태국, 국내 공급을 유지하기 위해 알루미늄 스크랩에 50%의 수출관세 부과",
    "d": "2026-12-18"
   }
  ]
