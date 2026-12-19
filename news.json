@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:04+09:00",
+ "updated": "2026-12-19T11:38+09:00",
  "items": [
   {
    "s": "BBC",
@@ -39,9 +39,8 @@
   },
   {
    "s": "Yonhap",
-   "t": "(2nd LD) Trump says he may meet Kim Jong-un next year, calls trade with S. Korea 'unfair'",
-   "u": "https://en.yna.co.kr/view/AEN20261219001352315",
-   "k": "(2차 LD) 트럼프 대통령, 내년 김정은 위원장과의 만남 가능성 시사, 한국과의 무역을 '불공정'하다고 비판"
+   "t": "Top headlines in major S. Korean newspapers",
+   "u": "https://en.yna.co.kr/view/AEN20261219001800315"
   },
   {
    "s": "Korea Herald",
@@ -57,9 +56,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "Gold prices slide: Is more pain ahead?",
-   "u": "https://economictimes.indiatimes.com/world/business/gold-price-today-will-precious-metal-prices-fall-further-as-us-dollar-strengthens-and-fed-rate-hike-fears-mount/articleshow/136855766.cms",
-   "k": "금값 하락: 더 큰 고통이 기다리고 있을까?"
+   "t": "2 Indian firms, 3 officials caught in US Iran sanctions",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms"
   },
   {
    "s": "BBC",
@@ -99,9 +97,8 @@
   },
   {
    "s": "Yonhap",
-   "t": "(2nd LD) Lee says will discuss with Trump what S. Korea can do more for economy, security",
-   "u": "https://en.yna.co.kr/view/AEN20261219000652315",
-   "k": "(2차 LD) 이재용 삼성전자 부회장, 한국이 경제와 안보를 위해 더 할 수 있는 일이 무엇인지 트럼프 대통령과 논의할 것이라고 밝혀"
+   "t": "(3rd LD) Lee says will discuss with Trump what S. Korea can do more for economy, security",
+   "u": "https://en.yna.co.kr/view/AEN20261219000653315"
   },
   {
    "s": "Korea Herald",
@@ -117,9 +114,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "RBI rules out rate cuts as inflation tops 4% target",
-   "u": "https://economictimes.indiatimes.com/news/economy/policy/rbi-governor-sanjay-malhotra-rules-out-rate-cuts-for-now-says-inflation-to-remain-above-4-target/articleshow/136852394.cms",
-   "k": "인플레이션이 목표치인 4%를 초과함에 따라 인도중앙은행(RBI)이 금리 인하 가능성을 배제"
+   "t": "A 39-km strait punched above its weight in oil game",
+   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/strait-of-hormuz-crisis-india-crude-oil-imports-russia-middle-east-energy-security-global-oil-prices-import-bill-supply-diversification-us-iran-conflict/articleshow/136858284.cms"
   },
   {
    "s": "BBC",
@@ -148,31 +144,34 @@
  ],
  "metals": [
   {
-   "s": "Howl.link",
-   "t": "London Metal Exchange aluminum shortage drives prices higher",
-   "u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jblJ2MHI1OUtuUHJ5b09GbDhnc1NlTHBKRUVuRkpEdHRwc2Q5QVlYbGNVc2FlOGhrQW5J?oc=5",
-   "k": "런던금속거래소(LME)의 알루미늄 부족으로 가격 상승",
+   "s": "Shanghai Metals Market",
+   "t": "Crude oil weekly gain exceeds 4%, metals mixed, LME aluminum and LME zinc strengthen, coking coal and coke decline, gold and silver fall for two consecutive wee",
+   "u": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSkd5NUN3cDl1MUpWV3JFYkx2OHVqdExSYjF5b3VxX3Z6cFp1MnV6VUxiT1B2U2puLWRvLW9vQmp5aHhWdHVWMnh6WGNqVGxUWDdLYnIyWmo3M3Y1TlZZSnVRRHBHaWYzd3dWNGh2SUF2RTVnWDh5OTVhcWE1WlYwSGxVNlhhbTRsY3dNQlhmN0ZmaktZbWV0VmhZNkdzeTZhZUY2M3ZodGVBZW5QYzFCWHhmM1NlT1Z1bGVMYVo3Wk1WbjVmWEE1RnlYWndrb2RuOFdhMVNYdnpQNVVhSFAxM2xxRUhEeHQ5Z3FZSElmNmdPcnVkODN4Nnc1bkRxWW5oelpBTHNlV0NLOTlSUWdGdVhldU1HWmYxSWRIMFZEcDZSbmdXTW96Mi1td2FyZVV3Q0g5Z2RSNGNNc3A4ZU01eVJRdkdNWkduNVNlOG5admM3RGhkZi1yQmNfUlFsQTJRallSdi1najBlQ2tZNEZmSm1zelBuOXRs?oc=5",
    "d": "2026-12-19"
   },
   {
-   "s": "Reuters",
-   "t": "Canada slaps tariff on some imports containing Russian steel, aluminum",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19wbDczeVNMeFRBWjBkQmRSMlNsNDRNN0tnTVVEWmdaeDlIcWVrVjVCcHJZV1N4bzhNVkoweG8zcnNMMlMyWlNPVUloR0gxTmROVHhyNk9KTU1pZzdZVDV3SWFaV1ZzeFo5T1FGTkpUVTVfMGFleVZnQUdJaVdTTG5RVGZXeEg5RHRZVUpiQURab1BUTTZOSDE0X09iOUd1X05HbkIzZTJRU2hEVmF3bTd6TUVHSXU3VEJQdWNldw?oc=5",
-   "k": "캐나다, 러시아산 철강 및 알루미늄이 포함된 일부 수입품에 관세 부과",
+   "s": "Vietnam.vn",
+   "t": "The aluminum market is experiencing a severe shortage, driving up production costs.",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcjRLUDJmS3NrUTVOR05vNGVBTEpxaW5CV0JWMzdCZHFod2RyWFVuOHp6MThicHg3dUJnQ2IteTZrd2J3MDZjSDlLaXN5Q1Bjalh3VF9SMU8zcWt1NTh1LVhvWDZsYVlJQUM1SFdhcTVCZklnWHVwS2syck44MHkyQ1ozdUUtbXdhNmg2YkVOOTF1SXNJRGdfazRn?oc=5",
    "d": "2026-12-19"
   },
   {
-   "s": "Breakingthenews.net",
-   "t": "Canada sets 25% tariff on Russian-origin steel, aluminum",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWVPVTkwR2R1TnRBM2s1dDNMZU1KbmVJWFlsN3JTbFlWak1wSDVNN3dZN3BaYWlfaEZkV0JPTVRFN09qYk40dy11eWJMZ1E1SDhZX0JIMHN4cjJCUHNCdkNkUEVGM01KenlMVTdzSE40QUIyc1VSbmpCWGlueVYxWmFoRUlWekNTbW83aXFWNmNjeVRuQUl3cUlERlRpNnpJ?oc=5",
-   "k": "캐나다, 러시아산 철강 및 알루미늄에 25% 관세 부과",
+   "s": "Mining.com.au",
+   "t": "Copper price set for uncertain 2027 after AI-fuelled round trip",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHBwR2V6ZVZ6OGVITEVHNFkya2NvR09WeWZmb2hoOXBMV2JROFRPRURNSmxSSFFMUkZUSktDVkg4Z0NWRFZ3TFFBMzd0VmUtX2FDSEIzSlFLWUNDS0c5M3QyVVhwc0F4eUx6cFNDMkMtZEVHWXJKbldEcFdMaHhnMVJCWW1PYk4xSWNvVGFXbw?oc=5",
+   "k": "AI에 힘입은 급등락 후 2027년 불확실한 구리 가격 전망",
    "d": "2026-12-19"
   },
   {
-   "s": "CRU Group",
-   "t": "Investigating copper, aluminium and zinc market volatility",
-   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZnRfa3E2QWNVLXRidXpWTFVtbHpmR0xNc0Rqd0xsWU9iY1drWUFnZmgwUEdtOGtfMEozcVFhbUdSeU9zUk9pWFFKSFI4SXFwMkFHRXNYUmIzUUJLb2NXN2RmTms5MDJiMTV0S2p0VFlDZUlFWHI5R01Ec2Zxd2ZqeUcwNmhoRXJFMmpLSnNTOS1WdDVrV3VBYUtKYnI0c1lscWJxMWoxRlJGbThrcmZmMmx5Q2F0N1VFamlPQmJZR2ZTSXhFVElZSFg1bV9VYk16aVU4U2phdDB2QQ?oc=5",
-   "k": "구리, 알루미늄, 아연 시장 변동성 조사",
+   "s": "The News International",
+   "t": "Canada imposes 25% tariff on imports containing Russian steel and aluminum",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTB2NXdsLVp1NmwteDhGQmYwU084Rm1VOVF6ZDRlY3dYVGxWV0xuVG9QQWpGUnNWZHlEQldFTGNyeUtQWEVLR05TVUh1eC1tOWw0em9GWEJzXzk1SzBSaHJrbkI1YTBrX3hpOUdHY01Dd3daS21rblNSNVBYRzNmdEdIaFBqX2htOEl0M2xaY0RTeURhaHpzTEVvUVBTcTNUcFp3MXV0ZjBadlNKNHJCMnZ4MFlDZ9IBsgFBVV95cUxQSkx6ZjZsdUhRcmVhajBlcWpwbl9jU0R2M0hkYVlXc3k0b2VxWXBxb3pTSzFGcG1QVllwcllYRFNiWmJqYXpjLTdscEZLRENsd18wT0FRTkhYbjdZeUVMa1loWlUyQlZPQzNhNndiTTdjTFljalhDSTJIemR3cWFzak1kZElxanItQUZfUU0tLXU0ODdobHctRXZlZDc2UHRHc0FlZHFJNVN3aENnOUdRNmRB?oc=5",
+   "d": "2026-12-19"
+  },
+  {
+   "s": "Mining.com",
+   "t": "Iron ore price set for second weekly loss as hot metal output hits nine-month low",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeXg2VHdvZkc5WFNjT21FRnJnSEZXbUxFSmd2ZmM0aHBzU0FKdmt5MXVHYzBoU1IwN1dwNm95X2dVQUJxcERaUnhkMWxiRjVMdW9NTGxfRW5PNF9fQUVtdUxxcEtheFlWVXQ4WGNxbmdqMUR6QXU2Z2RySTdIOWcxWmtETGN6T3ZnSHN2UVRmbDhmbnVUaXBkOG5fTm1WQlhkTldMUTFHV0tvdWVDckE?oc=5",
    "d": "2026-12-19"
   },
   {
@@ -208,13 +207,6 @@
    "t": "Thailand imposes 50% export duty on aluminium scrap to retain domestic supplies",
    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTkh3cXRHWk9rY3BJTF9iQXZ5MFRLR2h2MlhpMzQ3SEZwZXFtZ3FtRU90WFpKTlhYXzlldTRwdEFlVlBfZGxUQy1pcW9Cd3gyTU1JNDFrTm93eDhwRFBmNnhtcHZVMjRFQ0phYzRZd0lPVGZFcHJWbWl3ZjFCc0ExcVU5QWZRMVB4b1lrYlBTNFoySi0tY1M4VHdSSU9PaXktaXVqbTJtSG15alk5N2NpcFR6UVpIUQ?oc=5",
    "k": "태국, 국내 공급을 유지하기 위해 알루미늄 스크랩에 50%의 수출관세 부과",
-   "d": "2026-12-18"
-  },
-  {
-   "s": "Table.Briefings",
-   "t": "Scrap metal: EU allows exports only to a few non-OECD countries",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkl2MkgtZ3ZnbGZHdUtfU3lrTmRyOUoyQmpIV0VJaW9PVVFjYmRxbFFlZkhMN21HUmZFQ2NlSXp2YlhmLW1aUF92ZW1Lc0ZzRFY5X1hFX21DMVQ5YTROUnp0bTU5U29IUWpMUGVfM3g1UlFXcWk4eWx5OU9pMW9SZmEwZlVKd3hLWWVTWUZiN3FNLWZGY004R0dn?oc=5",
-   "k": "고철: EU는 OECD 비회원국 중 일부 국가에 대해서만 수출을 허용합니다.",
    "d": "2026-12-18"
   }
  ]
