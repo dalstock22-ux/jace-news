@@ -1,12 +1,6 @@
 {
- "updated": "2026-12-20T07:31+09:00",
+ "updated": "2026-12-20T10:25+09:00",
  "items": [
-  {
-   "s": "BBC",
-   "t": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-   "u": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o",
-   "k": "어벤져스가 영국 영화 산업에 더 많은 일자리 기회를 창출할 수 있을까요?"
-  },
   {
    "s": "CNBC",
    "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
@@ -33,21 +27,21 @@
   },
   {
    "s": "Straits Times",
-   "t": "China’s Geely takes over two Volvo Cars factories, expanding European production",
-   "u": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
-   "k": "중국의 지리, 볼보 자동차 공장 2곳 인수하며 유럽 생산 확대"
+   "t": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
+   "u": "https://www.straitstimes.com/business/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls",
+   "k": "한때 외면받았던 중국 브랜드가 상하이 고급 쇼핑몰의 인기 입점 브랜드로 거듭나다"
   },
   {
    "s": "Yonhap",
-   "t": "N. Korea's key party meeting enters 2nd day, no mention yet of military, foreign policy",
-   "u": "https://en.yna.co.kr/view/AEN20261220000400315",
-   "k": "북한 노동당 전원회의 이틀째, 군사·외교 정책 언급 아직 없어"
+   "t": "(News Focus) S. Korea on track to revive talks with U.S. on nuclear-powered submarines, nuclear power program",
+   "u": "https://en.yna.co.kr/view/AEN20261219004500315",
+   "k": "(뉴스 포커스) 한국, 미국과 핵추진 잠수함 및 원자력 발전 프로그램 관련 협상 재개 준비 중"
   },
   {
    "s": "Korea Herald",
-   "t": "BTS expresses condolences over killing of Chinese man in New York",
-   "u": "https://www.koreaherald.com/article/10974838",
-   "k": "BTS, 뉴욕에서 중국인 남성 살해 사건에 대해 애도 표명"
+   "t": "N. Korea's key party meeting enters 2nd day, no mention yet of military, foreign policy",
+   "u": "https://www.koreaherald.com/article/10974931",
+   "k": "북한 핵심 당 회의 이틀째, 아직 군사·외교 정책 언급 없어"
   },
   {
    "s": "SCMP",
@@ -68,16 +62,34 @@
    "k": "연준이 금리 신호 방식을 재고하고 있습니다. '닷 플롯'을 대체할 수 있는 것은 무엇일까요?"
   },
   {
-   "s": "MarketWatch",
-   "t": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
-   "u": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
-   "k": "경제는 높은 인플레이션과 AI에 대한 반발로 어려움을 겪고 있습니다. 새해에는 더 나아질까요?"
-  },
-  {
    "s": "DW",
    "t": "ECB raises interest rates again amid Iran war energy inflation",
    "u": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
    "k": "이란 전쟁으로 인한 에너지 인플레이션 속에서 유럽중앙은행(ECB)이 다시 금리를 인상하다"
+  },
+  {
+   "s": "Straits Times",
+   "t": "China’s Geely takes over two Volvo Cars factories, expanding European production",
+   "u": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
+   "k": "중국의 지리, 볼보 자동차 공장 2곳 인수하며 유럽 생산 확대"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "BTS expresses condolences over killing of Chinese man in New York",
+   "u": "https://www.koreaherald.com/article/10974838",
+   "k": "BTS, 뉴욕에서 중국인 남성 살해 사건에 대해 애도 표명"
+  },
+  {
+   "s": "SCMP",
+   "t": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector",
+   "u": "https://www.scmp.com/business/article/3378649/evergrande-agile-pag-digs-deep-gold-distressed-property-sector",
+   "k": "에버그란데부터 어자일(Agile)까지, PAG는 위기에 처한 부동산 부문에서 금맥을 찾기 위해 심도 있게 조사합니다."
+  },
+  {
+   "s": "DW",
+   "t": "Is China's AI boom starting to show signs of being a bubble?",
+   "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-bus-2091-rdf",
+   "k": "중국의 AI 붐이 거품이라는 징후가 나타나기 시작한 것일까요?"
   },
   {
    "s": "Straits Times",
@@ -99,15 +111,15 @@
   },
   {
    "s": "SCMP",
-   "t": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector",
-   "u": "https://www.scmp.com/business/article/3378649/evergrande-agile-pag-digs-deep-gold-distressed-property-sector",
-   "k": "에버그란데부터 어자일(Agile)까지, PAG는 위기에 처한 부동산 부문에서 금맥을 찾기 위해 심도 있게 조사합니다."
+   "t": "A star is born? Pop Mart’s Twinkle Twinkle chases Labubu’s success with China gala role",
+   "u": "https://www.scmp.com/business/china-business/article/3378647/star-born-pop-marts-twinkle-twinkle-chases-labubus-success-china-gala-role",
+   "k": "스타의 탄생? Pop Mart의 Twinkle Twinkle, 중국 갈라 공연 출연으로 Labubu의 성공을 뒤쫓다"
   },
   {
    "s": "DW",
-   "t": "Is China's AI boom starting to show signs of being a bubble?",
-   "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-bus-2091-rdf",
-   "k": "중국의 AI 붐이 거품이라는 징후가 나타나기 시작한 것일까요?"
+   "t": "EVs are booming in Europe, but German carmakers are falling behind",
+   "u": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-bus-2091-rdf",
+   "k": "유럽에서 전기차 인기가 급증하고 있지만, 독일 자동차 제조업체들은 뒤처지고 있습니다."
   },
   {
    "s": "Straits Times",
@@ -123,30 +135,32 @@
   },
   {
    "s": "SCMP",
-   "t": "A star is born? Pop Mart’s Twinkle Twinkle chases Labubu’s success with China gala role",
-   "u": "https://www.scmp.com/business/china-business/article/3378647/star-born-pop-marts-twinkle-twinkle-chases-labubus-success-china-gala-role",
-   "k": "스타의 탄생? Pop Mart의 Twinkle Twinkle, 중국 갈라 공연 출연으로 Labubu의 성공을 뒤쫓다"
+   "t": "Chinese chipmaker Rayson soars as much as 53% in Hong Kong debut after raising US$129m",
+   "u": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
+   "k": "중국 반도체 제조업체 레이슨, 홍콩 상장 후 1억 2,900만 달러 조달하며 주가 52% 급등"
   },
   {
    "s": "DW",
-   "t": "EVs are booming in Europe, but German carmakers are falling behind",
-   "u": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-bus-2091-rdf",
-   "k": "유럽에서 전기차 인기가 급증하고 있지만, 독일 자동차 제조업체들은 뒤처지고 있습니다."
-  },
-  {
-   "s": "Straits Times",
-   "t": "Nike faces uphill battle in China to regain appeal in shifting sportswear market",
-   "u": "https://www.straitstimes.com/business/nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market",
-   "k": "나이키, 변화하는 스포츠웨어 시장에서 매력 회복을 위한 중국 내 어려운 싸움에 직면"
-  },
-  {
-   "s": "Yonhap",
-   "t": "Lee asks for U.S. cooperation on nuclear-powered submarines, nuclear energy issues",
-   "u": "https://en.yna.co.kr/view/AEN20261219000655315",
-   "k": "이재명, 핵추진 잠수함 및 원자력 에너지 문제에 대한 미국의 협조 요청"
+   "t": "How China's WTO membership changed global trade forever",
+   "u": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-bus-2091-rdf",
+   "k": "중국의 WTO 가입이 세계 무역을 영원히 바꾼 방식"
   }
  ],
  "metals": [
+  {
+   "s": "UA.NEWS",
+   "t": "Canada imposes 25% tariff on goods containing Russian steel and aluminum — Anadolu Agency",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRE5rSlhEV0p6bjNXMnQ3ekwtc3lobWJVN0NBUEVjeFJqWEFlT0JFR1BtOXRsd0o1M2NhWVdCNnlFWVVwYlhrR0JGOXNhUWdiVHBzb1VJbFMxS2ZkTnpfYl9UTFhId3Fxam82dFJrdUxET2dEWm5vZVR4Z2diZjdzcDRIRkFXbWxkMUJUN2ZzalZpTHRwVXlpTTNGT0ttQjdFZHZseUIwYXoxMzF1RVFxYzhDS05ERGdHZDEw?oc=5",
+   "k": "캐나다, 러시아산 철강 및 알루미늄이 포함된 제품에 25% 관세 부과 — 아나돌루 통신",
+   "d": "2026-12-20"
+  },
+  {
+   "s": "PrimeXBT",
+   "t": "AI Data Centre Demand Fuels Copper Rush in Latin America as IEA Flags 25% Supply Gap",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa1ptcUt3bkpSalFwLWwxUFJfVlNKZjlQdDE1YU5oVkpsOFpERTRVTkx4YTZiX3MtTnktNlI4OGVJUEc1ZkxaVHpGR29GLTZvVE5XMXg2eHNsWDFveUdkVE5mT2o0bnF4dklMU0tabDY1dkJWc3hoejR0SkkyUkFCM3pjYTFqUU5xSG9hcTVDV09WVnJ1UHdDSWtwNEd4XzhVMHRmRDBRdjJPZw?oc=5",
+   "k": "IEA가 25%의 공급 부족을 경고함에 따라 AI 데이터 센터 수요가 라틴 아메리카의 구리 수요 급증을 부추기고 있습니다.",
+   "d": "2026-12-20"
+  },
   {
    "s": "Anadolu Ajansı",
    "t": "Canada imposes 25% tariff on imports containing Russian steel, aluminum",
@@ -159,6 +173,13 @@
    "t": "Chile Orders 10-Day Shutdown of Anglo American's Los Bronces Copper Mine After New Spill",
    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XR2ZrNUltZVhBNlBkM2FrTkRlWWF2Vk5VQXdfWldDbWFOTFNCdTBaUktHem9PcU14N0xHSEF5NDlMZnd1bHQyYkFEQWdZbnV3VDR5aGJ0cEE4cFZBTHZvNTNsc281N0tlTHFhWFh3SS1KbUdwZkE?oc=5",
    "k": "칠레, 새로운 유출 사고 발생 후 앵글로 아메리칸의 로스 브론세스 구리 광산 10일간 가동 중단 명령",
+   "d": "2026-12-20"
+  },
+  {
+   "s": "Around Prague",
+   "t": "Metal Recycling Emits Nearly as Much Greenhouse Gas as Japan, Nature Study Finds",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcG8ycmNSX0lld0lKdzkteE1yVExOaDdiUlB4OVRkaF84RmJjTEJBTGJEM2NNWkYwVXF4QVRTNlhNLWJ0WUtORGVrUWtDcVdOdXg1ay0wZ0thN2h2bFBTaFdDU1BpYThRNUJyZWZZa3ltdnZHN1VqcFlpTVpiYzVKT2NBOXpFQVRFVk9pbVdsQXlvTVI1ZW5RSVN3eE1MeFd1WGJXVXVLbVpGQm1MM2Y2a0hKUDhLU1BjOWFz?oc=5",
+   "k": "네이처 연구에 따르면 금속 재활용으로 배출되는 온실가스량이 일본의 배출량과 거의 맞먹는 것으로 나타났습니다.",
    "d": "2026-12-20"
   },
   {
@@ -176,46 +197,25 @@
    "d": "2026-12-20"
   },
   {
-   "s": "Kyiv Post",
-   "t": "Canada Imposes 25% Tariff on Select Imports Containing Russian Steel or Aluminum",
-   "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWc1ZfNGZ4NmVOSDVObDdXeXJUTHJXTkFrRjB1RnBOR1pJamQ0SjhMNzdWN25ENEVJeWZ5WDZvWnc2ZzN4Ul9vZXYyVQ?oc=5",
-   "k": "캐나다, 러시아산 철강 또는 알루미늄이 포함된 일부 수입품에 25% 관세 부과",
-   "d": "2026-12-19"
+   "s": "MLQ.ai",
+   "t": "Global metal recycling emits 1.17B tons of CO2 a year, Nature study finds",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcjFwaV9ZY0F5dDJZQ0Z0NFlqaGhCcm1CX3hmZVIwLUE4OEo1MWJLb2o0cTNwaWlMMzhYb1ZzMGVDRVFZajNXRjVFUXgxbFAwMFM2RUx4aU5lcW1MLUlVNHFpWmJrTFV6SDBqU19BcnJCSm5pZUl1NVFjTGxiOUV5ek03Y3o1MTBxYUtzSFE1djZMNWcyN3hr?oc=5",
+   "k": "네이처 연구에 따르면 전 세계 금속 재활용으로 연간 11억 7천만 톤의 CO2가 배출되는 것으로 나타났습니다.",
+   "d": "2026-12-20"
   },
   {
-   "s": "Shanghai Metals Market",
-   "t": "Crude oil weekly gain exceeds 4%, metals mixed, LME aluminum and LME zinc strengthen, coking coal and coke decline, gold and silver fall for two consecutive wee",
-   "u": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSkd5NUN3cDl1MUpWV3JFYkx2OHVqdExSYjF5b3VxX3Z6cFp1MnV6VUxiT1B2U2puLWRvLW9vQmp5aHhWdHVWMnh6WGNqVGxUWDdLYnIyWmo3M3Y1TlZZSnVRRHBHaWYzd3dWNGh2SUF2RTVnWDh5OTVhcWE1WlYwSGxVNlhhbTRsY3dNQlhmN0ZmaktZbWV0VmhZNkdzeTZhZUY2M3ZodGVBZW5QYzFCWHhmM1NlT1Z1bGVMYVo3Wk1WbjVmWEE1RnlYWndrb2RuOFdhMVNYdnpQNVVhSFAxM2xxRUhEeHQ5Z3FZSElmNmdPcnVkODN4Nnc1bkRxWW5oelpBTHNlV0NLOTlSUWdGdVhldU1HWmYxSWRIMFZEcDZSbmdXTW96Mi1td2FyZVV3Q0g5Z2RSNGNNc3A4ZU01eVJRdkdNWkduNVNlOG5admM3RGhkZi1yQmNfUlFsQTJRallSdi1najBlQ2tZNEZmSm1zelBuOXRs?oc=5",
-   "k": "원유 주간 상승률 4% 초과, 금속 가격은 혼조세, LME 알루미늄 및 LME 아연 강세, 고철 및 코크스 하락, 금 및 은 2주 연속 하락",
-   "d": "2026-12-19"
+   "s": "UA.NEWS",
+   "t": "Metal recycling causes 1.17 billion tonnes of emissions annually — ScienceAlert",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaUxIcWJVN2Rmak84d0lDOEVmT08xUktDUl9PeDNGWkw5TjBYTTdSVzJGQ0szdDA1R3BvTWZMNUl5XzU2eThzODNDSTh2YUp1WjJjWFlENE1BVkhDM09QcHdpQkdReHR5NFQwOU5HZnFrdnFCT0lseU4xdkcyY3RtWktJWjlqckNYQU5QUXM3NW5VUTZpZGwyc1V0eUk3UkJCY1FhdnNuMWU4cnNSUFE?oc=5",
+   "k": "금속 재활용으로 연간 11억 7천만 톤의 배출 발생 — ScienceAlert",
+   "d": "2026-12-20"
   },
   {
-   "s": "NAI500",
-   "t": "Anglo American Faces Fine of Up to $13.8 Million as Copper Output and Costs Await Assessment",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX0xKaHA1MHFCbElEQUpEdUhVejd0R2hxTHRoRElqOG0xN3NiLWpYZFpaVGRWNmtRNG9SOV80WllRdlI2R3NOS3UxRkh4ZEJuWGk1MHd6T0NVSmZuSlBKc1I4OXl0Sm0xUG9LRXVucEtnSzFnM0l6TC10WWRneEJQQWxCaVp4SXl1R1UtQWlPYU9HbXpBS1lfYlNTSklfcXQ4d0pHWDdXQ0toNGhTby1JdzA1YlU2TkIzakdsVzFDNDN5Zw?oc=5",
-   "k": "앵글로 아메리칸, 최대 1,380만 달러의 벌금 부과 가능성... 구리 생산량 및 비용 평가 대기 중",
-   "d": "2026-12-19"
-  },
-  {
-   "s": "Robinhood",
-   "t": "Copper Price December 21 2026",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3dlWmw4eHJVYmY3ZVd4clk0aEpRT29vaWZDRDUxeFBIWXd0OVluRklKeFh1UXpHa2FZS2h4WWZMa3JWZC1rbkZhemdOQ1Rud3k5aWdkdHdsMGNFQWZjUTNMUlpQY0lxakppampYdXBnQ3BCY09JRHQwaHpOcFNUMHlLWlpHVkJwZHBVSDZ0dUZmcGhYZ0NreGpBWmpmcERBTTZaSmVB?oc=5",
-   "k": "2026년 12월 21일 구리 가격",
-   "d": "2026-12-19"
-  },
-  {
-   "s": "Startup Fortune",
-   "t": "european copper supply shortage 2027 forecast",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNakMzRGVjTWVySkY3Z0E4dllFbEh5d2FEWDFzOEczWDZfendJQjhDUEptb0tJV1hhRHhGY3V6dWpmRmhkYU9VejFSbm10RVh5WlZKV2t3STJDUlpVd19MbUUwOVdLeHZKcFMwOHlfRkRzT3Y3VVQ3Q0t1alRHSUlENUQwdw?oc=5",
-   "k": "2027년 유럽 구리 공급 부족 전망",
-   "d": "2026-12-19"
-  },
-  {
-   "s": "Barchart.com",
-   "t": "LME Copper Day-27 Dec '26 Futures Price History",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10Nk53MVJDaGhQMFV1TTZTUlYyQTZ1QzIzMzBvT1RyTVZJTC1FNkJwQ2s0NGIzdURCaDM1MVlIaGUxWGhNYUxqUm9EVlUyWmRab25ZYzI5elp5RFQtZ0FaRmJhYTVMbnowMHRaNnpuWXVrMWFVemJiaVlzdw?oc=5",
-   "k": "LME 구리 D-27 12월 26일 선물 가격 이력",
-   "d": "2026-12-19"
+   "s": "ScienceAlert",
+   "t": "Metal Recycling Has a Staggering Carbon Footprint Almost as Big as Japan's, Global Study Finds",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ09hajR4SFdoUmNWTElSamJZS3VkQmVyNzh6NDJXX0ctR3R5QjNHak5XZ2Rva1pxRDdjbEl6amRsYURPSDBLYmdJUVFkVWxJVUhldWduNi15aEY4WThkamV4bUNtS3pldV9SaWY4SGl5WE15TjJWUklaaERVU2I1SGJMXzN0OGJPV3NOdXhLcklKd2FLLTVDUjRmMHVOUHpXallXZWlVVlhIbnpJTExGaVBXREZCRXlRNE9QbVBR?oc=5",
+   "k": "금속 재활용의 탄소 발자국이 일본의 탄소 발자국과 거의 비슷한 수준이라는 놀라운 사실이 글로벌 연구에서 밝혀졌습니다.",
+   "d": "2026-12-20"
   }
  ]
 }
