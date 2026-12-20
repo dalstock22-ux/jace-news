@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-20T22:46+09:00",
+ "updated": "2026-12-21T03:49+09:00",
  "items": [
   {
    "s": "CNBC",
    "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
    "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
    "k": "뉴욕 연방준비은행의 윌리엄스 총재는 AI 주도 인플레이션이 더 높은 금리를 요구할 가능성이 높다고 말합니다."
+  },
+  {
+   "s": "Guardian",
+   "t": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+   "u": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+   "k": "AI가 사이버 보안을 뒤흔들면서 '버그 바운티' 헌터들이 급변하는 업계를 헤쳐나가고 있습니다."
   },
   {
    "s": "MarketWatch",
@@ -50,22 +56,10 @@
    "k": "인도, 브릭스(BRICS) 의장국 지위 중국에 이양"
   },
   {
-   "s": "CNBC",
-   "t": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "k": "연준이 금리 신호 방식을 재고하고 있습니다. '닷 플롯'을 대체할 수 있는 것은 무엇일까요?"
-  },
-  {
    "s": "DW",
    "t": "ECB raises interest rates again amid Iran war energy inflation",
    "u": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
    "k": "이란 전쟁으로 인한 에너지 인플레이션 속에서 유럽중앙은행(ECB)이 다시 금리를 인상하다"
-  },
-  {
-   "s": "Straits Times",
-   "t": "China’s Geely takes over two Volvo Cars factories, expanding European production",
-   "u": "https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production",
-   "k": "중국의 지리, 볼보 자동차 공장 2곳 인수하며 유럽 생산 확대"
   },
   {
    "s": "Yonhap",
@@ -116,12 +110,6 @@
    "k": "홍콩의 건축비 급등이 산업용 부동산 프로젝트에 대한 재고를 강요하는 방식"
   },
   {
-   "s": "Economic Times",
-   "t": "Hormuz flows up to 80%, Iranian oil blocked: Rubio",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/rubio-says-strait-of-hormuz-energy-flows-recover-to-80-iranian-oil-remains-blocked/articleshow/136890241.cms",
-   "k": "호르무즈 해협의 유조선 통행이 최대 80%까지 차단되어 이란산 석유의 이동이 막혔다: 루비오 상원의원"
-  },
-  {
    "s": "DW",
    "t": "EVs are booming in Europe, but German carmakers are falling behind",
    "u": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-bus-2091-rdf",
@@ -144,9 +132,56 @@
    "t": "China’s blingiest car? Zeekr turns heads with diamond-studded US$200,000 minivan",
    "u": "https://www.scmp.com/business/china-business/article/3378655/chinas-blingiest-car-zeekr-turns-heads-diamond-studded-us200000-minivan",
    "k": "중국에서 가장 화려한 자동차? 지커, 다이아몬드로 장식된 20만 달러짜리 미니밴으로 이목 집중"
+  },
+  {
+   "s": "DW",
+   "t": "How China's WTO membership changed global trade forever",
+   "u": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-bus-2091-rdf",
+   "k": "중국의 WTO 가입이 세계 무역을 영원히 바꾼 방식"
+  },
+  {
+   "s": "Yonhap",
+   "t": "N. Korea's key party meeting enters 2nd day, no mention yet of military, foreign policy",
+   "u": "https://en.yna.co.kr/view/AEN20261220000400315",
+   "k": "북한 노동당 전원회의 이틀째, 군사·외교 정책 언급 아직 없어"
   }
  ],
  "metals": [
+  {
+   "s": "Mining.com",
+   "t": "Canada slaps tariff on some imports containing Russian steel, aluminum",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY2d2alVSWEtIbmlIanRQekxybVVIdG5fZkZJb2FfNkxRb3FSeWdiSGE2WTlabWQ5UGFCay1lazhsOW9fUWNtTWIzVTVMb3hrV0c5QzJpRVpmcExFMXJFMkc5MDdKODh1eFFpQkhsNkxHWXNwbC1jZ0F4dDJ2Z2QxMFUwUEZveXdUM3dfOFZUczlidVA4aUh2ck03S2tSUQ?oc=5",
+   "k": "캐나다, 러시아산 철강 및 알루미늄이 포함된 일부 수입품에 관세 부과",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "Mining.com",
+   "t": "China taps more copper concentrate from Russia even as total imports fall",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYUdYUTZXd0FHTlpjZXB1Mm8wOEFmOW5MUFpvTUpJcndDR0lLUWpSa0ZWbHdwRzBBdlBZa1JjanlvV011MnkwNk9iRGpyU1p4SjdKVmxvRG5BQTVBVThCUjNaZjRvbWhOR3BDRmJ3N0VMdGhKSU03SURoUVRBTTZRendXSTZqVFJLdUhJSVBiSHRoc3BfYW93Nk92SEVmQVl0S1pZ?oc=5",
+   "k": "중국, 총 수입량 감소에도 불구하고 러시아산 구리 정광 수입량 확대",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "Mining.com",
+   "t": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeXU0ZUpsOXluc09yc0dSUmd6amJJVWU2VEF2MmUzR05GUVV5TWVQUFJhUm9ycXFxNkVmdklScVlzTDhlYmtDbFd3SE56dXp5OURGbEtJS0c0dWVlbWRfWUYtU2ZOY00yVFFkOGpwei1vTm5sUGh4UVVDdi15azgwenlnSFIwdHFJeVVsbldWNHB5aFpjc0phMThPR1dwNmxSMmdLU212UFdGNmF4RTdNMnU1QnFEODB5aklrTQ?oc=5",
+   "k": "칠레, 환경 피해로 인해 앵글로 아메리칸의 로스 브론세스(Los Bronces) 구리 광산 운영 중단 명령",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "Barchart.com",
+   "t": "LME Aluminium Alloy Monthly Average Nov '26 Futures Price History",
+   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52b0x3WkRfU1VsMVBMc0h1VTdZWk8weW9HblFaOEp3VWxXcU4waGFxbnVfMFAzWS1UcGZFOThURTZtNE9kLXFNZHBYOEZpNjR3WUpLZy1rOUt4WUFwYjItWTNVb1RwbTRFVS15MlNPY3FQNVVYS005MF9zM0hWUUk?oc=5",
+   "k": "LME 알루미늄 합금 월평균 11월 26일 선물 가격 이력",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "WorldAtlas",
+   "t": "How Long It Takes Copper To Get From An Arizona Mine To A Wire",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0lSTnVsTXVNUzk1LVJCZFZkenllNWYwRWZmbXlBaV9mM0VuMUg0OE9RVVJZbWJ0Tm1VOUJMNzFrd2lRZ09KVEVYTF92akdZUXQ4bzhSWmR1azVJNlN2R2NuOFdfNVEzbkx1TF9zWEkxSllxUnVIdXJydEZQUFY5QnR6dU1TTlU0cWdxLTlBX2ctRTZlVFU4VDA0eGlBQlRaZnRMbzY4X2lWVHU1ZHc?oc=5",
+   "k": "아리조나 광산에서 채굴된 구리가 전선이 되기까지 걸리는 시간",
+   "d": "2026-12-20"
+  },
   {
    "s": "Startup Fortune",
    "t": "AI infrastructure demand driving copper price volatility",
@@ -159,34 +194,6 @@
    "t": "Kyrgyzstan bans aluminium scrap exports for six months to support domestic processors",
    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOVhTbzM5UHhNV1kxaFZpaEVwZE9BVDhZYWZuOW16cUhkLUFURFNHWVBKNTlkQWtrb0FER2pNYlFVbU9PaHlmZ0NRWGpSTi1nT1ZYZW41ZWxvVnJlMk9YZ1FCTXZvVVlOdzlkb2lJdXNGTUV3Y0dHX2dfZjdjX1ZtTmdOWHZ6ajZwR0ZfdlVsUkdBQXNNTTBnUkpBWlpNQzZGT0Yxb3ZhaXFCeUR6LWFnUDBEd2pUbTM0LVY2c1U4Yw?oc=5",
    "k": "키르기스스탄, 국내 가공업체 지원을 위해 6개월간 알루미늄 스크랩 수출 금지",
-   "d": "2026-12-20"
-  },
-  {
-   "s": "Mena FN",
-   "t": "Canada Slaps 25 Percent Tariff on Goods With Russian Steel, Aluminum",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVmg5VDBDQXJPNi1INXBha0dRc2hlQ2Q4SWJZdldxOHJ3d3ZRaGk5Nm1fN25DZU9Mc3Z5bU5tems3U25vWGNYd2d3N253ZHg4d1BlSURuc0JWNnNhdjh1eFdsUTlEYlNJUHFQTEcwNEpNbll5aFFrRGNxOW1PUXp4a1cyY1l4eVJ2a041UE9RYWZlREJGVF9MNjVFbnN1dw?oc=5",
-   "k": "캐나다, 러시아산 철강 및 알루미늄 제품에 25% 관세 부과",
-   "d": "2026-12-20"
-  },
-  {
-   "s": "AL Circle",
-   "t": "Macro bearishness combined with loose forward expectations keeps aluminium prices under pressure, consolidating at lows",
-   "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTWVoWmR6ZVdtamhvbGNCWXZDN2IzLVY5RmF4WGN2TTlaUHExNExVTDFwMkdJdjZ0c252V3N0Y1hlYl9lZEEyaFJlcm9BWDFBSGhPbHpqZENwQ0V2YUh2bnVEeUdicnNTSjl2enZMdkdMVnFzQl9tTE1PU3BFanR1T1B5V2FJTW1IWVBmMGpFTGNnZlBFa2I2Y1NRVnhnd3VwakdnQ1RiYkthLTk5MXFhZ3hBOWlMX29DQVpTbHp1N2hFclZjdUFfc0djR1JuaHdhckhCdzZKZU1aUFBkLVAzNFlJd1VHOVA4bWFFdnJCQldZZHFCY3R1UnRzSzAzZw?oc=5",
-   "k": "매크로 하락세와 느슨한 선행 기대치가 맞물리면서 알루미늄 가격은 하락 압력을 받고 저점에서 횡보하고 있습니다.",
-   "d": "2026-12-20"
-  },
-  {
-   "s": "Britannica",
-   "t": "Why did copper prices help Zambia’s economy in the first years after independence?",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRTRtVzhOd0xQTDlEb1c2THhPX1lkZEtHV25fR0M2ZFFCb0FacEZmVmZud1ZET3o3Ymp1U2NKRE5vRDA1d29GckpaeGg2QzM1Q0lhZnFOZ1VibDIwbmg4OW9xUWRweUpaaEE0b2pGb2FNeTZzbWdoZVg5ekYteGxyVzEtZ3VIcWRIUmhFVzI2TWJPVlppMk1QMDBVNHZ0M20ydnNhdDJPRU1reXJGbWJlejNoUQ?oc=5",
-   "k": "독립 후 첫 몇 년 동안 구리 가격이 잠비아 경제에 도움이 된 이유는 무엇인가요?",
-   "d": "2026-12-20"
-  },
-  {
-   "s": "UA.NEWS",
-   "t": "Canada imposes 25% tariff on goods containing Russian steel and aluminum — Anadolu Agency",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRE5rSlhEV0p6bjNXMnQ3ekwtc3lobWJVN0NBUEVjeFJqWEFlT0JFR1BtOXRsd0o1M2NhWVdCNnlFWVVwYlhrR0JGOXNhUWdiVHBzb1VJbFMxS2ZkTnpfYl9UTFhId3Fxam82dFJrdUxET2dEWm5vZVR4Z2diZjdzcDRIRkFXbWxkMUJUN2ZzalZpTHRwVXlpTTNGT0ttQjdFZHZseUIwYXoxMzF1RVFxYzhDS05ERGdHZDEw?oc=5",
-   "k": "캐나다, 러시아산 철강 및 알루미늄이 포함된 제품에 25% 관세 부과 — 아나돌루 통신",
    "d": "2026-12-20"
   },
   {
@@ -208,13 +215,6 @@
    "t": "Metal recycling causes 1.17 billion tonnes of emissions annually — ScienceAlert",
    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaUxIcWJVN2Rmak84d0lDOEVmT08xUktDUl9PeDNGWkw5TjBYTTdSVzJGQ0szdDA1R3BvTWZMNUl5XzU2eThzODNDSTh2YUp1WjJjWFlENE1BVkhDM09QcHdpQkdReHR5NFQwOU5HZnFrdnFCT0lseU4xdkcyY3RtWktJWjlqckNYQU5QUXM3NW5VUTZpZGwyc1V0eUk3UkJCY1FhdnNuMWU4cnNSUFE?oc=5",
    "k": "금속 재활용으로 연간 11억 7천만 톤의 배출 발생 — ScienceAlert",
-   "d": "2026-12-20"
-  },
-  {
-   "s": "ScienceAlert",
-   "t": "Metal Recycling Has a Staggering Carbon Footprint Almost as Big as Japan's, Global Study Finds",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ09hajR4SFdoUmNWTElSamJZS3VkQmVyNzh6NDJXX0ctR3R5QjNHak5XZ2Rva1pxRDdjbEl6amRsYURPSDBLYmdJUVFkVWxJVUhldWduNi15aEY4WThkamV4bUNtS3pldV9SaWY4SGl5WE15TjJWUklaaERVU2I1SGJMXzN0OGJPV3NOdXhLcklKd2FLLTVDUjRmMHVOUHpXallXZWlVVlhIbnpJTExGaVBXREZCRXlRNE9QbVBR?oc=5",
-   "k": "금속 재활용의 탄소 발자국이 일본의 탄소 발자국과 거의 비슷한 수준이라는 놀라운 사실이 글로벌 연구에서 밝혀졌습니다.",
    "d": "2026-12-20"
   }
  ]
