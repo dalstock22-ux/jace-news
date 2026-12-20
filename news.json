@@ -1,17 +1,11 @@
 {
- "updated": "2026-12-20T10:25+09:00",
+ "updated": "2026-12-20T16:04+09:00",
  "items": [
   {
    "s": "CNBC",
    "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
    "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
    "k": "뉴욕 연방준비은행의 윌리엄스 총재는 AI 주도 인플레이션이 더 높은 금리를 요구할 가능성이 높다고 말합니다."
-  },
-  {
-   "s": "Guardian",
-   "t": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
-   "u": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work",
-   "k": "폭로: 중국계 소유 창고에서 일하는 영국 근로자들, 임금을 받지 못하고 무급 노동을 요구받음"
   },
   {
    "s": "MarketWatch",
@@ -32,28 +26,19 @@
    "k": "한때 외면받았던 중국 브랜드가 상하이 고급 쇼핑몰의 인기 입점 브랜드로 거듭나다"
   },
   {
-   "s": "Yonhap",
-   "t": "(News Focus) S. Korea on track to revive talks with U.S. on nuclear-powered submarines, nuclear power program",
-   "u": "https://en.yna.co.kr/view/AEN20261219004500315",
-   "k": "(뉴스 포커스) 한국, 미국과 핵추진 잠수함 및 원자력 발전 프로그램 관련 협상 재개 준비 중"
-  },
-  {
    "s": "Korea Herald",
-   "t": "N. Korea's key party meeting enters 2nd day, no mention yet of military, foreign policy",
-   "u": "https://www.koreaherald.com/article/10974931",
-   "k": "북한 핵심 당 회의 이틀째, 아직 군사·외교 정책 언급 없어"
+   "t": "Why some in Korea are taking issue with Min Jin Lee's remarks",
+   "u": "https://www.koreaherald.com/article/10975138"
   },
   {
    "s": "SCMP",
-   "t": "China’s blingiest car? Zeekr turns heads with diamond-studded US$200,000 minivan",
-   "u": "https://www.scmp.com/business/china-business/article/3378655/chinas-blingiest-car-zeekr-turns-heads-diamond-studded-us200000-minivan",
-   "k": "중국에서 가장 화려한 자동차? 지커, 다이아몬드로 장식된 20만 달러짜리 미니밴으로 이목 집중"
+   "t": "How Hong Kong’s building cost crunch is forcing a rethink of industrial property projects",
+   "u": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects"
   },
   {
    "s": "Economic Times",
-   "t": "India's export ambitions to meet Europe's realities",
-   "u": "https://economictimes.indiatimes.com/small-biz/trade/exports/insights/india-eu-fta-export-ambitions-meet-europes-carbon-and-compliance-realities/articleshow/136841468.cms",
-   "k": "유럽의 현실에 부응하는 인도의 수출 야망"
+   "t": "Hormuz flows up to 80%, Iranian oil blocked: Rubio",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/rubio-says-strait-of-hormuz-energy-flows-recover-to-80-iranian-oil-remains-blocked/articleshow/136890241.cms"
   },
   {
    "s": "CNBC",
@@ -75,15 +60,19 @@
   },
   {
    "s": "Korea Herald",
-   "t": "BTS expresses condolences over killing of Chinese man in New York",
-   "u": "https://www.koreaherald.com/article/10974838",
-   "k": "BTS, 뉴욕에서 중국인 남성 살해 사건에 대해 애도 표명"
+   "t": "Investors raise bar for Korea on corporate governance: SquareWell",
+   "u": "https://www.koreaherald.com/article/10975128"
   },
   {
    "s": "SCMP",
-   "t": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector",
-   "u": "https://www.scmp.com/business/article/3378649/evergrande-agile-pag-digs-deep-gold-distressed-property-sector",
-   "k": "에버그란데부터 어자일(Agile)까지, PAG는 위기에 처한 부동산 부문에서 금맥을 찾기 위해 심도 있게 조사합니다."
+   "t": "China’s blingiest car? Zeekr turns heads with diamond-studded US$200,000 minivan",
+   "u": "https://www.scmp.com/business/china-business/article/3378655/chinas-blingiest-car-zeekr-turns-heads-diamond-studded-us200000-minivan",
+   "k": "중국에서 가장 화려한 자동차? 지커, 다이아몬드로 장식된 20만 달러짜리 미니밴으로 이목 집중"
+  },
+  {
+   "s": "Economic Times",
+   "t": "Trade deals could add $162 bn to India’s export kitty",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/exports-to-fta-partner-countries-could-grow-by-162-billion-add-90-million-jobs-cii/articleshow/136890280.cms"
   },
   {
    "s": "DW",
@@ -98,22 +87,15 @@
    "k": "말레이시아 11월 수출, 전년 대비 75.4% 증가... 수십 년 만에 최대 월간 증가폭 기록"
   },
   {
-   "s": "Yonhap",
-   "t": "Senior S. Korean, U.S. diplomats meet to discuss N.K. nuclear issue",
-   "u": "https://en.yna.co.kr/view/AEN20261219004300315",
-   "k": "한국 고위급, 미국 외교관들이 북한 핵 문제를 논의하기 위해 회담"
-  },
-  {
    "s": "Korea Herald",
-   "t": "Lee, Trump seek to reset ties, but trade deficit casts long shadow",
-   "u": "https://www.koreaherald.com/article/10974787",
-   "k": "이재용 삼성전자 부회장과 트럼프 대통령, 관계 개선 모색... 하지만 무역 적자가 걸림돌"
+   "t": "Hyundai, Kia feel China's squeeze abroad",
+   "u": "https://www.koreaherald.com/article/10975104"
   },
   {
    "s": "SCMP",
-   "t": "A star is born? Pop Mart’s Twinkle Twinkle chases Labubu’s success with China gala role",
-   "u": "https://www.scmp.com/business/china-business/article/3378647/star-born-pop-marts-twinkle-twinkle-chases-labubus-success-china-gala-role",
-   "k": "스타의 탄생? Pop Mart의 Twinkle Twinkle, 중국 갈라 공연 출연으로 Labubu의 성공을 뒤쫓다"
+   "t": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector",
+   "u": "https://www.scmp.com/business/article/3378649/evergrande-agile-pag-digs-deep-gold-distressed-property-sector",
+   "k": "에버그란데부터 어자일(Agile)까지, PAG는 위기에 처한 부동산 부문에서 금맥을 찾기 위해 심도 있게 조사합니다."
   },
   {
    "s": "DW",
@@ -129,24 +111,46 @@
   },
   {
    "s": "Korea Herald",
-   "t": "Embrace the cold: Ways to make the most of Korea's winter",
-   "u": "https://www.koreaherald.com/article/10972751",
-   "k": "추위를 즐기는 법: 한국의 겨울을 최대한 즐기는 방법"
+   "t": "Tencent shifts YG stake to music arm, fueling Korea's hopes for China push",
+   "u": "https://www.koreaherald.com/article/10975103"
   },
   {
    "s": "SCMP",
-   "t": "Chinese chipmaker Rayson soars as much as 53% in Hong Kong debut after raising US$129m",
-   "u": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
-   "k": "중국 반도체 제조업체 레이슨, 홍콩 상장 후 1억 2,900만 달러 조달하며 주가 52% 급등"
+   "t": "A star is born? Pop Mart’s Twinkle Twinkle chases Labubu’s success with China gala role",
+   "u": "https://www.scmp.com/business/china-business/article/3378647/star-born-pop-marts-twinkle-twinkle-chases-labubus-success-china-gala-role",
+   "k": "스타의 탄생? Pop Mart의 Twinkle Twinkle, 중국 갈라 공연 출연으로 Labubu의 성공을 뒤쫓다"
   },
   {
    "s": "DW",
    "t": "How China's WTO membership changed global trade forever",
    "u": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-bus-2091-rdf",
    "k": "중국의 WTO 가입이 세계 무역을 영원히 바꾼 방식"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Nike faces uphill battle in China to regain appeal in shifting sportswear market",
+   "u": "https://www.straitstimes.com/business/nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market",
+   "k": "나이키, 변화하는 스포츠웨어 시장에서 매력 회복을 위한 중국 내 어려운 싸움에 직면"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "What's next for the Korean Wave?",
+   "u": "https://www.koreaherald.com/article/10975086"
   }
  ],
  "metals": [
+  {
+   "s": "AL Circle",
+   "t": "Macro bearishness combined with loose forward expectations keeps aluminium prices under pressure, consolidating at lows",
+   "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTWVoWmR6ZVdtamhvbGNCWXZDN2IzLVY5RmF4WGN2TTlaUHExNExVTDFwMkdJdjZ0c252V3N0Y1hlYl9lZEEyaFJlcm9BWDFBSGhPbHpqZENwQ0V2YUh2bnVEeUdicnNTSjl2enZMdkdMVnFzQl9tTE1PU3BFanR1T1B5V2FJTW1IWVBmMGpFTGNnZlBFa2I2Y1NRVnhnd3VwakdnQ1RiYkthLTk5MXFhZ3hBOWlMX29DQVpTbHp1N2hFclZjdUFfc0djR1JuaHdhckhCdzZKZU1aUFBkLVAzNFlJd1VHOVA4bWFFdnJCQldZZHFCY3R1UnRzSzAzZw?oc=5",
+   "d": "2026-12-20"
+  },
+  {
+   "s": "Britannica",
+   "t": "Why did copper prices help Zambia’s economy in the first years after independence?",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRTRtVzhOd0xQTDlEb1c2THhPX1lkZEtHV25fR0M2ZFFCb0FacEZmVmZud1ZET3o3Ymp1U2NKRE5vRDA1d29GckpaeGg2QzM1Q0lhZnFOZ1VibDIwbmg4OW9xUWRweUpaaEE0b2pGb2FNeTZzbWdoZVg5ekYteGxyVzEtZ3VIcWRIUmhFVzI2TWJPVlppMk1QMDBVNHZ0M20ydnNhdDJPRU1reXJGbWJlejNoUQ?oc=5",
+   "d": "2026-12-20"
+  },
   {
    "s": "UA.NEWS",
    "t": "Canada imposes 25% tariff on goods containing Russian steel and aluminum — Anadolu Agency",
@@ -180,20 +184,6 @@
    "t": "Metal Recycling Emits Nearly as Much Greenhouse Gas as Japan, Nature Study Finds",
    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcG8ycmNSX0lld0lKdzkteE1yVExOaDdiUlB4OVRkaF84RmJjTEJBTGJEM2NNWkYwVXF4QVRTNlhNLWJ0WUtORGVrUWtDcVdOdXg1ay0wZ0thN2h2bFBTaFdDU1BpYThRNUJyZWZZa3ltdnZHN1VqcFlpTVpiYzVKT2NBOXpFQVRFVk9pbVdsQXlvTVI1ZW5RSVN3eE1MeFd1WGJXVXVLbVpGQm1MM2Y2a0hKUDhLU1BjOWFz?oc=5",
    "k": "네이처 연구에 따르면 금속 재활용으로 배출되는 온실가스량이 일본의 배출량과 거의 맞먹는 것으로 나타났습니다.",
-   "d": "2026-12-20"
-  },
-  {
-   "s": "AL Circle",
-   "t": "Canada expands 25% aluminium tariff to non-US goods with Russian inputs",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGhaUEJpek5nWFBIQWVXbHR4ZEJMYVVRcUFkcnN0OGVwakdNWTd6c3dOcC1lMUZOZVRyemZSWlRKNzNnbVFSNldQTTUyNWZGd1c0UkJjYlZZX0ExRTU3a0ZOU0lxRTg5eF9ZQlBoU0doaDloQk5MMUFuUC14RlBWSjFOUWMyaTJ3ZndkVXpJMWU1aDAtZGgxYjVoeWprSDUtNFE1djRHQmtJbWM?oc=5",
-   "k": "캐나다, 러시아산 원자재를 사용한 비미국산 제품에 대한 알루미늄 관세 25%로 확대",
-   "d": "2026-12-20"
-  },
-  {
-   "s": "GuruFocus",
-   "t": "(NGLOY) Chile Halts Anglo American Copper Mine for 10 Days",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOFFiUUo5NUROc0FDWEJhUjRQc3BtOGpWMFVDSFlveklyM0NrN29LU182ZnpGVzU0T2lGVXQ4VTBfYTRBcjIyUkMzbGZjaXhuY2V3Ym50SUItQzAzbjNVOTM4SVV3bGZiQklRXzlqZ21uakxQN1RyS24teTloelFrSFRtamstcHdULVM3RkYyX05CTWozWmNSLWFqQQ?oc=5",
-   "k": "(NGLOY) 칠레, 앵글로 아메리칸 구리 광산 10일간 가동 중단",
    "d": "2026-12-20"
   },
   {
