@@ -1,12 +1,6 @@
 {
- "updated": "2026-12-21T03:49+09:00",
+ "updated": "2026-12-21T07:48+09:00",
  "items": [
-  {
-   "s": "CNBC",
-   "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "k": "뉴욕 연방준비은행의 윌리엄스 총재는 AI 주도 인플레이션이 더 높은 금리를 요구할 가능성이 높다고 말합니다."
-  },
   {
    "s": "Guardian",
    "t": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
@@ -27,15 +21,13 @@
   },
   {
    "s": "Straits Times",
-   "t": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
-   "u": "https://www.straitstimes.com/business/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls",
-   "k": "한때 외면받았던 중국 브랜드가 상하이 고급 쇼핑몰의 인기 입점 브랜드로 거듭나다"
+   "t": "Singapore inflation outlook in focus, banks under pressure",
+   "u": "https://www.straitstimes.com/business/companies-markets/singapore-inflation-outlook-in-focus-banks-under-pressure"
   },
   {
    "s": "Yonhap",
-   "t": "Gov't to provide record 94.9 bln won in export vouchers to SMEs",
-   "u": "https://en.yna.co.kr/view/AEN20261220002000320",
-   "k": "정부, 중소기업에 사상 최대 규모인 9조 4,900억 원의 수출 바우처 지원"
+   "t": "(EDITORIAL from Korea JoongAng Daily on Dec. 21)",
+   "u": "https://en.yna.co.kr/view/AEN20261221000600315"
   },
   {
    "s": "Korea Herald",
@@ -62,10 +54,15 @@
    "k": "이란 전쟁으로 인한 에너지 인플레이션 속에서 유럽중앙은행(ECB)이 다시 금리를 인상하다"
   },
   {
+   "s": "Straits Times",
+   "t": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
+   "u": "https://www.straitstimes.com/business/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls",
+   "k": "한때 외면받았던 중국 브랜드가 상하이 고급 쇼핑몰의 인기 입점 브랜드로 거듭나다"
+  },
+  {
    "s": "Yonhap",
-   "t": "Over 80 pct of Korean exporters say K-wave helps overseas expansion: survey",
-   "u": "https://en.yna.co.kr/view/AEN20261220001800320",
-   "k": "한국 수출업체 80% 이상이 한류가 해외 진출에 도움이 된다고 답함: 설문조사"
+   "t": "(EDITORIAL from Korea Times on Dec. 21)",
+   "u": "https://en.yna.co.kr/view/AEN20261221000500315"
   },
   {
    "s": "Korea Herald",
@@ -93,9 +90,8 @@
   },
   {
    "s": "Yonhap",
-   "t": "Cyberattacks on large Korean firms surge nearly 10-fold in Dec.",
-   "u": "https://en.yna.co.kr/view/AEN20261220001500320",
-   "k": "12월 대형 한국 기업을 대상으로 한 사이버 공격이 거의 10배 급증"
+   "t": "(EDITORIAL from Korea Herald on Dec. 21)",
+   "u": "https://en.yna.co.kr/view/AEN20261221000400315"
   },
   {
    "s": "Korea Herald",
@@ -117,9 +113,8 @@
   },
   {
    "s": "Yonhap",
-   "t": "(News Focus) S. Korea on track to revive talks with U.S. on nuclear-powered submarines, nuclear power program",
-   "u": "https://en.yna.co.kr/view/AEN20261219004500315",
-   "k": "(뉴스 포커스) 한국, 미국과 핵추진 잠수함 및 원자력 발전 프로그램 관련 협상 재개 준비 중"
+   "t": "Top headlines in major S. Korean newspapers",
+   "u": "https://en.yna.co.kr/view/AEN20261221000300315"
   },
   {
    "s": "Korea Herald",
@@ -141,53 +136,53 @@
   },
   {
    "s": "Yonhap",
-   "t": "N. Korea's key party meeting enters 2nd day, no mention yet of military, foreign policy",
-   "u": "https://en.yna.co.kr/view/AEN20261220000400315",
-   "k": "북한 노동당 전원회의 이틀째, 군사·외교 정책 언급 아직 없어"
+   "t": "Gov't to provide record 94.9 bln won in export vouchers to SMEs",
+   "u": "https://en.yna.co.kr/view/AEN20261220002000320",
+   "k": "정부, 중소기업에 사상 최대 규모인 9조 4,900억 원의 수출 바우처 지원"
   }
  ],
  "metals": [
   {
-   "s": "Mining.com",
-   "t": "Canada slaps tariff on some imports containing Russian steel, aluminum",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY2d2alVSWEtIbmlIanRQekxybVVIdG5fZkZJb2FfNkxRb3FSeWdiSGE2WTlabWQ5UGFCay1lazhsOW9fUWNtTWIzVTVMb3hrV0c5QzJpRVpmcExFMXJFMkc5MDdKODh1eFFpQkhsNkxHWXNwbC1jZ0F4dDJ2Z2QxMFUwUEZveXdUM3dfOFZUczlidVA4aUh2ck03S2tSUQ?oc=5",
-   "k": "캐나다, 러시아산 철강 및 알루미늄이 포함된 일부 수입품에 관세 부과",
-   "d": "2026-12-21"
-  },
-  {
-   "s": "Mining.com",
+   "s": "Mining.com.au",
    "t": "China taps more copper concentrate from Russia even as total imports fall",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYUdYUTZXd0FHTlpjZXB1Mm8wOEFmOW5MUFpvTUpJcndDR0lLUWpSa0ZWbHdwRzBBdlBZa1JjanlvV011MnkwNk9iRGpyU1p4SjdKVmxvRG5BQTVBVThCUjNaZjRvbWhOR3BDRmJ3N0VMdGhKSU03SURoUVRBTTZRendXSTZqVFJLdUhJSVBiSHRoc3BfYW93Nk92SEVmQVl0S1pZ?oc=5",
-   "k": "중국, 총 수입량 감소에도 불구하고 러시아산 구리 정광 수입량 확대",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOelAyVlF5cGVhRGFIY3ZXaS1CUl9wdzduNUFvT2RzaDJZckw2c2FLVjBXVklVeXRzdlljb182Tm1tdDlZMDl2SExiTWY3WGhuZEc3cEpKUlJFYU9Lbk01LXdkdjVUaWlxLVdDRFhkQVp5eWQ2NTVKVkQ0bV9jNTZDUUtJVXBhdDR2ekpMaHZHVG9qNk1la3NBZ0RwdUY?oc=5",
    "d": "2026-12-21"
   },
   {
-   "s": "Mining.com",
-   "t": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeXU0ZUpsOXluc09yc0dSUmd6amJJVWU2VEF2MmUzR05GUVV5TWVQUFJhUm9ycXFxNkVmdklScVlzTDhlYmtDbFd3SE56dXp5OURGbEtJS0c0dWVlbWRfWUYtU2ZOY00yVFFkOGpwei1vTm5sUGh4UVVDdi15azgwenlnSFIwdHFJeVVsbldWNHB5aFpjc0phMThPR1dwNmxSMmdLU212UFdGNmF4RTdNMnU1QnFEODB5aklrTQ?oc=5",
-   "k": "칠레, 환경 피해로 인해 앵글로 아메리칸의 로스 브론세스(Los Bronces) 구리 광산 운영 중단 명령",
+   "s": "HESPRESS English",
+   "t": "EU rejects Morocco’s request to import copper and aluminum scrap",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOFBjZ1I0UHQxMnZOLWczczFqRHBqUjJTbVY5ZXFRT00yWC1rRXM2X2ZJR1FSVjJEVlpyVlNZSjJ1cXZXR2RoZ0NyTzd6U0JER1h4VXUtdmJwbUVEeW15NkpZWlQ3Nm9WX1YzMzZJb3J5U2FEeFpSbldTSm5KQkJLUU1iazMwUGNZdmhZTTgxdjY3LW4wWU56bDA0NlBLa2Vi?oc=5",
    "d": "2026-12-21"
   },
   {
-   "s": "Barchart.com",
-   "t": "LME Aluminium Alloy Monthly Average Nov '26 Futures Price History",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52b0x3WkRfU1VsMVBMc0h1VTdZWk8weW9HblFaOEp3VWxXcU4waGFxbnVfMFAzWS1UcGZFOThURTZtNE9kLXFNZHBYOEZpNjR3WUpLZy1rOUt4WUFwYjItWTNVb1RwbTRFVS15MlNPY3FQNVVYS005MF9zM0hWUUk?oc=5",
-   "k": "LME 알루미늄 합금 월평균 11월 26일 선물 가격 이력",
+   "s": "IndexBox",
+   "t": "Copper Powder Atomized Market Demand to Accelerate Toward 2035 as Electronics Miniaturization Lifts Procurement",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM1RUeFZVcjVmaWoyazVNRTdPa0Z6Umhpelk4aFQyZGVucXFEOGhYQlp3bEJ4NU9vbGtVV2t3NURBRkxqcVRabXAwRlVyY2tzQjd5Y0JqUHdZWEFyZmlqQjY1Q2liaTZsWHBCYUYxYVNGSWdNTjd6OHU0aTBhT2lMSmN3SC10VWlJSkhxUlEtTGlDY2JoRFJwVVBTZndyc19KUTNXTG1XX0JDSno4VDhLeEV3YWJ6N01XQ3BMR3Q2VXhWZGVMYkhZSzBUZTFQNmZyUGMtOFVpSmU?oc=5",
    "d": "2026-12-21"
   },
   {
-   "s": "WorldAtlas",
-   "t": "How Long It Takes Copper To Get From An Arizona Mine To A Wire",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0lSTnVsTXVNUzk1LVJCZFZkenllNWYwRWZmbXlBaV9mM0VuMUg0OE9RVVJZbWJ0Tm1VOUJMNzFrd2lRZ09KVEVYTF92akdZUXQ4bzhSWmR1azVJNlN2R2NuOFdfNVEzbkx1TF9zWEkxSllxUnVIdXJydEZQUFY5QnR6dU1TTlU0cWdxLTlBX2ctRTZlVFU4VDA0eGlBQlRaZnRMbzY4X2lWVHU1ZHc?oc=5",
-   "k": "아리조나 광산에서 채굴된 구리가 전선이 되기까지 걸리는 시간",
-   "d": "2026-12-20"
+   "s": "Ahmedabad Mirror",
+   "t": "VAML Strengthens India's Global Aluminium Leadership with Expanded Billet Manufacturing Capacity at BALCO",
+   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRlBYb1A2WjA1dFNZTnFDM0FDNHJsRnd4V0FQcUlMc2RkMmFTc1ZxeEdoYTkyaHNWSDhiSG1VblFoU1BfNTNCdVBVZ29RcU1IMlNEY2hHajhTUnNTQ2xiaDR2WkRxbFp5OVRzX2VKQU0zS0syOVZpRUlGRmhfN1dyWTY3d2oxeGlfeVJ3X2U4UHhTQmk5dko5djd6TzE3QTZKSEtiQ0hxUlFtdi02UEtCUERzdFdJbl9yWVlFVG5weDZadWY3WElCRFV4SEtLY1NxY2FocV9qYm9lN0U0cG1mLXVKTnk?oc=5",
+   "d": "2026-12-21"
   },
   {
-   "s": "Startup Fortune",
-   "t": "AI infrastructure demand driving copper price volatility",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQME5RVnFkLWxpaEhsUlZtdTVONmV3Rl9KN2ZGZS02TlduWjdmVTZTSW82blNZcW9Salo1U1FQQWdUeHlVVkNaN01JcjZjcm4yTjJIYWttdUZUMFYtT0lOaHBUMlhUaXZ5MXhadVI2dURXSWFKd1dPdnBNTGYxUlBTeFFDZXNwM24tZ3RqUHMwdmlvdw?oc=5",
-   "k": "AI 인프라 수요로 인한 구리 가격 변동성",
-   "d": "2026-12-20"
+   "s": "Coinpaper",
+   "t": "Copper Price Forecast 2027: Can AI Data Centers Push Copper to $13,400?",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcExFcHFSa0l3UTVxdk1TVjJJYnpBZThuQzhqZVVFQUFIOHJOdFNXbm1BUUh3WC14Tk9xWjVUNjN1dDhnZ09EQ3p2cjhFRlRxeVRSQzNENG9pUi1oRGhCWV9LQVA2WE1ZZE5oMXpFdGNxTGRxNGZaYjJIZVpkcERneWY1WDlQTVhuUXhUTC1WcHVLa1owUWpwd2pfLW0?oc=5",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "NT News",
+   "t": "Market experts tip gold, copper and uranium stocks for 2027",
+   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOb0hrbE8xclJlZ0wzZVctdkZDeV9iQVV4bmFTbXJMSnB0R1dGaVJSSkRqZ1dSSlZoWnlCbS1ZTUtlNzc5RERiSDBWMXlrLW9uMXZvM1QxOU9TNEhhZ3BKYUdibDVCUzBrN2ZtVzJEV1dkSEJ5RkNfZnY5eXA3VTYtUjhwNkhubTlUeXJhTmVTRHhsckJxdzlhZmF0bVZrR1JNazN2X2RmU3JPSWhoYS14eDNvX3BwdGw4TEhfV05Ub2FaUDJ1QWdHSEtEMDZtYXFQek1WLXpPU2dzc3hUYkZ0Y01xVjAwNGwxNFVMWVVYd09zeVNtSWZnTV9yeGxLT1RQ?oc=5",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "kalkine.ca",
+   "t": "Lion Copper Corp. (CN: LCU) Share Price, LCU Stock News, LCU Share Price & Updates",
+   "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VWUZONjUwN0MtME5jdlp2c0pEZkVlZVU5dXVVSWN0RzdTT1dqVGFSZWtScHY0aS1zd0l3NkZrbDJhTGdVNDNMZEpn?oc=5",
+   "d": "2026-12-21"
   },
   {
    "s": "AL Circle",
@@ -208,13 +203,6 @@
    "t": "Global metal recycling emits 1.17B tons of CO2 a year, Nature study finds",
    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcjFwaV9ZY0F5dDJZQ0Z0NFlqaGhCcm1CX3hmZVIwLUE4OEo1MWJLb2o0cTNwaWlMMzhYb1ZzMGVDRVFZajNXRjVFUXgxbFAwMFM2RUx4aU5lcW1MLUlVNHFpWmJrTFV6SDBqU19BcnJCSm5pZUl1NVFjTGxiOUV5ek03Y3o1MTBxYUtzSFE1djZMNWcyN3hr?oc=5",
    "k": "네이처 연구에 따르면 전 세계 금속 재활용으로 연간 11억 7천만 톤의 CO2가 배출되는 것으로 나타났습니다.",
-   "d": "2026-12-20"
-  },
-  {
-   "s": "UA.NEWS",
-   "t": "Metal recycling causes 1.17 billion tonnes of emissions annually — ScienceAlert",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaUxIcWJVN2Rmak84d0lDOEVmT08xUktDUl9PeDNGWkw5TjBYTTdSVzJGQ0szdDA1R3BvTWZMNUl5XzU2eThzODNDSTh2YUp1WjJjWFlENE1BVkhDM09QcHdpQkdReHR5NFQwOU5HZnFrdnFCT0lseU4xdkcyY3RtWktJWjlqckNYQU5QUXM3NW5VUTZpZGwyc1V0eUk3UkJCY1FhdnNuMWU4cnNSUFE?oc=5",
-   "k": "금속 재활용으로 연간 11억 7천만 톤의 배출 발생 — ScienceAlert",
    "d": "2026-12-20"
   }
  ]
