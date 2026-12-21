@@ -1,11 +1,15 @@
 {
- "updated": "2026-12-21T18:41+09:00",
+ "updated": "2026-12-22T04:57+09:00",
  "items": [
   {
+   "s": "BBC",
+   "t": "China vows measures against US laws to restrict AI chip exports",
+   "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"
+  },
+  {
    "s": "Guardian",
-   "t": "Markets shrug off US export control legislation on chip sales to China – business live",
-   "u": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-   "k": "중국 반도체 판매에 대한 미국의 수출 통제 법안에 시장이 무관심한 반응을 보임 – 비즈니스 라이브"
+   "t": "US Senate passes export-control bill amid Nvidia concerns",
+   "u": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
   },
   {
    "s": "DW",
@@ -27,27 +31,24 @@
   },
   {
    "s": "Korea Herald",
-   "t": "Canada enlists HD Hyundai to speed up warship construction",
-   "u": "https://www.koreaherald.com/article/10976253",
-   "k": "캐나다, 군함 건조 속도 향상을 위해 HD현대와 협력"
+   "t": "'We will miss you': Captain replies in Japanese to Korean in Asiana’s final radio call",
+   "u": "https://www.koreaherald.com/article/10976465"
   },
   {
    "s": "SCMP",
-   "t": "China vows all-out support for stocks amid calls to refine ‘national team’ interventions",
-   "u": "https://www.scmp.com/business/china-business/article/3378829/china-vows-all-out-support-stocks-amid-calls-refine-national-team-interventions",
-   "k": "중국, '국가대표팀' 개입 정교화 촉구 속 주식 시장에 전폭적 지원 약속"
+   "t": "Hong Kong and Indonesia bypass US dollar with direct yuan-rupiah trade settlement",
+   "u": "https://www.scmp.com/business/banking-finance/article/3378870/hong-kong-and-indonesia-bypass-us-dollar-direct-yuan-rupiah-trade-settlement"
   },
   {
    "s": "Economic Times",
-   "t": "Gold rates today: Check prices across cities",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-21-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136910932.cms",
-   "k": "오늘의 금 시세: 여러 도시의 가격 확인"
+   "t": "Fed's Christmas inflation test",
+   "u": "https://economictimes.indiatimes.com/world/money/the-feds-favorite-inflation-number-comes-out-two-days-before-christmas-what-a-3-3-reading-would-mean-for-your-loans-and-savings/articleshow/136920783.cms"
   },
   {
    "s": "Guardian",
-   "t": "How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
-   "u": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables",
-   "k": "'최초의' 영국 공장이 유연한 반도체 분야를 선도하는 방법"
+   "t": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+   "u": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+   "k": "AI가 사이버 보안을 뒤흔들면서 '버그 바운티' 헌터들이 급변하는 업계를 헤쳐나가고 있습니다."
   },
   {
    "s": "DW",
@@ -69,21 +70,19 @@
   },
   {
    "s": "Korea Herald",
-   "t": "Korea makes telemedicine permanent, but with limits",
-   "u": "https://www.koreaherald.com/article/10976179",
-   "k": "한국, 원격 의료를 영구적으로 허용하되 제한 사항 적용"
+   "t": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy",
+   "u": "https://www.koreaherald.com/article/10976433"
   },
   {
    "s": "SCMP",
-   "t": "JAC recalls over 25,000 Huawei-backed Maextro luxury EVs over brake pedal flaw",
-   "u": "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw",
-   "k": "JAC, 브레이크 페달 결함으로 화웨이가 지원하는 Maextro 고급 전기차 25,000대 이상 리콜"
+   "t": "China vows all-out support for stocks amid calls to refine ‘national team’ interventions",
+   "u": "https://www.scmp.com/business/china-business/article/3378829/china-vows-all-out-support-stocks-amid-calls-refine-national-team-interventions",
+   "k": "중국, '국가대표팀' 개입 정교화 촉구 속 주식 시장에 전폭적 지원 약속"
   },
   {
    "s": "Economic Times",
-   "t": "BMC wants dollar route to build Mumbai’s future",
-   "u": "https://economictimes.indiatimes.com/news/economy/finance/mumbai-civic-body-bmc-eyes-foreign-bonds-to-fund-infrastructure-push/articleshow/136908127.cms",
-   "k": "BMC, 뭄바이의 미래를 건설하기 위해 달러 자금 조달 경로 모색"
+   "t": "No change in gold loan norms on RBI's radar: FM",
+   "u": "https://economictimes.indiatimes.com/news/economy/policy/rbi-to-keep-gold-loan-rules-unchanged-monitors-nbfcs-amid-gold-price-decline-sitharaman/articleshow/136921842.cms"
   },
   {
    "s": "DW",
@@ -105,21 +104,19 @@
   },
   {
    "s": "Korea Herald",
-   "t": "Korea's military courts tech talent with shorter service, bigger bonuses",
-   "u": "https://www.koreaherald.com/article/10976169",
-   "k": "한국 군, 복무 기간 단축 및 보너스 인상으로 기술 인재 유치"
+   "t": "BTS rules Korea’s youth, trot king Lim Young-woong dominates 40 plus",
+   "u": "https://www.koreaherald.com/article/10976425"
   },
   {
    "s": "SCMP",
-   "t": "Chinese own over half of South Korea’s foreign-held homes. Where are they settling down?",
-   "u": "https://www.scmp.com/economy/policy/article/3378334/chinese-own-over-half-south-koreas-foreign-held-homes-where-are-they-settling-down",
-   "k": "한국 내 외국인 소유 주택의 절반 이상을 중국인이 소유하고 있습니다. 그들은 어디에 정착하고 있을까요?"
+   "t": "JAC recalls over 25,000 Huawei-backed Maextro luxury EVs over brake pedal flaw",
+   "u": "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw",
+   "k": "JAC, 브레이크 페달 결함으로 화웨이가 지원하는 Maextro 고급 전기차 25,000대 이상 리콜"
   },
   {
    "s": "Economic Times",
-   "t": "Family gold: Who has the legal right to it?",
-   "u": "https://economictimes.indiatimes.com/wealth/plan/gold-inheritance-rules-in-india-who-gets-the-family-gold-how-to-transfer-it-and-what-are-the-tax-implications/articleshow/136856867.cms",
-   "k": "가족 금: 이에 대한 법적 권리는 누구에게 있나요?"
+   "t": "Gold price fall: Can banks auction your jewellery?",
+   "u": "https://economictimes.indiatimes.com/wealth/borrow/will-lenders-auction-your-gold-jewellery-as-gold-prices-have-fallen-know-why-fm-urged-lenders-to-give-borrowers-more-time/articleshow/136921797.cms"
   },
   {
    "s": "DW",
@@ -138,83 +135,67 @@
    "t": "Reducing tensions should be starting point for inter-Korean peace efforts: unification minister",
    "u": "https://en.yna.co.kr/view/AEN20261221004300315",
    "k": "남북 평화 노력의 출발점은 긴장 완화여야: 통일부 장관"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "Forget hashtags: Korea's students protest with pen and paper",
-   "u": "https://www.koreaherald.com/article/10976163",
-   "k": "해시태그는 잊으세요. 한국의 학생들은 펜과 종이로 시위를 합니다."
   }
  ],
  "metals": [
   {
-   "s": "IndexBox",
-   "t": "Copper-Zinc Reforming Catalysts Market Demand Rises Toward 2035 as Hydrogen Output Expands",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcjM4UkM4X2VpT0J5Y0p4NHpVeEZ3M3ZwZllsY2VCdHptbXd2YXlYRlNFOFVhcS13V1o2QlNNRlRPNlBGRS1YYTFLT2dpZHVrRWZIUi1HaFZma29qNjYwNV9PajY3VERsdU5KeDBEMGFyQ0JGaUIwb2U2YVRFYkVTa09INFowMGxSVE43SFRYV3lRNlJ6XzBMa1lGMXZoREZTRHhTOEJkSmJJV21SMUF5aVl5OFdvbVE3RjBzYQ?oc=5",
-   "k": "수소 생산량 증가에 따라 2035년까지 구리-아연 개질 촉매 시장 수요 증가 전망",
-   "d": "2026-12-21"
+   "s": "CoinCodex",
+   "t": "Copper (HGUSD) Price Forecast & Prediction 2026–2030",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zUVlERVFyOEZWNGpmUzdmcmVRZVpraktwN3NlUFpfaGNacU92bzVDODI2dUFYSlRaWWlMNHl4WDI1N2owYmdyUWIwSEJFYWs0UU9JRF9jODRVNlJGMkhmMUhwekoxYlk?oc=5",
+   "d": "2026-12-22"
   },
   {
-   "s": "PRESS Insider",
-   "t": "China buys 76% more Russian copper concentrate as global shortage squeezes smelters",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNREtYbER4MjBsMHl5MkVqRXVrSjNUaW12STBoQ3BQdEhHcE1EUEszMGpvLVZzOGh3cmZULUQ1ZDdnM2lyZGV1dDJaczQ1UkZaMHFmWFhhdkRld1hJMC03UUJBckp3ZDN0azdnNW80dFQtZ2hxbnQzSlhnT3QxdXFhUQ?oc=5",
-   "k": "중국, 전 세계적인 구리 부족으로 제련소에 타격이 가해지는 가운데 러시아산 구리 정광 76% 더 매입",
+   "s": "Nikkei Asia",
+   "t": "Copper prices caught in tug of war between AI jitters and tight supply",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmRaN3RPaFZnb1lRNnRORTV6a3MxZjdIejNOS25fOEx3Mkg2ZHRZYjdLalV3V1k0Nno5X2hjX1M5Y1VGaTlhUVN6LXduOU9rQVpQcTc5WGlJS3ZXQ3ktNFdfZGtTWGRPTDY1MTdsVWl1b3gtb3lMMFo2Nm9vR1AyN2tBaGI3NEhWdkNoNF9qcHY2bDNjQ3M1NGVKQlo5eGhXX3p0M25oY2M0MmRRbjhydDJuZURiYXp2Vy05aDlISFA?oc=5",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "AL Circle",
+   "t": "Hormuz oil trade recovers to 17m BPD; can Middle East aluminium gain in 2027?",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaEhBcWtJTVc3TGk0Uy02RDZaY0N1M1M1d0psMmZITGk2aGVZQlFuQWZUSHNrTExjcDhzYXY5azZkT3dOUEtKbzd2dnk1WWxHMG5uSnlZY01LN2NuMElxWkpfd3pnaTRZRkFFYVR6RlR4MENQSUwxSjNTTnZTVVA3cVZ3SFk0b2dhdmFlTW4tSkM5STNpdGxhXzNyb3RDaFVDWVFVS052YlNVZl9KRmR5Z0J3?oc=5",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "VC Magazin",
+   "t": "Nuclidium and Siemens Healthineers establish Copper-61 supply partnership",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM05VRVZfWUt0M1hOeWZ1Vl9haGk0QnFpSmRjbjM1WjBpUGkxQ2tXSEhIUVVpVG9ibzQxSGd1dDh6blNVVlBCamxWdkRtVHdVQkxkNW40MjhhOHFZZlpBLW1zNWJTOFpYMXRpY0VCX0lBQ3FZRUtLb0FjdG10UEwxeVpMbm9wYmtUcWxHanJaSmd0MWExMEpxazBGandscGl6VWZ3c25fMXcyN0xqMHEwLUljQ083clk?oc=5",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "The Northern Miner",
+   "t": "Ero Copper faces extended Brazil mine shutdown",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOenM1S2lWQ25tRXM5QWo1SE5LMWJ0bFpmT1F1ejFaWFRfVVo4Y3NTRUdVamxoc2hRMUJxT3FKQ3k0WUM4NEVsRzQ4THJIU002OXY4MW0tY3dMRmFSVmdxb28ydUJPbDU1Yndmbno2MldUWW14bWNZQS1MQnBXT1ZuMEZCNWZFUko0X1FRUHJWb0VoVmxhNFY0aw?oc=5",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "AL Circle",
+   "t": "European Aluminium urges LME review of primary aluminium price spreads",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWS1MWVp4TDNuVjI2SEJnZ3lUZjdWSVNxcVNYVjZDek5FcEVkVjlwZ1hINVBVYW01aXQ2ZmN1UDFxZV9sTGhJM0t4YW1hcHlSMEpKUl84TzRFbGVVOWlQa3hpWGtWYUJrMEE1cHp3M1BpaGd5aFBzbXRRMjdjOENVdHlGLUJyd0w5T2JYaWxFQjFPRUdPakJDekJUVHAxYXlKdDlrOU9HQ2JxT1E?oc=5",
    "d": "2026-12-21"
   },
   {
    "s": "Shanghai Metals Market",
-   "t": "SMM expects copper scrap imports to continue moving sideways in December",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZzZHekw4YmNXeUp1bkxUMTdqem90T1NGYXdIRDYya1BLaHFsNXpPR2p6UVAtVXhvdG5xSU45eExhWTFScG1YelNNbWVvZHg5U2pCQlFZQ3FtOTFMOVBNWkpJdnFRMlo3UzZZUzZvSWZHak02b0hOaXZGc0pSUkdVWUxWQXNvcTR0a2JhNnBELUxxazRfYlQ1Zm1TV0J6N2pXaU9NVTMxR19hVXlEZHJjTlF1dm9mYTRIWVNVOXc1MlctUmwzOFkzWVp6TWR2VXhZY2tjMHN3RkxEU1ZXbmE2VQ?oc=5",
-   "k": "SMM은 12월에도 구리 스크랩 수입이 보합세를 이어갈 것으로 예상합니다.",
-   "d": "2026-12-21"
-  },
-  {
-   "s": "Shanghai Metals Market",
-   "t": "Nov copper scrap imports extend YoY growth, MoM decline narrows; arrivals from Thailand pull back notably [SMM Analysis]",
-   "u": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOV1BiUkZlT0pRVm9NeDhrc0xpcS1GVkZ1Sk4yMDhTWnZ5RVVUUFFHb3hMNFlsUWczTmxqM0lCUTBjdEJBcnB5eUVhRVB2dmlnQmp2SXp4NWJIRC1vb3J4dThFaS14cHdQdnhtb3pfWTY5YnhTZkN4a1FKS1M1Z2JNRjYzNmgyRThNMmY3QVNRS1EtbG9UcWlLeXY3ZllTUnZqMlRwb0FQb1JubUp0NTNicHhLTXFkVWc1cnl6ckVMbTg5QjZBcG54ZXlWZkplYXEtcjRMeXVMVUxEUmpUV2M0ZzVtME93Z1Zvd0lkXzBWaHZsWjhEdURJY3dVZ25WTzduckZtQXpRdVR3Undta085dm5TbFBKdElXd0hn?oc=5",
-   "k": "11월 구리 스크랩 수입, 전년 동기 대비 증가세 지속, 전월 대비 감소폭 축소. 태국산 수입은 크게 감소 [SMM 분석]",
+   "t": "China's Aluminum Scrap Imports Rise 10.6% YoY in Nov 2026, Driven by Recovered Price Spread",
+   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNT1JtMlBRTE1QeXVyaDdnZXR6b0pldk1fYUcwSFJSRTExUW9VRGM4SDBOS2J1WEhDYU9kbEFhSEVzUFpldmx5RXhSc09tWGowbXk3eUphQ2c5VnotUHh2RWNaRmpPclNyVWN3ZlFLVnZxWG5nYjFhMjM3MUV2VWxzWVdCbjNFOUxLcm8yX2ZqdTZ6c0JzejIxcGYzeUw5WFhnajN2SGxTZVVkUmdRUVhGUkVRMkx5LVV3VGtTcWRmOWNKUkdTdzVRNzdKU2xqTUxZSnB5Zm82MjkxVUNqZFdTdWE5dVROLVZrRXcwX1R1SGNiS3U2?oc=5",
    "d": "2026-12-21"
   },
   {
    "s": "AL Circle",
-   "t": "Vedanta Aluminium buyback meeting on December 22: FTSE, share price in focus",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcDNvMXY4OWlPYzZJRHJnRGxGQThSOFRPUF8zOEhCTEpDT1BPc0w5TEhUYkdWTzdoY0o1d2ltVGdGSWdaX1ZhT2txXzZBbk9xM1dDWmxYR3dUMFl6UnJEX0xxSUxLOXJXOFpMNHFjSmY4dlZwNXAtUzg1N29zam1qR2V4T1FqZTYtY1loMGlSdW5SdWdQdlo3V1I1d181eGZpc2Y2ZHphNlgzX3hoa3dYcw?oc=5",
-   "k": "베단타 알루미늄, 12월 22일 자사주 매입 회의 개최: FTSE, 주가에 관심 집중",
+   "t": "Morocco misses EU approval for aluminium scrap imports under new waste shipment rules",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNHViQXl1cnh5ZW1iYVlKa3p6REJYZ0pTTk5ZU0tET1ZGeC1wQTBJbTZYOFNoN3hWNEctRlRIM0h3TEx5bHZVakVuZlo4Y1J1MmdUNGZHZjd5cXFlYXppMFQtM0J3bGQ4eGkxbk9KaWMySm5jZmg0TEFJUVl3TzFsUUh4cnZTNGVKTWJTOVhkYmpkMUZrRm94RHdYQ1ZxRjRuOGt4QU5YWDJobktZMzdvSGVYQ1lkQ05LN3FIWkxGUQ?oc=5",
    "d": "2026-12-21"
   },
   {
-   "s": "Evertiq",
-   "t": "Copper prices rise above USD 12,000 amid supply concerns in Chile",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaVlFTUZVRzNmTFAyQno1WWdyTU9SRG9FWUN2Q2RvWFczNlVkbl8xblBoTGNub1ZKR0FnX0Q1em04RHI0S1dKZllUenZOemJRQ1RSMjFMYmszZ2hhZFZhRl9tMlppeEszNWtPRGk3MGhHYmFjMHNGMW1EaXB0Q3EwQm9GSlNBaUpCWEw2Qlp6U2xtYzY0bjd1aVNEYlNGN3lPcEpKUg?oc=5",
-   "k": "칠레 공급 우려로 구리 가격이 12,000달러를 상회함",
+   "s": "WION",
+   "t": "Italy investigates Israeli scrap metal imports over possible Gaza rubble links",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMk9aZTNrcVJsOVdOY1J2SUZrblhRZ3REVGNTNW5sZFIweHBMSEpKSWROQk8wbDhtT01ad296YmN4eGRGTUdVUlhmVzhPN0J3YVNJRFFoZTI0QTVJbVhQcE5fa0J1MGlPQkQ5TmYtaTM1a19fMzY0OHE4RjJyamRBZWpHWlk0N1NnQUFNNHFhYmpic0lpZEIzYmZB0gGfAUFVX3lxTE1kemdRdm9yYnhYbG15aEdVQkdNbGJEQnh4dlc4OWlZWk1OcGNVdTAxclFRdjc4Skd3Znp6RHM4alo3Y29BU1l4c3hBaHVDbkJZM2VwN1hFT2FqeWxuZmh6TzhoLTRmWVBybEZ6Y0JCX1RuRDZOMmQ1LXU1Tkg4MHVXVGRnVGk1TXM5T2M2NXdYbFVTVmRrZGhXLVI2X0ZZRQ?oc=5",
    "d": "2026-12-21"
   },
   {
-   "s": "Kotak Neo",
-   "t": "LG Electronics India Share Price Falls Nearly 8% as Copper Prices Rise; Biggest Intraday Fall Since Listing",
-   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQkVySHZUSWZTWGZua3RHWTVCZVM5UFFFZmxEMU9FS05sNDUxU2o5QlpadDFQTmRIcGdnNjBUNFY0TzZSdHI1S0JURUFGMFR1SUtNRDE4cUh4cXpLNE8yVGFVbUxMbVp1dzBpVDRSMVppT2tNNkVZYnB5V3VTNk1WZnZoYWtUbDRRMjdXcHdWZkVCazdxZHpuMkN3SEpzX3ZsSE5VRktRTEZsWEFzbk1iQWxnbXZYUG05YVJtOV85d1RvWVU3LTZEd1NDd1lYY1NBd3Y1WkxvN2ktNDdmTHJyNEpVSE9qQQ?oc=5",
-   "k": "LG전자 인도 주가, 구리 가격 상승에 따라 약 8% 하락. 상장 이후 최대 장중 하락폭 기록",
-   "d": "2026-12-21"
-  },
-  {
-   "s": "Bloomberg.com",
-   "t": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWkxbERaUUcxWk9Gcnl6VHZyWXEyY3BiQlJQVEdfQ0J0R09PUklxT213ZmxfUkFiNi1mWk82aFdmd2l1aGNheVNKQks2c3hSS3BLek5CVzhUdDFQa3E1NVpuY0c3Vzlld01LRmJCN28xV0Q5dkc2UnRiQ295VHBzNUJqQlBCYlo0Z3o2VDNmRXF4OEFlbV91N0VtTDdPVC1WMkJ2eGp5VWJWUkNBVmRCamFBZw?oc=5",
-   "k": "달러 약세 및 공급 차질로 구리 가격 반등세 확대",
-   "d": "2026-12-21"
-  },
-  {
-   "s": "FXEmpire",
-   "t": "Copper Price Forecast: Trump Tariff Uncertainty Tests the Rebound",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWlBIR0NsTlVuUFdrQkozNmc3TktJS1JqZ01FMmoxY3FVNkxHcERPU3hUU2FwNmlRLVlDTmxtSklZTnZWNFlWUUNZV056NnpSNXl0dlRPWjV2QTZTRU5QLWR4RzNKdEQyM2lDV3JOMEdCamxmbE5QbEpudUpxdjgzczZBZ3FyRE1qak9yRVlEd19vdU55Q1NnRUVDSXRLRG5NSkp5cGxYczFVY0pmUHdjd3NwVmt6UQ?oc=5",
-   "k": "구리 가격 전망: 관세에 대한 트럼프의 불확실성이 반등을 시험하다",
-   "d": "2026-12-21"
-  },
-  {
-   "s": "The Pioneer",
-   "t": "Gold, silver futures slip on MCX; copper and zinc gain on demand",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUGhUZURRbXlOUnZPQkNEYzhkVE9DTEZfWGNiVFZTQ1pwQnJoR2ZEVzc2NDVVN0hlWEdpWXo0dE50amh5czdEdVVxejFVQ1JoYUFPYlRHMXFLMHdrTlVQOXdiT2V1cHdVTndHUXo5MmJiTHgzLUlEYTdCSDVEVnNtU1djNTVoRHdlTk9BdUZyOHlGbUw4WF9DV1drTGjSAaoBQVVfeXFMTmc5Q2JRV1JzTnRfTlNIazJ5Vm9pbmlkV1N4U3NPNFBjTDVoMHA4NERpbkZ4ZVNycjZkUFp5dWlwSWVQY2xfME1raTBnbDg0RGppcG5qTFlULWFZTzF6eUlabjllb1FHa1NLUUVNUmJiWnRKSXZKaTJ2ZVBqUGVSTEFtZDNFMXRubFJ0MGUtX1JWTTdmSWNvakUwb19ZNy1YWnI4RjVSZl8ybkE?oc=5",
-   "k": "MCX에서 금, 은 선물 가격 하락, 수요 증가로 구리 및 아연 가격 상승",
+   "s": "Yieh Corp.",
+   "t": "Thailand imposes 50% export duty on iron, copper, and aluminum scrap",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTkJKS3EtR1FIT3M4V2dfZW52TEtMd2o0ZGRoUjBsaWlmeWxjU1RYZFNyMWlRUWJPZlNGMDBBWno4dDVpbUhmYmYwTXV4OUcwbG11R3NWZjFHbTJBdU9QMmFTb2d0LTQ2MnJrbGhvNmp1am1Lc25qXzFkbF85RGx4TDVkTVFvcGQzVVhsVnp5WWY5UDhtVnA3MTFlQk9VTjYyUXJz?oc=5",
    "d": "2026-12-21"
   }
  ]
