@@ -1,17 +1,11 @@
 {
- "updated": "2026-12-21T11:39+09:00",
+ "updated": "2026-12-21T18:41+09:00",
  "items": [
   {
    "s": "Guardian",
-   "t": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-   "u": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-   "k": "AI가 사이버 보안을 뒤흔들면서 '버그 바운티' 헌터들이 급변하는 업계를 헤쳐나가고 있습니다."
-  },
-  {
-   "s": "MarketWatch",
-   "t": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-   "u": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-   "k": "BofA에 따르면, 사이버 보안 주식이 거의 모든 시나리오에서 승리하도록 설계된 ‘반(反) AI 거래’인 이유"
+   "t": "Markets shrug off US export control legislation on chip sales to China – business live",
+   "u": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+   "k": "중국 반도체 판매에 대한 미국의 수출 통제 법안에 시장이 무관심한 반응을 보임 – 비즈니스 라이브"
   },
   {
    "s": "DW",
@@ -21,33 +15,39 @@
   },
   {
    "s": "Straits Times",
-   "t": "Singapore inflation outlook in focus, banks under pressure",
-   "u": "https://www.straitstimes.com/business/companies-markets/singapore-inflation-outlook-in-focus-banks-under-pressure",
-   "k": "싱가포르 인플레이션 전망에 주목, 은행권 압박"
+   "t": "Gold muted as markets await inflation data for Fed rate clues",
+   "u": "https://www.straitstimes.com/business/gold-muted-as-markets-await-inflation-data-for-fed-rate-clues",
+   "k": "연준의 금리 인상 단서를 위한 인플레이션 데이터를 기다리는 시장 속에서 금값은 소강 상태"
   },
   {
    "s": "Yonhap",
-   "t": "Exports up 83.5 pct in first 20 days of Dec. on strong chip demand",
-   "u": "https://en.yna.co.kr/view/AEN20261221001851320",
-   "k": "반도체 수요 강세에 힘입어 12월 1~20일 수출 83.5% 증가"
+   "t": "Foreign minister vows efforts to shield JFS implementation from trade issues with U.S.",
+   "u": "https://en.yna.co.kr/view/AEN20261221006451315",
+   "k": "외무상이 JFS 이행이 미국과의 무역 문제에 영향을 받지 않도록 노력하겠다고 약속"
   },
   {
    "s": "Korea Herald",
-   "t": "Exports up 83.5% in first 20 days of Dec. on strong chip demand",
-   "u": "https://www.koreaherald.com/article/10975513",
-   "k": "반도체 수요 강세로 12월 1~20일 수출 83.5% 증가"
+   "t": "Canada enlists HD Hyundai to speed up warship construction",
+   "u": "https://www.koreaherald.com/article/10976253",
+   "k": "캐나다, 군함 건조 속도 향상을 위해 HD현대와 협력"
   },
   {
    "s": "SCMP",
-   "t": "JAC recalls over 25,000 Huawei-backed Maextro luxury EVs over brake pedal flaw",
-   "u": "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw",
-   "k": "JAC, 브레이크 페달 결함으로 화웨이가 지원하는 Maextro 고급 전기차 25,000대 이상 리콜"
+   "t": "China vows all-out support for stocks amid calls to refine ‘national team’ interventions",
+   "u": "https://www.scmp.com/business/china-business/article/3378829/china-vows-all-out-support-stocks-amid-calls-refine-national-team-interventions",
+   "k": "중국, '국가대표팀' 개입 정교화 촉구 속 주식 시장에 전폭적 지원 약속"
   },
   {
    "s": "Economic Times",
-   "t": "India hands over BRICS chairship to China",
-   "u": "https://economictimes.indiatimes.com/news/india/india-hands-over-brics-chairship-to-china-for-2027-after-jaipur-conclave/articleshow/136895968.cms",
-   "k": "인도, 브릭스(BRICS) 의장국 지위 중국에 이양"
+   "t": "Gold rates today: Check prices across cities",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-21-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136910932.cms",
+   "k": "오늘의 금 시세: 여러 도시의 가격 확인"
+  },
+  {
+   "s": "Guardian",
+   "t": "How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
+   "u": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables",
+   "k": "'최초의' 영국 공장이 유연한 반도체 분야를 선도하는 방법"
   },
   {
    "s": "DW",
@@ -57,21 +57,57 @@
   },
   {
    "s": "Straits Times",
-   "t": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
-   "u": "https://www.straitstimes.com/business/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls",
-   "k": "한때 외면받았던 중국 브랜드가 상하이 고급 쇼핑몰의 인기 입점 브랜드로 거듭나다"
+   "t": "Oil prices up as Middle East attacks stoke supply uncertainty",
+   "u": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
+   "k": "중동 지역의 공격으로 공급 불확실성이 고조되면서 유가 상승"
   },
   {
    "s": "Yonhap",
-   "t": "Exports up 83.5 pct in first 20 days of Dec.",
-   "u": "https://en.yna.co.kr/view/AEN20261221001800320",
-   "k": "12월 첫 20일간 수출 83.5% 증가"
+   "t": "S. Korea to adopt 3-yr service program for tech-focused NCOs next year",
+   "u": "https://en.yna.co.kr/view/AEN20261221002851315",
+   "k": "한국, 내년 기술 중심 부사관을 위한 3년 복무 프로그램 도입 예정"
   },
   {
    "s": "Korea Herald",
-   "t": "N. Korea holds key party meeting for 3rd day, to deliberate draft decisions",
-   "u": "https://www.koreaherald.com/article/10975505",
-   "k": "북한, 3일째 핵심 당 회의 개최, 결정안 초안 심의 예정"
+   "t": "Korea makes telemedicine permanent, but with limits",
+   "u": "https://www.koreaherald.com/article/10976179",
+   "k": "한국, 원격 의료를 영구적으로 허용하되 제한 사항 적용"
+  },
+  {
+   "s": "SCMP",
+   "t": "JAC recalls over 25,000 Huawei-backed Maextro luxury EVs over brake pedal flaw",
+   "u": "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw",
+   "k": "JAC, 브레이크 페달 결함으로 화웨이가 지원하는 Maextro 고급 전기차 25,000대 이상 리콜"
+  },
+  {
+   "s": "Economic Times",
+   "t": "BMC wants dollar route to build Mumbai’s future",
+   "u": "https://economictimes.indiatimes.com/news/economy/finance/mumbai-civic-body-bmc-eyes-foreign-bonds-to-fund-infrastructure-push/articleshow/136908127.cms",
+   "k": "BMC, 뭄바이의 미래를 건설하기 위해 달러 자금 조달 경로 모색"
+  },
+  {
+   "s": "DW",
+   "t": "Is China's AI boom starting to show signs of being a bubble?",
+   "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-bus-2091-rdf",
+   "k": "중국의 AI 붐이 거품이라는 징후가 나타나기 시작한 것일까요?"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Singapore inflation outlook in focus, banks under pressure",
+   "u": "https://www.straitstimes.com/business/companies-markets/singapore-inflation-outlook-in-focus-banks-under-pressure",
+   "k": "싱가포르 인플레이션 전망에 주목, 은행권 압박"
+  },
+  {
+   "s": "Yonhap",
+   "t": "FM Lim calls for shielding JFS implementation from trade deficit issues with U.S.",
+   "u": "https://en.yna.co.kr/view/AEN20261221006400315",
+   "k": "임기훈 재무부 장관, 한-미 무역 적자 문제와 JFS 시행 분리 촉구"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "Korea's military courts tech talent with shorter service, bigger bonuses",
+   "u": "https://www.koreaherald.com/article/10976169",
+   "k": "한국 군, 복무 기간 단축 및 보너스 인상으로 기술 인재 유치"
   },
   {
    "s": "SCMP",
@@ -81,27 +117,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "India's deepwater oil hunt faces yet another delay",
-   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/govt-extends-deepwater-oil-block-bidding-deadline-for-ninth-time/articleshow/136891412.cms",
-   "k": "인도의 심해 유전 탐사, 또다시 지연"
-  },
-  {
-   "s": "DW",
-   "t": "Is China's AI boom starting to show signs of being a bubble?",
-   "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-bus-2091-rdf",
-   "k": "중국의 AI 붐이 거품이라는 징후가 나타나기 시작한 것일까요?"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "Vietnamese girl's dream comes to stage after three years of work with Korean creators",
-   "u": "https://www.koreaherald.com/article/10975504",
-   "k": "베트남 소녀의 꿈이 한국 크리에이터들과 3년간의 작업을 거쳐 무대에 오르다"
-  },
-  {
-   "s": "SCMP",
-   "t": "How Hong Kong’s building cost crunch is forcing a rethink of industrial property projects",
-   "u": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects",
-   "k": "홍콩의 건축비 급등이 산업용 부동산 프로젝트에 대한 재고를 강요하는 방식"
+   "t": "Family gold: Who has the legal right to it?",
+   "u": "https://economictimes.indiatimes.com/wealth/plan/gold-inheritance-rules-in-india-who-gets-the-family-gold-how-to-transfer-it-and-what-are-the-tax-implications/articleshow/136856867.cms",
+   "k": "가족 금: 이에 대한 법적 권리는 누구에게 있나요?"
   },
   {
    "s": "DW",
@@ -110,111 +128,93 @@
    "k": "유럽에서 전기차 인기가 급증하고 있지만, 독일 자동차 제조업체들은 뒤처지고 있습니다."
   },
   {
-   "s": "Yonhap",
-   "t": "(EDITORIAL from Korea JoongAng Daily on Dec. 21)",
-   "u": "https://en.yna.co.kr/view/AEN20261221000600315",
-   "k": "(12월 21일자 중앙일보 사설)"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "Hybe Japan, Kakao bet on bands as Korean rock gains ground",
-   "u": "https://www.koreaherald.com/article/10975279",
-   "k": "한국 록 음악의 인기가 높아지면서 Hybe Japan, Kakao가 밴드에 투자"
-  },
-  {
-   "s": "SCMP",
-   "t": "China’s blingiest car? Zeekr turns heads with diamond-studded US$200,000 minivan",
-   "u": "https://www.scmp.com/business/china-business/article/3378655/chinas-blingiest-car-zeekr-turns-heads-diamond-studded-us200000-minivan",
-   "k": "중국에서 가장 화려한 자동차? 지커, 다이아몬드로 장식된 20만 달러짜리 미니밴으로 이목 집중"
-  },
-  {
-   "s": "DW",
-   "t": "How China's WTO membership changed global trade forever",
-   "u": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-bus-2091-rdf",
-   "k": "중국의 WTO 가입이 세계 무역을 영원히 바꾼 방식"
+   "s": "Straits Times",
+   "t": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
+   "u": "https://www.straitstimes.com/business/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls",
+   "k": "한때 외면받았던 중국 브랜드가 상하이 고급 쇼핑몰의 인기 입점 브랜드로 거듭나다"
   },
   {
    "s": "Yonhap",
-   "t": "(EDITORIAL from Korea Times on Dec. 21)",
-   "u": "https://en.yna.co.kr/view/AEN20261221000500315",
-   "k": "(12월 21일자 코리아타임스 사설)"
+   "t": "Reducing tensions should be starting point for inter-Korean peace efforts: unification minister",
+   "u": "https://en.yna.co.kr/view/AEN20261221004300315",
+   "k": "남북 평화 노력의 출발점은 긴장 완화여야: 통일부 장관"
   },
   {
    "s": "Korea Herald",
-   "t": "Why Min Jin Lee's remarks are raising hackles in Korea",
-   "u": "https://www.koreaherald.com/article/10975138",
-   "k": "민진 리의 발언이 한국에서 논란을 일으키는 이유"
+   "t": "Forget hashtags: Korea's students protest with pen and paper",
+   "u": "https://www.koreaherald.com/article/10976163",
+   "k": "해시태그는 잊으세요. 한국의 학생들은 펜과 종이로 시위를 합니다."
   }
  ],
  "metals": [
   {
-   "s": "24/7 Wall St.",
-   "t": "He Moves $300,000 of His 401(k) Out of Stocks and Into Copper to Escape the AI Hype. Copper Sinks Nearly 20% Anyway, Because the Metal Was Riding the Same Bet",
-   "u": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNWXZCbTZHWVdNNjVYX2UyT2k1OUZKYUtYNmtNbmUybWJObWlDbTc1NmF6clBlNEZ0bFdDampFakZJbzlrN3dnV1I2RWZ0Q0l0MHUwT0ZwZUxTOHg3dURwdGpWYjltUU5RanY4LVV4MGM3WWlab3RwRmxsZ3FIa1BtS2l0SWh6VE9oNlRxUDc1aF9FSjJQWnlqOFNuZk52LTFjSGdYenR3Rmg5OVJYN3R6b2QyckdVaElYNmtCYUhCLTNPSzBCOWtpcFBYb19rSDRNTVUwVm1IVmFHeXEtZ05EUmNyZUlkRmlFLVlUZjNId1pLQTJ5aVFISlRCbVVLeWhxVTRFUVJZU3ZEdDRFV1dwYXlKaWl2WW5zWkFBb3Nwa055U2JoTVdTaFZn?oc=5",
-   "k": "그는 AI 과대광고를 피하기 위해 401(k)에서 30만 달러를 주식에서 구리로 옮겼습니다. 구리는 어차피 거의 20% 하락했습니다. 이 금속도 같은 투자에 편승했기 때문입니다.",
+   "s": "IndexBox",
+   "t": "Copper-Zinc Reforming Catalysts Market Demand Rises Toward 2035 as Hydrogen Output Expands",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcjM4UkM4X2VpT0J5Y0p4NHpVeEZ3M3ZwZllsY2VCdHptbXd2YXlYRlNFOFVhcS13V1o2QlNNRlRPNlBGRS1YYTFLT2dpZHVrRWZIUi1HaFZma29qNjYwNV9PajY3VERsdU5KeDBEMGFyQ0JGaUIwb2U2YVRFYkVTa09INFowMGxSVE43SFRYV3lRNlJ6XzBMa1lGMXZoREZTRHhTOEJkSmJJV21SMUF5aVl5OFdvbVE3RjBzYQ?oc=5",
+   "k": "수소 생산량 증가에 따라 2035년까지 구리-아연 개질 촉매 시장 수요 증가 전망",
    "d": "2026-12-21"
   },
   {
-   "s": "NAI500",
-   "t": "BMI Sees 12 of 15 Metals Averaging Lower in 2027 as 2026 Rally Unwinds",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdjFkNzBvNkM4dTl2ODRkSzd5dG1mbVVKQTRUa2lVWm5LVVZmb01lUUZYblRJV29DVldobUd2anVRNGdONGQ3QmRHMzZLMHktQXdJclZtNnpMSTdROTV4ZGUtYTVQSklPNm14dmlGcFMxV2FnbGhaQmh3LTJ2TGFkVXFNMEdQZl9rVmtERlhBMVF3WTZIWHcta2xQS3B1MVFSRXVYMktB?oc=5",
-   "k": "BMI, 2026년 강세장이 진정되면서 2027년 15개 금속 중 12개 금속의 평균 가격 하락 전망",
-   "d": "2026-12-21"
-  },
-  {
-   "s": "BigGo Finance",
-   "t": "LS Cable & System Buys Virginia Site for Rare Earth Magnet, Copper Materials Plants, Accelerating Non-China Supply Chain",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XRHNqcnloOGJSRlVnOGhJUzY3T0d0NmJjeE1ydVhFZHBROHZBX0hzbGZBTFNHeWFtcDJOOGpUSUozNUlRZGw0RWpGdFBYQ1pLV21VSmpEajljV2RYVFdnY0xPWXZMN0dLMXNvZm5sNXpBV1BzS1E?oc=5",
-   "k": "LS Cable & System, 희토류 자석 및 구리 소재 공장을 위한 버지니아주 부지 매입으로 중국 이외 지역 공급망 확대 가속화",
+   "s": "PRESS Insider",
+   "t": "China buys 76% more Russian copper concentrate as global shortage squeezes smelters",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNREtYbER4MjBsMHl5MkVqRXVrSjNUaW12STBoQ3BQdEhHcE1EUEszMGpvLVZzOGh3cmZULUQ1ZDdnM2lyZGV1dDJaczQ1UkZaMHFmWFhhdkRld1hJMC03UUJBckp3ZDN0azdnNW80dFQtZ2hxbnQzSlhnT3QxdXFhUQ?oc=5",
+   "k": "중국, 전 세계적인 구리 부족으로 제련소에 타격이 가해지는 가운데 러시아산 구리 정광 76% 더 매입",
    "d": "2026-12-21"
   },
   {
    "s": "Shanghai Metals Market",
-   "t": "ADC12 stabilizes and consolidates after decline, cost support tug-of-war with off-season demand [SMM cast aluminum alloy morning comment]",
-   "u": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOejZxRXhOUGwwU3JrN0hONzRQSnRnM3hZMFp1bUMwWld6YUxtUV8zZzdpTllwZlV3UnVZYXNPZ1FsQThtQkF3Qm8xU25sTm5qSFo3eWRfZnU0eDI0U2ZNNHFYTlR5LVcteDljMm1KYkRfT3VhWlhvOEpUM2JRdHVlTy1xbHlndmVqbVFIRkUtaXdhY0VtejJ2MGVRWUQzdmoyTFE0SmhvMk1nM0Nkb2xfaXJLWUU3UkJBS3BMUFk2eGVfYklfb2pVNG5MODVpRS1iRnVKUHBSME9Val82Y0VHSmF0dHNmazJNZUZYcUlIVFNNY0VRZEJGLUw1dHRQQmx0T3NTRll1WW5nd05MMUo3cl82bnBRSVdvY1FTdFhyMXdObElYb09kVVgyQnFhTTRLMlNn?oc=5",
-   "k": "ADC12, 하락 후 안정화 및 통합, 비수기 수요와 비용 지지 간의 줄다리기 [SMM 주조 알루미늄 합금 모닝 코멘트]",
+   "t": "SMM expects copper scrap imports to continue moving sideways in December",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZzZHekw4YmNXeUp1bkxUMTdqem90T1NGYXdIRDYya1BLaHFsNXpPR2p6UVAtVXhvdG5xSU45eExhWTFScG1YelNNbWVvZHg5U2pCQlFZQ3FtOTFMOVBNWkpJdnFRMlo3UzZZUzZvSWZHak02b0hOaXZGc0pSUkdVWUxWQXNvcTR0a2JhNnBELUxxazRfYlQ1Zm1TV0J6N2pXaU9NVTMxR19hVXlEZHJjTlF1dm9mYTRIWVNVOXc1MlctUmwzOFkzWVp6TWR2VXhZY2tjMHN3RkxEU1ZXbmE2VQ?oc=5",
+   "k": "SMM은 12월에도 구리 스크랩 수입이 보합세를 이어갈 것으로 예상합니다.",
    "d": "2026-12-21"
   },
   {
-   "s": "GuruFocus",
-   "t": "Ero Copper (ERO)'s True Worth: A Complete Analysis of Its Market Value",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZFI4UUJZaWV6bkJ1TVJRYUhncm94bEpwZ3pFR2NreTVfOURTWlRJTE5WNHJLekd3ajVzN2dMZW1Nd0dUdFB3cExRQXQ0RU1xaHg4NW1waHlDQ1JaT1MzSnV5U3VQYUhjY3Y4U281NWVPd1BOcVp0TlF1VkRCaEZPWmg3ZkhSTTVScnBSbmxGMHdGeS14VTFUcUx6azUyRGZQYUpwZTJxN3E?oc=5",
-   "k": "Ero Copper(ERO)의 진정한 가치: 시장 가치에 대한 종합 분석",
+   "s": "Shanghai Metals Market",
+   "t": "Nov copper scrap imports extend YoY growth, MoM decline narrows; arrivals from Thailand pull back notably [SMM Analysis]",
+   "u": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOV1BiUkZlT0pRVm9NeDhrc0xpcS1GVkZ1Sk4yMDhTWnZ5RVVUUFFHb3hMNFlsUWczTmxqM0lCUTBjdEJBcnB5eUVhRVB2dmlnQmp2SXp4NWJIRC1vb3J4dThFaS14cHdQdnhtb3pfWTY5YnhTZkN4a1FKS1M1Z2JNRjYzNmgyRThNMmY3QVNRS1EtbG9UcWlLeXY3ZllTUnZqMlRwb0FQb1JubUp0NTNicHhLTXFkVWc1cnl6ckVMbTg5QjZBcG54ZXlWZkplYXEtcjRMeXVMVUxEUmpUV2M0ZzVtME93Z1Zvd0lkXzBWaHZsWjhEdURJY3dVZ25WTzduckZtQXpRdVR3Undta085dm5TbFBKdElXd0hn?oc=5",
+   "k": "11월 구리 스크랩 수입, 전년 동기 대비 증가세 지속, 전월 대비 감소폭 축소. 태국산 수입은 크게 감소 [SMM 분석]",
    "d": "2026-12-21"
   },
   {
-   "s": "Mining.com.au",
-   "t": "China taps more copper concentrate from Russia even as total imports fall",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOelAyVlF5cGVhRGFIY3ZXaS1CUl9wdzduNUFvT2RzaDJZckw2c2FLVjBXVklVeXRzdlljb182Tm1tdDlZMDl2SExiTWY3WGhuZEc3cEpKUlJFYU9Lbk01LXdkdjVUaWlxLVdDRFhkQVp5eWQ2NTVKVkQ0bV9jNTZDUUtJVXBhdDR2ekpMaHZHVG9qNk1la3NBZ0RwdUY?oc=5",
-   "k": "중국, 총 수입량 감소에도 불구하고 러시아산 구리 정광 수입량 확대",
+   "s": "AL Circle",
+   "t": "Vedanta Aluminium buyback meeting on December 22: FTSE, share price in focus",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcDNvMXY4OWlPYzZJRHJnRGxGQThSOFRPUF8zOEhCTEpDT1BPc0w5TEhUYkdWTzdoY0o1d2ltVGdGSWdaX1ZhT2txXzZBbk9xM1dDWmxYR3dUMFl6UnJEX0xxSUxLOXJXOFpMNHFjSmY4dlZwNXAtUzg1N29zam1qR2V4T1FqZTYtY1loMGlSdW5SdWdQdlo3V1I1d181eGZpc2Y2ZHphNlgzX3hoa3dYcw?oc=5",
+   "k": "베단타 알루미늄, 12월 22일 자사주 매입 회의 개최: FTSE, 주가에 관심 집중",
    "d": "2026-12-21"
   },
   {
-   "s": "IndexBox",
-   "t": "Copper Powder Atomized Market Demand to Accelerate Toward 2035 as Electronics Miniaturization Lifts Procurement",
-   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM1RUeFZVcjVmaWoyazVNRTdPa0Z6Umhpelk4aFQyZGVucXFEOGhYQlp3bEJ4NU9vbGtVV2t3NURBRkxqcVRabXAwRlVyY2tzQjd5Y0JqUHdZWEFyZmlqQjY1Q2liaTZsWHBCYUYxYVNGSWdNTjd6OHU0aTBhT2lMSmN3SC10VWlJSkhxUlEtTGlDY2JoRFJwVVBTZndyc19KUTNXTG1XX0JDSno4VDhLeEV3YWJ6N01XQ3BMR3Q2VXhWZGVMYkhZSzBUZTFQNmZyUGMtOFVpSmU?oc=5",
-   "k": "전자제품 소형화로 인한 조달 증가에 따라 2035년까지 원자화 구리 분말 시장 수요 가속화 전망",
+   "s": "Evertiq",
+   "t": "Copper prices rise above USD 12,000 amid supply concerns in Chile",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaVlFTUZVRzNmTFAyQno1WWdyTU9SRG9FWUN2Q2RvWFczNlVkbl8xblBoTGNub1ZKR0FnX0Q1em04RHI0S1dKZllUenZOemJRQ1RSMjFMYmszZ2hhZFZhRl9tMlppeEszNWtPRGk3MGhHYmFjMHNGMW1EaXB0Q3EwQm9GSlNBaUpCWEw2Qlp6U2xtYzY0bjd1aVNEYlNGN3lPcEpKUg?oc=5",
+   "k": "칠레 공급 우려로 구리 가격이 12,000달러를 상회함",
    "d": "2026-12-21"
   },
   {
-   "s": "Coinpaper",
-   "t": "Copper Price Forecast 2027: Can AI Data Centers Push Copper to $13,400?",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcExFcHFSa0l3UTVxdk1TVjJJYnpBZThuQzhqZVVFQUFIOHJOdFNXbm1BUUh3WC14Tk9xWjVUNjN1dDhnZ09EQ3p2cjhFRlRxeVRSQzNENG9pUi1oRGhCWV9LQVA2WE1ZZE5oMXpFdGNxTGRxNGZaYjJIZVpkcERneWY1WDlQTVhuUXhUTC1WcHVLa1owUWpwd2pfLW0?oc=5",
-   "k": "2027년 구리 가격 전망: AI 데이터 센터가 구리 가격을 13,400달러까지 끌어올릴 수 있을까?",
+   "s": "Kotak Neo",
+   "t": "LG Electronics India Share Price Falls Nearly 8% as Copper Prices Rise; Biggest Intraday Fall Since Listing",
+   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQkVySHZUSWZTWGZua3RHWTVCZVM5UFFFZmxEMU9FS05sNDUxU2o5QlpadDFQTmRIcGdnNjBUNFY0TzZSdHI1S0JURUFGMFR1SUtNRDE4cUh4cXpLNE8yVGFVbUxMbVp1dzBpVDRSMVppT2tNNkVZYnB5V3VTNk1WZnZoYWtUbDRRMjdXcHdWZkVCazdxZHpuMkN3SEpzX3ZsSE5VRktRTEZsWEFzbk1iQWxnbXZYUG05YVJtOV85d1RvWVU3LTZEd1NDd1lYY1NBd3Y1WkxvN2ktNDdmTHJyNEpVSE9qQQ?oc=5",
+   "k": "LG전자 인도 주가, 구리 가격 상승에 따라 약 8% 하락. 상장 이후 최대 장중 하락폭 기록",
    "d": "2026-12-21"
   },
   {
-   "s": "Adelaide Now",
-   "t": "Market experts tip gold, copper and uranium stocks for 2027",
-   "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNSTJaNmNDLUZkbmFHU29QdHQ3dTZuUndpQ1VSZXl2b0RTOC1NcTJCd3RFR0JhclpzSlZFeEl1WGF3Q3RUY3E1OHp3NVVGSlUyOHIzNE9UNXNkVUFYUWZXZE4wNHgzdEhXNFpJYjVoSjI5TmRDRS03VjZsdy1IQVN3SEtaQ3Z1TFFqMWxSTzdYTUJsajR4OG1DWVRfcXlybUotdHJTVHhGTVlSc0cyZy1vLVZ1bGpCMVMwUU9JdzZtM3pEalBBT1F1dUZodmZOV1NRNENhYWt5WUlCOEdjT0hnSDVPb3M3SW9qTW1BTldwa3RnZnp0bVB4Z0VWRjZsQ3J4aWdITkVuUQ?oc=5",
-   "k": "시장 전문가들이 2027년 유망 주식으로 금, 구리, 우라늄 주식을 꼽았습니다.",
+   "s": "Bloomberg.com",
+   "t": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWkxbERaUUcxWk9Gcnl6VHZyWXEyY3BiQlJQVEdfQ0J0R09PUklxT213ZmxfUkFiNi1mWk82aFdmd2l1aGNheVNKQks2c3hSS3BLek5CVzhUdDFQa3E1NVpuY0c3Vzlld01LRmJCN28xV0Q5dkc2UnRiQ295VHBzNUJqQlBCYlo0Z3o2VDNmRXF4OEFlbV91N0VtTDdPVC1WMkJ2eGp5VWJWUkNBVmRCamFBZw?oc=5",
+   "k": "달러 약세 및 공급 차질로 구리 가격 반등세 확대",
    "d": "2026-12-21"
   },
   {
-   "s": "kalkine.ca",
-   "t": "Lion Copper Corp. (CN: LCU) Share Price, LCU Stock News, LCU Share Price & Updates",
-   "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9VWUZONjUwN0MtME5jdlp2c0pEZkVlZVU5dXVVSWN0RzdTT1dqVGFSZWtScHY0aS1zd0l3NkZrbDJhTGdVNDNMZEpn?oc=5",
-   "k": "Lion Copper Corp.(CN: LCU) 주가, LCU 주식 뉴스, LCU 주가 및 업데이트",
+   "s": "FXEmpire",
+   "t": "Copper Price Forecast: Trump Tariff Uncertainty Tests the Rebound",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWlBIR0NsTlVuUFdrQkozNmc3TktJS1JqZ01FMmoxY3FVNkxHcERPU3hUU2FwNmlRLVlDTmxtSklZTnZWNFlWUUNZV056NnpSNXl0dlRPWjV2QTZTRU5QLWR4RzNKdEQyM2lDV3JOMEdCamxmbE5QbEpudUpxdjgzczZBZ3FyRE1qak9yRVlEd19vdU55Q1NnRUVDSXRLRG5NSkp5cGxYczFVY0pmUHdjd3NwVmt6UQ?oc=5",
+   "k": "구리 가격 전망: 관세에 대한 트럼프의 불확실성이 반등을 시험하다",
+   "d": "2026-12-21"
+  },
+  {
+   "s": "The Pioneer",
+   "t": "Gold, silver futures slip on MCX; copper and zinc gain on demand",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUGhUZURRbXlOUnZPQkNEYzhkVE9DTEZfWGNiVFZTQ1pwQnJoR2ZEVzc2NDVVN0hlWEdpWXo0dE50amh5czdEdVVxejFVQ1JoYUFPYlRHMXFLMHdrTlVQOXdiT2V1cHdVTndHUXo5MmJiTHgzLUlEYTdCSDVEVnNtU1djNTVoRHdlTk9BdUZyOHlGbUw4WF9DV1drTGjSAaoBQVVfeXFMTmc5Q2JRV1JzTnRfTlNIazJ5Vm9pbmlkV1N4U3NPNFBjTDVoMHA4NERpbkZ4ZVNycjZkUFp5dWlwSWVQY2xfME1raTBnbDg0RGppcG5qTFlULWFZTzF6eUlabjllb1FHa1NLUUVNUmJiWnRKSXZKaTJ2ZVBqUGVSTEFtZDNFMXRubFJ0MGUtX1JWTTdmSWNvakUwb19ZNy1YWnI4RjVSZl8ybkE?oc=5",
+   "k": "MCX에서 금, 은 선물 가격 하락, 수요 증가로 구리 및 아연 가격 상승",
    "d": "2026-12-21"
   }
  ]
