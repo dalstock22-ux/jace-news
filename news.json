@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T18:32+09:00",
+ "updated": "2026-12-23T02:13+09:00",
  "items": [
   {
    "s": "BBC",
-   "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "t": "China and EU criticise US move to restrict AI chip exports",
    "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
    "k": "미국 의회, 엔비디아 스캔들 여파로 AI 칩 수출 제한안 통과"
   },
@@ -15,9 +15,8 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-   "u": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-   "k": "워싱턴, AI 칩에 대한 외국 접근 제한 조치에 나서다. Nvidia와 미중 무역 휴전에 미치는 영향."
+   "t": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
+   "u": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories"
   },
   {
    "s": "DW",
@@ -37,8 +36,8 @@
   },
   {
    "s": "Korea Herald",
-   "t": "Buick Electra E7 pairs EV-like punch with VIP comforts",
-   "u": "https://www.koreaherald.com/article/10977632"
+   "t": "Foreign property buyers flagged for 543 suspected violations in Korea",
+   "u": "https://www.koreaherald.com/article/10977700"
   },
   {
    "s": "SCMP",
@@ -47,8 +46,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "US co's India bet plans to take on China's magnet grip",
-   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/rare-earth-magnet-india-us-co-barupon-ceo-balaji-china-dominance-firm-plans-to-build-a-6000-tonne-business-southern-states/articleshow/136943897.cms"
+   "t": "Gold, silver prices slide as US Treasury yields top 5%",
+   "u": "https://economictimes.indiatimes.com/world/business/gold-usually-shines-when-markets-are-nervous-so-why-is-it-falling-how-high-interest-rates-work-against-gold-owners-explained-simply/articleshow/136950528.cms"
   },
   {
    "s": "Guardian",
@@ -75,8 +74,8 @@
   },
   {
    "s": "Korea Herald",
-   "t": "A white Christmas in Korea? Maybe for some, a bitterly cold one for all",
-   "u": "https://www.koreaherald.com/article/10977590"
+   "t": "French global investment firm Ardian suffers cyberattack, Korean individuals may be affected",
+   "u": "https://www.koreaherald.com/article/10977698"
   },
   {
    "s": "SCMP",
@@ -85,14 +84,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "Will moonshots meet market in Gen Z factories?",
-   "u": "https://economictimes.indiatimes.com/news/economy/policy/india-budget-2027-expectations-drone-manufacturing-space-industry-biotechnology-robotics-deep-tech-will-the-moonshots-meet-the-market-in-indias-rising-gen-z-factories/articleshow/136943638.cms"
-  },
-  {
-   "s": "Guardian",
-   "t": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-   "u": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-   "k": "AI가 사이버 보안을 뒤흔들면서 '버그 바운티' 헌터들이 급변하는 업계를 헤쳐나가고 있습니다."
+   "t": "Golden egg man in Dhaka: 6 gold capsules seized",
+   "u": "https://economictimes.indiatimes.com/news/new-updates/golden-egg-laying-man-found-in-dhaka-6-gold-capsules-worth-tk-2-41-crore-recovered-from-2-passengers-arriving-from-dubai/articleshow/136949215.cms"
   },
   {
    "s": "DW",
@@ -112,32 +105,80 @@
    "u": "https://en.yna.co.kr/view/AEN20261222007000315"
   },
   {
-   "s": "Korea Herald",
-   "t": "Can Trump pull US troops out of South Korea at will?",
-   "u": "https://www.koreaherald.com/article/10977465"
-  },
-  {
    "s": "SCMP",
    "t": "Chinese stocks’ turbulent 2026: AI trade deflates, defensive plays roar back",
    "u": "https://www.scmp.com/business/china-business/article/3378933/chinese-stocks-turbulent-2026-ai-trade-deflates-defensive-plays-roar-back"
   },
   {
    "s": "Economic Times",
-   "t": "Bengaluru woman who won gold now leads Google AI",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/bengaluru-woman-who-won-international-gold-in-powerlifting-worked-on-google-assistant-and-gemini-now-leads-search-ai-team/articleshow/136942008.cms"
+   "t": "India oil map post Hormuz: Bigger bill, same reliance",
+   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-oil-map-after-hormuz-more-suppliers-a-bigger-bill-and-the-same-dependence/articleshow/136941684.cms"
   },
   {
    "s": "DW",
    "t": "EVs are booming in Europe, but German carmakers are falling behind",
    "u": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-bus-2091-rdf",
    "k": "유럽에서 전기차 인기가 급증하고 있지만, 독일 자동차 제조업체들은 뒤처지고 있습니다."
+  },
+  {
+   "s": "Straits Times",
+   "t": "Singapore inflation outlook in focus, banks under pressure",
+   "u": "https://www.straitstimes.com/business/companies-markets/singapore-inflation-outlook-in-focus-banks-under-pressure",
+   "k": "싱가포르 인플레이션 전망에 주목, 은행권 압박"
+  },
+  {
+   "s": "Yonhap",
+   "t": "Korea Aerospace wins 233.9 bln-won engine parts deal from Boeing",
+   "u": "https://en.yna.co.kr/view/AEN20261222005100320"
   }
  ],
  "metals": [
   {
-   "s": "Nikkei Asia",
-   "t": "Toyota Tsusho joins China's Lizhong in Thai aluminum recycling venture",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVWNkUDF5a3Z3Sk5BZWptUXRkOXVjVHhBcWhneDNSZUN0N3BEN2RWUnJqODR2MXB0TXYxT0dkaW00bDRLWHhHNFRMaGFJTXJ5dk9EdXk4MmE4V0JiYko1UFhrcjRMa1dGdDAxR1dxbG4yTU1PZGxhLUM2T2dJQWZoaWFpLTlxUnFEbXRjREh0ekpqRWxXMVFOa1Bua1RPbnUxOXhtdjJ4TExsaU50WmV5ZHVNRFlxeW11R1dvcHd3M2xpdw?oc=5",
+   "s": "Mining.com",
+   "t": "Op-Ed: Who would spend billions mining asteroid gold, only to crash its price?",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSjRremppbjRNcXh3dnZlWmVaOVJfU2NoTU1SZ2NaVlNlSkNBWmJCN3ZyN3hmWjJuMWhVMm1DYnhPb05IeU8yOER1a0E0b3J2RTZwRURvdlRMZVA2bzIyR2tKRDR1cWVlVlNKR0Yta0dsTlJJN1NTMGpFMmVfWVF4OXk2UUZaa2dsS2hES3N5cXNhVlZ0REZtYTczLWNtclZZ?oc=5",
+   "d": "2026-12-23"
+  },
+  {
+   "s": "Mining.com",
+   "t": "Congo clears eight miners to resume copper shipments",
+   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNkJjZnJLTmxycmJpZUdYMzMxRWRuT0ktakltM044bDhYcEdYSVBpdDc0QTluR3lSNjBOWkJoT0ZjN1JmTHpPRDdOVk5tRkRfRVJkSzA3UlozV0lkZzRoZ0VZYkphYlRzdzFzbS1aTXhoRkNWU1dPZVdpbUFFYVhBcFhR?oc=5",
+   "d": "2026-12-23"
+  },
+  {
+   "s": "Mining.com",
+   "t": "Squeeze threatens LME aluminum benchmark status, sources say",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSUQ1eDZibHJxQUkwQnRfWXlqdzJ4TU9oX2hmdkdhM0tSYW9hN3BSMnhOOGhOcTV1QzJfUDRDaEhDQTEtU2Z3ZmhKSnNhWGlkYTAzNkF4OUdLOGp5VnhJd0s0bFlaYjNBRWtzWnpNblRBV3ZVTVVKVDdSMm11b0lBendxbHcwUHRtVlBpYm1rSHk?oc=5",
+   "d": "2026-12-23"
+  },
+  {
+   "s": "TradingView",
+   "t": "US Copper Corp Market Cap – FWB:C730",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pQkpRbXRpLWcza1lNak5wRTBGWG5UZ0k2cXNKa21HTEJSWXl3c2U4dVRtdFhPZ095enNDQUZBVHVfRnV0X3hHUXYtMHY0cGVRMkx0aXJObmtVWVdlM3FvaS1mN0J1ckI5cUw0dnVlb3QzaDhLamc?oc=5",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "TradingView",
+   "t": "Boundary Gold and Copper Mining Limited Market Cap – TSXV:BDGC.H",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zUjg1SDZGZlZzSWN4QndaaS1QTW1GWEJwZExCcTRwekhtSmhyOVE3ZUd0TG8zck1wdm8xM25sMzlOaVFDdDBtcV9KRXBXNmZCekZQaERfWm5fbGVTMS03NXFzanhTd1lzckh1dXJPVGFkQ1Q5Z2lfLVB3?oc=5",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "TradingView",
+   "t": "Andina Copper Corporation. Market Cap – TSXV:ANDC",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WTTlibGNvNXlUNDQ1X2s5VWRSTUxHUXZ0NkdKSXZiUTNHcWI0RE1jeWpBQW5GZ3ZnNTVNZ3hISEI3SjVYNjFsblM0UWZBVVJnMW40cDdRNWk2SWkwNHdSamQxbXR0cTAwSlRaQklzUWlwOF9OR3RZ?oc=5",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "Newsquawk",
+   "t": "EU is expected to propose a 15% export duty on aluminium scrap, set to return in January or February, Politico reports citing industry sources",
+   "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNcTVMUW1DU0JzLUk0Q2xFTWRyY2Z3LWZ6SU4zOHBhQ1JCTWp2V2E1aUFMMkw3b1M1Si0yMFEydzgtNHdCQUhuTS01UTh5YVRhdU9TS2x5aTRxWE93VUZCUm9zeTNSR1dWMS1Tei1LUHBrM0dzYl9rX1hzemppUk16TmFfek02M1MtWktmVGNSRW82WkhRbl9pQmdwWVcyLUdkazk5MXhaM0ZhRkh3cVl3UFJLdDllM1dUQ09veG0zeVlzSl9ta1JXN2d2ZG0yVUxlczBoNWE3YzRBblpka2RfY1RrNk5NajZuZlNlUXNleG1XMFhzVzNhUFZocjFWcXZmN0dlb0tn?oc=5",
+   "d": "2026-12-22"
+  },
+  {
+   "s": "Anadolu Ajansı",
+   "t": "INTERVIEW – Palestinian official urges probe into suspected Israeli trade in Gaza rubble metals",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcnc4VWFyT3ZOZlI0RDVGUDVDcndxVlQxSDhMUkxKQlVEa2xqOGxpclZhNW1GSDlnbi1yQkJudU92WERaVmtMWl9USEYtSlZIZUNGLUZ1QzJuRGt3TzJjMko3TzNZSmJST3c4YlVqNmpoVzJka0ZWVWtNaXJ0Nk93TFdqRGdCN244LVkzZ19KSVNYbWlMZkh6WGN1OHVzVF85STljUi16MGwwMkZDV2k4WEpJak9nYlpwYThDa2JvbkFrZHFEN1MyOWtFRFBzYkZTVkhVag?oc=5",
    "d": "2026-12-22"
   },
   {
@@ -147,55 +188,11 @@
    "d": "2026-12-22"
   },
   {
-   "s": "Business Recorder",
-   "t": "Copper nudges higher amid lingering supply concerns over Chile mine halt",
-   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11WFBzem9iUFJrMkp0ZFhOQWJwZUhlNnZRSjRqYkdCTFpHZWhuZFdWS21PYnJNNWpMdXJ4RFJLd3VnX0VoeVRkc3FtR1lCSWlKcXNCSWt30gFWQVVfeXFMTXVYUHN6b2JQUmsySnRkWE5BYnBlSGU2dlFKNGpiR0JMWkdlaG5kV1ZLbU9ick01akx1cnhEUkt3dWdfRWh5VGRzcW1HWUJJaUpxc0JJa3c?oc=5",
-   "d": "2026-12-22"
-  },
-  {
-   "s": "BigMint",
-   "t": "Daily round-up: LME base metals trade mixed; copper supply risks remain in focus",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdHI5R29RLTh5NWFrWm56TEd0dUhWNEt6WVRWRVBCSUFlbmJObFlITkZMVXFEbU14OC1DNG5BcGtkeEpVRVhFeVk4Y2xqM1MxMmhpYnpwcVBQZ3IxZTUwU2RFMHBWSWtJVjc1ekswRTdUSzhCWnhfTlhMRkdjaGptSzdpTE9iVWMxakFFbXFSZ0VMa3doTy13Nm1pV0JDVGdPeWdaQzRINXRyckh1c1VOTmhNc0NqS0NwT08xTEQtbGd3UQ?oc=5",
-   "d": "2026-12-22"
-  },
-  {
-   "s": "AL Circle",
-   "t": "US tariff measures shift to four trade laws as Section 232 remains central to aluminium duties",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRFlEaW0tcFh2WGxvUk1HQkRnZHN1N0wzc3daYURDQU1nUnpEaTlFR3ZHclZJLXQxQlZDamctczlIN2tpeHJTMHlSY1lkR04waVVnZzYtUy1nTUlwd29STl84cW9JZGw4WGNabk8wSF9iRE5UZGQxVEtsNWotbnA5Z0U4VHpjRmxfdDRRbm5FQ2pjSFhUR2lNVktTZ0FDUjZiaDRWV3FQQ2JpWndBbkk0UGc4MGRGMkx0RDNlMjM2dmw4cWMxZlhlWUo2WQ?oc=5",
-   "d": "2026-12-22"
-  },
-  {
-   "s": "CNBC TV18",
-   "t": "Gold, silver, copper price outlook for 2027: UBS, JPMorgan and Goldman Sachs forecasts",
-   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRmNsOFNpZzN4SnRDT3FzSkFKeERmOGJhdEZVOXZqSTFlMDNiWExfS05naUxjME5laE8zeDlMeVlaLTVXaWlnZlZZRW1BVUYxMjhCeE9fLWpTSl94RDFsMGNGcnM5ZnZ4NE03cS1LMFo3WUs0eXpveWJ1amxpOUV1UndrMlZoamFUQ0diYzVtZFJWTWpMNnJZTFVwMmxJNXZQN25KRkN4dFFmODNlN0Jac3Ayb3hwSi1JVE5Uck14RTZtRkN6Q01sZG5UN2hJdjE5TUHSAdcBQVVfeXFMT3h5aVRNVm1GalA2a2NKdUx6T1VLcl9zVHd2alFHTmlSd0lZZ2RWTl9qVFdXUTJMREZCTVhMTkpnSjVqVXJjX0pwbEFrUUhvQ1lob1Rob0ZQUm9xclNBY2xvZERLTDBuQ2M3aTd5NmtkWFFNVWJZX3Qza2xGWFZnajZUZ25DRjFsMFJOaWExTGJucTV2eGV2YTRFUWxDbzRvenRXRFBSeGpaUU44aVdUVk43eEtXMURxdmFxclZLbWNTT0RFNjlTaWFzTW5UUnhiT0dxYk1OTkU?oc=5",
-   "d": "2026-12-22"
-  },
-  {
-   "s": "Bloomberg.com",
-   "t": "Copper Steadies Above $12,000 as Supply Concerns Offer Support",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeThBekp0WDhjWnNlY1h1NTYxRFBNczhsRVNBWC1ieElESkFkbXZ5X0pYVzRaLVdYX2t6UnZfV1FvdnpReU5DNmRKbkduNzM4Y0tTcVZhN2ZsOEJ2cXJoZ3ZjODdDaWFHQmRxT3JHSjBFcVFUVTY2bFY2NFJZRVBEYWhXNUJ1SnppbXNwc0RjUVVkLVlfTGJoSXFrRGZxYWlmV3dDR001TnZlbWhETVhLRE1n?oc=5",
-   "d": "2026-12-22"
-  },
-  {
    "s": "AL Circle",
    "t": "Aluminium value chain, led by bauxite, towers over China’s non-ferrous imports at 17.7Mt",
    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSVJZOURRdE1MbUh2TWlobml6ZDhUWmdrN0dBSjJuRmVsX0dab0pXc3RTWnQwS1pJdzlHYWprNXlna3RHMm5iSTIzU2RKamN5dFhXLVNqNGg3SmRVb3AtRjk0MndKZHhSRlR3dTVfeHc1cEhSUmJ6bG1TajR2c0tONUJkaVZJLWVSNUZnblNPSUJ2TjZBQjRvSlJXeUdRMU5XelE4MUxXMWlSZ3p0TEVXbEc0Q2VrUXpsZnlLOGREZw?oc=5",
    "k": "보크사이트가 주도하는 알루미늄 가치 사슬이 1,770만 톤으로 중국의 비철금속 수입을 압도",
    "d": "2026-12-22"
-  },
-  {
-   "s": "nationwideradiojm.com",
-   "t": "T&T postpones scrap metal export ban until March",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWURpUHBjaU5GWUxqMUJCcnpPdnBwU3VPWEZvY3Y0X1JHY2RiNkVLQ2lmSXhhRmdQTlVaRnkxRUZrQ1c2X2RCZGw1SzRSNzZJRkwxWWkwblg4UW5LM1A5dlpxT01meVVpT1ZiU21tTVR1X3hqTWkxZXo1dHB1aUJMN3VSX2k?oc=5",
-   "k": "트리니다드토바고, 고철 수출 금지 조치 3월까지 연기",
-   "d": "2026-12-22"
-  },
-  {
-   "s": "Shanghai Metals Market",
-   "t": "China's Aluminum Scrap Imports Rise 10.6% YoY in Nov 2026, Driven by Recovered Price Spread",
-   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNT1JtMlBRTE1QeXVyaDdnZXR6b0pldk1fYUcwSFJSRTExUW9VRGM4SDBOS2J1WEhDYU9kbEFhSEVzUFpldmx5RXhSc09tWGowbXk3eUphQ2c5VnotUHh2RWNaRmpPclNyVWN3ZlFLVnZxWG5nYjFhMjM3MUV2VWxzWVdCbjNFOUxLcm8yX2ZqdTZ6c0JzejIxcGYzeUw5WFhnajN2SGxTZVVkUmdRUVhGUkVRMkx5LVV3VGtTcWRmOWNKUkdTdzVRNzdKU2xqTUxZSnB5Zm82MjkxVUNqZFdTdWE5dVROLVZrRXcwX1R1SGNiS3U2?oc=5",
-   "k": "중국의 알루미늄 고철 수입, 가격 차이 회복에 힘입어 2026년 11월 전년 동기 대비 10.6% 증가",
-   "d": "2026-12-21"
   }
  ]
 }
