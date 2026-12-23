@@ -1,17 +1,23 @@
 {
- "updated": "2026-12-23T07:26+09:00",
+ "updated": "2026-12-23T11:55+09:00",
  "items": [
   {
    "s": "BBC",
-   "t": "Share Energy set to increase electricity prices by 21%",
-   "u": "https://www.bbc.co.uk/news/articles/cxm224ey379lo",
-   "k": "Share Energy, 전기요금 21% 인상 예정"
+   "t": "Why TV prices are beating inflation",
+   "u": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+   "k": "TV 가격이 인플레이션을 앞지르는 이유"
   },
   {
    "s": "Guardian",
    "t": "Gold poised for worst year since 2013 and first annual fall in four years",
    "u": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
    "k": "금, 2013년 이후 최악의 한 해이자 4년 만에 처음으로 연간 하락세 기록할 전망"
+  },
+  {
+   "s": "MarketWatch",
+   "t": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+   "u": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+   "k": "MATCH 법안 통과 후 엔비디아 및 기타 반도체주 하락. 중국의 다음 행보가 큰 관심사입니다."
   },
   {
    "s": "DW",
@@ -27,21 +33,21 @@
   },
   {
    "s": "Yonhap",
-   "t": "(EDITORIAL from Korea JoongAng Daily on Dec. 23)",
-   "u": "https://en.yna.co.kr/view/AEN20261223000700315",
-   "k": "(12월 23일자 중앙일보 사설)"
+   "t": "Arms agency signs deal with Korean Air to upgrade naval communications systems",
+   "u": "https://en.yna.co.kr/view/AEN20261223002000315",
+   "k": "방위사업청, 해군 통신 시스템 현대화를 위한 대한항공과의 계약 체결"
   },
   {
    "s": "Korea Herald",
-   "t": "Foreign property buyers flagged for 543 suspected violations in Korea",
-   "u": "https://www.koreaherald.com/article/10977700",
-   "k": "한국에서 543건의 위반 의심 사례로 신고된 외국인 부동산 매수자"
+   "t": "Samsung chief retains spot atop Korea's richest stockholders",
+   "u": "https://www.koreaherald.com/article/10978447",
+   "k": "삼성 회장, 한국 최고 부유한 주주 자리를 지켰다"
   },
   {
    "s": "SCMP",
-   "t": "China to allow drug companies to set own launch prices for novel therapies",
-   "u": "https://www.scmp.com/business/china-business/article/3378955/china-allow-drug-companies-set-own-launch-prices-novel-therapies",
-   "k": "중국, 제약사들이 신약 치료제에 대해 자체 출시 가격을 책정하도록 허용"
+   "t": "Chinese hotpot chain Haidilao gives US$15 million in gold rewards to long-term employees",
+   "u": "https://www.scmp.com/business/china-business/article/3379006/chinese-hotpot-chain-haidilao-gives-us15-million-gold-rewards-long-term-employees",
+   "k": "중국 훠궈 체인 하이디라오, 장기 근속 직원에게 1,500만 달러 상당의 금 보상 제공"
   },
   {
    "s": "Economic Times",
@@ -51,9 +57,9 @@
   },
   {
    "s": "BBC",
-   "t": "China and EU criticise US move to restrict AI chip exports",
-   "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "k": "미국 의회, 엔비디아 스캔들 여파로 AI 칩 수출 제한안 통과"
+   "t": "Share Energy set to increase electricity prices by 21%",
+   "u": "https://www.bbc.co.uk/news/articles/cxm224ey379lo",
+   "k": "Share Energy, 전기요금 21% 인상 예정"
   },
   {
    "s": "Guardian",
@@ -75,21 +81,21 @@
   },
   {
    "s": "Yonhap",
-   "t": "(EDITORIAL from Korea Times on Dec. 23)",
-   "u": "https://en.yna.co.kr/view/AEN20261223000600315",
-   "k": "(12월 23일자 코리아타임스 사설)"
+   "t": "N. Korea calls Japan's security revisions 'reinvasion' bid, threatens to target all of Japan",
+   "u": "https://en.yna.co.kr/view/AEN20261223000900315",
+   "k": "북한, 일본의 안보 개정안을 '재침략' 시도로 규정하고 일본 전역을 공격 대상으로 삼겠다고 위협"
   },
   {
    "s": "Korea Herald",
-   "t": "French global investment firm Ardian suffers cyberattack, Korean individuals may be affected",
-   "u": "https://www.koreaherald.com/article/10977698",
-   "k": "프랑스의 글로벌 투자 회사인 아르디앙(Ardian), 사이버 공격을 당함. 한국인도 피해를 입었을 가능성 있음"
+   "t": "Hong seeks greater say in Seoul's North Korea policy",
+   "u": "https://www.koreaherald.com/article/10978428",
+   "k": "홍준표, 서울의 대북 정책에서 더 큰 발언권 추구"
   },
   {
    "s": "SCMP",
-   "t": "Hong Kong finance staff scrap Christmas holidays amid cyberattack fears, sources say",
-   "u": "https://www.scmp.com/business/banking-finance/article/3378945/hong-kong-finance-staff-scrap-christmas-holidays-amid-cyberattack-fears-sources-say",
-   "k": "소식통에 따르면, 홍콩 금융업계 직원들이 사이버 공격 우려로 인해 크리스마스 휴가를 취소했다고 합니다."
+   "t": "How will Australia’s extension of ban and higher rates affect Chinese demand for homes?",
+   "u": "https://www.scmp.com/business/article/3378931/how-will-australias-extension-ban-and-higher-rates-affect-chinese-demand-homes",
+   "k": "호주의 금지령 연장과 세율 인상이 중국의 주택 수요에 어떤 영향을 미칠까요?"
   },
   {
    "s": "Economic Times",
@@ -98,10 +104,10 @@
    "k": "현대차, 신차 출시로 수출 확대"
   },
   {
-   "s": "Guardian",
-   "t": "US Senate passes export-control bill amid Nvidia concerns",
-   "u": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-   "k": "미 상원, 엔비디아 우려 속 수출 통제 법안 통과"
+   "s": "BBC",
+   "t": "China and EU criticise US move to restrict AI chip exports",
+   "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "k": "미국 의회, 엔비디아 스캔들 여파로 AI 칩 수출 제한안 통과"
   },
   {
    "s": "DW",
@@ -117,41 +123,49 @@
   },
   {
    "s": "Yonhap",
-   "t": "(EDITORIAL from Korea Herald on Dec. 23)",
-   "u": "https://en.yna.co.kr/view/AEN20261223000500315",
-   "k": "(12월 23일자 코리아헤럴드 사설)"
+   "t": "(EDITORIAL from Korea JoongAng Daily on Dec. 23)",
+   "u": "https://en.yna.co.kr/view/AEN20261223000700315",
+   "k": "(12월 23일자 중앙일보 사설)"
   },
   {
    "s": "Korea Herald",
-   "t": "Lee Kang-in voted top S. Korean footballer for 2nd straight year",
-   "u": "https://www.koreaherald.com/article/10977689",
-   "k": "이강인, 2년 연속 한국 최고 축구 선수로 선정"
+   "t": "China's Great Wall Motor inches closer to Korean market entry",
+   "u": "https://www.koreaherald.com/article/10978384",
+   "k": "중국의 그레이트월모터, 한국 시장 진출에 한 걸음 더 다가서다"
   },
   {
    "s": "SCMP",
-   "t": "Chinese stocks’ turbulent 2026: AI trade deflates, defensive plays roar back",
-   "u": "https://www.scmp.com/business/china-business/article/3378933/chinese-stocks-turbulent-2026-ai-trade-deflates-defensive-plays-roar-back",
-   "k": "중국 주식의 격동의 2026년: AI 관련주 하락, 방어주 강세 회복"
+   "t": "China to allow drug companies to set own launch prices for novel therapies",
+   "u": "https://www.scmp.com/business/china-business/article/3378955/china-allow-drug-companies-set-own-launch-prices-novel-therapies",
+   "k": "중국, 제약사들이 신약 치료제에 대해 자체 출시 가격을 책정하도록 허용"
   },
   {
    "s": "Economic Times",
    "t": "Gold, silver prices slide as US Treasury yields top 5%",
    "u": "https://economictimes.indiatimes.com/world/business/gold-usually-shines-when-markets-are-nervous-so-why-is-it-falling-how-high-interest-rates-work-against-gold-owners-explained-simply/articleshow/136950528.cms",
    "k": "미국 국채 수익률이 5%를 넘어서면서 금, 은 가격 하락"
-  },
-  {
-   "s": "DW",
-   "t": "EVs are booming in Europe, but German carmakers are falling behind",
-   "u": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-bus-2091-rdf",
-   "k": "유럽에서 전기차 인기가 급증하고 있지만, 독일 자동차 제조업체들은 뒤처지고 있습니다."
   }
  ],
  "metals": [
   {
+   "s": "Shanghai Metals Market",
+   "t": "AI-driven expectation disruptions combined with pending PCE data keep copper prices consolidating narrowly on a subdued note [SMM Copper Morning Meeting Summary",
+   "u": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQZXdSbVpMODRGcmpuVWhuTTJkdVhyZFFGd2kyUlJuZjlwN1g5M2RfZTRFTFBYams1WndmRGhMS3FoWHZ5SS1EU2ZRcGhOS1pITExseW84SFBacHd0ejdxY2JocDNXSVMyd2tfN2VscGhVaFl4MldPWXYtVzM5WXNtQjZHWEJ5VlFHeHNZV3NDaUwxZVptQkROVmNJMm1RVVBILXgxTXJmeHg2YV9zTEtMWEl1VGxORzNoaUQ5ZVIyempfRmJ0UV8xTnViYlltWjZNUnh6MFVqT21JcEpSNXBic3gtTjBxcjYxNjZ0VHJhQkV3RlBNb0s0T1llS1hraFB4bkt6Z2NYU05DVk9PQU9mQ0Vqc0p0amd6bmxLTUZuYjg0Q21DV0pfTTlfR2lJd3pnbHlWd2UyeGJpZnNhRnRxbDZyckJqZjk4aFNsMWd4MVZXa29E?oc=5",
+   "k": "AI 기반의 기대치 변동과 대기 중인 PCE 데이터로 인해 구리 가격이 소폭 상승하며 보합세를 유지하고 있음[SMM 구리 모닝 미팅 요약]",
+   "d": "2026-12-23"
+  },
+  {
+   "s": "NAI500",
+   "t": "Squeeze Fears Hang Over LME Aluminum as Benchmark Status Comes Under Pressure",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaXNEVFpYRXNtclAtdGlJWExyUE5tUDBMdUVMc1pKSEIxT0IzX2ZQUmJBMjZCRWJ6X2ZRdUJXalR1U2xFMXQxRjg4VTMyb1BaR1V1QS0yWEU2dmdxVEF4WmJlWEZ5Mmp1RDhGNlF3MUF3MnFSRzVCUjc4YXQzSjZVUncycjctdEJwaERhYmRiSmZWSFgxUmJDU3Nobmhsa0d3NHM5T0pJakgwaDlxdUx3?oc=5",
+   "k": "벤치마크 지위가 위협받는 가운데 LME 알루미늄에 숏스퀴즈 우려가 드리움",
+   "d": "2026-12-23"
+  },
+  {
    "s": "TradingView",
-   "t": "Core Critical Metals Closes Oversubscribed $7.07 Million No-Warrant Flow-Through Financing at $0.70, a Premium to Market, to Drill Three Porphyry Copper-Molybde",
-   "u": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOWjRfSWNPRXBYSVRHZWYzS2Zya2U1aERFbDVieDFRZ0l2VWZoaFA1eDA1QmxLc0NoNDE1U1dvUXhGSHR0NzJjUldnWlFPSnBEcTRDRkU0UVk2T0Z6UFlNMEpHU2h3cGJLSTJVRVNsamNyQURMYmVUelRTdHR3Rlg4NmlpeEJuSFlDR2pTX2FxUy1veFZ1Sy10RTA4SUJZbGtJWXl4cTVudHpsMUJoZ2pkWXlBamptUmVoaXNucU9UT20zSXYyOVJCRGxhUWF3bmJmVzZPTXVLLWhyVGxBc3ZsTHRueXlPNW9NekthYno3SGdSWmpPMUNkcmJvLVNvem9fTWVybVB6dmZYUVhJTHpGbHNjV3ZOMHByUDBDZWpjX1kxNXdkT0RSek1zMkRwekRsSWlnVU9KcVQxOFA0RXNRYUZqOUlOakZPb1BqclVYUEZmbnpBdHpHYXRnR3ZDV0VtTkxFZ0FIV2dmNDlrdVMyd2FBRjk?oc=5",
-   "k": "Core Critical Metals, 초과 청약된 707만 달러 규모의 워런트 없는 플로우스루 자금 조달을 주당 0.70달러(시장가 대비 프리미엄)에 완료하고 포르피리 구리-몰리브덴 3곳에 대한 시추 작업 진행 예정",
+   "t": "Coyote Copper Mines Inc. Market Cap – FWB:0H0",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tam9NeDhoWkZ1Zkc0WkpkTXlNMXZZZHFzcDh1U3dlTk1lZ0NMNWZPTi12dERwcFVQZUR4a3hHc3pjS1hCZVZpbWVucEUta3dPT3phekFYenp3aTZUX0F3cTM4X0lrZW8zU29sWGxxc0pzR1ZC?oc=5",
+   "k": "Coyote Copper Mines Inc. 시가총액 – FWB:0H0",
    "d": "2026-12-23"
   },
   {
@@ -159,6 +173,13 @@
    "t": "Copper Prices Rebound as Supply Concerns Boost Markets",
    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdzR3QkM4eWRROU5SSDh5VEZBVktkSU81M2hZMGFudi12czFmbjQxVXZZZ1RHMDJWQ3pNd3o4MDZNMlZBaFhNVkZya1lFcmdUUTY4djBkckdiSWE0b0F6ekpucEhRXzRaWW5EREdRdGhXbW0tVEJoTm5uZEhwNzBNYTFvWXp0LWZYdTI2eGRkRG5STHpxNUtSa1RPRmdFa1N6VGR4eFQwcjZmcnVqTDItNnZHUVdXU2hyR0FBa1Bn?oc=5",
    "k": "공급 우려로 시장이 활기를 띠면서 구리 가격 반등",
+   "d": "2026-12-23"
+  },
+  {
+   "s": "TradingView",
+   "t": "Copper One Resources Corp. Market Cap – CSE:CEXY",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15djh6OF9DQnJxekJrdVFZaUhPbWtoYWNjTlNHMHA0ZkE5YTFSS1dRS2s1aEMwVVA5VHdqRGJNdFJtX0tkSDVNQUtiZDlfWFdmNS1VOTBtMWRWV0ltLWFfcUdrRGJ3RmgtcWVEV05oQ285Zjhydmc?oc=5",
+   "k": "Copper One Resources Corp. 시가총액 – CSE:CEXY",
    "d": "2026-12-23"
   },
   {
@@ -173,27 +194,6 @@
    "t": "US aluminium scrap exports to Malaysia rebound 14.2% after 2025 slump",
    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV0owUjdjbEt2YjBwakw4akl5TWk0aTdUbXhZYndmdHRCbGgwX3VvZ2VoSUtSOWlIb19sVk5yd0w3MGpFbmduT3RFc3o0M2lDTTV2UlB5bk9UMW1sbnZrLUYwV3JpSzdoUkMzZmd4M3hTdUxMT29uSm5oODlXc05KUnZrUW5VS0pJQ1FiVmJXRTVwc0t3c0xCV200OFd1ZDhZQnNsWDVRSkE?oc=5",
    "k": "2025년 급락 후 말레이시아로의 미국 알루미늄 스크랩 수출 14.2% 반등",
-   "d": "2026-12-23"
-  },
-  {
-   "s": "TradingView",
-   "t": "KEFI Gold and Copper PLC Market Cap – SWB:KMSA",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TdVdXZVFMMTZqd0FtU2hlNVowajhkdlFIbHotWDJXNTRnOXVLTEMtc1RRTjByc29WSlkyUC1CNjlyNFNYY0szSkdfMU9sT19pcG5zc09VMkZWNEYxUkZFeENZeFBiZjlQLUF5dXRRN1pRLThjb0E?oc=5",
-   "k": "KEFI Gold and Copper PLC 시가총액 – SWB:KMSA",
-   "d": "2026-12-23"
-  },
-  {
-   "s": "TradingView",
-   "t": "Vizsla Copper Corp Market Cap – MUN:97E1",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6cUxRWTNXMWNKT3RoN1RyaFh6cDlmS3ZNSDZtY04yX2M1cGxaZUowV25RcVJxeHBzUnJ3YWw5NnVFTTUtaC0wUHR4TU85M2xnaWxTeXl3RC1odmdSWFhsYktjT0VyUHM1Y0FMbU11MU50T1l1b0E?oc=5",
-   "k": "Vizsla Copper Corp 시가총액 – MUN:97E1",
-   "d": "2026-12-23"
-  },
-  {
-   "s": "TradingView",
-   "t": "Faraday Copper Corp Market Cap – TSX:FDY",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zc1lKSUVPaDBGRXE2ZGt3Q3JXcnhaS1BtLUtnc1FmZWdiTWNrSDd5ZkNIb3ZjWkliMkVwMmJIUmY1NURYUExzOElZazFhcTlqUjJrVl9Vd1UyRjNoTjNIZmZBa1hhbmZsSkkwX1ZqR09FaVcz?oc=5",
-   "k": "Faraday Copper Corp 시가총액 – TSX:FDY",
    "d": "2026-12-23"
   },
   {
