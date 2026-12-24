@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:56+09:00",
+ "updated": "2026-12-25T04:14+09:00",
  "items": [
   {
    "s": "BBC",
@@ -9,15 +9,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-   "u": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-   "k": "트럼프 대통령, 이란에 대한 즉각적인 공격 계획 없다고 밝히자 유가 하락"
+   "t": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+   "u": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+   "k": "이란 전쟁으로 인해 올해 서방 석유 기업들의 이익이 2,000억 달러를 넘어설 것으로 예상"
   },
   {
    "s": "MarketWatch",
-   "t": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
-   "u": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
-   "k": "금과 은에 대한 이러한 강세 전망은 지난 27년 동안 단 두 번만 나타났습니다. 다음은 이러한 상황을 촉발할 수 있는 요인입니다."
+   "t": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+   "u": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
+   "k": "디젤 가격이 여름 이후 처음으로 갤런당 5달러 아래로 하락하면서 인플레이션 우려가 완화되었습니다."
   },
   {
    "s": "DW",
@@ -27,69 +27,15 @@
   },
   {
    "s": "Straits Times",
-   "t": "Wall St ends higher on Nvidia, but trade choppy as inflation data spurs caution",
-   "u": "https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
-   "k": "월스트리트, 엔비디아 상승으로 마감했지만 인플레이션 데이터로 인한 경계감으로 거래는 변동성 큼"
+   "t": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+   "u": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains",
+   "k": "월스트리트, 무역 협상에 대한 낙관론과 대형주 상승에 힘입어 크리스마스 이브에 상승 마감"
   },
   {
    "s": "Yonhap",
-   "t": "Goldman Sachs to become largest shareholder of S. Korean navigation service provider Tmap Mobility",
-   "u": "https://en.yna.co.kr/view/AEN20261224007400320",
-   "k": "골드만삭스, 한국 내비게이션 서비스 제공업체 티맵모빌리티의 최대 주주로 등극"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "Has Korea's 'text hip' trend helped sell books?",
-   "u": "https://www.koreaherald.com/article/10980083",
-   "k": "한국의 '텍스트 힙' 트렌드가 책 판매에 도움이 되었나요?"
-  },
-  {
-   "s": "SCMP",
-   "t": "China’s central bank, securities watchdog vow coordination to stabilise stock market",
-   "u": "https://www.scmp.com/business/banking-finance/article/3379283/chinas-central-bank-securities-watchdog-vow-coordination-stabilise-stock-market",
-   "k": "중국 중앙은행, 증권감독기관이 주식시장 안정화를 위한 협력 약속"
-  },
-  {
-   "s": "Economic Times",
-   "t": "Bangladesh buys China's J-10 fighter, Rafale rival",
-   "u": "https://economictimes.indiatimes.com/news/defence/bangladesh-buys-20-chinese-j-10ce-multirole-fighter-jet-a-4-5-gen-rafale-rival-used-by-pakistan-in-clash-against-india-during-operation-sindoor/articleshow/137012020.cms",
-   "k": "방글라데시, 중국의 J-10 전투기 구매... 라팔의 경쟁 기종"
-  },
-  {
-   "s": "BBC",
-   "t": "Why TV prices are beating inflation",
-   "u": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
-   "k": "TV 가격이 인플레이션을 앞지르는 이유"
-  },
-  {
-   "s": "Guardian",
-   "t": "Gold poised for worst year since 2013 and first annual fall in four years",
-   "u": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
-   "k": "금, 2013년 이후 최악의 한 해이자 4년 만에 처음으로 연간 하락세 기록할 전망"
-  },
-  {
-   "s": "MarketWatch",
-   "t": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-   "u": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-   "k": "중국이 핵심 광물 수출 금지를 검토하며 미국과의 새로운 무역 전쟁을 위협하자 희토류 주가가 급등했습니다."
-  },
-  {
-   "s": "DW",
-   "t": "ECB raises interest rates again amid Iran war energy inflation",
-   "u": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
-   "k": "이란 전쟁으로 인한 에너지 인플레이션 속에서 유럽중앙은행(ECB)이 다시 금리를 인상하다"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Global stocks rise ahead of US inflation data as AI doubts linger, but oil prices slip",
-   "u": "https://www.straitstimes.com/business/global-stocks-rise-ahead-of-us-inflation-data-as-ai-doubts-linger-but-oil-prices-slip",
-   "k": "미국 인플레이션 지표 발표를 앞두고 글로벌 주식 상승, AI에 대한 의구심은 여전하나 유가 하락"
-  },
-  {
-   "s": "Yonhap",
-   "t": "Top diplomats of S. Korea, U.S. reaffirm 'firm' commitment to alliance in 1st phone talks",
-   "u": "https://en.yna.co.kr/view/AEN20261224001551315",
-   "k": "한미 외교장관, 첫 전화 회담에서 '굳건한' 동맹 관계에 대한 약속 재확인"
+   "t": "Rubio reaffirms 'ironclad commitment' to alliance with S. Korea in phone talks with Lim",
+   "u": "https://en.yna.co.kr/view/AEN20261225000300315",
+   "k": "루비오 상원의원, 임기훈 주미대사와 전화 회담에서 한미 동맹에 대한 '확고한 약속' 재확인"
   },
   {
    "s": "Korea Herald",
@@ -99,39 +45,51 @@
   },
   {
    "s": "SCMP",
-   "t": "Xiaomi invests nearly US$100 million in CALB as China’s EV battery makers challenge CATL",
-   "u": "https://www.scmp.com/business/china-evs/article/3379234/xiaomi-invests-nearly-us100-million-calb-chinas-ev-battery-makers-challenge-catl",
-   "k": "샤오미, 중국 전기차 배터리 제조업체들이 CATL에 도전하는 가운데 CALB에 약 1억 달러 투자"
+   "t": "China’s central bank, securities watchdog vow coordination to stabilise stock market",
+   "u": "https://www.scmp.com/business/banking-finance/article/3379283/chinas-central-bank-securities-watchdog-vow-coordination-stabilise-stock-market",
+   "k": "중국 중앙은행, 증권감독기관이 주식시장 안정화를 위한 협력 약속"
   },
   {
    "s": "Economic Times",
-   "t": "India’s hardware manufacturing pick new direction",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/electronics/rs-5000-cr-telecom-test-for-gwalior-indias-hardware-bet-moves-beyond-metros-telecom-manufacturing-zone-tmz/articleshow/137003144.cms",
-   "k": "인도의 하드웨어 제조, 새로운 방향 모색"
+   "t": "US, China agree to extend trade truce for 6 months",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/articleshow/137024591.cms",
+   "k": "미국과 중국, 무역 협상 중단 기간 6개월 연장 합의"
   },
   {
    "s": "BBC",
-   "t": "China and EU criticise US move to restrict AI chip exports",
-   "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "k": "미국 의회, 엔비디아 스캔들 여파로 AI 칩 수출 제한안 통과"
+   "t": "Why TV prices are beating inflation",
+   "u": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+   "k": "TV 가격이 인플레이션을 앞지르는 이유"
+  },
+  {
+   "s": "Guardian",
+   "t": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+   "u": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+   "k": "트럼프 대통령, 이란에 대한 즉각적인 공격 계획 없다고 밝히자 유가 하락"
+  },
+  {
+   "s": "MarketWatch",
+   "t": "Cyberattacks are driving the next big AI trade",
+   "u": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
+   "k": "사이버 공격이 차세대 주요 AI 비즈니스를 이끌고 있습니다."
   },
   {
    "s": "DW",
-   "t": "Is China's AI boom starting to show signs of being a bubble?",
-   "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-bus-2091-rdf",
-   "k": "중국의 AI 붐이 거품이라는 징후가 나타나기 시작한 것일까요?"
+   "t": "ECB raises interest rates again amid Iran war energy inflation",
+   "u": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
+   "k": "이란 전쟁으로 인한 에너지 인플레이션 속에서 유럽중앙은행(ECB)이 다시 금리를 인상하다"
   },
   {
    "s": "Straits Times",
-   "t": "Singapore’s core inflation rises to 1.9% in November on services, food costs",
-   "u": "https://www.straitstimes.com/business/economy/singapores-core-inflation-rose-to-1-9-in-november",
-   "k": "싱가포르의 핵심 인플레이션, 서비스 및 식료품 비용 상승으로 11월 1.9%까지 상승"
+   "t": "Wall St ends higher on Nvidia, but trade choppy as inflation data spurs caution",
+   "u": "https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
+   "k": "월스트리트, 엔비디아 상승으로 마감했지만 인플레이션 데이터로 인한 경계감으로 거래는 변동성 큼"
   },
   {
    "s": "Yonhap",
-   "t": "(2nd LD) Seoul stocks close higher for 2nd day amid eased U.S.-China trade tensions",
-   "u": "https://en.yna.co.kr/view/AEN20261224005652320",
-   "k": "(2차 LD) 미중 무역 긴장 완화 속에 서울 증시 2일 연속 상승 마감"
+   "t": "Int'l humanitarian funding for N. Korea falls 10 pct on-year in 2026: U.N. data",
+   "u": "https://en.yna.co.kr/view/AEN20261225000200315",
+   "k": "2026년 북한에 대한 국제 인도주의 자금 지원, 전년 대비 10% 감소: 유엔 데이터"
   },
   {
    "s": "Korea Herald",
@@ -141,18 +99,95 @@
   },
   {
    "s": "SCMP",
+   "t": "Xiaomi invests nearly US$100 million in CALB as China’s EV battery makers challenge CATL",
+   "u": "https://www.scmp.com/business/china-evs/article/3379234/xiaomi-invests-nearly-us100-million-calb-chinas-ev-battery-makers-challenge-catl",
+   "k": "샤오미, 중국 전기차 배터리 제조업체들이 CATL에 도전하는 가운데 CALB에 약 1억 달러 투자"
+  },
+  {
+   "s": "Economic Times",
+   "t": "Money supply-inflation link weakens after 2016",
+   "u": "https://economictimes.indiatimes.com/news/economy/indicators/money-supply-growth-may-no-longer-fuel-inflation-as-strongly-as-before-rbi-bulletin/articleshow/137018442.cms",
+   "k": "2016년 이후 통화량-물가상승률 간 연관성 약화"
+  },
+  {
+   "s": "DW",
+   "t": "Is China's AI boom starting to show signs of being a bubble?",
+   "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-bus-2091-rdf",
+   "k": "중국의 AI 붐이 거품이라는 징후가 나타나기 시작한 것일까요?"
+  },
+  {
+   "s": "Straits Times",
+   "t": "Global stocks rise ahead of US inflation data as AI doubts linger, but oil prices slip",
+   "u": "https://www.straitstimes.com/business/global-stocks-rise-ahead-of-us-inflation-data-as-ai-doubts-linger-but-oil-prices-slip",
+   "k": "미국 인플레이션 지표 발표를 앞두고 글로벌 주식 상승, AI에 대한 의구심은 여전하나 유가 하락"
+  },
+  {
+   "s": "Yonhap",
+   "t": "Goldman Sachs to become largest shareholder of S. Korean navigation service provider Tmap Mobility",
+   "u": "https://en.yna.co.kr/view/AEN20261224007400320",
+   "k": "골드만삭스, 한국 내비게이션 서비스 제공업체 티맵모빌리티의 최대 주주로 등극"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "Students in Korea's most liberal region protest chief justice's impeachment",
+   "u": "https://www.koreaherald.com/article/10979797",
+   "k": "한국에서 가장 진보적인 지역의 학생들이 대법원장 탄핵을 항의하다"
+  },
+  {
+   "s": "SCMP",
    "t": "Pure EVs cross 50% milestone as battery tech drives electrification on China’s roads",
    "u": "https://www.scmp.com/business/china-business/article/3379223/pure-evs-cross-50-milestone-battery-tech-drives-electrification-chinas-roads",
    "k": "배터리 기술이 중국 도로의 전동화를 이끌면서 순수 전기차 비중이 50%를 돌파했습니다."
+  },
+  {
+   "s": "Economic Times",
+   "t": "Gold price prediction: Rate jumps ahead of Christmas",
+   "u": "https://economictimes.indiatimes.com/world/business/gold-price-prediction-for-2027-bullion-rate-jumps-ahead-of-christmas-check-latest-precious-metal-outlook-for-next-year/articleshow/137018931.cms",
+   "k": "금 가격 전망: 크리스마스를 앞두고 가격 급등"
   }
  ],
  "metals": [
   {
-   "s": "The Financial Express",
-   "t": "Copper prices edge up 1%: Chile output drops, yet AI capex doubts linger",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSmhhWmR1YTJhYzhwam4tYnBwX3AwX280aUJCS19ISEtiUzNpX0JXNDM5YUVMQUhzX0k4WmxKLU42OVlmRG1BVlhsMnVDTGZhVlJ1cmxUYXRfdFZlSlA1QjBHRUs3bkhJRHRWT2RXd2xYcDJkc0FZSjJNbHdqdnU4THRXaXlzdjFDaE9uTWMxMi1tLWo1dXpfNGFQa1lhMnJDZEVDTTFfZ01jdmRlcHNEMEJFNEI1WXRocFHSAcABQVVfeXFMT2JFZWw5QVFZNzBrWmFib3dNN2VMbDF3WW56OVJDQVZFX2lxRlBYMjh3cG1ENzRzaW9PcVhjeUFvMzhoR2hCWUduR1M1eDBqTDBEdVB3cU1PVy11eHBsODdzUk95RExYVFQzakFLSVFsZVhGQjVBR1ZOQzdrYWp1VTdWaXg5U1pDcF9IWWdOWHA5cFRPQWpTbDVpcmxXMVRENlZrcTY0QzRpLW01QmR4YUI4aHdnYXVRcXZqMXp5UVhy?oc=5",
-   "k": "구리 가격 1% 상승: 칠레 생산량 감소, 하지만 AI 설비투자(CAPEX)에 대한 의구심은 여전",
-   "d": "2026-12-24"
+   "s": "Robinhood",
+   "t": "Copper Price December 28 2026",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXRTbVNJTWhFUU1hVDl4Vm4zSVBiNjZHZVZ3VkNUeDZJaFB6VWhqbXFUUGY5d0h4Rjc1dEFxcUU5ZFhYRk1SZk1UdWJoLXNOZkFlZXQzMWNlNFBBQ3owVW55cFZJbFlZYVQ1WDZ3WFN4ak9QOFlhbEY1akY1VjJwWWU4RFRDWVJzWmNoYWRwVW1IX284Y0t3eXhXb1VJelU1Tk1BVUdn?oc=5",
+   "k": "2026년 12월 28일 구리 가격",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "TradingView",
+   "t": "American Gold & Copper Inc. Market Cap – OTC:AGCI",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wVmRVU3A4NzFhdElycUtjTkp6OGZBUXdpZVo3VVJ1eS05QXlMNVk3M18zSzh0d3JfS21qT01WVXlKNlVMUHJjdktDZ0toQkdWVjhSbGZPU1FlTzg2T3dhNFpGYVE5b2V5WUd0RDczQVRGZVlETVE?oc=5",
+   "k": "American Gold & Copper Inc. 시가총액 – OTC:AGCI",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "Seeking Alpha",
+   "t": "LME makes another aluminum trading intervention to address market squeeze (AA:NYSE)",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzVPTWxCMHV4bzhEZHVvZ2hFTTg4SXlRRGxyWjNWa1I2OWN2SUtoRFpGMjFkWEhGTDhjRnBlLTdOb0Q5c0JHaDNWM2V4ZzJtZGVGWDdwV0NUaDBwQlp2RGxhbzlGdlBYajdweG1CWTAxbUpDbGs2Q25sbGlfdDhWN1hOWDRXYkpucUl5cDlldTdtUS1pWnY1ZVFwVHhHU0pPdDdqTTQxMXlqN1YtWFVJYg?oc=5",
+   "k": "LME, 시장 과열을 해결하기 위해 또 다른 알루미늄 거래 개입 단행(AA:NYSE)",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "Simply Wall St",
+   "t": "Will Copper Supply Risks Change Freeport McMoRan Stock Narrative",
+   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQVlOVmlFOVRsbExld3hkWmFnUXVtWldjUVFZXzZfYVB6QzBfVG5FNlgzS0ZTTFczNElSM1pZd1RzeWJGZXhYbFBFZnRDdkQwZC1McDI5ZmtnRUdkbWVHeVlxcGRTV05JZVc4SlR2bnR1amFnQkR0Z1Q5MHEtWTg1eXBMMlQ2Rm1PdEZmejJxQzBYemlyOGY5YkdPcWIyMFZ2cTlOQWYyci14blBrRVh3STdXQTI0UWx4VXRMQVYwUWpvWlM4Q18wSkZpaF9EUdIB0wFBVV95cUxOZExqb2VkVkVvU3hIakE5UWxRZ2loWUlJZC1tM0Z3aEs3dlN0RmFLbHRueWc2c2FFeExYU3VSd2daUlhxWTdyZlBldC05dmozYkNKOHd6NmxydXd6TTNzVXlvQ21ySFZrSU1oODNMNUdobHRjdTVJNjhUWnNLR1hpcGtDMFlkb2EyeHFCNng4dFNnTkRMTG5qb3NTSk85ZEgwOVVMbGxHR29NV3pncS00SmFXaTRvOE5kNkdXRUxzdmNBcVpxMU1JZlpqcFlTaktWZkF3?oc=5",
+   "k": "구리 공급 위험이 Freeport McMoRan 주가 전망을 바꿀 것인가?",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "AL Circle",
+   "t": "Montenegro plans €2.4b AI data centre at former aluminium smelter site with 240 MW capacity",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOemRTR1RQWjFrbVZuTVYyWHBTblFFeWhmVi04MEFzUENlazRjYkZUZTRMMTVOV2gtR2hWaGpBLVFYd0d3SzljZnIzd1ZmZmVMUXBpd1QtWGswVGtaRUs3UndqZktiRHBHeU8wem1FY1UwcUw3dmxTTlk1S0k4WTdYVmVUUnFXM2tDeFZibllnWHhVbmZuQy1qTHh6VXRTd2Y3WlFvcDdyN1dMbHhJTzNkWk9iNlh3OUZjVzdGTmdwOFk3Zy1mbnc?oc=5",
+   "k": "몬테네그로, 구 알루미늄 제련소 부지에 24억 유로 규모의 240MW 용량 AI 데이터 센터 건설 계획",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "Bloomberg.com",
+   "t": "LME Caps Key Aluminum Spread Further to Ease Historic Squeeze",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQnpNVDVmWG5SSkliQllsb3RIMjNvNEp1R1NlSVhvR2tXanU1djdGNWJtcHFuX2FCMXpLaUJwQWE0a3VNc0JCMDFJV05xNjg3YzRiVnZwVjJhMTRWNjJQaHY3TkhIZlU0bUVMZm9GQVRacENqN2lYMWplM0Fxd01BY3lwM09DMGprcWwteUcxN3RBZ1NOQUwtbWJTczJDdkVJdVd4QzNUT2p4VUtnSUtSLTJR?oc=5",
+   "k": "LME, 사상 초유의 공급 부족 사태 완화를 위해 알루미늄 스프레드 상한선 추가 설정",
+   "d": "2026-12-25"
   },
   {
    "s": "Shanghai Metals Market",
@@ -162,31 +197,10 @@
    "d": "2026-12-24"
   },
   {
-   "s": "BusinessLine",
-   "t": "New smelter to copper foil: Hindalco’s next big copper push in Gujarat",
-   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeWRtbDBVbjVwVkxnMEZQb2VvWDFzWk5na19LWi1IdlQ3NUxkZ0U1dnZqMWRIUW41eDU3MU9tTjVIc1FkVFBVNmxJd2VXZFp0TnFjMldWdjgyeWhlR21peHE4alNyQlRuMDd2S1NhdEY1dDlIMzYyNlhFZ1hMYjVMWjEyNlM2Ml9jRm1YakNaOWotX3hsRnNlQjl6Wk9YRjA0TnVRQTVZb1gwV21KR1g1bjIydEpmM3NnaFQzQTVSbU5ETmF2RUszT3lLMUV0Nm930gHXAUFVX3lxTE9yR2tUeF84UzF2VTduV25VUGU3eUwwOE05NTk1V1ktd21keXZSd1hTNlZKTWstcGgtVGpUMVJtRG1HbjJHMlFIcjFmOUFYMTVIRnkwZVc4ZGpnaFNlWktvLWg0YXhlZHlqZDZWZHFuSW9tRjdHMzEyOTVLQjBmUkJhQnJSdktOTFM3ODUxSkZncjhoV1R5SkFXbC1HLTBHck9hUlhreDd4OWxtRVN2N2YtLTIzb21xbDlsUWZDa1A4SjY3UkdzM2JzV0ttQzdodS1IZk1FMUJz?oc=5",
-   "k": "신규 제련소에서 구리박으로: 구자라트에서 구리 사업을 한층 강화하는 힌달코의 다음 행보",
-   "d": "2026-12-24"
-  },
-  {
-   "s": "FXEmpire",
-   "t": "Copper Price Forecast: Rebound Builds as Chile Extends Mine Shutdown",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDFYeEM3anVkQzRGZzEwN3JtODVfRDFPR25OVFZTMDEzbmVLLUwwSmRfaC1TbDhlQXVIY1BVaE5KX2FXT2VVdVZTMUhhc3FIaVdyUUU1SWZfZW9nVXEwUGxzU2E5RGZwYnVOaEtubk1zTXFGZktHMElQQjdVZ2VJWnVqRnRnSnJnajRoWVExQ1FyN3JKeWZOTlZxV0dEWjhnbi1xS0daRi1MVDFCRTl0ZDBtNUlBRlA3QVE?oc=5",
-   "k": "구리 가격 전망: 칠레의 광산 가동 중단 연장으로 반등세 강화",
-   "d": "2026-12-24"
-  },
-  {
-   "s": "AL Circle",
-   "t": "RUSAL agreed to pay an estimated $16.15m for Taishet smelter grid services in 2029",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcUJmX1JkMjlvUms4N3hRNlg0YjJjZWEzZU5LVUNpTUpVS2pkT2ZOWWZyV3FSeUJBaXQ1cGd3cVVJeG9mWUVoYThnQk5DWGg0QzJRZy1lbFJsVEtRdWNFNEx2U1liM3dXNUUxNWFYZG5jdkNkR2lZMm9yM0VpbXpjOGpoYW40VjZuOS1hLVRkUE5PMFBaeE1McGdHY2dCRWdtUDZGM1ExX1JibHVkbkRXUEZ4RWg4bnU3ZlE?oc=5",
-   "k": "러살은 2029년 타이셴 제련소 전력망 서비스에 대해 약 1,615만 달러를 지불하기로 합의했습니다.",
-   "d": "2026-12-24"
-  },
-  {
-   "s": "Business Insider Africa",
-   "t": "Average global copper prices surge 35.6% as US stockpiles copper and African nation approves $258 million energy expansion",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdS15OUg3Q19JbV82R2NsYXUwUHh5NldpemFjdUZISGRUcHZBaDBqc1lvRmxyQldMeUZMTVgwRE9qRWZ2RGJqSmJpTkVucVY0Wlc3d184VGNuWFBYdDRvRVJwMmFzUVhXSU8tcWZMcmZkNzRQM1puSWdZMFo0RjhOTEt1Sm1pMTFMUTRYVWJCblkza01FeURwMDJNSjlqMllmTGVBQmlHaUI5X2FjZkpCMFhVbEF6TVdYV1dYWUxETkdpZ2dHTHZLczlBUkxpUTJRWExaeg?oc=5",
-   "k": "미국이 구리를 비축하고 아프리카 국가가 2억 5,800만 달러 규모의 에너지 확장을 승인하면서 전 세계 평균 구리 가격이 35.6% 급등했습니다.",
+   "s": "Shanghai Metals Market",
+   "t": "China's Aluminum Scrap Imports Surge in November 2026, Thailand and UK Lead Sources",
+   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUmJzbVo0S0oxay14VGZnMTlNeVBEcWo0a1F2VVdDbEFsLTJGcVN6RmFqaFRGczk2OGphdVFDLS01d01UY0F2R2FpNGdXSURoX3VsT1loRjVmV3dvXzdiRDNCdGkwM1RFUnNmNEQzbzJGZW1aeVFaSlBpUERGUzZndFhhc2psdmtpSFhwMXhtS1k2VU5kV3NhZHBtZlVGXzNWbVp1cHZOWG1WWmF2NFluUG8tXzRITzZjVENYNVBKdklBRV93NHRQeEVUemhJcnBDT2Zmcm03dEpoR3ZEeHBDNllFNGRETVdDWGNXUg?oc=5",
+   "k": "2026년 11월 중국의 알루미늄 고철 수입 급증, 태국과 영국이 주요 수입원",
    "d": "2026-12-24"
   },
   {
@@ -201,20 +215,6 @@
    "t": "[SMM Analysis] India's Aluminium Scrap Imports Rise 14% MoM in Oct; Unwrought Alloy Exports Surge 79% Apr–Oct",
    "u": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNaURwXzFCcnlXcUo0cDJfWlJJNGNZQk1GVVgtQ2R2Q2s0dTU5eTExLXVvSVM4UlRCSFNsN0pMVFVndlV2czZmdmdlTkNUU2IyVkgtNmpLWTdTd1p4NnNLNDVsZzZiMWpZZmVEVW1vOFhKUXpMcEZjdC1aNnhvTUxFSXhjMktQc2tOMm5mZ0ZBNWNhNzNaaFZvTmVjMDRwc2xRX0pNNUpzLTJackdfQ21IRFFBZlVRWmlOLU5hbVFkeThydE82QVE5MGNubW55SWR1ZlZqTjRiWmZucC1YWE52cE9MOVRZb0lWWm96MkY2N2RqbnJQSFZXczg3T1RkT0pmSUhBYl84TTZ4UURJaGd4UUljeEI?oc=5",
    "k": "[SMM 분석] 10월 인도 알루미늄 스크랩 수입, 전월 대비 14% 증가. 4~10월 압연하지 않은 합금 수출, 79% 급증",
-   "d": "2026-12-24"
-  },
-  {
-   "s": "Shanghai Metals Market",
-   "t": "[SMM Analysis] India's Copper Imports Surge in October, Reversing Net-Export Position Amid Scrap Decline",
-   "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWFBrdXE0T3RzdDhvOGt1WkRlU29URmZCNlJPbEpwRXgyaWsxRGxSX0xoN05seDg2bGs0dF9xakFOaGFVT0RmR0dNYjhWcDM3VTlmOWRObDhQWmNJa0JTai1EM2NjNmU5SVVxaFY3WHJZak5qT0VfV09Eb0x4WUJqTzNsY29BYkxvdDhmeXBCSTZsM1o0dEI3T2pXVkczM2VfUmFzU3JfTWJCUG1mSzNFd1JaUzYybmE0N09oTmo3VWdtOXlRcnpXNlp1QnAwTjJOdE5JWmpzSmhtRVc2X05rWTFDNURVdDI3dVdGODBDTXlkbldxVGtvemFRMEs4TVBLV1RQMFd3?oc=5",
-   "k": "[SMM 분석] 10월 인도 구리 수입 급증, 고철 감소로 순수출국 지위 역전",
-   "d": "2026-12-24"
-  },
-  {
-   "s": "Bangkok Post",
-   "t": "Scrap dealers rally against export duty",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUU40eXAzdXBsRzBzSHYwblU2QW1RSXlLaHppRXc5V3hkRzZWblpVSjNBeVNzbEsxeFRiVWgzaURlazdfRHNLZWJjZEM1UXlWVHUxYl9Na0c3SW92S0JjLUJ6b1QxN1lyNjRKY0NzQ3pBc3l4aWpfbUNJNXRpNjhiMV8xcEMzazFBQWxmeWV1Z1ptc0dSanJZ?oc=5",
-   "k": "고철상들, 수출관세에 반발해 시위",
    "d": "2026-12-24"
   }
  ]
