@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T08:30+09:00",
+ "updated": "2026-12-24T12:42+09:00",
  "items": [
   {
    "s": "BBC",
-   "t": "Why TV prices are beating inflation",
-   "u": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
-   "k": "TV 가격이 인플레이션을 앞지르는 이유"
+   "t": "US and China agree to extend trade truce by six months",
+   "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+   "k": "미국과 중국, 무역 협상 중단 기간 6개월 연장 합의"
   },
   {
    "s": "Guardian",
@@ -28,35 +28,38 @@
   {
    "s": "Straits Times",
    "t": "Wall St ends higher on Nvidia, but trade choppy as inflation data spurs caution",
-   "u": "https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution"
+   "u": "https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
+   "k": "월스트리트, 엔비디아 상승으로 마감했지만 인플레이션 데이터로 인한 경계감으로 거래는 변동성 큼"
   },
   {
    "s": "Yonhap",
-   "t": "(EDITORIAL from Korea JoongAng Daily on Dec. 24)",
-   "u": "https://en.yna.co.kr/view/AEN20261224000600315"
+   "t": "Marriages in S. Korea rise for 3rd straight year: data",
+   "u": "https://en.yna.co.kr/view/AEN20261224002300320",
+   "k": "한국의 혼인 건수, 3년 연속 증가: 통계자료"
   },
   {
    "s": "Korea Herald",
-   "t": "[Wang Son-taek] Hidden paradoxes of US troop presence in Korea",
-   "u": "https://www.koreaherald.com/article/10978840"
+   "t": "Korea lowers university tuition hike cap to 2.84%",
+   "u": "https://www.koreaherald.com/article/10979611",
+   "k": "한국, 대학 등록금 인상 한도를 2.84%로 하향 조정"
   },
   {
    "s": "SCMP",
-   "t": "Ex-Volkswagen CEO’s warning; Nio, Xpeng and Li Auto move to calm fears: 7 EV reads",
-   "u": "https://www.scmp.com/business/china-evs/article/3379087/ex-volkswagen-ceos-warning-nio-xpeng-and-li-auto-move-calm-fears-7-ev-reads",
-   "k": "폭스바겐 전 CEO의 경고, Nio, Xpeng 및 Li Auto가 우려를 진정시키기 위한 조치: 전기차 관련 기사 7선"
+   "t": "Peet’s Coffee expands burger line in China to make a splash in tough market",
+   "u": "https://www.scmp.com/business/china-business/article/3379180/peets-coffee-expands-burger-line-china-make-splash-tough-market",
+   "k": "피트 커피, 중국에서 버거 라인 확대하며 어려운 시장에서 돌풍 일으키다"
   },
   {
    "s": "Economic Times",
-   "t": "US economy grows 4.3% in Q3 2026",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/us-economy-grows-4-3-in-q3-2026-fastest-pace-in-two-years-as-consumer-spending-investment-pick-up/articleshow/136989555.cms",
-   "k": "2026년 3분기 미국 경제 성장률 4.3%"
+   "t": "Supply chain constraints delay some chip plans",
+   "u": "https://economictimes.indiatimes.com/tech/technology/supply-chain-constraints-delay-some-chip-plans-startups-seek-taiwan-liaison-office/articleshow/136990328.cms",
+   "k": "공급망 제약으로 일부 칩 계획 지연"
   },
   {
    "s": "BBC",
-   "t": "China and EU criticise US move to restrict AI chip exports",
-   "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "k": "미국 의회, 엔비디아 스캔들 여파로 AI 칩 수출 제한안 통과"
+   "t": "Why TV prices are beating inflation",
+   "u": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+   "k": "TV 가격이 인플레이션을 앞지르는 이유"
   },
   {
    "s": "Guardian",
@@ -78,26 +81,33 @@
   },
   {
    "s": "Yonhap",
-   "t": "(EDITORIAL from The Korea Times on Dec. 24)",
-   "u": "https://en.yna.co.kr/view/AEN20261224000500315"
+   "t": "Seoul stocks up late Thurs. morning amid eased U.S.-China trade tensions",
+   "u": "https://en.yna.co.kr/view/AEN20261224003000320",
+   "k": "미중 무역 긴장 완화 속에 목요일 늦은 아침 서울 증시 상승"
   },
   {
    "s": "Korea Herald",
-   "t": "Canada reimposes sanctions against 11 Iranian companies: statement",
-   "u": "https://www.koreaherald.com/article/10932712",
-   "k": "캐나다, 이란 기업 11곳에 대한 제재 재개: 성명"
+   "t": "Daewoo E&C expands renewable energy business through Boryeong partnership",
+   "u": "https://www.koreaherald.com/article/10979537",
+   "k": "대우건설, 보령과의 파트너십을 통해 신재생에너지 사업 확대"
   },
   {
    "s": "SCMP",
-   "t": "Tariff thaw: electric SUVs spearhead Geely’s foray into Canada amid China’s go-global push",
-   "u": "https://www.scmp.com/business/china-business/article/3379086/tariff-thaw-electric-suvs-spearhead-geelys-foray-canada-amid-chinas-go-global-push",
-   "k": "관세 완화: 중국의 글로벌 진출 추진에 힘입어 지리(Geely)가 전기 SUV를 앞세워 캐나다 시장에 진출"
+   "t": "China’s luxury shoppers are pulling back – and European fashion houses are feeling it",
+   "u": "https://www.scmp.com/business/companies/article/3379153/chinas-luxury-shoppers-are-pulling-back-and-european-fashion-houses-are-feeling-it",
+   "k": "중국의 명품 구매자들이 발길을 돌리고 있습니다. 유럽 패션 하우스들이 이를 체감하고 있습니다."
   },
   {
    "s": "Economic Times",
-   "t": "India’s H1 exports to FTA partners up 89% from FY18",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-h1-exports-to-fta-partners-up-89-from-fy18-govt/articleshow/136986638.cms",
-   "k": "인도의 FTA 체결국에 대한 상반기 수출, 2018회계연도 대비 89% 증가"
+   "t": "India cuts red tape for some FDI including China",
+   "u": "https://economictimes.indiatimes.com/news/economy/policy/india-eases-fdi-disclosure-rules-for-investors-linked-to-countries-sharing-land-borders-including-china/articleshow/136989830.cms",
+   "k": "인도, 중국을 포함한 일부 외국인직접투자(FDI)에 대한 규제 완화"
+  },
+  {
+   "s": "BBC",
+   "t": "China and EU criticise US move to restrict AI chip exports",
+   "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "k": "미국 의회, 엔비디아 스캔들 여파로 AI 칩 수출 제한안 통과"
   },
   {
    "s": "DW",
@@ -113,75 +123,77 @@
   },
   {
    "s": "Yonhap",
-   "t": "(EDITORIAL from The Korea Herald on Dec. 24)",
-   "u": "https://en.yna.co.kr/view/AEN20261224000400315"
+   "t": "N. Korea again accuses Japan of 'aggressive' military buildup, warns of 'countermeasures'",
+   "u": "https://en.yna.co.kr/view/AEN20261224000951315",
+   "k": "북한, 일본의 '공격적' 군비 증강을 다시 비난하며 '대응 조치' 경고"
   },
   {
    "s": "Korea Herald",
-   "t": "Fitch maintains South Korea's rating at \"AA-\"",
-   "u": "https://www.koreaherald.com/article/10979022",
-   "k": "피치, 한국 신용등급 'AA-' 유지"
+   "t": "The long fight to save Korea’s Christmas tree",
+   "u": "https://www.koreaherald.com/article/10979531",
+   "k": "한국의 성탄절 트리를 지키기 위한 오랜 투쟁"
   },
   {
    "s": "SCMP",
-   "t": "FDA’s new clinical trial rules will not blunt China’s biotech edge, analysts say",
-   "u": "https://www.scmp.com/business/markets/article/3379066/fdas-new-clinical-trial-rules-will-not-blunt-chinas-biotech-edge-analysts-say",
-   "k": "애널리스트들은 FDA의 새로운 임상시험 규정이 중국의 바이오테크 우위를 약화시키지 않을 것이라고 말합니다."
+   "t": "Ex-Volkswagen CEO’s warning; Nio, Xpeng and Li Auto move to calm fears: 7 EV reads",
+   "u": "https://www.scmp.com/business/china-evs/article/3379087/ex-volkswagen-ceos-warning-nio-xpeng-and-li-auto-move-calm-fears-7-ev-reads",
+   "k": "폭스바겐 전 CEO의 경고, Nio, Xpeng 및 Li Auto가 우려를 진정시키기 위한 조치: 전기차 관련 기사 7선"
   },
   {
    "s": "Economic Times",
-   "t": "Santa Claus Rally: Can stocks rise as Fed hikes loom?",
-   "u": "https://economictimes.indiatimes.com/world/business/the-santa-claus-rally-starts-thursday-but-it-has-a-weak-record-when-the-fed-is-raising-rates-what-investors-should-know-before-betting-on-it/articleshow/136982175.cms",
-   "k": "산타 랠리: 연준의 금리 인상이 임박한 가운데 주가가 상승할 수 있을까요?"
-  },
-  {
-   "s": "DW",
-   "t": "EVs are booming in Europe, but German carmakers are falling behind",
-   "u": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-bus-2091-rdf",
-   "k": "유럽에서 전기차 인기가 급증하고 있지만, 독일 자동차 제조업체들은 뒤처지고 있습니다."
+   "t": "US economy grows 4.3% in Q3 2026",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/us-economy-grows-4-3-in-q3-2026-fastest-pace-in-two-years-as-consumer-spending-investment-pick-up/articleshow/136989555.cms",
+   "k": "2026년 3분기 미국 경제 성장률 4.3%"
   }
  ],
  "metals": [
   {
+   "s": "BigGo Finance",
+   "t": "Fed Rate Hike Plus Stronger Dollar Pushes SHFE Copper to Second Bottom Near 86,500 Yuan, While Spot Premium Surges to 3,500 Yuan",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45d2I1eXEzR1hPV2hQalNxUjRyMk9TbGtpUHlmemVmT2tfQVZmRjNSRzJRVWZUMGNQcXlzVFQ2QjZjQ0c3eUk2aXNTXzVXaDVzTEI2bE40anIySDNGSWxWU3FvZURvYV9mMkV1aGFaYUN1WS0tZVE?oc=5",
+   "k": "연준의 금리 인상 및 달러 강세로 인해 상하이선물거래소(SHFE)의 구리 가격이 86,500위안 부근의 두 번째 저점으로 하락하는 한편, 현물 프리미엄은 3,500위안으로 급등",
+   "d": "2026-12-24"
+  },
+  {
+   "s": "NAI500",
+   "t": "Middle East Disruptions Fail to Halt Slide: Aluminum Heads for 11% Annual Drop",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYWxZS190dEZuYVFINXRqclFiZHdmcExkTG9renhfd3ZuRDB5OXhDWjdPUzJqWTVEQkJQeXNYRXZMaC1pYS1ndWJfOW5uU2dwQWRUMlVyQkYzem5VdnJDVEFLczhLMS1iaWtSYTMzOXBENjFpWHNEaGY5T1JZd3F5WHctSlUzNFpFU2pzc0xDX21WU0tJUW93Qng2Ny1zbkhCcmJPTzlqSlVlbzE1OXc?oc=5",
+   "k": "중동 지역의 혼란에도 불구하고 하락세 멈추지 않아: 알루미늄 가격, 연간 11% 하락 전망",
+   "d": "2026-12-24"
+  },
+  {
+   "s": "Shanghai Metals Market",
+   "t": "PCE exceeds expectations, boosting rate hike expectations; overnight copper prices encounter resistance [SMM Copper Morning Comment]",
+   "u": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQXzhfMDQzUXFqU01kaGhiM21hNjlSVkZDbXB6TmJOdUxHc1NZOGRadW1fVVdDeVJyZ01QTU5INTNINjZhUkV4ejRvQ0ozYlc3QnZuLUE0QUZGWVpURDVWbmlUdWRteEVZdGFSbElOVHpvcEdfUmQ2aTB6TWhyM1RWbnJtU0RwRm9jVy1oVlpnYnJnQVhlZ3NZVnF1aXlQSFg3MXYzWDR4T0dfVDhIQmlUekMzaHFjLTlvUUhkZUU3cEcwSWdDbzdKSXRuMWw3ZDE3TlFnQ2lpSkdIZS1VNTlwT1NsZm5ScS1HZHBzeE0zWkZpbFdyU2RqRTZyNTZjZDlxckJQWlFGcmYyc0Yxd19IdkQ2dUpXQlhwUk9fVHlCNTlJbkFQTXZabEZLMA?oc=5",
+   "k": "PCE가 예상치를 상회하며 금리 인상 전망 강화, 하룻밤 사이에 구리 가격이 저항에 직면 [SMM 구리 모닝 코멘트]",
+   "d": "2026-12-24"
+  },
+  {
+   "s": "Shanghai Metals Market",
+   "t": "Crude oil fell, metals were mixed, LME and SHFE aluminum and cast aluminum alumina weakened, while NY and SHFE silver and coking coal and coke both rose [Overni",
+   "u": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPT2hyYzhfRjdST21STlRKUWJyMlUtMkpLbjI4YmItaTYwaldOS29EcGE5UjRRTlZ0T0FYU2RXR3lQV0g4YjdhVXpvR1pzeUdLc01iODE2Y1FiRUswajhxM25EVWxOczV2VXFWLWVDNG51bnJFVmhLOGR2NjdvUjM2YW5IcUM3OXZ2U2d0RTZrWVU3a3Ywem5FbzFlZXhtOWdMdlFEamRWN0hHSmJKUG9PdDQ0d0FubHR3bHcyZHhyenRsNEU3bnlZRVk5MHNKRUpYNGZlcm8tVzNPbGYwMzJmQ1RLMUJIQ1ZrLV96SVh1MWpTMzVxd2VvZGhIR0hkVWRqZWZkVEJGcTF3dkhvUWJfVS1laUFwdmtRMmZRdFFNWW9weHRBY2JxTUtWczFvQU9RUllTZXF5Nk1NblF4Zklpd0dqM1g1RjJIWU9IRzk5MlhLVFFudWF5WnItVXVudw?oc=5",
+   "k": "원유 가격이 하락했고, 금속 가격은 혼조세를 보였습니다. LME 및 SHFE 알루미늄과 주조용 알루미늄, 알루미나 가격은 하락한 반면, NY 및 SHFE 은 가격과 코크스탄, 코크스 가격은 모두 상승했습니다[야간].",
+   "d": "2026-12-24"
+  },
+  {
+   "s": "The Globe and Mail",
+   "t": "Public market insider buying at Edge Copper (EDCU)",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUURvMVFBdTJ2allPMTZvaXZWU0NnemM1eHhlN1U0NkNDanVDcVpHcDZVbW9YcGd6WFV2LXJzR0JBRTdRVnV0YXNQZy04Y29fQ21xem03cEpLaVhmSUdLc21uVGlGR180TWY3amNEUXI0MWJvNmJ4Mmo1Y2RpNkFMcEdVR0gtSWVCVFduRmVfZ005aFk1NzhGWmtuTFZBY3EtLTdjOXRWRXRQXzhzaXRVTlo1UzAtTURSQk1rRURldUJpTVZ0TXlYbmc1S0FLcTdP?oc=5",
+   "k": "Edge Copper(EDCU)의 공개 시장 내부자 매수",
+   "d": "2026-12-24"
+  },
+  {
+   "s": "Business Insider",
+   "t": "BOUGAINVILLE COPPER ORD (BOCOF) Stock Price and Data",
+   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iNTNkV2hlRVc3bWRUTzY5ek9BM3UtbWNCdnRKZ3EzeFNxLXBqNkVBOWpWR1dLWEZjTTlEMnAtQ0QwT3FYQzlwdlpnZmRWb2J1QXF2aVBwWDdUT0dnYjUxT2RpaF9ZMTVxSlE?oc=5",
+   "k": "부겐빌 코퍼 보통주(BOCOF) 주가 및 데이터",
+   "d": "2026-12-24"
+  },
+  {
    "s": "TradingView",
    "t": "Goldman Sachs Flags a Hidden Opportunity in Steel Stocks",
    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaDdTNDU0Rmh1QTZMYmVNa215Z0dLelpWWTBkWnlaNkw2N3N3NjEtMXpUU0xsdXVMc1NERi1qejZleHI1bTRDbUhEV2ZBdE1oOHowNXRlU19Da0xRR1UxQ2FISkQ2aGIzaUF5aE5ucENBNEhBNkdzdks3UlNKRV9MUXZyNmNFeVlMUTE5dHRKUDVQVnp1bDdGOUFKLVprQ1ZlcXpvUS1LLW5jdWFLc1lobV9qYlZRUE0?oc=5",
-   "d": "2026-12-24"
-  },
-  {
-   "s": "PrimeXBT",
-   "t": "CFTC probed Susquehanna’s copper futures trades and closed the case, memo shows",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWGxRdVB3LTVNTmJZVktpaXVveWJicWpXbWRCUTgwNEtqTGs3c3pSWkcwUDZ5d1BBOGExNXZoVGZJcE44NXI0dGo5MDkwZjVXR3M4Zy1BLWxXdDc3Q19SdV9fdlREdV9wb0ZjMnAxeGdFSTYtclJxRVcwVWphWWExT3NHS2JCa2tHWi1HdzIwSGxBclp4WmNaVVphTXdLMzg0WGFHN2RyYw?oc=5",
-   "d": "2026-12-24"
-  },
-  {
-   "s": "Reuters",
-   "t": "US probed Susquehanna’s copper trades, closed case, document shows",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTk5MUwweU9yVk5sVHBoYlA5eGtaNW5rcHZhM3RkMWNyTUcxOEp0elVINlhXTk1tMjV6WXpaQ2JTdldXM3hYUXRfbTBDR3BoZlh2alEtWVdHMkJpM1lQZjhZTDFCRkZ6WW1Hc1dEWDVRNHh5eUNjT3R0MXltUUhtUUpSa09YTU1LdnQ3OGRCcW9hNGFEMEp2MDk2NUU0dFh2dUI2clZUYUE4SF82UjFHWTB6b3FFNzQ?oc=5",
-   "d": "2026-12-24"
-  },
-  {
-   "s": "TradingView",
-   "t": "Bell Copper Corp. Market Cap – OTC:BCUFF",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zRU5fWmo5ZF9sMnh0cHZPZlB3MjJnamhlaHBEOEZqTDVOMzVhSVFrbG1vUFQtWUhFNzVSRmFCcnBkVld2NEo2R19wbXp0Z3hidzE4eElIZlFaQnhnbHN5QUlhaVpGTWkyOHo1SnF3b290M0RZTERJ?oc=5",
-   "d": "2026-12-24"
-  },
-  {
-   "s": "Streetwise Reports",
-   "t": "This Arizona Copper Mine Is Testing a Way Around Foreign Smelters",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSEQzX01za085RDN0c0QxLURNQkJ4cnp2R3JHS29aTFpCOF8zNTV6NWRncE1MOVQ1T1JmcjFueEtubW1VdEw0QUhKM1J1Nm51SkF0c2thU1RlTXN6RVhseGRMSzcybFJpNXZCWHlNV1pGeUJKVVo3Z1VfaDdBREdOQWp6STIySUJKRzVaU0xfTzVaTW9zX0EwQ09TQzZpTVBaTlUzakI4TlduTi15dlQ4NWI3dmd4NmYxZ3lEZmVPd3Y?oc=5",
-   "d": "2026-12-24"
-  },
-  {
-   "s": "TradingView",
-   "t": "Algo Grande Copper Corp. Market Cap – SWB:KM00",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mY25pSUdVQVNLZGFGV3U1dVhGYVRjbkRNVzQwQU8wcGUtRTg5MHA0Sld2YjloYWtJcnFJV0stWlRkYnFsVTRqdmx3dFBjUFQ3bXNoVnFHMUFuNDJVbU1GUTY2dnNBdmZFYUpBMkkxM1RENXpDUGc?oc=5",
-   "d": "2026-12-24"
-  },
-  {
-   "s": "MLex",
-   "t": "Alcoa-South32 deal raises Brazil aluminum supply concerns",
-   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlWEx2RTlBZ0FxWVhsRnRPYldteHpycF9veGJPdkJBZW1BRnpBbFR2SXUzU25QQ3BKdHQ4VWhzdXNEeUt6RzhBa1dneTRpcjFpbDYxSFI4OHpMQdIBWkFVX3lxTFBlWEx2RTlBZ0FxWVhsRnRPYldteHpycF9veGJPdkJBZW1BRnpBbFR2SXUzU25QQ3BKdHQ4VWhzdXNEeUt6RzhBa1dneTRpcjFpbDYxSFI4OHpMQQ?oc=5",
+   "k": "골드만삭스, 철강주에 숨겨진 기회 포착",
    "d": "2026-12-24"
   },
   {
@@ -192,17 +204,17 @@
    "d": "2026-12-23"
   },
   {
+   "s": "BigMint",
+   "t": "India: Copper scrap prices rise marginally as year-end holidays limit trading activity",
+   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWDZfQVllZFpjYUlZbGlaQUhETUVIMWhhSDlaYVlVdFB2cXByT1BTN3gtT0x4WkNZWTBoczhYZEdJdkJYWEJEUjBJbnJaZ3E3NXlZTF83djROeXd0U2FZWWVmcDdMYzVHaXRaOXRLcG1jelRiSzVJZTQwWUdDaHZnR0R5endXeHlKdXVWd3ZOVzdwZ2ptXzI3SzhqV0RoejRrelpYdFN5ZnZBaVFZXzh2Ty1oWkVIaDZJcnJOeC1JOGlqanVpYjF1QWNGcw?oc=5",
+   "k": "인도: 연말 연휴로 거래 활동이 제한되면서 구리 스크랩 가격이 소폭 상승",
+   "d": "2026-12-23"
+  },
+  {
    "s": "Shanghai Metals Market",
    "t": "Aluminum prices continue to pull back, with the price difference between A00 aluminum and aluminum scrap narrowing somewhat [Aluminum Scrap Daily Review]",
    "u": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQLXN4TGNpUjJCSnV3SGhoUjhZMmtlUUI5Y1ZCWkVtTkdKMnU1SGVhTnp5b3Uxclh5S2VGV2hmUmd2aV8wbU1ONW15UGFfQkNPdWZuYVgySVprLWpCNjc3M1hxUXZ1eHJvV3JZTFZrX0FoNXVLcWhEbFp6WDFfY3c1OWZ3WHk4S09OczQweG11S2hSZUZoVElfY3ctNHlqaG5uVWdkZFJGYjl3TlFwS0hEX1N4RWNaMUN0bFItOVBuVk1vNUp3WkpydHd5OXFTaGpaa1pObkdTZXdRRDZKeG5UTjVPekttWFZwZ016RlNVX0Zrb2RscFpnU3lUcGx6LVV0MXBHNTJBWDNQRVhHdkZtczVpOTlfVFJRQkR2RmRZeG9BSlZLU2xfNVk1ZmF6bTduc3Rxb3dFUkx0bWxrMERQRnI1LUVsQXky?oc=5",
    "k": "알루미늄 가격이 계속 하락하고 있으며, A00 알루미늄과 알루미늄 스크랩 간의 가격 차이가 다소 줄어들고 있습니다. [알루미늄 스크랩 일일 리뷰]",
-   "d": "2026-12-23"
-  },
-  {
-   "s": "AL Circle",
-   "t": "US aluminium scrap exports to Malaysia rebound 14.2% after 2025 slump",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV0owUjdjbEt2YjBwakw4akl5TWk0aTdUbXhZYndmdHRCbGgwX3VvZ2VoSUtSOWlIb19sVk5yd0w3MGpFbmduT3RFc3o0M2lDTTV2UlB5bk9UMW1sbnZrLUYwV3JpSzdoUkMzZmd4M3hTdUxMT29uSm5oODlXc05KUnZrUW5VS0pJQ1FiVmJXRTVwc0t3c0xCV200OFd1ZDhZQnNsWDVRSkE?oc=5",
-   "k": "2025년 급락 후 말레이시아로의 미국 알루미늄 스크랩 수출 14.2% 반등",
    "d": "2026-12-23"
   }
  ]
