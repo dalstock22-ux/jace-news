@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:46+09:00",
+ "updated": "2026-12-25T15:57+09:00",
  "items": [
   {
    "s": "BBC",
@@ -21,21 +21,21 @@
   },
   {
    "s": "Straits Times",
-   "t": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-   "u": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains",
-   "k": "월스트리트, 무역 협상에 대한 낙관론과 대형주 상승에 힘입어 크리스마스 이브에 상승 마감"
+   "t": "Core inflation in Japan’s capital accelerates, cements case for more BOJ hikes",
+   "u": "https://www.straitstimes.com/business/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes",
+   "k": "일본 수도권의 핵심 인플레이션이 가속화되며 일본은행의 추가 금리 인상 가능성 높아져"
   },
   {
    "s": "Yonhap",
-   "t": "Russia unveils monument marking N. Korean troops' participation in war with Ukraine: KCNA",
-   "u": "https://en.yna.co.kr/view/AEN20261225000600315",
-   "k": "러시아, 우크라이나 전쟁에 북한군이 참전한 것을 기념하는 기념비 제막: 조선중앙통신"
+   "t": "Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies",
+   "u": "https://en.yna.co.kr/view/AEN20261225002200315",
+   "k": "대학 및 기업에 대한 랜섬웨어 공격 혐의로 우크라이나인 용의자 한국으로 송환"
   },
   {
    "s": "Korea Herald",
-   "t": "[Robert J. Fouser] S. Korea should look to Africa",
-   "u": "https://www.koreaherald.com/article/10980006",
-   "k": "[로버트 J. 푸서] 한국은 아프리카를 주목해야 한다"
+   "t": "Korea Customs Service says cyberattack may have exposed 860,000 users' data",
+   "u": "https://www.koreaherald.com/article/10980360",
+   "k": "한국관세청, 사이버 공격으로 86만 명의 사용자 데이터가 유출되었을 수 있다고 밝혀"
   },
   {
    "s": "SCMP",
@@ -45,15 +45,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "US, China agree to extend trade truce for 6 months",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/articleshow/137024591.cms",
-   "k": "미국과 중국, 무역 협상 중단 기간 6개월 연장 합의"
-  },
-  {
-   "s": "BBC",
-   "t": "Why TV prices are beating inflation",
-   "u": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
-   "k": "TV 가격이 인플레이션을 앞지르는 이유"
+   "t": "China plans to spend big to bring growth back home",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/china-plans-to-boost-spending-next-year-to-prop-up-economy/articleshow/137032629.cms",
+   "k": "중국, 국내 경제 성장을 되살리기 위해 대규모 지출 계획"
   },
   {
    "s": "Guardian",
@@ -69,21 +63,21 @@
   },
   {
    "s": "Straits Times",
-   "t": "Wall St ends higher on Nvidia, but trade choppy as inflation data spurs caution",
-   "u": "https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
-   "k": "월스트리트, 엔비디아 상승으로 마감했지만 인플레이션 데이터로 인한 경계감으로 거래는 변동성 큼"
+   "t": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+   "u": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains",
+   "k": "월스트리트, 무역 협상에 대한 낙관론과 대형주 상승에 힘입어 크리스마스 이브에 상승 마감"
   },
   {
    "s": "Yonhap",
-   "t": "S. Korea welcomes appointment of caretaker U.N. chief, stresses leadership continuity",
-   "u": "https://en.yna.co.kr/view/AEN20261225000400315",
-   "k": "한국, 유엔 사무총장 대행 임명 환영하며 리더십 연속성 강조"
+   "t": "Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site",
+   "u": "https://en.yna.co.kr/view/AEN20261225002500320",
+   "k": "한국 세관 신고 사이트의 AI 지원 해킹으로 86만 명의 데이터가 유출되었을 수 있음"
   },
   {
    "s": "Korea Herald",
-   "t": "Seoul stocks close higher for 2nd day amid eased US-China trade tensions",
-   "u": "https://www.koreaherald.com/article/10979979",
-   "k": "미중 무역 긴장 완화로 서울 증시 2일 연속 상승 마감"
+   "t": "Two tankers collide off South Korea's southwestern coast, causing oil spill",
+   "u": "https://www.koreaherald.com/article/10980296",
+   "k": "한국 남서부 해안에서 유조선 2척이 충돌해 유류 유출 발생"
   },
   {
    "s": "SCMP",
@@ -93,9 +87,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Money supply-inflation link weakens after 2016",
-   "u": "https://economictimes.indiatimes.com/news/economy/indicators/money-supply-growth-may-no-longer-fuel-inflation-as-strongly-as-before-rbi-bulletin/articleshow/137018442.cms",
-   "k": "2016년 이후 통화량-물가상승률 간 연관성 약화"
+   "t": "Trump to put China on Santa’s naughty list today",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/trump-to-sign-bill-tightening-chinas-access-to-advanced-us-chips-retains-export-discretion/articleshow/137030229.cms",
+   "k": "트럼프 대통령, 오늘 중국을 '산타의 나쁜 아이 목록'에 올릴 예정"
   },
   {
    "s": "DW",
@@ -105,21 +99,21 @@
   },
   {
    "s": "Straits Times",
-   "t": "Global stocks rise ahead of US inflation data as AI doubts linger, but oil prices slip",
-   "u": "https://www.straitstimes.com/business/global-stocks-rise-ahead-of-us-inflation-data-as-ai-doubts-linger-but-oil-prices-slip",
-   "k": "미국 인플레이션 지표 발표를 앞두고 글로벌 주식 상승, AI에 대한 의구심은 여전하나 유가 하락"
+   "t": "Wall St ends higher on Nvidia, but trade choppy as inflation data spurs caution",
+   "u": "https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
+   "k": "월스트리트, 엔비디아 상승으로 마감했지만 인플레이션 데이터로 인한 경계감으로 거래는 변동성 큼"
   },
   {
    "s": "Yonhap",
-   "t": "Rubio reaffirms 'ironclad commitment' to alliance with S. Korea in phone talks with Lim",
-   "u": "https://en.yna.co.kr/view/AEN20261225000300315",
-   "k": "루비오 상원의원, 임기훈 주미대사와 전화 회담에서 한미 동맹에 대한 '확고한 약속' 재확인"
+   "t": "Data of 860,000 people believed leaked in AI-assisted hack of S. Korea's customs declaration website for travelers",
+   "u": "https://en.yna.co.kr/view/AEN20261225002400315",
+   "k": "AI 지원 해킹으로 한국 여행자 세관 신고 웹사이트에서 86만 명의 개인정보가 유출된 것으로 추정"
   },
   {
    "s": "Korea Herald",
-   "t": "What will it take to unlock FSD on Chinese-made Teslas in Korea?",
-   "u": "https://www.koreaherald.com/article/10979804",
-   "k": "한국에서 중국산 테슬라 차량에 FSD를 활성화하려면 어떻게 해야 할까요?"
+   "t": "Russia unveils monument marking North Korean troops' participation in war with Ukraine",
+   "u": "https://www.koreaherald.com/article/10980293",
+   "k": "러시아, 우크라이나 전쟁에 참전한 북한군을 기념하는 기념비 제막"
   },
   {
    "s": "SCMP",
@@ -129,9 +123,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Gold price prediction: Rate jumps ahead of Christmas",
-   "u": "https://economictimes.indiatimes.com/world/business/gold-price-prediction-for-2027-bullion-rate-jumps-ahead-of-christmas-check-latest-precious-metal-outlook-for-next-year/articleshow/137018931.cms",
-   "k": "금 가격 전망: 크리스마스를 앞두고 가격 급등"
+   "t": "US, China agree to extend trade truce for 6 months",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/articleshow/137024591.cms",
+   "k": "미국과 중국, 무역 협상 중단 기간 6개월 연장 합의"
   },
   {
    "s": "DW",
@@ -141,52 +135,65 @@
   },
   {
    "s": "Straits Times",
-   "t": "Singapore’s core inflation rises to 1.9% in November on services, food costs",
-   "u": "https://www.straitstimes.com/business/economy/singapores-core-inflation-rose-to-1-9-in-november",
-   "k": "싱가포르의 핵심 인플레이션, 서비스 및 식료품 비용 상승으로 11월 1.9%까지 상승"
+   "t": "Global stocks rise ahead of US inflation data as AI doubts linger, but oil prices slip",
+   "u": "https://www.straitstimes.com/business/global-stocks-rise-ahead-of-us-inflation-data-as-ai-doubts-linger-but-oil-prices-slip",
+   "k": "미국 인플레이션 지표 발표를 앞두고 글로벌 주식 상승, AI에 대한 의구심은 여전하나 유가 하락"
+  },
+  {
+   "s": "Yonhap",
+   "t": "2 tankers collide off S. Korea's southwestern coast, causing oil spill",
+   "u": "https://en.yna.co.kr/view/AEN20261225001200315",
+   "k": "한국 남서부 해안에서 유조선 2척 충돌, 유류 유출 발생"
   }
  ],
  "metals": [
   {
-   "s": "Briefs Finance",
-   "t": "LME Caps One-Day Aluminum Spread Again as Squeeze Eases",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEd2clVnMk13TmthejR5ODJyLVEwdGdXYXRwTDl3MlFrWi1aeVhoV0Q4ZXFJc1k4SVo1eHpTcGZoUmRGY3VPQXBOWkhRQmhaczJwN3NHaVl5T2pDSkJ1cHlkSDRydWNSN0NvdldQMTdkZVlhYVh5X2lkNDhKRC02OFFlazZiUy02b3pV?oc=5",
-   "k": "LME, 스퀴즈 완화에 따라 다시 하루 동안 알루미늄 스프레드 상한 설정",
+   "s": "AL Circle",
+   "t": "LME aluminium cash bid drops $113.50 as three-month prices fall over 1%",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblRjTkNMeGQ5Zm9GNlpUTnRuVjhZbzI2ZXNTcHFpYllwYlNFNVdIRXFqelJMcWRmTVF1TW4zNGNlNXNGM0F3NGZseXF6R0Y1Ulp3ckpSLW90NjJJQ0lUa3lMQTIxbmYtM0NXektqcFJhaHFoU19ieXQxTEZ0RWtSYUZYUERqODFMbWFrU1BFOWRTLU1EdU5VSkM1Y1ZsVzMzRjFfVFVmdzIzUQ?oc=5",
+   "k": "LME 알루미늄 현물 매수 호가 113.50달러 하락, 3개월물 가격 1% 이상 하락",
    "d": "2026-12-25"
   },
   {
-   "s": "Kitco",
-   "t": "Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper under pressure",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWF5T002emxFRnJ4dlNTT3haVXB5Z3BuQk5LLUVkbFBpYnhET1JsWExKeTdkN3M4LUhPd0xkb2JKX0ZhSEZQTlNQQm9uc1RmRFZ3Mnh1T01yM1U1NENkY1RyZ0FHUjBFRGNoeTZmSlVSeUFrd0ZNVzh5Z09WVWlaNklxbVBITGxhRU0wOTZxbEV1NkZWZlNiM0U1RVpYdDhINmpyU2dFbzBnMkZ1LXZVT2NoSFVJdXpnX3c?oc=5",
-   "k": "개인 투자자들은 2027년 최고의 금속으로 금을 꼽는 반면, 월스트리트 전문가들은 은이 유망하고 백금과 구리는 하락 압력을 받을 것으로 전망합니다.",
+   "s": "IndexBox",
+   "t": "World Aluminum Oxide Insulated Metal Substrate Assemblies - Market Analysis, Forecast, Size, Trends and Insights",
+   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdEJwVE9GeEVGSFJCU0U3aTlkV1p1NUxZOVdydXpuNnEyZU1qX1dyS2YtT1czUDgwb24xT1lQODhHTEs5N3FyRzlET0h4RkI2UXI3eUxpUFQwa0NaNjRsLWRUWGNTa1J4d2pfUnpjYVJEY0NmcHEtTERzNjFPdHZ4NXBhYmpsaThmMnRESmRmMkNBcEgzM2haQlJnVTVET1d2NF8xaVdHRHQ1bkMwcGdrU3IxR3JCQjFmNEtzekJ2bmZRQXNXRE8xbVFZVTBvVnFVVHp0TmRMOEs1WUFkQVBj?oc=5",
+   "k": "세계 알루미늄 산화물 절연 금속 기판 어셈블리 - 시장 분석, 전망, 규모, 동향 및 인사이트",
    "d": "2026-12-25"
   },
   {
-   "s": "TradingView",
-   "t": "Price to earnings ratio of LIBRA COPPER CORPORATION – NEO:LCC",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY01pLTlPVlhMM2w0dHRUbk5tMTVpTWF3MW1FRzZoSExFdlNWMUp4dFVnbExNX0RUSTBSdk02SEJUaU80UHcxQWF3OUFyMy1rSjFHUkhmdGNTZ2xJUzJjMWVmUEpFSzk3RmFZWWp0QmRMXzBEWGtqRVVLcm1teGg5NzBUY0hhOTFzMlRCS3JIY3J6Wm10LU53?oc=5",
-   "k": "LIBRA COPPER CORPORATION의 주가수익률 – NEO:LCC",
+   "s": "AL Circle",
+   "t": "European aluminium market outlook remains subdued as alloy prices retreat from June 2026 highs",
+   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZm1uMFZpWkFwV0pVUzR6UE5GUkxjYTdYNVZob2JyUVlORXpmdThiN0xLQ2dMU3c3Q2ZlZjMzRGRsS2NKS2k4SHVjWXdQT1NXX1JuYWg4OFVKQ3pQejhDeGpsQ0xjdGVQc2E4SFdvX09qM1JzcFdwb3FSTmF0RWdzT0lxckIwUzZtb1FvT1VEN3NyNDh4MmhreFh6UGl6NnVQZWxaeHdiZWt6bFRTOUNXbWs1Mmwzd213VThOSmttYkNvVmJBOTBEV1pDSQ?oc=5",
+   "k": "2026년 6월 고점을 기록한 합금 가격이 하락하면서 유럽 알루미늄 시장 전망은 여전히 부진한 상태입니다.",
    "d": "2026-12-25"
   },
   {
-   "s": "TradingView",
-   "t": "Idaho Copper Corporation Market Cap – BOATS:COPR",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pb0VOTG5SaFR3c3dZU1lLaEZzdTZ6eUg4WVJUa0p2azZ5SVhvYnJBSl8tM0NhMnNCR0RqRzVpaVdYX0tXRUlnS2FNTTBvUUpET2dRMUY2RHNVMmRqZzNMbHlqMG1WS1FjWmItQUxfeVVfVzB4M0pZRg?oc=5",
-   "k": "Idaho Copper Corporation 시가총액 – BOATS:COPR",
+   "s": "BigGo Finance",
+   "t": "Copper Prices Fall to One-Year Low, but Miners Keep Spending: Global Copper Gap Requires $332 Billion in Investment by 2050",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCMHNOckVrV0xfaWpON3FnVXhseTJfRDNHRVNPT0FsenQtZkVtNGYwcjFaZUpuQkNkRzllTFdCYkh0cGJ6TEhGSnpVaXVuMUpPdG52UjZ2MkQtNlQwM0NMRjYtM1dpR01iQ0F4bjR6MzVNMm1VM3c?oc=5",
+   "k": "구리 가격이 1년 만에 최저치로 하락했지만, 광산업체들은 계속 지출하고 있습니다. 2050년까지 3,320억 달러의 투자가 필요한 글로벌 구리 공급 부족",
    "d": "2026-12-25"
   },
   {
-   "s": "TradingView",
-   "t": "Arab Aluminum Co. SAE Market Cap – EGX:ALUM",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hYzNfMkNzdHNyNy1MZWZUWHJZVVlZRjd6aFdsT0JJWWZ1YXMwTzNXOE1BSE4wLS0tMWhOdnVQSWJWNUp6V01OM2lWYkV6T2lwNGJzMmFyS1p3VFk1YnBhTmFNNkJqSlJUNk92cXBEc0RDUXhxcEE?oc=5",
-   "k": "Arab Aluminum Co. SAE 시가총액 – EGX:ALUM",
+   "s": "NAI500",
+   "t": "Copper Prices See Sharp Monthly Correction While Physical Supply Remains Tight",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORXUzemFHRlJHWHVBTGx4Um5HajhVbkgtaTM1ZWxRd204VFZXVUJvR19uUHQ0cnljUWlMVTR6S0dTNmt3b2Z5ZXpFeXFFOFRwbGZYNUdJY2k2NEJQWXl5bGp0aWJJNVZoVzlCUWZUcVlwczBhUnM0UlRDLUJ5NlpsaHJyeUVzMTFaM2dNX2Z4U0dubmx6QXRRRlBwSXpEaEF2TkMwbUdOeEpoa0NXeTA4dw?oc=5",
+   "k": "실물 공급이 여전히 부족한 가운데 구리 가격이 한 달 만에 급격한 조정을 보임",
    "d": "2026-12-25"
   },
   {
-   "s": "Robinhood",
-   "t": "Copper Price December 28 2026",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXRTbVNJTWhFUU1hVDl4Vm4zSVBiNjZHZVZ3VkNUeDZJaFB6VWhqbXFUUGY5d0h4Rjc1dEFxcUU5ZFhYRk1SZk1UdWJoLXNOZkFlZXQzMWNlNFBBQ3owVW55cFZJbFlZYVQ1WDZ3WFN4ak9QOFlhbEY1akY1VjJwWWU4RFRDWVJzWmNoYWRwVW1IX284Y0t3eXhXb1VJelU1Tk1BVUdn?oc=5",
-   "k": "2026년 12월 28일 구리 가격",
+   "s": "Shanghai Metals Market",
+   "t": "[ADC12 Price Daily Review] Cast aluminum futures drop below 18,000 yuan/mt to a new low; ADC12 prices accelerate downward",
+   "u": "https://news.google.com/rss/articles/CBMimwJBVV95cUxObF8weW9odkIxMG9kQ19QMmk3UDUtc21fMEtodklXN0xLbUs3b0FDRUplV05UQm92RWR2Nkg5MWxnaGRrekItODJlV2szcG10YW0zTEx4SnVzYWIzQW5RVUtRU2JjTkZhRk03cnh0aXQtLTNTWnRwOTRtUEJ5TG1jcFo0NjJ5V2VuX1ZxQ0xJVnlKb2VDOEVicVBSdjJibkJVQzVYcFVvcGNhZmhUc3JOY2JpRHhNZm42U21ONW5MUnQ0bThBeUFfSElZLWU3Y0VabllfNUljS25KQmE0ZGcwS244YTk4Y1B0TzNMelU5OVdjdmRDcklERGZLb0NDaGdCUWZ6STc1a1RmaDc1MC1hRE9ZWGdMOWhXQmN3?oc=5",
+   "k": "[ADC12 가격 일일 동향] 주조용 알루미늄 선물 가격이 18,000위안/mt 아래로 하락하며 신저가를 기록, ADC12 가격 하락 가속화",
+   "d": "2026-12-25"
+  },
+  {
+   "s": "Shanghai Metals Market",
+   "t": "Spot market quiet as ex-China markets closed for Christmas holiday [SMM Yangshan spot copper]",
+   "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdVczUGVfNlQ2VElfRUVkcDBhQWQxWnM0SmNCa203Tkl4THl3cmxuLXZoNjhSOUFsZDVPSldvV1lwSGtna2hvN0h6SXA3XzhlODFaMndBRU40bHVpd3BQN0c3Qk5WYlc5NTA5bVJkXzRMV29wTnJ3ZEhzQS1HZnUzcDBJYWg0Q1pQZG51ZlZidkRZVDVzeFZ5OWd3SmdXWTdWMWstM3FIRzN5Vy1hZldubGowdHpnYU5ZVm1GdExldnY2eml0Q1BqblJtV1BncURVOVIta0hSOUV6a1hyX1ZLQ09qbjdrbFdfdXZBLWdld2Q4WXh4SmllWWRB?oc=5",
+   "k": "크리스마스 연휴로 중국 이외 시장이 휴장하면서 현물 시장은 조용 [SMM 양산 현물 구리]",
    "d": "2026-12-25"
   },
   {
@@ -204,17 +211,10 @@
    "d": "2026-12-24"
   },
   {
-   "s": "AL Circle",
-   "t": "India: Imported aluminium scrap prices decline w-o-w amid year-end slowdown",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQemN1WDFaRXFDaEswS25CTmswbC1ia1gxWm5sY1pvVF95NkpEckpOZ0U1T1dKV0FaZWgzTVFXemo2dGJYV1ZZd3NlLWJIWTVTTW53TlVLRmtvTEtqdHZObXdsaUhsYmhEbW5kOHA3NEdWT3lBcmozVjlzWkM1SHBTY2lmblQ3RWk4b3RxY2kzdE54WmlZZHp4M0ZrSE5aY0c2dmpFU284LTB1c1VBaDNMWVA0NXBJRkFHZy12cWtsbDdFVEk?oc=5",
-   "k": "인도: 연말 경기 둔화로 주간 기준 수입 알루미늄 고철 가격 하락",
-   "d": "2026-12-24"
-  },
-  {
    "s": "Shanghai Metals Market",
-   "t": "[SMM Analysis] India's Aluminium Scrap Imports Rise 14% MoM in Oct; Unwrought Alloy Exports Surge 79% Apr–Oct",
-   "u": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNaURwXzFCcnlXcUo0cDJfWlJJNGNZQk1GVVgtQ2R2Q2s0dTU5eTExLXVvSVM4UlRCSFNsN0pMVFVndlV2czZmdmdlTkNUU2IyVkgtNmpLWTdTd1p4NnNLNDVsZzZiMWpZZmVEVW1vOFhKUXpMcEZjdC1aNnhvTUxFSXhjMktQc2tOMm5mZ0ZBNWNhNzNaaFZvTmVjMDRwc2xRX0pNNUpzLTJackdfQ21IRFFBZlVRWmlOLU5hbVFkeThydE82QVE5MGNubW55SWR1ZlZqTjRiWmZucC1YWE52cE9MOVRZb0lWWm96MkY2N2RqbnJQSFZXczg3T1RkT0pmSUhBYl84TTZ4UURJaGd4UUljeEI?oc=5",
-   "k": "[SMM 분석] 10월 인도 알루미늄 스크랩 수입, 전월 대비 14% 증가. 4~10월 압연하지 않은 합금 수출, 79% 급증",
+   "t": "Tax-inclusive aluminum scrap prices resist declines; price difference between A00 aluminum and aluminum scrap narrows slightly [Aluminum Scrap Daily Review]",
+   "u": "https://news.google.com/rss/articles/CBMizAJBVV95cUxORjJwcW9CaTFkeU0yUkV3VzN6dDUtSkNlckswcHBwa0E4VGY0eUhuQzBDTmJxZHpxQUhrc0pYSEVRRFVuOE1pSWlmOEpqLTFKdlRKNTFzZUtrMHg4Xy1YZVViZUZScjItNXpER0pVT3l1UEJoZG1INnBLR0h0VmVzQ0VVYmxZc2FSMkNqQVVyUzZfcU4xUHNGRnlfMVdPc2FPUktNVzBRekppNVZIYUhRY2VPbVpFYWJxd0xDSUxFZ0JneHVyaTBEeWJqdzhydDY0QThmUnhNd1dNZU9TX3ZzM3RqeFNkbms0a2FjcFJ4NUtDWHpjcl9sUmRrWVBxaUJaNWpvWUhuNl9GaUlWckJQSDNTWkMwX01HXzRwLVhHdXRPYW1EdTl1bXZEWXYtQk9QWWVVSVdfRnkzYnpYUlR2cnJENG5iR3AzQXVKUw?oc=5",
+   "k": "세금 포함 알루미늄 고철 가격, 하락세에 저항. A00 알루미늄과 알루미늄 고철 간 가격 차이 소폭 축소[알루미늄 고철 일일 리뷰]",
    "d": "2026-12-24"
   }
  ]
