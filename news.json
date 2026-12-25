@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:11+09:00",
+ "updated": "2026-12-26T05:51+09:00",
  "items": [
   {
    "s": "BBC",
@@ -45,9 +45,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "China threatens to hit back over US chip curbs",
-   "u": "https://economictimes.indiatimes.com/news/international/business/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/articleshow/137038593.cms",
-   "k": "중국, 미국 반도체 규제에 대한 보복 위협"
+   "t": "Beyond Hormuz: India’s push for energy security",
+   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-invests-1-lakh-crore-in-offshore-energy-and-compressed-biogas-to-boost-energy-security/articleshow/137048423.cms",
+   "k": "호르무즈 너머: 인도의 에너지 안보 추진"
   },
   {
    "s": "DW",
@@ -81,9 +81,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Trump’s offshoring alarm rings for Indian industry",
-   "u": "https://economictimes.indiatimes.com/nri/work/trumps-offshoring-alarm-rings-for-indias-100-billion-gcc-industry/articleshow/137031828.cms",
-   "k": "트럼프의 해외 이전 경고가 인도 산업계에 울리다"
+   "t": "China threatens to hit back over US chip curbs",
+   "u": "https://economictimes.indiatimes.com/news/international/business/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/articleshow/137038593.cms",
+   "k": "중국, 미국 반도체 규제에 대한 보복 위협"
   },
   {
    "s": "DW",
@@ -117,9 +117,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Jewellers want Au-dacious tax fix for India's idle gold",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/ibja-seeks-gst-refund-clarity-on-electronic-gold-receipts-to-unlock-indias-25000-tonnes-of-household-gold/articleshow/137026449.cms",
-   "k": "인도 주얼리 업계, 유휴 금에 대한 과감한 세금 개혁 요구"
+   "t": "Trump’s offshoring alarm rings for Indian industry",
+   "u": "https://economictimes.indiatimes.com/nri/work/trumps-offshoring-alarm-rings-for-indias-100-billion-gcc-industry/articleshow/137031828.cms",
+   "k": "트럼프의 해외 이전 경고가 인도 산업계에 울리다"
   },
   {
    "s": "DW",
@@ -148,6 +148,41 @@
  ],
  "metals": [
   {
+   "s": "AzerNews",
+   "t": "IEA chief warns of potential copper supply shortages",
+   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00M0FndnBXVWczbnUyRzFiNjl6SDB1MExMLXdLZndWYXhwV2VsNFhfUElHYmtzdDRGcnRmay1VSWdzbzVoelpqWGRJY0dwRUJHTTVRejNDTQ?oc=5",
+   "k": "IEA 수장, 구리 공급 부족 가능성 경고",
+   "d": "2026-12-26"
+  },
+  {
+   "s": "TradingView",
+   "t": "Critical Copper Mining Corp. Market Cap – CSE:CCCU",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CZHJ2ZUdMWV96ZFg0WnpQR1l1bkpTdExSYUZHTk95MzdEZ3VmblJtNkM1aDRlSUUzdnpZOE0yTDJ5RVpnbVVkdm9Vd3d0LU16SWhDLW5WVFdCNXVnZHNoSmx2aUI1elNwM0w5MGNxc0NqaGNlR3c?oc=5",
+   "k": "Critical Copper Mining Corp. 시가총액 – CSE:CCCU",
+   "d": "2026-12-26"
+  },
+  {
+   "s": "TradingView",
+   "t": "St. Augustine Gold & Copper Ltd. Market Cap – OTC:RTLGF",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBERk0wdW1HWURQSWRmaVhvcWhEWnRSc2ZURDJ1R2xiV3d0MnZNYWhnWVg1eE5YbG1hVDRPVWVTRGVKNFJPRzVHdkwwTWZVR3pXbFl2VXlkMVFackREanBGT2pTazVRWVROM3lGZ3I5WFRUSVVLYXJj?oc=5",
+   "k": "St. Augustine Gold & Copper Ltd. 시가총액 – OTC:RTLGF",
+   "d": "2026-12-26"
+  },
+  {
+   "s": "TradingView",
+   "t": "Copper Standard Resources Inc Market Cap – CSE:CSR",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBocVlRM3pNYi0ybzl0MDZBTFliSXNjQ29SLUlaUC0tX0JpdXR0SDhpX181UFI4U1NrR1ZiSFJ6TTRCUEVuUjJ2VXd2ODBKQ1dXbU84Z2JwbDh3eWZjVFVhV01FWkdianBlanljeUVlVUljeWxn?oc=5",
+   "k": "Copper Standard Resources Inc 시가총액 – CSE:CSR",
+   "d": "2026-12-26"
+  },
+  {
+   "s": "Yahoo Finance",
+   "t": "AT&T (T) Is Retiring Copper Lines And Resetting The POTS Replacement Market",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYzY1OEdGT1ZzdGtNRGFobkxEZVhfbFZycVJzbmt6YVNlOV9ncjRNaEk3SjVnWElzVzM1amthM1pOT3UySDJJZTg5cUFOcTBpMnR2ZWtTVENvRmxGSFlYTWkxWkFKT1lLMVZBZnlNbmxhaXFrTm5GOVBSS3JfUFkzNW8zU2p3bmZ2TkNOUjk4TQ?oc=5",
+   "k": "AT&T(T)가 구리 선을 퇴출시키고 POTS 대체 시장을 재편하다",
+   "d": "2026-12-26"
+  },
+  {
    "s": "TradingView",
    "t": "M Tek Copper Ltd Market Cap – NSE:MCL",
    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iZy1pYm1HaW5YUFV1NlV6cXd3cExRQlg3Z1k5dnZ3R3FFd3RuU3hVQ2pJLWhtVVlSUnlMeEJqR2dhdGpFLXpwYkVOaXVoRWtUcXdpSV92OU91WGRXdHVBTGkzNHdEOWxVN1NSR0o3VFhBZmdS?oc=5",
@@ -155,38 +190,10 @@
    "d": "2026-12-25"
   },
   {
-   "s": "Yahoo! Finance Canada",
-   "t": "Western Copper and Gold Corporation (WRN) Stock Price, News, Quote & History",
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DNDZVQjJEd1Y3a0dvVVlieXB6bjAtQVNPYTU5bHpyOHFOQmNQLTZGRUVTR3pKZ2RPQ1ZweEFuTUtuZWl1UTM5Y2Q5c0E2Z3F6?oc=5",
-   "k": "Western Copper and Gold Corporation(WRN) 주가, 뉴스, 시세 및 내역",
-   "d": "2026-12-25"
-  },
-  {
    "s": "TradingView",
-   "t": "Price to earnings ratio of LIBRA COPPER CORPORATION – TSXV:LCC",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQlhMU3FtdUkzVHB6TUwtVVBZUEdVUDM1RUJUVXUtMmlXZ3lOSzNEczBkQUpjOHQyRktqbEQ3bHFIUmVSMUlGQ1FCUk1Hblhvbm9PSmZMQVFod2VQUDBmMkFqQVVvMzFuek5ZY0xLdTlWNFVsblZUM0FROGNqVG5aUFppbWdPMXIwaThDX1FzTGJRWHFCdDI4Yw?oc=5",
-   "k": "LIBRA COPPER CORPORATION의 주가수익률 – TSXV:LCC",
-   "d": "2026-12-25"
-  },
-  {
-   "s": "AL Circle",
-   "t": "Glencore keeps Rio Tinto M&A open in aluminium, critical minerals market",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNay0tdmJTakEzSjJudDV5dzYzY0ZFbWVhMjNaZTJWYzRjVE96bk9ZOVRqVGFmUTAyQUYxMGJqNE0tUENnQnltXzRyVGFzOHA4Tm5aRW80cmpqWnhWTmhZUHI3Z1U5b3h3T21SZ05ObWdkV245bmJLM1NQTllxWGpuaG9CUUVYV2lsaG5EWEViUjVKT2I0OTNKSWJiNzZOcG1qMUxkSnl5ZVh3VVdJ?oc=5",
-   "k": "글렌코어, 알루미늄 및 핵심 광물 시장에서 리오틴토 M&A 가능성 열어둬",
-   "d": "2026-12-25"
-  },
-  {
-   "s": "AL Circle",
-   "t": "Aluminium price drop in off-season fuels wait-and-see approach, lowering processing industry's operating rates",
-   "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMGotc2d5M20yLUw4Tm52ZkNsWnpOVThUWllsZ2lMd0g0OGhFcndrYklmQjdQR1A0MHBSVlhENWJ2SHZpM2NGYTdKVWxpODNYbXpzVUFlQzdtMWZYSmdCQUNpaV9GRHBfb0ZMTWd5ckZqLWREWjFETG5qdU5CMlRBSVpNOFZ5VXhDUVRkZnF4MDRYZF91WURqUkkxNXU1eG1UMXN2VmozVjA3NEFWdDdjTU1TYzR2Vkwza2xvM2tQZFNrUG1MN0NmRjI5WnRiOVZvUG5EbVFlQllPcDlFblRDNzY0YUpPN3N3WWxFVGVEdHhCQQ?oc=5",
-   "k": "비수기 알루미늄 가격 하락으로 관망세가 형성되고 가공 산업의 가동률이 하락",
-   "d": "2026-12-25"
-  },
-  {
-   "s": "Finimize",
-   "t": "Japan's Aluminum Import Premium Falls 51%",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HVG84SVZ0b0RPNHRQamN4R1Q2NzlOUjVEbTRueVBwLV9PZmtLSFp0UF9IbC1BbGNLQ0FYX1o0Y0NKakdhb2RhVUFYNFljTERqd1pkbl9ZMEZrTlJ2dzZBOXhFTEN5TXp2aEU0cXRWX3FBb3Bza1c4?oc=5",
-   "k": "일본의 알루미늄 수입 프리미엄 51% 하락",
+   "t": "Yechiu Metal Recycling (China) Ltd. Class A Market Cap – SSE:601388",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KSHNINHZ1RktiTi1IS0lkXzFCbl9FN2tHRVNmQzdPbGtfc2gzWHRFbVBWQ0xRR3c4OFF5dnNJakt3d0Z2QmtCQWtFNkZpODNZSUVQMV9yNml4dWpKc0R3c2h4WjVaODRfb2ZWbGZwY2pKX3oyX19ibA?oc=5",
+   "k": "Yechiu Metal Recycling (China) Ltd. 클래스 A 시가총액 – SSE:601388",
    "d": "2026-12-25"
   },
   {
@@ -201,13 +208,6 @@
    "t": "2026 Sees Scrap Metal Industry Struggle with Reverse Invoicing, Compliance Costs Hinder Secondary Copper Rod Production",
    "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxOckFjRmdFd25iQ1NLdEZ5RUlVYjM3SmthWlcyZUFZVTYxY0k3VzZCWGxLUVcxQ0ZoUjVYUFRnRmtRM0FyWEFRY29UTTBfYWt2Q1l0VlQyay1tOXQ4UzFCdEwwNFZoWDExaGZwRk8tOVQ1NmtOSjFpWWVNS3htay00ODFjWjA1aTBVOWNhMDBKYzYtLS0zQUNpSTFuTzVBa21hMHYyeWJsSW9kU2pQN2U0VEVWSm4tY0RtMEllWkZRMUs5R0Zrc204YkowYm9zdFdyeU92cmJ2Z2dIbV9hZm9YS3pDeURwUzZvXzdFN2Y2cmRTeW1NMFgyaUVpMkExU0NkR2NEeXhSMHZxSzQ0cHJDREplS3oza2tlS05OanFn?oc=5",
    "k": "2026년, 고철 산업은 역청구 문제로 어려움을 겪고 있으며, 규정 준수 비용이 2차 동봉 생산을 저해하고 있습니다.",
-   "d": "2026-12-25"
-  },
-  {
-   "s": "Shanghai Metals Market",
-   "t": "[ADC12 Price Daily Review] Cast aluminum futures drop below 18,000 yuan/mt to a new low; ADC12 prices accelerate downward",
-   "u": "https://news.google.com/rss/articles/CBMimwJBVV95cUxObF8weW9odkIxMG9kQ19QMmk3UDUtc21fMEtodklXN0xLbUs3b0FDRUplV05UQm92RWR2Nkg5MWxnaGRrekItODJlV2szcG10YW0zTEx4SnVzYWIzQW5RVUtRU2JjTkZhRk03cnh0aXQtLTNTWnRwOTRtUEJ5TG1jcFo0NjJ5V2VuX1ZxQ0xJVnlKb2VDOEVicVBSdjJibkJVQzVYcFVvcGNhZmhUc3JOY2JpRHhNZm42U21ONW5MUnQ0bThBeUFfSElZLWU3Y0VabllfNUljS25KQmE0ZGcwS244YTk4Y1B0TzNMelU5OVdjdmRDcklERGZLb0NDaGdCUWZ6STc1a1RmaDc1MC1hRE9ZWGdMOWhXQmN3?oc=5",
-   "k": "[ADC12 가격 일일 동향] 주조용 알루미늄 선물 가격이 18,000위안/mt 아래로 하락하며 신저가를 기록, ADC12 가격 하락 가속화",
    "d": "2026-12-25"
   },
   {
