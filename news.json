@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T05:51+09:00",
+ "updated": "2026-12-26T10:44+09:00",
  "items": [
   {
    "s": "BBC",
-   "t": "US and China agree to extend trade truce by six months",
-   "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "k": "미국과 중국, 무역 협상 중단 기간 6개월 연장 합의"
+   "t": "China warns of global economic chaos over US chip law",
+   "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+   "k": "중국, 미국 반도체법으로 인한 글로벌 경제 혼란 경고"
   },
   {
    "s": "Guardian",
@@ -27,9 +27,9 @@
   },
   {
    "s": "Yonhap",
-   "t": "Top diplomats of S. Korea, Japan vow cooperation on shuttle diplomacy next month",
-   "u": "https://en.yna.co.kr/view/AEN20261225002900315",
-   "k": "한일 외교장관, 다음 달 셔틀 외교 협력 약속"
+   "t": "Seoul's apparent temperature drops to minus 20 C as cold wave hits S. Korea",
+   "u": "https://en.yna.co.kr/view/AEN20261226000700315",
+   "k": "한파가 몰아치면서 서울의 체감온도가 영하 20도까지 떨어졌습니다."
   },
   {
    "s": "Korea Herald",
@@ -39,15 +39,21 @@
   },
   {
    "s": "SCMP",
-   "t": "Repair and insurance obstacles challenge Chinese EV makers overseas",
-   "u": "https://www.scmp.com/business/china-business/article/3379261/repair-and-insurance-obstacles-challenge-chinese-ev-makers-overseas",
-   "k": "해외 진출한 중국 전기차 제조업체들이 직면한 수리 및 보험 관련 장애물"
+   "t": "Wall St and European financial CEOs adopt Chinese names to build trust with Beijing",
+   "u": "https://www.scmp.com/business/banking-finance/article/3374004/wall-st-and-european-financial-ceos-adopt-chinese-names-build-trust-beijing",
+   "k": "월스트리트와 유럽 금융 CEO들이 베이징과의 신뢰 구축을 위해 중국식 이름을 채택하다"
   },
   {
    "s": "Economic Times",
-   "t": "Beyond Hormuz: India’s push for energy security",
-   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-invests-1-lakh-crore-in-offshore-energy-and-compressed-biogas-to-boost-energy-security/articleshow/137048423.cms",
-   "k": "호르무즈 너머: 인도의 에너지 안보 추진"
+   "t": "China threatens to hit back over US chip curbs",
+   "u": "https://economictimes.indiatimes.com/news/international/business/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/articleshow/137038593.cms",
+   "k": "중국, 미국 반도체 규제에 대한 보복 위협"
+  },
+  {
+   "s": "BBC",
+   "t": "US and China agree to extend trade truce by six months",
+   "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+   "k": "미국과 중국, 무역 협상 중단 기간 6개월 연장 합의"
   },
   {
    "s": "DW",
@@ -63,9 +69,9 @@
   },
   {
    "s": "Yonhap",
-   "t": "Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site",
-   "u": "https://en.yna.co.kr/view/AEN20261225002551320",
-   "k": "한국 세관 신고 사이트의 AI 지원 해킹으로 86만 명의 데이터가 유출되었을 수 있음"
+   "t": "Top headlines in major S. Korean newspapers",
+   "u": "https://en.yna.co.kr/view/AEN20261226000500315",
+   "k": "주요 한국 신문의 주요 헤드라인"
   },
   {
    "s": "Korea Herald",
@@ -75,45 +81,9 @@
   },
   {
    "s": "SCMP",
-   "t": "China’s central bank, securities watchdog vow coordination to stabilise stock market",
-   "u": "https://www.scmp.com/business/banking-finance/article/3379283/chinas-central-bank-securities-watchdog-vow-coordination-stabilise-stock-market",
-   "k": "중국 중앙은행, 증권감독기관이 주식시장 안정화를 위한 협력 약속"
-  },
-  {
-   "s": "Economic Times",
-   "t": "China threatens to hit back over US chip curbs",
-   "u": "https://economictimes.indiatimes.com/news/international/business/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/articleshow/137038593.cms",
-   "k": "중국, 미국 반도체 규제에 대한 보복 위협"
-  },
-  {
-   "s": "DW",
-   "t": "Is China's AI boom starting to show signs of being a bubble?",
-   "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-bus-2091-rdf",
-   "k": "중국의 AI 붐이 거품이라는 징후가 나타나기 시작한 것일까요?"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Wall St ends higher on Nvidia, but trade choppy as inflation data spurs caution",
-   "u": "https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
-   "k": "월스트리트, 엔비디아 상승으로 마감했지만 인플레이션 데이터로 인한 경계감으로 거래는 변동성 큼"
-  },
-  {
-   "s": "Yonhap",
-   "t": "Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies",
-   "u": "https://en.yna.co.kr/view/AEN20261225002200315",
-   "k": "대학 및 기업에 대한 랜섬웨어 공격 혐의로 우크라이나인 용의자 한국으로 송환"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "Why Korea is preparing to pull plug on leveraged chip ETFs",
-   "u": "https://www.koreaherald.com/article/10979832",
-   "k": "한국이 레버리지 칩 ETF를 중단할 준비를 하는 이유"
-  },
-  {
-   "s": "SCMP",
-   "t": "Xiaomi invests nearly US$100 million in CALB as China’s EV battery makers challenge CATL",
-   "u": "https://www.scmp.com/business/china-evs/article/3379234/xiaomi-invests-nearly-us100-million-calb-chinas-ev-battery-makers-challenge-catl",
-   "k": "샤오미, 중국 전기차 배터리 제조업체들이 CATL에 도전하는 가운데 CALB에 약 1억 달러 투자"
+   "t": "Repair and insurance obstacles challenge Chinese EV makers overseas",
+   "u": "https://www.scmp.com/business/china-business/article/3379261/repair-and-insurance-obstacles-challenge-chinese-ev-makers-overseas",
+   "k": "해외 진출한 중국 전기차 제조업체들이 직면한 수리 및 보험 관련 장애물"
   },
   {
    "s": "Economic Times",
@@ -123,9 +93,39 @@
   },
   {
    "s": "DW",
+   "t": "Is China's AI boom starting to show signs of being a bubble?",
+   "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-bus-2091-rdf",
+   "k": "중국의 AI 붐이 거품이라는 징후가 나타나기 시작한 것일까요?"
+  },
+  {
+   "s": "Yonhap",
+   "t": "N. Korean leader attends opening ceremony of new ski resort",
+   "u": "https://en.yna.co.kr/view/AEN20261226000200315",
+   "k": "북한 최고지도자, 신규 스키 리조트 개장식 참석"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "Why Korea is preparing to pull plug on leveraged chip ETFs",
+   "u": "https://www.koreaherald.com/article/10979832",
+   "k": "한국이 레버리지 칩 ETF를 중단할 준비를 하는 이유"
+  },
+  {
+   "s": "SCMP",
+   "t": "China’s central bank, securities watchdog vow coordination to stabilise stock market",
+   "u": "https://www.scmp.com/business/banking-finance/article/3379283/chinas-central-bank-securities-watchdog-vow-coordination-stabilise-stock-market",
+   "k": "중국 중앙은행, 증권감독기관이 주식시장 안정화를 위한 협력 약속"
+  },
+  {
+   "s": "DW",
    "t": "EVs are booming in Europe, but German carmakers are falling behind",
    "u": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-bus-2091-rdf",
    "k": "유럽에서 전기차 인기가 급증하고 있지만, 독일 자동차 제조업체들은 뒤처지고 있습니다."
+  },
+  {
+   "s": "Yonhap",
+   "t": "Top diplomats of S. Korea, Japan vow cooperation on shuttle diplomacy next month",
+   "u": "https://en.yna.co.kr/view/AEN20261225002900315",
+   "k": "한일 외교장관, 다음 달 셔틀 외교 협력 약속"
   },
   {
    "s": "Korea Herald",
@@ -135,9 +135,9 @@
   },
   {
    "s": "SCMP",
-   "t": "Pure EVs cross 50% milestone as battery tech drives electrification on China’s roads",
-   "u": "https://www.scmp.com/business/china-business/article/3379223/pure-evs-cross-50-milestone-battery-tech-drives-electrification-chinas-roads",
-   "k": "배터리 기술이 중국 도로의 전동화를 이끌면서 순수 전기차 비중이 50%를 돌파했습니다."
+   "t": "Xiaomi invests nearly US$100 million in CALB as China’s EV battery makers challenge CATL",
+   "u": "https://www.scmp.com/business/china-evs/article/3379234/xiaomi-invests-nearly-us100-million-calb-chinas-ev-battery-makers-challenge-catl",
+   "k": "샤오미, 중국 전기차 배터리 제조업체들이 CATL에 도전하는 가운데 CALB에 약 1억 달러 투자"
   },
   {
    "s": "DW",
@@ -148,46 +148,53 @@
  ],
  "metals": [
   {
-   "s": "AzerNews",
-   "t": "IEA chief warns of potential copper supply shortages",
-   "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00M0FndnBXVWczbnUyRzFiNjl6SDB1MExMLXdLZndWYXhwV2VsNFhfUElHYmtzdDRGcnRmay1VSWdzbzVoelpqWGRJY0dwRUJHTTVRejNDTQ?oc=5",
-   "k": "IEA 수장, 구리 공급 부족 가능성 경고",
+   "s": "TAPinto",
+   "t": "New Year's Week Reminders: Garbage Pickup, Christmas Tree Recycling, Municipal Closures and More From Livingston Township",
+   "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ2kxa1dXanVvUVpaeWY2M2FhbFJ4Nm9obllORFBXajYxakdTNFdoQUZ6OFBGSVdwaDR5WGgyNE1iTkdneTJYeVFtak5va1FlZU04XzZLTkx0N0I4Tk9nVHlzSzJZSjctbGlxNFIxc04wVDdWZE1TYWUwWWJIQnE0aGlfU0pMNUNTbGh5QlFfcDJYcUtUUk1EWGVYQ3dPNVpBQUVTYXlJa09TaVdDdjYxbUY5T0ZIVzByLVJjSDI3V0wzUmw2UDl6RUhNZXBDcTFuVjhSLUluUmM3bktmV1RKLTRHMUIwWTVaODBXLVFwblhNVFM1WUhCMXotN0NEOGc?oc=5",
+   "k": "새해 첫 주 알림: 쓰레기 수거, 크리스마스 트리 재활용, 시청 휴무 등 리빙스턴 타운십에서 전하는 소식",
    "d": "2026-12-26"
   },
   {
-   "s": "TradingView",
-   "t": "Critical Copper Mining Corp. Market Cap – CSE:CCCU",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CZHJ2ZUdMWV96ZFg0WnpQR1l1bkpTdExSYUZHTk95MzdEZ3VmblJtNkM1aDRlSUUzdnpZOE0yTDJ5RVpnbVVkdm9Vd3d0LU16SWhDLW5WVFdCNXVnZHNoSmx2aUI1elNwM0w5MGNxc0NqaGNlR3c?oc=5",
-   "k": "Critical Copper Mining Corp. 시가총액 – CSE:CCCU",
-   "d": "2026-12-26"
-  },
-  {
-   "s": "TradingView",
-   "t": "St. Augustine Gold & Copper Ltd. Market Cap – OTC:RTLGF",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBERk0wdW1HWURQSWRmaVhvcWhEWnRSc2ZURDJ1R2xiV3d0MnZNYWhnWVg1eE5YbG1hVDRPVWVTRGVKNFJPRzVHdkwwTWZVR3pXbFl2VXlkMVFackREanBGT2pTazVRWVROM3lGZ3I5WFRUSVVLYXJj?oc=5",
-   "k": "St. Augustine Gold & Copper Ltd. 시가총액 – OTC:RTLGF",
-   "d": "2026-12-26"
-  },
-  {
-   "s": "TradingView",
-   "t": "Copper Standard Resources Inc Market Cap – CSE:CSR",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBocVlRM3pNYi0ybzl0MDZBTFliSXNjQ29SLUlaUC0tX0JpdXR0SDhpX181UFI4U1NrR1ZiSFJ6TTRCUEVuUjJ2VXd2ODBKQ1dXbU84Z2JwbDh3eWZjVFVhV01FWkdianBlanljeUVlVUljeWxn?oc=5",
-   "k": "Copper Standard Resources Inc 시가총액 – CSE:CSR",
+   "s": "AL Circle",
+   "t": "Ex-China Aluminium Production Resumptions Accelerate, Prebaked Anode Exports Rise in Both Volume and Price",
+   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb0ljTGdHcUhhbk92aWZFdnUyTWN1a2FDazNLMDFkaXJtcEV0YjdIWlpEOGFiZkY3LXNfRWdEeEltYkhwUWIwTzRfZ1FEc1U0SldQYW5aVW5Ob2dyU0JWc2dFQUU0U0NOQUdrb3dWVzhBTWtmdHBkaWpHUHpKaklkZnlTOUVNREFldmFaV2M5dXQ0VnNneGVSNnhYR3NaWjFSVFU3V0ZMUzZwX0dvcXgyR0hkb1hNZkNEZXhLSUNXVGkyZmN5RUdfRXVGa3MzbEdKZEMyaG1oOGl3d0pBVURCQl9qS3JpQjNsNGt1NQ?oc=5",
+   "k": "중국 이외 지역의 알루미늄 생산 재개 가속화, 예열 양극 수출량 및 가격 모두 상승",
    "d": "2026-12-26"
   },
   {
    "s": "Yahoo Finance",
-   "t": "AT&T (T) Is Retiring Copper Lines And Resetting The POTS Replacement Market",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYzY1OEdGT1ZzdGtNRGFobkxEZVhfbFZycVJzbmt6YVNlOV9ncjRNaEk3SjVnWElzVzM1amthM1pOT3UySDJJZTg5cUFOcTBpMnR2ZWtTVENvRmxGSFlYTWkxWkFKT1lLMVZBZnlNbmxhaXFrTm5GOVBSS3JfUFkzNW8zU2p3bmZ2TkNOUjk4TQ?oc=5",
-   "k": "AT&T(T)가 구리 선을 퇴출시키고 POTS 대체 시장을 재편하다",
+   "t": "Freeport McMoRan (FCX) Stock May Trade At A Discount On Copper Price Rebound",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVJleEROTS1UTVJuLTFIMWtiOTdsV0dfUnRlb0Z2UXpUWjkwTzNTVkVUX29kRmd3Q09sTU9iQ3lRVlpaOGNHQnhBeTFwelQ4alQyLVNMS2V3N3gtWkg3YldEREY4WDR0SXBIaERnejN2ZER6TXRvbm94UTBjNGRXbklfUC1BaFZ3am1RTTQxUWVLX0NVQ0pBZGo3aw?oc=5",
+   "k": "Freeport McMoRan(FCX) 주식, 구리 가격 반등에 따라 할인된 가격에 거래될 수 있음",
+   "d": "2026-12-26"
+  },
+  {
+   "s": "CoinCodex",
+   "t": "Copper (HGUSD) Price Forecast & Prediction 2026–2030",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zUVlERVFyOEZWNGpmUzdmcmVRZVpraktwN3NlUFpfaGNacU92bzVDODI2dUFYSlRaWWlMNHl4WDI1N2owYmdyUWIwSEJFYWs0UU9JRF9jODRVNlJGMkhmMUhwekoxYlk?oc=5",
+   "k": "2026~2030년 구리(HGUSD) 가격 전망 및 예측",
    "d": "2026-12-26"
   },
   {
    "s": "TradingView",
-   "t": "M Tek Copper Ltd Market Cap – NSE:MCL",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iZy1pYm1HaW5YUFV1NlV6cXd3cExRQlg3Z1k5dnZ3R3FFd3RuU3hVQ2pJLWhtVVlSUnlMeEJqR2dhdGpFLXpwYkVOaXVoRWtUcXdpSV92OU91WGRXdHVBTGkzNHdEOWxVN1NSR0o3VFhBZmdS?oc=5",
-   "k": "M Tek Copper Ltd 시가총액 – NSE:MCL",
-   "d": "2026-12-25"
+   "t": "Tunisie Profiles Aluminium Market Cap – BVMT:TPR",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52SnAxdlJNREl0cG44cGFzRGNGS2luLUVLaDlkWVpsaHJPbExBR1RhcFRjYXRjSVdiem83ZjhMOXlIV3RhR0xXRHJIY0xNOVhRd3lidjBnb2dTVHpYYms4VlRSSUFNbDNXcF9pS3ljdDBPcGlmZEE?oc=5",
+   "k": "Tunisie Profiles Aluminium 시가총액 – BVMT:TPR",
+   "d": "2026-12-26"
+  },
+  {
+   "s": "TradingView",
+   "t": "Worldwide Aluminium Ltd Market Cap – BSE:WWALUM",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tTWNtb0JkZFdVNU1aTkZHWmFYa1RhNXRXVlB5VVJRUUlkcWdhWWM3emd1YV9KR3Y2dnQ5am5oVzVJbnlVb2xaVVVTZ0xITy1ENWhqQXJTcVM2a0w5Ny1aM1hLSWMyeEJ4c1JwZnh5bWxIenpRV0hDYw?oc=5",
+   "k": "Worldwide Aluminium Ltd 시가총액 – BSE:WWALUM",
+   "d": "2026-12-26"
+  },
+  {
+   "s": "TradingView",
+   "t": "St. Augustine Gold & Copper Ltd. Market Cap – TSX:SAU",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfcW5fbE9MWGdoeWx5YVB6U0htaUNLWXZKVVZKR284R3N1c0hRaHc4VHo2YlhLenF5LURiTG95amdBcTRBWXIwZ3JZVnZqaUpLQUxqU0l0aXA3VDl0S1ZEQzdZM080TkZhMUtid2JoSTRQNEo0?oc=5",
+   "k": "St. Augustine Gold & Copper Ltd. 시가총액 – TSX:SAU",
+   "d": "2026-12-26"
   },
   {
    "s": "TradingView",
@@ -209,13 +216,6 @@
    "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxOckFjRmdFd25iQ1NLdEZ5RUlVYjM3SmthWlcyZUFZVTYxY0k3VzZCWGxLUVcxQ0ZoUjVYUFRnRmtRM0FyWEFRY29UTTBfYWt2Q1l0VlQyay1tOXQ4UzFCdEwwNFZoWDExaGZwRk8tOVQ1NmtOSjFpWWVNS3htay00ODFjWjA1aTBVOWNhMDBKYzYtLS0zQUNpSTFuTzVBa21hMHYyeWJsSW9kU2pQN2U0VEVWSm4tY0RtMEllWkZRMUs5R0Zrc204YkowYm9zdFdyeU92cmJ2Z2dIbV9hZm9YS3pDeURwUzZvXzdFN2Y2cmRTeW1NMFgyaUVpMkExU0NkR2NEeXhSMHZxSzQ0cHJDREplS3oza2tlS05OanFn?oc=5",
    "k": "2026년, 고철 산업은 역청구 문제로 어려움을 겪고 있으며, 규정 준수 비용이 2차 동봉 생산을 저해하고 있습니다.",
    "d": "2026-12-25"
-  },
-  {
-   "s": "Shanghai Metals Market",
-   "t": "Copper cathode rod market fluctuated continuously in 2026. Where will it head in 2027? [SMM Analysis]",
-   "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYXRBbGxFN2lnSFN1dHUxR0p2dnhSNWpsLXVtanFpS2RVTXVrQl84RHNQMG91a2dhaklFZ2VYVVloNlF5QWxvNlN3MGRLRGpzdno3OHFxYU8zbU9jVS10WlJRNWZuZi1OTGRNd1RTMGVKcXo3aDhoSFdJRWR1bzhJMnRrdVBtbVlrWXYyMnJyamxoZHFILXY1Rnp4RVhjY1hTVkNEX1JodEIxM3Y2b0Jwa2xadWUzcE1nX0I1RXo0bW51cG5NUERXZDM5Q0liYVpRMGNrYy1jN0paNHdGbWlDQk1ZNGZscHZSYUpkUHFDYlJxM19OeU1lVFFGR3B4NVlmeUE?oc=5",
-   "k": "2026년 구리 캐소드 로드 시장은 지속적으로 변동했습니다. 2027년에는 어떤 방향으로 나아갈까요? [SMM 분석]",
-   "d": "2026-12-24"
   }
  ]
 }
