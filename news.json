@@ -1,11 +1,16 @@
 {
- "updated": "2026-12-26T18:03+09:00",
+ "updated": "2026-12-27T00:53+09:00",
  "items": [
   {
    "s": "BBC",
    "t": "China warns of global economic chaos over US chip law",
    "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
    "k": "중국, 미국 반도체법으로 인한 글로벌 경제 혼란 경고"
+  },
+  {
+   "s": "Guardian",
+   "t": "From AI crash to El Niño: five threats to the global economy in 2027",
+   "u": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
   },
   {
    "s": "DW",
@@ -21,9 +26,8 @@
   },
   {
    "s": "Yonhap",
-   "t": "Lee says S. Korea began process to build nuclear-powered submarines",
-   "u": "https://en.yna.co.kr/view/AEN20261226001400315",
-   "k": "이재명 대표, 한국이 핵추진 잠수함 건조 절차 시작했다고 밝혀"
+   "t": "6 N. Korean doctors complete training at Russian hospital",
+   "u": "https://en.yna.co.kr/view/AEN20261226002000320"
   },
   {
    "s": "Korea Herald",
@@ -39,15 +43,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "Gold rate today: 24k vs 22k vs 20k vs 18k prices",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-26-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137054515.cms",
-   "k": "오늘의 금 시세: 24K, 22K, 20K, 18K 가격 비교"
-  },
-  {
-   "s": "BBC",
-   "t": "US and China agree to extend trade truce by six months",
-   "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "k": "미국과 중국, 무역 협상 중단 기간 6개월 연장 합의"
+   "t": "Kim Jong opens new tourist spot near China border",
+   "u": "https://economictimes.indiatimes.com/news/new-updates/north-koreas-kim-jong-un-opens-new-tourist-spot-near-china-border-daughter-ju-ae-seen-skiing-in-latest-photos/articleshow/137057504.cms"
   },
   {
    "s": "DW",
@@ -63,9 +60,9 @@
   },
   {
    "s": "Yonhap",
-   "t": "Coast Guard investigating cause of oil tanker collision off southwestern coast",
-   "u": "https://en.yna.co.kr/view/AEN20261226000800315",
-   "k": "해안경비대, 남서부 해안 유조선 충돌 원인 조사 중"
+   "t": "Lee says S. Korea began process to build nuclear-powered submarines",
+   "u": "https://en.yna.co.kr/view/AEN20261226001400315",
+   "k": "이재명 대표, 한국이 핵추진 잠수함 건조 절차 시작했다고 밝혀"
   },
   {
    "s": "Korea Herald",
@@ -81,9 +78,8 @@
   },
   {
    "s": "Economic Times",
-   "t": "India's economic activity hits 13-mnth low in Nov",
-   "u": "https://economictimes.indiatimes.com/news/economy/indicators/indias-economic-activity-growth-hits-13-month-low-of-6-7-in-november-q3-fy27-gdp-likely-to-cool-icra/articleshow/137054027.cms",
-   "k": "인도 경제 활동, 11월에 13개월 만에 최저치 기록"
+   "t": "Creators can unleash India's next export boom",
+   "u": "https://economictimes.indiatimes.com/news/economy/policy/india-creator-economy-budget-2027-digital-content-animation-gaming/articleshow/137057542.cms"
   },
   {
    "s": "DW",
@@ -93,9 +89,9 @@
   },
   {
    "s": "Yonhap",
-   "t": "Seoul's apparent temperature drops to minus 20 C as cold wave hits S. Korea",
-   "u": "https://en.yna.co.kr/view/AEN20261226000700315",
-   "k": "한파가 몰아치면서 서울의 체감온도가 영하 20도까지 떨어졌습니다."
+   "t": "Coast Guard investigating cause of oil tanker collision off southwestern coast",
+   "u": "https://en.yna.co.kr/view/AEN20261226000800315",
+   "k": "해안경비대, 남서부 해안 유조선 충돌 원인 조사 중"
   },
   {
    "s": "Korea Herald",
@@ -111,9 +107,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "China threatens to hit back over US chip curbs",
-   "u": "https://economictimes.indiatimes.com/news/international/business/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/articleshow/137038593.cms",
-   "k": "중국, 미국 반도체 규제에 대한 보복 위협"
+   "t": "Gold rate today: 24k vs 22k vs 20k vs 18k prices",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-26-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137054515.cms",
+   "k": "오늘의 금 시세: 24K, 22K, 20K, 18K 가격 비교"
   },
   {
    "s": "DW",
@@ -123,9 +119,9 @@
   },
   {
    "s": "Yonhap",
-   "t": "Top headlines in major S. Korean newspapers",
-   "u": "https://en.yna.co.kr/view/AEN20261226000500315",
-   "k": "주요 한국 신문의 주요 헤드라인"
+   "t": "Seoul's apparent temperature drops to minus 20 C as cold wave hits S. Korea",
+   "u": "https://en.yna.co.kr/view/AEN20261226000700315",
+   "k": "한파가 몰아치면서 서울의 체감온도가 영하 20도까지 떨어졌습니다."
   },
   {
    "s": "Korea Herald",
@@ -141,9 +137,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Trump’s offshoring alarm rings for Indian industry",
-   "u": "https://economictimes.indiatimes.com/nri/work/trumps-offshoring-alarm-rings-for-indias-100-billion-gcc-industry/articleshow/137031828.cms",
-   "k": "트럼프의 해외 이전 경고가 인도 산업계에 울리다"
+   "t": "India's economic activity hits 13-mnth low in Nov",
+   "u": "https://economictimes.indiatimes.com/news/economy/indicators/indias-economic-activity-growth-hits-13-month-low-of-6-7-in-november-q3-fy27-gdp-likely-to-cool-icra/articleshow/137054027.cms",
+   "k": "인도 경제 활동, 11월에 13개월 만에 최저치 기록"
   }
  ],
  "metals": [
@@ -162,24 +158,10 @@
    "d": "2026-12-26"
   },
   {
-   "s": "BigMint",
-   "t": "India: Copper prices recover as global supply concerns support market; domestic trading remains subdued",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWmJHR09SSjJjYUJoeE0wMHRCV3ZXWHVlQjBQLVA4Z2F0bzF2R1F5YnJzYmhuQVIwd2VMWXNYSi1HOUx2NVNuMWt2cjBOYW1iSl9zWVRxNHdiRmluLUlZZkJYc1NjZ2pPWWhKNldRUnd1TUlWanltamZFRHQ1aXVBYmFhRUpSZ3B1QTZkdWg5X3dBZGg5UGNkRDZjejBRYWsteHFHUXk4cDNMSmNsQVpIMEpJNE95UmdjZ0I2MHV1N2R4TjFzUm5oZS1jRXJva2JzZGxFc0Rsa1lBcTlNd2dKVw?oc=5",
-   "k": "인도: 글로벌 공급 우려로 시장이 뒷받침되면서 구리 가격이 회복되고 있으며, 국내 거래는 여전히 부진한 상태입니다.",
-   "d": "2026-12-26"
-  },
-  {
    "s": "TradingView",
    "t": "Jiaozuo Wanfang Aluminum Manufacturing Co., Ltd. Class A Market Cap – SZSE:000612",
    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lTFRGTXVHNzczZThUTTlWU0Njakd4TFhfdWpJTEZ0dGJTLXFWMWdTVGdEaExYdFcyQjgzRi1VaXgzYU9aLVp1UnVaa2N4QU10U0Q1ODhjNWhMcjljdU1ka0FHLVFnaWxRb2ZRbjhkTGkxejdWTkZRRll3?oc=5",
    "k": "자오줘 완팡 알루미늄 제조 유한회사(Jiaozuo Wanfang Aluminum Manufacturing Co., Ltd.) A급 시가총액 – SZSE:000612",
-   "d": "2026-12-26"
-  },
-  {
-   "s": "Simply Wall St",
-   "t": "Learn Why The Bull Case For Century Aluminum Stock Could Change Following Tariff Policy Debate",
-   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSV9LNDJBd28wUkIydXNmMmJoWUNOdE9OU3hwQ0VCcUxDSkxSNjI4T2Z2dnhjZEN1NWY0bnJnVHh5bzhVWlpJcTZLNTBRSHdiSVloX3J4bjNJcFJReTJfMVo0NU1ER3N0OU82Y3Ffd2ZFaDZzdG9VYnp0YzRYTHl1QmFnenV1RGVHLVc1Y0JsY1ZWcTNYeUY3M2l3cndxUk5YTU5NeGQ0WnZjUkVHQnozLWk2N2dlT0hOTVVFYVpoWjhkY1ZzZjI5X09CbnVzTGdLMWfSAdcBQVVfeXFMT2JwRTBXRkIwaXdoWmNRMnhRUWJnd240SWtPQTdUZEV2U09Qa1BCY3oybHhQNk1kN0ZEdlUwYlJ1eUttRGR6UmhsUnlEZVJnNXNXZ3RuUGJ3TUxrdWQwRkVnT3ZfYzAxTnN4MHRyMkFib3VNU3ZfbDZrQWtLMF9lVXI1cFV5VjYxaEEyR195eXgtRkxJMERFNFplTmJLRzdzUDNublhaWnJfcDRxdWp5OWVsbnVxaFN2aGtFaWJpWlplX2YtaklLMVR1MGFLYjRyR1ZXVXRQVWs?oc=5",
-   "k": "관세 정책 논쟁에 따라 Century Aluminum 주식에 대한 낙관론이 바뀔 수 있는 이유를 알아보세요.",
    "d": "2026-12-26"
   },
   {
@@ -192,15 +174,28 @@
   {
    "s": "TAPinto",
    "t": "New Year's Week Reminders: Garbage Pickup, Christmas Tree Recycling, Municipal Closures and More From Livingston Township",
-   "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ2kxa1dXanVvUVpaeWY2M2FhbFJ4Nm9obllORFBXajYxakdTNFdoQUZ6OFBGSVdwaDR5WGgyNE1iTkdneTJYeVFtak5va1FlZU04XzZLTkx0N0I4Tk9nVHlzSzJZSjctbGlxNFIxc04wVDdWZE1TYWUwWWJIQnE0aGlfU0pMNUNTbGh5QlFfcDJYcUtUUk1EWGVYQ3dPNVpBQUVTYXlJa09TaVdDdjYxbUY5T0ZIVzByLVJjSDI3V0wzUmw2UDl6RUhNZXBDcTFuVjhSLUluUmM3bktmV1RKLTRHMUIwWTVaODBXLVFwblhNVFM1WUhCMXotN0NEOGc?oc=5",
-   "k": "새해 첫 주 알림: 쓰레기 수거, 크리스마스 트리 재활용, 시청 휴무 등 리빙스턴 타운십에서 전하는 소식",
+   "u": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNQ1NRamxkNnlSeVZzVzJRTVZRci1HbFRYa2lNWmlZLUNacnhfRktwdEZBbEhiR0FNUWJmMjRCSkwxd25iSWkzNmdRZmdwRDJhczRDcnVuRzR1ZnhvUmtIQ1VqLVRENW1hRmtERUN0YTNGYkRJcGJRRl9PUW00OVJDM3pKQTVHQ1FCSWJqUmQ3c2xfOWJQbnNhdzRWVmpoZzlDdkx6MllBaGh0UlhKWmF2d1FYZ1dPM3U4ekxpVkwyR2JVVk90eHdOZkVMVnVtVFZxQXpSOEpxX3J6UUhjTFpaZ1NobGZGX3pucGhYTDA0M3lpOVBwbDVKb0VfSDVZUWZRcXdyTDJOdk5XdmF0aks4STRFekNMcVdJVVJLdUZRS3FrUFhkMmJ3?oc=5",
+   "d": "2026-12-26"
+  },
+  {
+   "s": "Yahoo Finance",
+   "t": "Freeport McMoRan (FCX) Stock May Trade At A Discount On Copper Price Rebound",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVJleEROTS1UTVJuLTFIMWtiOTdsV0dfUnRlb0Z2UXpUWjkwTzNTVkVUX29kRmd3Q09sTU9iQ3lRVlpaOGNHQnhBeTFwelQ4alQyLVNMS2V3N3gtWkg3YldEREY4WDR0SXBIaERnejN2ZER6TXRvbm94UTBjNGRXbklfUC1BaFZ3am1RTTQxUWVLX0NVQ0pBZGo3aw?oc=5",
+   "k": "Freeport McMoRan(FCX) 주식, 구리 가격 반등에 따라 할인된 가격에 거래될 수 있음",
+   "d": "2026-12-26"
+  },
+  {
+   "s": "CoinCodex",
+   "t": "Copper (HGUSD) Price Forecast & Prediction 2026–2030",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zUVlERVFyOEZWNGpmUzdmcmVRZVpraktwN3NlUFpfaGNacU92bzVDODI2dUFYSlRaWWlMNHl4WDI1N2owYmdyUWIwSEJFYWs0UU9JRF9jODRVNlJGMkhmMUhwekoxYlk?oc=5",
+   "k": "2026~2030년 구리(HGUSD) 가격 전망 및 예측",
    "d": "2026-12-26"
   },
   {
    "s": "TradingView",
-   "t": "Magellan Copper and Gold Corp. Market Cap – OTC:MAGE",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RRGY2V2tTSko0bTUxUlpWR3I1NHQ0NThFN3NUWlRHb0lYa3NtNWhjSEo0T1V0NzN2MWZ2REJXYmZkOHpyVFFoRE9HWGNzX1d6ejlCSzFyX0QtUi10Q2JBdDl2MTF1Uk1GTW5kOUZvbEhCOXg5LXc?oc=5",
-   "k": "Magellan Copper and Gold Corp. 시가총액 – OTC:MAGE",
+   "t": "Tunisie Profiles Aluminium Market Cap – BVMT:TPR",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52SnAxdlJNREl0cG44cGFzRGNGS2luLUVLaDlkWVpsaHJPbExBR1RhcFRjYXRjSVdiem83ZjhMOXlIV3RhR0xXRHJIY0xNOVhRd3lidjBnb2dTVHpYYms4VlRSSUFNbDNXcF9pS3ljdDBPcGlmZEE?oc=5",
+   "k": "Tunisie Profiles Aluminium 시가총액 – BVMT:TPR",
    "d": "2026-12-26"
   },
   {
