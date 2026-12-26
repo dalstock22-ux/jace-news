@@ -1,17 +1,11 @@
 {
- "updated": "2026-12-26T10:44+09:00",
+ "updated": "2026-12-26T18:03+09:00",
  "items": [
   {
    "s": "BBC",
    "t": "China warns of global economic chaos over US chip law",
    "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
    "k": "중국, 미국 반도체법으로 인한 글로벌 경제 혼란 경고"
-  },
-  {
-   "s": "Guardian",
-   "t": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-   "u": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-   "k": "이란 전쟁으로 인해 올해 서방 석유 기업들의 이익이 2,000억 달러를 넘어설 것으로 예상"
   },
   {
    "s": "DW",
@@ -27,27 +21,27 @@
   },
   {
    "s": "Yonhap",
-   "t": "Seoul's apparent temperature drops to minus 20 C as cold wave hits S. Korea",
-   "u": "https://en.yna.co.kr/view/AEN20261226000700315",
-   "k": "한파가 몰아치면서 서울의 체감온도가 영하 20도까지 떨어졌습니다."
+   "t": "Lee says S. Korea began process to build nuclear-powered submarines",
+   "u": "https://en.yna.co.kr/view/AEN20261226001400315",
+   "k": "이재명 대표, 한국이 핵추진 잠수함 건조 절차 시작했다고 밝혀"
   },
   {
    "s": "Korea Herald",
-   "t": "Ukrainian suspect extradited to South Korea over ransomware attacks on universities, companies",
-   "u": "https://www.koreaherald.com/article/10980382",
-   "k": "랜섬웨어 공격을 가한 혐의를 받는 우크라이나인, 한국으로 송환"
+   "t": "Crunch, chew, queue: The foods Korea fell for in 2026",
+   "u": "https://www.koreaherald.com/article/10980045",
+   "k": "바삭바삭, 냠냠, 줄 서기: 2026년 한국인이 사랑한 음식"
   },
   {
    "s": "SCMP",
-   "t": "Wall St and European financial CEOs adopt Chinese names to build trust with Beijing",
-   "u": "https://www.scmp.com/business/banking-finance/article/3374004/wall-st-and-european-financial-ceos-adopt-chinese-names-build-trust-beijing",
-   "k": "월스트리트와 유럽 금융 CEO들이 베이징과의 신뢰 구축을 위해 중국식 이름을 채택하다"
+   "t": "Foreign marques are gaining ground in China’s EV war. Can the costly comeback last?",
+   "u": "https://www.scmp.com/business/china-evs/article/3378434/foreign-marques-are-gaining-ground-chinas-ev-war-can-costly-comeback-last",
+   "k": "외국 브랜드가 중국의 전기차 전쟁에서 우위를 점하고 있습니다. 비용이 많이 드는 반등이 지속될 수 있을까요?"
   },
   {
    "s": "Economic Times",
-   "t": "China threatens to hit back over US chip curbs",
-   "u": "https://economictimes.indiatimes.com/news/international/business/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/articleshow/137038593.cms",
-   "k": "중국, 미국 반도체 규제에 대한 보복 위협"
+   "t": "Gold rate today: 24k vs 22k vs 20k vs 18k prices",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-26-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137054515.cms",
+   "k": "오늘의 금 시세: 24K, 22K, 20K, 18K 가격 비교"
   },
   {
    "s": "BBC",
@@ -69,15 +63,75 @@
   },
   {
    "s": "Yonhap",
+   "t": "Coast Guard investigating cause of oil tanker collision off southwestern coast",
+   "u": "https://en.yna.co.kr/view/AEN20261226000800315",
+   "k": "해안경비대, 남서부 해안 유조선 충돌 원인 조사 중"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "[Visual History of Korea] In New York, three crowns bring Mahan back into view",
+   "u": "https://www.koreaherald.com/article/10979523",
+   "k": "[한국의 시각사] 뉴욕에서 마한을 다시 조명하는 세 개의 관"
+  },
+  {
+   "s": "SCMP",
+   "t": "Global competition for share of China’s GLP-1 market set to heat up in 2027, report says",
+   "u": "https://www.scmp.com/business/companies/article/3379301/global-competition-share-chinas-glp-1-market-set-heat-2027-report-says",
+   "k": "보고서에 따르면, 중국 GLP-1 시장 점유율을 위한 글로벌 경쟁이 2027년에 치열해질 것으로 예상됩니다."
+  },
+  {
+   "s": "Economic Times",
+   "t": "India's economic activity hits 13-mnth low in Nov",
+   "u": "https://economictimes.indiatimes.com/news/economy/indicators/indias-economic-activity-growth-hits-13-month-low-of-6-7-in-november-q3-fy27-gdp-likely-to-cool-icra/articleshow/137054027.cms",
+   "k": "인도 경제 활동, 11월에 13개월 만에 최저치 기록"
+  },
+  {
+   "s": "DW",
+   "t": "Is China's AI boom starting to show signs of being a bubble?",
+   "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-bus-2091-rdf",
+   "k": "중국의 AI 붐이 거품이라는 징후가 나타나기 시작한 것일까요?"
+  },
+  {
+   "s": "Yonhap",
+   "t": "Seoul's apparent temperature drops to minus 20 C as cold wave hits S. Korea",
+   "u": "https://en.yna.co.kr/view/AEN20261226000700315",
+   "k": "한파가 몰아치면서 서울의 체감온도가 영하 20도까지 떨어졌습니다."
+  },
+  {
+   "s": "Korea Herald",
+   "t": "What had everyone talking in Korea in 2026?",
+   "u": "https://www.koreaherald.com/article/10977593",
+   "k": "2026년 한국에서 모두가 화제로 삼았던 것은 무엇이었을까요?"
+  },
+  {
+   "s": "SCMP",
+   "t": "Wall St and European financial CEOs adopt Chinese names to build trust with Beijing",
+   "u": "https://www.scmp.com/business/banking-finance/article/3374004/wall-st-and-european-financial-ceos-adopt-chinese-names-build-trust-beijing",
+   "k": "월스트리트와 유럽 금융 CEO들이 베이징과의 신뢰 구축을 위해 중국식 이름을 채택하다"
+  },
+  {
+   "s": "Economic Times",
+   "t": "China threatens to hit back over US chip curbs",
+   "u": "https://economictimes.indiatimes.com/news/international/business/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/articleshow/137038593.cms",
+   "k": "중국, 미국 반도체 규제에 대한 보복 위협"
+  },
+  {
+   "s": "DW",
+   "t": "EVs are booming in Europe, but German carmakers are falling behind",
+   "u": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-bus-2091-rdf",
+   "k": "유럽에서 전기차 인기가 급증하고 있지만, 독일 자동차 제조업체들은 뒤처지고 있습니다."
+  },
+  {
+   "s": "Yonhap",
    "t": "Top headlines in major S. Korean newspapers",
    "u": "https://en.yna.co.kr/view/AEN20261226000500315",
    "k": "주요 한국 신문의 주요 헤드라인"
   },
   {
    "s": "Korea Herald",
-   "t": "Classic Christmas hits lead Korea's holiday charts",
-   "u": "https://www.koreaherald.com/article/10980379",
-   "k": "크리스마스 명곡이 한국 연말 차트를 이끌다"
+   "t": "S. Korea to begin work on nuclear-powered submarine, seeks US fuel",
+   "u": "https://www.koreaherald.com/article/10980565",
+   "k": "한국, 원자력 잠수함 건조 작업 시작, 미국에 연료 공급 요청"
   },
   {
    "s": "SCMP",
@@ -90,63 +144,51 @@
    "t": "Trump’s offshoring alarm rings for Indian industry",
    "u": "https://economictimes.indiatimes.com/nri/work/trumps-offshoring-alarm-rings-for-indias-100-billion-gcc-industry/articleshow/137031828.cms",
    "k": "트럼프의 해외 이전 경고가 인도 산업계에 울리다"
-  },
-  {
-   "s": "DW",
-   "t": "Is China's AI boom starting to show signs of being a bubble?",
-   "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-bus-2091-rdf",
-   "k": "중국의 AI 붐이 거품이라는 징후가 나타나기 시작한 것일까요?"
-  },
-  {
-   "s": "Yonhap",
-   "t": "N. Korean leader attends opening ceremony of new ski resort",
-   "u": "https://en.yna.co.kr/view/AEN20261226000200315",
-   "k": "북한 최고지도자, 신규 스키 리조트 개장식 참석"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "Why Korea is preparing to pull plug on leveraged chip ETFs",
-   "u": "https://www.koreaherald.com/article/10979832",
-   "k": "한국이 레버리지 칩 ETF를 중단할 준비를 하는 이유"
-  },
-  {
-   "s": "SCMP",
-   "t": "China’s central bank, securities watchdog vow coordination to stabilise stock market",
-   "u": "https://www.scmp.com/business/banking-finance/article/3379283/chinas-central-bank-securities-watchdog-vow-coordination-stabilise-stock-market",
-   "k": "중국 중앙은행, 증권감독기관이 주식시장 안정화를 위한 협력 약속"
-  },
-  {
-   "s": "DW",
-   "t": "EVs are booming in Europe, but German carmakers are falling behind",
-   "u": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-bus-2091-rdf",
-   "k": "유럽에서 전기차 인기가 급증하고 있지만, 독일 자동차 제조업체들은 뒤처지고 있습니다."
-  },
-  {
-   "s": "Yonhap",
-   "t": "Top diplomats of S. Korea, Japan vow cooperation on shuttle diplomacy next month",
-   "u": "https://en.yna.co.kr/view/AEN20261225002900315",
-   "k": "한일 외교장관, 다음 달 셔틀 외교 협력 약속"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "The producer who brought 'Phantom' to Korea wants a bigger stage for musicals",
-   "u": "https://www.koreaherald.com/article/10979490",
-   "k": "뮤지컬 '팬텀'을 한국에 선보인 제작자가 더 큰 무대를 원합니다."
-  },
-  {
-   "s": "SCMP",
-   "t": "Xiaomi invests nearly US$100 million in CALB as China’s EV battery makers challenge CATL",
-   "u": "https://www.scmp.com/business/china-evs/article/3379234/xiaomi-invests-nearly-us100-million-calb-chinas-ev-battery-makers-challenge-catl",
-   "k": "샤오미, 중국 전기차 배터리 제조업체들이 CATL에 도전하는 가운데 CALB에 약 1억 달러 투자"
-  },
-  {
-   "s": "DW",
-   "t": "How China's WTO membership changed global trade forever",
-   "u": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-bus-2091-rdf",
-   "k": "중국의 WTO 가입이 세계 무역을 영원히 바꾼 방식"
   }
  ],
  "metals": [
+  {
+   "s": "AL Circle",
+   "t": "China's aluminium scrap imports surge in November 2026, Thailand and UK lead sources",
+   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeEhCRUFSdzJPOVliUGhXemJVcjVWcDJ3OUpOZHhneHMtbDI0VHZqSHZJR0xCb2NocG1uZ09ES0ZXOHMtS3VoLS1FNkx1MVU3czcwVXF2SDN6THVKUTZNYktzaU5XNzZoX19VYmxpU2RpYks0TzBUMEhCbUs2cmRDc0dwRWd6dFBWSTZZRms5SHBJdkV2eE1QeS1Kc2xjWUF2RkdWaTU5NG9aUDk4aFEwMXFwYXphMTlIeXJpaGdVT0hJNk9iYUpTalN5NnZuX28?oc=5",
+   "k": "2026년 11월 중국의 알루미늄 고철 수입 급증, 태국과 영국이 주요 수입원",
+   "d": "2026-12-26"
+  },
+  {
+   "s": "AL Circle",
+   "t": "PV frame operating rates hold steady with production schedules rebounding slightly; aluminium prices under pressure as the centre shifts lower",
+   "u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNnVOUVBMel9wTFdBSTlXUHVBdTRZSVpzNDcwWTQxZDFnTjRfUEhNRzZFS3lPUTlLR3R3LVAyVGplTm1CTkhIcWhoQXlfUloxQ09nQk5kN0hjRkJ2TXJhY05HX3V1ZWtwOERRTGNpelM5SG41SUxheXZDWmxxWEVqVzhZTHBOXzZSU2VWeXRReVNwdGp0QzlqQ3huVnctejltdjgwTnpZbjJ0OS1iV29ZZl91eWxYbmZXXzlkU0FlTEFCRERmTERxWDJDdDJFbkEzUXJ1ZFVGX3ZMYmhqMUx0LXJEeGUtWmdzNXN6TXlFNVJ3TTV2UzBqUXRXTVA4S2hRY3doX19NS2o2bUo0emVUNGp1LXpJV0pvbWlQQg?oc=5",
+   "k": "태양광 모듈 프레임 가동률은 안정세를 유지하고 있으며, 생산 일정은 소폭 반등하고 있습니다. 알루미늄 가격은 중심선이 하락하면서 압박을 받고 있습니다.",
+   "d": "2026-12-26"
+  },
+  {
+   "s": "BigMint",
+   "t": "India: Copper prices recover as global supply concerns support market; domestic trading remains subdued",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWmJHR09SSjJjYUJoeE0wMHRCV3ZXWHVlQjBQLVA4Z2F0bzF2R1F5YnJzYmhuQVIwd2VMWXNYSi1HOUx2NVNuMWt2cjBOYW1iSl9zWVRxNHdiRmluLUlZZkJYc1NjZ2pPWWhKNldRUnd1TUlWanltamZFRHQ1aXVBYmFhRUpSZ3B1QTZkdWg5X3dBZGg5UGNkRDZjejBRYWsteHFHUXk4cDNMSmNsQVpIMEpJNE95UmdjZ0I2MHV1N2R4TjFzUm5oZS1jRXJva2JzZGxFc0Rsa1lBcTlNd2dKVw?oc=5",
+   "k": "인도: 글로벌 공급 우려로 시장이 뒷받침되면서 구리 가격이 회복되고 있으며, 국내 거래는 여전히 부진한 상태입니다.",
+   "d": "2026-12-26"
+  },
+  {
+   "s": "TradingView",
+   "t": "Jiaozuo Wanfang Aluminum Manufacturing Co., Ltd. Class A Market Cap – SZSE:000612",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lTFRGTXVHNzczZThUTTlWU0Njakd4TFhfdWpJTEZ0dGJTLXFWMWdTVGdEaExYdFcyQjgzRi1VaXgzYU9aLVp1UnVaa2N4QU10U0Q1ODhjNWhMcjljdU1ka0FHLVFnaWxRb2ZRbjhkTGkxejdWTkZRRll3?oc=5",
+   "k": "자오줘 완팡 알루미늄 제조 유한회사(Jiaozuo Wanfang Aluminum Manufacturing Co., Ltd.) A급 시가총액 – SZSE:000612",
+   "d": "2026-12-26"
+  },
+  {
+   "s": "Simply Wall St",
+   "t": "Learn Why The Bull Case For Century Aluminum Stock Could Change Following Tariff Policy Debate",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSV9LNDJBd28wUkIydXNmMmJoWUNOdE9OU3hwQ0VCcUxDSkxSNjI4T2Z2dnhjZEN1NWY0bnJnVHh5bzhVWlpJcTZLNTBRSHdiSVloX3J4bjNJcFJReTJfMVo0NU1ER3N0OU82Y3Ffd2ZFaDZzdG9VYnp0YzRYTHl1QmFnenV1RGVHLVc1Y0JsY1ZWcTNYeUY3M2l3cndxUk5YTU5NeGQ0WnZjUkVHQnozLWk2N2dlT0hOTVVFYVpoWjhkY1ZzZjI5X09CbnVzTGdLMWfSAdcBQVVfeXFMT2JwRTBXRkIwaXdoWmNRMnhRUWJnd240SWtPQTdUZEV2U09Qa1BCY3oybHhQNk1kN0ZEdlUwYlJ1eUttRGR6UmhsUnlEZVJnNXNXZ3RuUGJ3TUxrdWQwRkVnT3ZfYzAxTnN4MHRyMkFib3VNU3ZfbDZrQWtLMF9lVXI1cFV5VjYxaEEyR195eXgtRkxJMERFNFplTmJLRzdzUDNublhaWnJfcDRxdWp5OWVsbnVxaFN2aGtFaWJpWlplX2YtaklLMVR1MGFLYjRyR1ZXVXRQVWs?oc=5",
+   "k": "관세 정책 논쟁에 따라 Century Aluminum 주식에 대한 낙관론이 바뀔 수 있는 이유를 알아보세요.",
+   "d": "2026-12-26"
+  },
+  {
+   "s": "Shanghai Metals Market",
+   "t": "Dollar ends 8-week winning streak with weekly decline, domestic metals mostly fall, SHFE copper leads gains, gold and silver post third weekly loss [Overnight M",
+   "u": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQQmR0RVJfRzNKdDBQTXlQZ3hjcHBCSDdvb0ZqM3VhSWotZU1nYXlOcUwtSEhEYlBYTnJDTjEtSVlUd0VfeXdQMnZfMTNfdm1ZQk1kME9lbzdJanpieU9zMzRZUUlQTUJUNE1USHVfWWhiNXJDZUU4eHVIVGFrM2hERG1wNF9IR2VEZ1dJejY2czFRXzB4TVNmeUdodlF6YUNYUkdYVnJNZ095SGYwMkFIQ2lVWFR6VHg2ekc4aHdzNENZcENjUVZsV2FMVEtKWk55al9fMjRieEk1QU1hYTdzcUVJcThwNElCU09USS1LWUtyQUtOVmZYcjVaLWJ5Und6MWhxX05PUl9uWjN6ajdiV1NPYUh3Q2dES2ljNjl2T1djUmFBWDh3WXIxN2RnckQyOHNwZy1Tcmw0OTBRMWhZZklOYXJQVUJhb0xKTEd5VDF0VGlDdUpz?oc=5",
+   "k": "달러, 8주 연속 상승세 마감 후 주간 하락, 국내 금속 대부분 하락, 상하이선물거래소(SHFE) 구리 상승 주도, 금과 은 3주 연속 하락 [야간 시장]",
+   "d": "2026-12-26"
+  },
   {
    "s": "TAPinto",
    "t": "New Year's Week Reminders: Garbage Pickup, Christmas Tree Recycling, Municipal Closures and More From Livingston Township",
@@ -155,45 +197,10 @@
    "d": "2026-12-26"
   },
   {
-   "s": "AL Circle",
-   "t": "Ex-China Aluminium Production Resumptions Accelerate, Prebaked Anode Exports Rise in Both Volume and Price",
-   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb0ljTGdHcUhhbk92aWZFdnUyTWN1a2FDazNLMDFkaXJtcEV0YjdIWlpEOGFiZkY3LXNfRWdEeEltYkhwUWIwTzRfZ1FEc1U0SldQYW5aVW5Ob2dyU0JWc2dFQUU0U0NOQUdrb3dWVzhBTWtmdHBkaWpHUHpKaklkZnlTOUVNREFldmFaV2M5dXQ0VnNneGVSNnhYR3NaWjFSVFU3V0ZMUzZwX0dvcXgyR0hkb1hNZkNEZXhLSUNXVGkyZmN5RUdfRXVGa3MzbEdKZEMyaG1oOGl3d0pBVURCQl9qS3JpQjNsNGt1NQ?oc=5",
-   "k": "중국 이외 지역의 알루미늄 생산 재개 가속화, 예열 양극 수출량 및 가격 모두 상승",
-   "d": "2026-12-26"
-  },
-  {
-   "s": "Yahoo Finance",
-   "t": "Freeport McMoRan (FCX) Stock May Trade At A Discount On Copper Price Rebound",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVJleEROTS1UTVJuLTFIMWtiOTdsV0dfUnRlb0Z2UXpUWjkwTzNTVkVUX29kRmd3Q09sTU9iQ3lRVlpaOGNHQnhBeTFwelQ4alQyLVNMS2V3N3gtWkg3YldEREY4WDR0SXBIaERnejN2ZER6TXRvbm94UTBjNGRXbklfUC1BaFZ3am1RTTQxUWVLX0NVQ0pBZGo3aw?oc=5",
-   "k": "Freeport McMoRan(FCX) 주식, 구리 가격 반등에 따라 할인된 가격에 거래될 수 있음",
-   "d": "2026-12-26"
-  },
-  {
-   "s": "CoinCodex",
-   "t": "Copper (HGUSD) Price Forecast & Prediction 2026–2030",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zUVlERVFyOEZWNGpmUzdmcmVRZVpraktwN3NlUFpfaGNacU92bzVDODI2dUFYSlRaWWlMNHl4WDI1N2owYmdyUWIwSEJFYWs0UU9JRF9jODRVNlJGMkhmMUhwekoxYlk?oc=5",
-   "k": "2026~2030년 구리(HGUSD) 가격 전망 및 예측",
-   "d": "2026-12-26"
-  },
-  {
    "s": "TradingView",
-   "t": "Tunisie Profiles Aluminium Market Cap – BVMT:TPR",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52SnAxdlJNREl0cG44cGFzRGNGS2luLUVLaDlkWVpsaHJPbExBR1RhcFRjYXRjSVdiem83ZjhMOXlIV3RhR0xXRHJIY0xNOVhRd3lidjBnb2dTVHpYYms4VlRSSUFNbDNXcF9pS3ljdDBPcGlmZEE?oc=5",
-   "k": "Tunisie Profiles Aluminium 시가총액 – BVMT:TPR",
-   "d": "2026-12-26"
-  },
-  {
-   "s": "TradingView",
-   "t": "Worldwide Aluminium Ltd Market Cap – BSE:WWALUM",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tTWNtb0JkZFdVNU1aTkZHWmFYa1RhNXRXVlB5VVJRUUlkcWdhWWM3emd1YV9KR3Y2dnQ5am5oVzVJbnlVb2xaVVVTZ0xITy1ENWhqQXJTcVM2a0w5Ny1aM1hLSWMyeEJ4c1JwZnh5bWxIenpRV0hDYw?oc=5",
-   "k": "Worldwide Aluminium Ltd 시가총액 – BSE:WWALUM",
-   "d": "2026-12-26"
-  },
-  {
-   "s": "TradingView",
-   "t": "St. Augustine Gold & Copper Ltd. Market Cap – TSX:SAU",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfcW5fbE9MWGdoeWx5YVB6U0htaUNLWXZKVVZKR284R3N1c0hRaHc4VHo2YlhLenF5LURiTG95amdBcTRBWXIwZ3JZVnZqaUpLQUxqU0l0aXA3VDl0S1ZEQzdZM080TkZhMUtid2JoSTRQNEo0?oc=5",
-   "k": "St. Augustine Gold & Copper Ltd. 시가총액 – TSX:SAU",
+   "t": "Magellan Copper and Gold Corp. Market Cap – OTC:MAGE",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RRGY2V2tTSko0bTUxUlpWR3I1NHQ0NThFN3NUWlRHb0lYa3NtNWhjSEo0T1V0NzN2MWZ2REJXYmZkOHpyVFFoRE9HWGNzX1d6ejlCSzFyX0QtUi10Q2JBdDl2MTF1Uk1GTW5kOUZvbEhCOXg5LXc?oc=5",
+   "k": "Magellan Copper and Gold Corp. 시가총액 – OTC:MAGE",
    "d": "2026-12-26"
   },
   {
@@ -208,13 +215,6 @@
    "t": "Primary aluminum continues to fall, aluminum scrap market demand is bleak [Aluminum Scrap Daily Review]",
    "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdFFVbmZtTjdNS1NJUy02LWpzTHYxcmdrNlI5X3dNVlc5dlEzR215aUlkOHZlMFlWTVM2UFVOczlfeHlHTUpfNmZjVFhkeXZpbHM3UXpuOXpsVi0weGZrS3NIc2l0eDJhUzJYREdXamx2OFJXRzd1LVRCck12RUNSakc2UC1HcnFuYXZ0bVRiYXVmajZSSUhITUV0dzQyWDZUdWZSbnFOSTJ2MUdUX2dKZ3B0R294cTRBdUxsSXRIY0Y4bVFxQ2txU3Q0WDd2cnNOblF5b1NrUnYtOXdMRGV6eHZKVmNoQktmQ01sa0Npd2IwY1c4ZGJTQ2djbm1ZRlI2X3dRTUJB?oc=5",
    "k": "1차 알루미늄 가격은 계속 하락하고 있으며, 알루미늄 고철 시장 수요는 부진한 상황입니다 [알루미늄 고철 일일 동향]",
-   "d": "2026-12-25"
-  },
-  {
-   "s": "Shanghai Metals Market",
-   "t": "2026 Sees Scrap Metal Industry Struggle with Reverse Invoicing, Compliance Costs Hinder Secondary Copper Rod Production",
-   "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxOckFjRmdFd25iQ1NLdEZ5RUlVYjM3SmthWlcyZUFZVTYxY0k3VzZCWGxLUVcxQ0ZoUjVYUFRnRmtRM0FyWEFRY29UTTBfYWt2Q1l0VlQyay1tOXQ4UzFCdEwwNFZoWDExaGZwRk8tOVQ1NmtOSjFpWWVNS3htay00ODFjWjA1aTBVOWNhMDBKYzYtLS0zQUNpSTFuTzVBa21hMHYyeWJsSW9kU2pQN2U0VEVWSm4tY0RtMEllWkZRMUs5R0Zrc204YkowYm9zdFdyeU92cmJ2Z2dIbV9hZm9YS3pDeURwUzZvXzdFN2Y2cmRTeW1NMFgyaUVpMkExU0NkR2NEeXhSMHZxSzQ0cHJDREplS3oza2tlS05OanFn?oc=5",
-   "k": "2026년, 고철 산업은 역청구 문제로 어려움을 겪고 있으며, 규정 준수 비용이 2차 동봉 생산을 저해하고 있습니다.",
    "d": "2026-12-25"
   }
  ]
