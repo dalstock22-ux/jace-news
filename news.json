@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-28T04:08+09:00",
+ "updated": "2026-12-28T08:14+09:00",
  "items": [
+  {
+   "s": "BBC",
+   "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+   "k": "트럼프, AI 칩 수출을 엄격히 제한하는 법안에 서명하지 않겠다고 밝혀"
+  },
   {
    "s": "Guardian",
    "t": "From AI crash to El Niño: five threats to the global economy in 2027",
@@ -15,15 +21,15 @@
   },
   {
    "s": "Straits Times",
-   "t": "From playground to portfolio: Inside South Korea’s Pokemon card frenzy",
-   "u": "https://www.straitstimes.com/business/from-playground-to-portfolio-inside-south-koreas-pokemon-card-frenzy",
-   "k": "놀이터에서 포트폴리오로: 한국의 포켓몬 카드 열풍 속으로"
+   "t": "S’pore investors, home owners can look to upcoming Fed minutes for clues on further rate hikes",
+   "u": "https://www.straitstimes.com/business/companies-markets/singapore-investors-home-owners-can-look-to-fed-minutes-for-clues-on-further-rate-hikes",
+   "k": "싱가포르 투자자 및 주택 소유자는 향후 금리 인상에 대한 단서를 얻기 위해 곧 발표될 연준 의사록을 주목할 수 있습니다."
   },
   {
    "s": "Yonhap",
-   "t": "World No. 2 Andreeva defeats 3rd-ranked Sabalenka to win S. Korea exhibition",
-   "u": "https://en.yna.co.kr/view/AEN20261227002200315",
-   "k": "세계 2위 안드레바, 3위 사발렌카를 꺾고 한국 전시 경기 우승"
+   "t": "(EDITORIAL from Korea JoongAng Daily on Dec. 28)",
+   "u": "https://en.yna.co.kr/view/AEN20261228000600315",
+   "k": "(12월 28일자 중앙일보 사설)"
   },
   {
    "s": "Korea Herald",
@@ -33,9 +39,9 @@
   },
   {
    "s": "SCMP",
-   "t": "Foreign marques are gaining ground in China’s EV war. Can the costly comeback last?",
-   "u": "https://www.scmp.com/business/china-evs/article/3378434/foreign-marques-are-gaining-ground-chinas-ev-war-can-costly-comeback-last",
-   "k": "외국 브랜드가 중국의 전기차 전쟁에서 우위를 점하고 있습니다. 비용이 많이 드는 반등이 지속될 수 있을까요?"
+   "t": "Mainland Chinese firms fundraising in US sinks to multi-year low amid bilateral uncertainty",
+   "u": "https://www.scmp.com/business/markets/article/3379344/mainland-chinese-firms-fundraising-us-sinks-multi-year-low-amid-bilateral-uncertainty",
+   "k": "미국에서 자금 조달을 하는 중국 본토 기업들이 양국 간 불확실성 속에서 수년 만에 최저 수준으로 하락"
   },
   {
    "s": "Economic Times",
@@ -50,46 +56,28 @@
    "k": "이란 전쟁으로 인한 에너지 인플레이션 속에서 유럽중앙은행(ECB)이 다시 금리를 인상하다"
   },
   {
-   "s": "Yonhap",
-   "t": "Number of major South Korea-U.S. combined exercises remains below 200 for 2nd year",
-   "u": "https://en.yna.co.kr/view/AEN20261227001000315",
-   "k": "한미 연합 주요 훈련 횟수, 2년 연속 200회 미만 유지"
-  },
-  {
-   "s": "SCMP",
-   "t": "Global competition for share of China’s GLP-1 market set to heat up in 2027, report says",
-   "u": "https://www.scmp.com/business/companies/article/3379301/global-competition-share-chinas-glp-1-market-set-heat-2027-report-says",
-   "k": "보고서에 따르면, 중국 GLP-1 시장 점유율을 위한 글로벌 경쟁이 2027년에 치열해질 것으로 예상됩니다."
-  },
-  {
-   "s": "Economic Times",
-   "t": "India's oil & gas sector: The big risks still exist",
-   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-oil-and-gas-sector-2027-outlook-from-crisis-management-to-strategic-resilience/articleshow/137076604.cms",
-   "k": "인도의 석유 및 가스 부문: 여전히 존재하는 큰 위험 요소"
-  },
-  {
-   "s": "DW",
-   "t": "Is China's AI boom starting to show signs of being a bubble?",
-   "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-bus-2091-rdf",
-   "k": "중국의 AI 붐이 거품이라는 징후가 나타나기 시작한 것일까요?"
+   "s": "Straits Times",
+   "t": "No extra payment apps, fee waivers: How you can pay easily in China with UOB",
+   "u": "https://www.straitstimes.com/business/banking/banking-app-fee-waivers-how-to-pay-easily-in-china-uob",
+   "k": "추가 결제 앱이나 수수료 면제 없이: UOB로 중국에서 간편하게 결제하는 방법"
   },
   {
    "s": "Yonhap",
-   "t": "(Yearender) S. Korean stocks see record rally, sharp reversal in 2026",
-   "u": "https://en.yna.co.kr/view/AEN20261222005500320",
-   "k": "(연말 결산) 2026년 한국 주식, 사상 최고치 랠리 후 급격한 하락세 전환"
+   "t": "(EDITORIAL from Korea Times on Dec. 28)",
+   "u": "https://en.yna.co.kr/view/AEN20261228000500315",
+   "k": "(12월 28일자 코리아타임스 사설)"
   },
   {
    "s": "Korea Herald",
-   "t": "Korean city official detained in Cambodia over suspected human trafficking",
-   "u": "https://www.koreaherald.com/article/10980977",
-   "k": "인신매매 혐의로 캄보디아에서 한국 공무원 체포"
+   "t": "World No. 2 Andreeva defeats 3rd-ranked Sabalenka to win S. Korea exhibition",
+   "u": "https://www.koreaherald.com/article/10980996",
+   "k": "세계 2위 안드레바, 3위 사발렌카를 꺾고 한국 전시 경기 우승"
   },
   {
    "s": "SCMP",
-   "t": "Wall St and European financial CEOs adopt Chinese names to build trust with Beijing",
-   "u": "https://www.scmp.com/business/banking-finance/article/3374004/wall-st-and-european-financial-ceos-adopt-chinese-names-build-trust-beijing",
-   "k": "월스트리트와 유럽 금융 CEO들이 베이징과의 신뢰 구축을 위해 중국식 이름을 채택하다"
+   "t": "Foreign marques are gaining ground in China’s EV war. Can the costly comeback last?",
+   "u": "https://www.scmp.com/business/china-evs/article/3378434/foreign-marques-are-gaining-ground-chinas-ev-war-can-costly-comeback-last",
+   "k": "외국 브랜드가 중국의 전기차 전쟁에서 우위를 점하고 있습니다. 비용이 많이 드는 반등이 지속될 수 있을까요?"
   },
   {
    "s": "Economic Times",
@@ -99,15 +87,39 @@
   },
   {
    "s": "DW",
-   "t": "EVs are booming in Europe, but German carmakers are falling behind",
-   "u": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-bus-2091-rdf",
-   "k": "유럽에서 전기차 인기가 급증하고 있지만, 독일 자동차 제조업체들은 뒤처지고 있습니다."
+   "t": "Is China's AI boom starting to show signs of being a bubble?",
+   "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-bus-2091-rdf",
+   "k": "중국의 AI 붐이 거품이라는 징후가 나타나기 시작한 것일까요?"
+  },
+  {
+   "s": "Straits Times",
+   "t": "From playground to portfolio: Inside South Korea’s Pokemon card frenzy",
+   "u": "https://www.straitstimes.com/business/from-playground-to-portfolio-inside-south-koreas-pokemon-card-frenzy",
+   "k": "놀이터에서 포트폴리오로: 한국의 포켓몬 카드 열풍 속으로"
   },
   {
    "s": "Yonhap",
-   "t": "(Yearender) S. Korea reaps benefits of AI boom in 2026 but worries grow over what comes next",
-   "u": "https://en.yna.co.kr/view/AEN20261222005300320",
-   "k": "(연말 결산) 2026년 한국, AI 붐의 혜택을 누리지만 향후 전망에 대한 우려가 커지고 있음"
+   "t": "Top headlines in major S. Korean newspapers",
+   "u": "https://en.yna.co.kr/view/AEN20261228000400315",
+   "k": "주요 한국 신문의 주요 헤드라인"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "Korean city official detained in Cambodia over suspected human trafficking",
+   "u": "https://www.koreaherald.com/article/10980977",
+   "k": "인신매매 혐의로 캄보디아에서 한국 공무원 체포"
+  },
+  {
+   "s": "SCMP",
+   "t": "Global competition for share of China’s GLP-1 market set to heat up in 2027, report says",
+   "u": "https://www.scmp.com/business/companies/article/3379301/global-competition-share-chinas-glp-1-market-set-heat-2027-report-says",
+   "k": "보고서에 따르면, 중국 GLP-1 시장 점유율을 위한 글로벌 경쟁이 2027년에 치열해질 것으로 예상됩니다."
+  },
+  {
+   "s": "DW",
+   "t": "EVs are booming in Europe, but German carmakers are falling behind",
+   "u": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-bus-2091-rdf",
+   "k": "유럽에서 전기차 인기가 급증하고 있지만, 독일 자동차 제조업체들은 뒤처지고 있습니다."
   },
   {
    "s": "Korea Herald",
@@ -123,30 +135,39 @@
   },
   {
    "s": "Yonhap",
-   "t": "(Yearender) Global influence of Korean pop culture expands into heritage, tourism in 2026",
-   "u": "https://en.yna.co.kr/view/AEN20261222008100315",
-   "k": "(연말 결산) 2026년 한국 대중문화의 글로벌 영향력이 문화유산, 관광 분야로 확대"
+   "t": "Number of major South Korea-U.S. combined exercises remains below 200 for 2nd year",
+   "u": "https://en.yna.co.kr/view/AEN20261227001000315",
+   "k": "한미 연합 주요 훈련 횟수, 2년 연속 200회 미만 유지"
   },
   {
    "s": "Korea Herald",
    "t": "Korean films turn to streaming as box office revenue slides",
    "u": "https://www.koreaherald.com/article/10980953",
    "k": "박스오피스 수익 감소로 한국 영화, 스트리밍으로 전환"
-  },
-  {
-   "s": "DW",
-   "t": "Soaring prices: Can central banks bring inflation under control?",
-   "u": "https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-bus-2091-rdf",
-   "k": "급등하는 물가: 중앙은행이 인플레이션을 통제할 수 있을까요?"
-  },
-  {
-   "s": "Yonhap",
-   "t": "6 N. Korean doctors complete training at Russian hospital",
-   "u": "https://en.yna.co.kr/view/AEN20261226002000320",
-   "k": "북한 의사 6명, 러시아 병원에서 연수 수료"
   }
  ],
  "metals": [
+  {
+   "s": "Traders Union",
+   "t": "Los Andes Copper Ltd. Stock Price Prediction: Today, Tomorrow, Next Week (LA/CAD)",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5TDdCYXhJR25VRWlUcW5xZk1yRVdDQ3pRb0V1VTdhMkxBOHhYc3htbGNWb3huSnZqWUtCS01zV1NtMHBEZFdBOHpKYk11elE2MXhHTVNmNmRHTE9EbkRHV1hXck5XRGFvS1YwNkx0RklRVEIwZVlHUQ?oc=5",
+   "k": "Los Andes Copper Ltd. 주가 예측: 오늘, 내일, 다음 주(LA/CAD)",
+   "d": "2026-12-28"
+  },
+  {
+   "s": "Yahoo Finance",
+   "t": "Copper Recycling Stocks Tied To The Coming Supply Squeeze",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN3hqUE1kWVV6SVdfSTBZb3hhUWhwcnNNSzZtYVRSSmhLdmVRVTYtb25zYS00dFNYRDRhNEdlanVMQjZvYndwWExXbVo4eTBzMGVQN0NsTnYxaXpZUk9XZTg3LTY2QTgyQ3Bpb3hmbEVJajNSS3k3aFhlWElMSlJrRDdUeEY4SWR6Tk4yRWktdTVGTHlqaTZLRWZwdV8yaWx5YTU0UHpuRkM?oc=5",
+   "k": "다가오는 공급 부족과 연관된 구리 재활용 주식",
+   "d": "2026-12-28"
+  },
+  {
+   "s": "Mining.com",
+   "t": "Some Japanese buyers negotiate sharply lower aluminum premium, sources say",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMW80dXhicjlDam5SQ011bFdhZ2hkUW9fdnhENXctWmNEV3JpWjZxMEZFbG5VaWFUTHZ5Nk1QSEVhSW5VajAtdjNRUi1VUlZfX2dEdjF6WEhKTEdNZXF4S0ZtanJqTWM4eV96RFRUc1ZwWmxKX0hmMUtodExtWUowMThEYzU3dU5lNUZ1Tm9jbDJvbVNFaUt1VlotYmFaMl9oNGxV?oc=5",
+   "k": "일부 일본 구매자들이 알루미늄 프리미엄을 대폭 낮추기 위해 협상 중이라고 소식통들이 전했습니다.",
+   "d": "2026-12-28"
+  },
   {
    "s": "Mugglehead Investment Magazine",
    "t": "Metal stocks guide to eight producers from Nucor to Nexa",
@@ -169,46 +190,11 @@
    "d": "2026-12-28"
   },
   {
-   "s": "Benzinga",
-   "t": "Copper Prices Face a 2027 Tariff Test as Million-Ton US Stockpile Starves China",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVHVmZGhtR0l1LTdvZ0RWcGRvS3pQNWVlLTFhWVVtdGt5eHdhZ1VHamR1UHYxOWM5bXoxVnR3NGE5V3hLUXh0Vl9DMjVaSVByMmhoM2JTQVpDNDFKSll3M2xkaHBhcVZ4UnB6dFZGTWNmQnlWRUhLTWJERmFqWm1JZE4xTEktdXRlR1QwU2RHa2hDZ2VENXBoRmZRS0ttRmU0V3VENUFjbFNfendjd3BQWi0yZ2UwVlFTRGx5TUZ0NDdGSmxBdVdxQXJiSnNRakd5YmFyRWt3?oc=5",
-   "k": "미국의 100만 톤 규모 비축으로 중국이 구리 부족에 시달리는 가운데, 2027년 구리 가격이 관세 시험대에 오를 전망",
-   "d": "2026-12-28"
-  },
-  {
-   "s": "Livemint",
-   "t": "Gold vs copper in 2027: How should investors navigate commodities as US interest rates threaten precious metal prices?",
-   "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOFdoM194dXhkOU5pNjlQcFhkanVrdW1DaGx4Z2xYT3F3ZGJhLTl0eEJ5UzZURV8tVjZuT2M5NVM3TkJIV0lDTThIbk1xbG03LUVVYk9KdFhBVVQteFNJWVhOaUlwcktPVURveDZUX2lRWWx1NFl5MTBfVUlVNldGV285dC1iNkgxbzB5Nmp1aXN4TTFtdm82SkplRUcwWGVUXzJNMzRjTHhkcGJNUGpmYVZLZE1tdW4tWV9YcHlZVU9sX0dNczdEZEZqWGpxZVIwY1JHWEZ1TVNObzVQVl9MV1FFU2VFUXgtMEdsR0FnWjI1RTM1RmpJZzdOalkza0s3dTVYSGJqSUJLOFpYQWdINVFR0gGXAkFVX3lxTE1EcWVuNzhqNWROb2tPMVl6Y0JtaVZjNzZvVWp6TURmOXBYY3BJazhYNFlUbW1LWmNveVgzVk1RVktYZzBFM1VsWkFqOGo3OWVneks5cFRIQzVxdGZVR3RFbXdLdk03ZTZTWF9xdnRpRng0SVU0cGdTTm1EOWtQdFFfQ0Nvd050dWxwVFJOSVFTc1hjUU0yTGxDMFlKYUo4anpTaVc5eXRHLVdsMGJaNDZvTTJuWFBPaERtNW9lRWE0Y1NVeW9jbTN2dlZHdHJ5S0ZCR29sWHNUUy1ZLWE5UkxIZ3NFWmZRV3V4MWNDM09icksxNmlIOHRYN1p1MS1rMlhzeGUzbnFRWGtOMl93UFV5UEdUejI0QQ?oc=5",
-   "k": "2027년 금 vs. 구리: 미국 금리가 귀금속 가격에 위협이 되는 상황에서 투자자들은 원자재 시장을 어떻게 헤쳐나가야 할까요?",
-   "d": "2026-12-28"
-  },
-  {
-   "s": "TradingView",
-   "t": "Ningbo Jintian Copper (Group) Co. Ltd. Class A Market Cap – SSE:601609",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wMnVlSzZhMWJ2YXlxZ21rT2JPMTREQXdVczVJNUh2WTZnUGhIMjdiM1JpWlJoMTB6ZWZIdDVTRzFmaXJ3VGl1Y2lUQ3Y5MG5Jd21DSl94SFJuQUdjbHBfRU1WUGhMUXVWN2VRNTFNR3JTcDdYOWNJVA?oc=5",
-   "k": "Ningbo Jintian Copper (Group) Co. Ltd. A급 시가총액 – SSE:601609",
-   "d": "2026-12-27"
-  },
-  {
-   "s": "Shanghai Metals Market",
-   "t": "Market sources say an aluminum plant in Yunnan experienced a pot leakage incident in its electrolysis series.",
-   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUi1XdlZnbUVCN241b3ZwSklKaDZjOUtwelVPZE9aX2ZCSzVpdGpvX0tKeGtUWm9QaDFlYTJkRjhFMGxUV0UzbDlVYzdWOWg1NkQyX0VDVk5hdzJyd0tLV3hZZ0tBTHhEb3EydXhBU1didzRiUFQtbEVhWDhlbXA1UXVLN0JfWERXRElKdGRWUUpSSFNVbktOaFpFbzhac0JpUXRLN0hkX3lmOF9RTVl0RkZxUFlWRnhfTlllSmtCRzA2SzVKb3NGOHR4bS1PalRSd1dKYlUyMXRQQ2dqNmVIMXdvMFBEMzhJZFE3VGJNbzZlT0NqNUprRm84djNENEVTR1NxQ0stMjFHaE1PTGU0OA?oc=5",
-   "k": "시장 소식통에 따르면, 윈난성의 한 알루미늄 공장에서 전해 시리즈의 용광로 누출 사고가 발생했다고 합니다.",
-   "d": "2026-12-27"
-  },
-  {
    "s": "WWMT",
-   "t": "Tons of Christmas packaging saved from trash in Kalamazoo recycling event",
+   "t": "Tons of electronics and Styrofoam saved from landfill in Kalamazoo recycling event",
    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb0Yxa3R0TmV1SmNZUzR2YlN1dkpqbUh3RDlMaG1JUGlsZ3lBajA1eWVESktzNWNabmFCSG9OeXFEYnhBNTVUMlAzT3hmM3dKeEZremVod1RjeHFpUHYyZkVmeDk0eFBJaHRBVDhFZzFPZGpFbWtCaDNxdGtIenZQTkpKOVdmQ2NjQ010eWxJX3dJSlk5aTlTaFFrdnVKdDBlNWlV?oc=5",
    "k": "칼라마주 재활용 행사에서 쓰레기 매립을 피한 수많은 크리스마스 포장재",
    "d": "2026-12-27"
-  },
-  {
-   "s": "Herald.Wales",
-   "t": "Pembrokeshire crematorium metal recycling to raise funds for bereavement charities",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQXVBQXVzTVNORzF4YThKSGdxekVyeklXV2FPNjF5WVNLTjdXbkNPaGRuSlVkMUlKVXpiU1RlOU96bHYwRFB4MWM0Mk9vc2JzRjFLYzlrS2puS2p1OE1xTkk3bG1Mekl4SDJhVlRVcGhRa0JmWHQ2WHBaallnWGlzZmtic1ZzU29fOGxCLThPZW1naFg3bVJ3azRscW43cDBVaE90T3FtMmlOT0VYYTRmTnVqS1QtRXk1aXVqUXFvTzhBcFoxTlNKOA?oc=5",
-   "k": "펨브로크셔 화장터, 자선 단체 기금 마련을 위한 금속 재활용",
-   "d": "2026-12-26"
   },
   {
    "s": "AL Circle",
@@ -216,6 +202,20 @@
    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeEhCRUFSdzJPOVliUGhXemJVcjVWcDJ3OUpOZHhneHMtbDI0VHZqSHZJR0xCb2NocG1uZ09ES0ZXOHMtS3VoLS1FNkx1MVU3czcwVXF2SDN6THVKUTZNYktzaU5XNzZoX19VYmxpU2RpYks0TzBUMEhCbUs2cmRDc0dwRWd6dFBWSTZZRms5SHBJdkV2eE1QeS1Kc2xjWUF2RkdWaTU5NG9aUDk4aFEwMXFwYXphMTlIeXJpaGdVT0hJNk9iYUpTalN5NnZuX28?oc=5",
    "k": "2026년 11월 중국의 알루미늄 고철 수입 급증, 태국과 영국이 주요 수입원",
    "d": "2026-12-26"
+  },
+  {
+   "s": "TAPinto",
+   "t": "New Year's Week Reminders: Garbage Pickup, Christmas Tree Recycling, Municipal Closures and More From Livingston Township",
+   "u": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNQ1NRamxkNnlSeVZzVzJRTVZRci1HbFRYa2lNWmlZLUNacnhfRktwdEZBbEhiR0FNUWJmMjRCSkwxd25iSWkzNmdRZmdwRDJhczRDcnVuRzR1ZnhvUmtIQ1VqLVRENW1hRmtERUN0YTNGYkRJcGJRRl9PUW00OVJDM3pKQTVHQ1FCSWJqUmQ3c2xfOWJQbnNhdzRWVmpoZzlDdkx6MllBaGh0UlhKWmF2d1FYZ1dPM3U4ekxpVkwyR2JVVk90eHdOZkVMVnVtVFZxQXpSOEpxX3J6UUhjTFpaZ1NobGZGX3pucGhYTDA0M3lpOVBwbDVKb0VfSDVZUWZRcXdyTDJOdk5XdmF0aks4STRFekNMcVdJVVJLdUZRS3FrUFhkMmJ3?oc=5",
+   "k": "새해 첫 주 알림: 쓰레기 수거, 크리스마스 트리 재활용, 시청 휴무 등 리빙스턴 타운십에서 전하는 소식",
+   "d": "2026-12-26"
+  },
+  {
+   "s": "NewsBreak: Local News & Alerts",
+   "t": "Loading a high-performance hydraulic scrap metal baler using a grapple: Hydraulic compression and baling process for scrap metal recycling.",
+   "u": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPQkhYeHJLUngxaFRjb2lOZjJWQUNlV0psbjM3RUp6c2pxelowR3NiZTZZaFFEcFB0NW1kQkJ3bHd4NjF3dE9Tc3JpQnh1TkQ1T09GOTRyMGFxdWhDRmVHQUFhWkdWQmF1YTV0c2drNGJJdFJXM0pWeVY2M2NjcGZkV3piQVF2aHVfZE1HeWFHYW1hbWdFeE9UQjZiQzFnSHNYWlpQZVRfaUFiZEVYS0RIdGVvdU95OGVPR2tfRHRuUDlUZFJlZGFIamNBNy1tRFI5Q0hVVGQwQ1FfRkR1dnpkXzJ1WDRSNDNIdng4Q0NnWW1Pakl5VjRwWVlXcTRIa2RSUEZpQk1MNVhXVGcwdTlPUTNXdXFUZzZiamZvczF6VzVfRlloZktLcld3?oc=5",
+   "k": "그래플을 사용하여 고성능 유압식 고철 프레스 베일러를 적재하는 모습: 고철 재활용을 위한 유압식 압축 및 베일링 공정.",
+   "d": "2026-12-25"
   }
  ]
 }
