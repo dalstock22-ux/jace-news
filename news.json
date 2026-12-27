@@ -1,12 +1,6 @@
 {
- "updated": "2026-12-27T22:57+09:00",
+ "updated": "2026-12-28T04:08+09:00",
  "items": [
-  {
-   "s": "BBC",
-   "t": "China warns of global economic chaos over US chip law",
-   "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-   "k": "중국, 미국 반도체법으로 인한 글로벌 경제 혼란 경고"
-  },
   {
    "s": "Guardian",
    "t": "From AI crash to El Niño: five threats to the global economy in 2027",
@@ -45,9 +39,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "India's oil & gas sector: The big risks still exist",
-   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-oil-and-gas-sector-2027-outlook-from-crisis-management-to-strategic-resilience/articleshow/137076604.cms",
-   "k": "인도의 석유 및 가스 부문: 여전히 존재하는 큰 위험 요소"
+   "t": "How 10 wedding gold coins grew to $36,577",
+   "u": "https://economictimes.indiatimes.com/world/money/her-parents-gave-her-10-gold-coins-for-her-1999-wedding-theyre-now-worth-about-36500-14-times-what-they-paid/articleshow/137081879.cms",
+   "k": "결혼 선물로 받은 금화 10개가 36,577달러로 불어난 이야기"
   },
   {
    "s": "DW",
@@ -69,9 +63,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Mahindra's 2027 wish: Explore China, Swiss in India",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/anand-mahindras-2027-wish-for-indians-discover-china-switzerland-brazil-and-iceland-without-leaving-india/articleshow/137075818.cms",
-   "k": "마힌드라의 2027년 소망: 중국 시장 진출, 스위스 브랜드 인도 진출"
+   "t": "India's oil & gas sector: The big risks still exist",
+   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-oil-and-gas-sector-2027-outlook-from-crisis-management-to-strategic-resilience/articleshow/137076604.cms",
+   "k": "인도의 석유 및 가스 부문: 여전히 존재하는 큰 위험 요소"
   },
   {
    "s": "DW",
@@ -99,9 +93,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Dominic seizes 70,000 gallons of oil headed to Cuba",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/dominican-republic-seizes-70000-gallons-of-diesel-from-ship-headed-to-cuba/articleshow/137074142.cms",
-   "k": "도미니카 공화국, 쿠바로 향하던 석유 70,000갤런 압수"
+   "t": "India may put a price on hair amid export fight",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/govt-weighs-raw-hair-export-curbs-amid-shortages/articleshow/137068981.cms",
+   "k": "정부, 부족 사태 속 원모발 수출 제한 검토"
   },
   {
    "s": "DW",
@@ -144,42 +138,62 @@
    "t": "Soaring prices: Can central banks bring inflation under control?",
    "u": "https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-bus-2091-rdf",
    "k": "급등하는 물가: 중앙은행이 인플레이션을 통제할 수 있을까요?"
+  },
+  {
+   "s": "Yonhap",
+   "t": "6 N. Korean doctors complete training at Russian hospital",
+   "u": "https://en.yna.co.kr/view/AEN20261226002000320",
+   "k": "북한 의사 6명, 러시아 병원에서 연수 수료"
   }
  ],
  "metals": [
   {
-   "s": "Admirals",
-   "t": "LME Cuts Aluminium Backwardation Cap on 24 December 2026",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3M2YUJwdkFJUnBlTzkzSHBPZ0JCMkFNeEFWdUZzSGd4Y1lBeGF3UlJ6VjVNN0lRZF9EYnc2OS1scVcwVzNrdXBaQzc4NUlrd29OZ2xiRXZ2alNtOEpGblFjbFRBWXBfMmFPQWF0M0JoRjFnLXNlcFhtUG1kaHNxZmxmb0dpUjdWdkxpcFJDU2wzZkRsMFBmT1hwRQ?oc=5",
-   "k": "LME, 2026년 12월 24일 알루미늄 콘탱고 한도 하향 조정",
-   "d": "2026-12-27"
+   "s": "Mugglehead Investment Magazine",
+   "t": "Metal stocks guide to eight producers from Nucor to Nexa",
+   "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01bHZLc05LdTdNMFktazVmWFZHOFZqRHF6d0ZRWWJBeTV3eC13NWRmVTd3RzBVSUVJRHp3bEZNZU5kLUViSGxaeVk4ZE4?oc=5",
+   "k": "누코어(Nucor)부터 넥사(Nexa)까지 8개 생산 기업의 금속 주식 가이드",
+   "d": "2026-12-28"
   },
   {
    "s": "Livemint",
-   "t": "Vedanta Aluminium share buyback record date this week: Check price, premium, size, route, and other details",
-   "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQVTNMclRRdlNHYXZia2dGVXp0S05LcjNIeVpKQzdEMkUtcjAwN2RHSTdfMnhEeXhGa0FCM0NhQ2R3aVR6WFBUYnVMS2E1MHN0M1hfWWxsNlRMR0s2WXAxNUxjU1FPNnBVbTVjNlBOT2IzUGcxVGdLRms2blltbmNFVzQ1YWg0MXBEbENZMXlSY1djc0hBM0xrelJoVU9JMF84eGpfczdIOV84QUp3STdVR2hKTUk0SC1HZW9td24xTmVqMVhKWmlUVzRscjlPQUcwZ1Uzcmczc0d4WnRJYTVsX2lNcEVLNzZmWXhEN0xnLUN4a3JMWjVuREZoV2ZSRldXclHSAYcCQVVfeXFMUGlaTXMwX2VIbEt3MGdUZ2VhM1BiUFZqT1Z6dnVHbzgweHhHbWxYT1c1R2I2cGtVMlAtQXJNYlU0ZlltbTJCc29lcWpVek80VE1aNzVqeUtXUkg4LXlFOHNaaVVwTFhseEdQTFRuTmNDODdHRXY4T2dyMUhPX0pELTBqa0tNME5EQTh2SHg1eUhXMzgxV1FnaWZXblBjak8xSnNPVzhzNzZGVlpHT1FqY2p6UXdMWVE3QzB3MHpfd3VQd2Jld2VqeHdySWE3OHZCWkNybWllb1hEakQzYTlqYy1SSzlZcURjOVU3c1JQTkRvTzJwVTEtQ00wX0FodzBzbndrZG4td1k?oc=5",
-   "k": "베단타 알루미늄 주식 매수 청구 기준일이 이번 주: 가격, 프리미엄, 규모, 경로 및 기타 세부 정보 확인",
-   "d": "2026-12-27"
+   "t": "Gold falls 16%, silver drops 41% in 2026: What drove the sharp correction in metal prices and what investors should know",
+   "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOVl9ucUl1YW9BY1BPTllrR2RwN3JqNVRuQkFja1ZDcDYxT3ItUUFEV1IzbTZLam9wQ09tckpmWURzd194LW4zYndOSnlaM2p1b0RIcWNzVjdHRUk2QkVRb29sWjJoakZlYlU1WnZjaXRmaXFheVpQdkV2MmN2UlJlRU1JYkN5c1lfbzh0eHh2LTBHdXFQakFwRHNVUEFYVnhxaVlIdXZFamdncll4dGl1OG92dW96NVRQN2FtNThETXVCeTRZWXhFa0RCQ3piWW9kSWlXSEZERU5XWVN6aE5YYjJubTBheENmVVNpbnRYNE05dGVjaXhuYWY3QjkwTGE4Ui1LdVp6X3JTUmdPbkFxaTFR0gGXAkFVX3lxTE9YcGxhZTBtWUhlUV83U1FQbHpwRGh0Nmg0QWhBTldUQy0yb2NtZTNJSUEzWjNucnBxRl9sR1pfdnRSMHViYmVhTHpjVUZxcjdhNmdJWE9fcFZpV1d6YUdkWDRKY0JneGlncVFjMVgyblA4UFBjUmlObVBJamdxNC1zeG9xUldOdDFWUUN2UXk3Z21ubDVNY0hBZG1lVU9qX2F1dEdHZURNbjR0ZGtmUFdUcGxPbVJYaEhOU3EyamhCWVZ2a3NGNHl6eGV5dHNvazNUNDNUZ0h6Qmg2ZTJYMzNsN0hhVUg0QWFqWFV6bmFsMHJoZ3ZzYWJORnZfZWRTWGQxMVJwOUMyNVp1SEZ4QS1oc0hiMHRDQQ?oc=5",
+   "k": "2026년 금값 16% 하락, 은값 41% 하락: 금속 가격의 급격한 조정을 초래한 요인과 투자자가 알아두어야 할 사항",
+   "d": "2026-12-28"
   },
   {
-   "s": "Shanghai Metals Market",
-   "t": "Aluminum Billet Inventories Break Below 90,000-mt Mark; Processing Fees Stay Strong at Year-to-Date Highs [SMM Analysis]",
-   "u": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQcXZfbkxJa0oxWURDbmtnSTdVWnNaTU8xWDNvRWFRYnhZSWdBaEV1R0ZiX3d4ZTVvdlNNMFYyT0RjQ05YTlh3SUtwS25GMElkbURvZ2lHWWl2UkM3cG41aV8zcVlSTnNSU092LTQzdHYzYU9KMWdxUzlsU245Q3V4WEh5NDFjZ21BRkhVVXFaclZrT1pib29NUHhTanZDMWhrdGFIM0lwQkxWUTg1ZXJDcC1MSEQ5QW9LV3RoMXZPYksycVpWaEs0dDRISGhFNmJMT3pRQ0l1RXBpVWNXYmJxLU1aYlJaaUVrMzFPZmRwbHNVajF1R1Y3YTdBaWl4eVhLR0dJMkhESllYa1VjaVVxTk5DbU9VSEVoemFF?oc=5",
-   "k": "알루미늄 빌렛 재고, 9만 톤 선 아래로 하락. 가공 수수료는 연초 대비 최고 수준 유지 [SMM 분석]",
-   "d": "2026-12-27"
+   "s": "Robinhood",
+   "t": "Copper Price December 28 2026",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXRTbVNJTWhFUU1hVDl4Vm4zSVBiNjZHZVZ3VkNUeDZJaFB6VWhqbXFUUGY5d0h4Rjc1dEFxcUU5ZFhYRk1SZk1UdWJoLXNOZkFlZXQzMWNlNFBBQ3owVW55cFZJbFlZYVQ1WDZ3WFN4ak9QOFlhbEY1akY1VjJwWWU4RFRDWVJzWmNoYWRwVW1IX284Y0t3eXhXb1VJelU1Tk1BVUdn?oc=5",
+   "k": "2026년 12월 28일 구리 가격",
+   "d": "2026-12-28"
   },
   {
-   "s": "Shanghai Metals Market",
-   "t": "Aluminum billet inventory falls below 90,000 mt mark; processing fees remain strong at yearly highs [SMM Analysis]",
-   "u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPdzlFOFhFVl9JVG43ZkN6Z0c4NG82bnlFVndVa2VmcUVkVm96d1AyemkxMjJLNlB4RmtuZGxLbmtHM0kwWkdwaU9HUjZTcFZ0UVlzMFVVRl9wN2Fic0FmTEt1c1V6TVBycjRIQUFoemRyYkF6WXA3dGxRSlJlMlBqQ28wbjRpSk5GZHN1dmR3bDlCZlRGOGMxQlNXdHkyc2FuZVFNXzhVaThMeFFkRjZLV185QTZYNm5mVTN3SWpjeDdPMWE5bjFYTlB6SlpnUGxDNW5YRUlPVzVyNjEzclhlenVnaThmdHZIRUFmTnJoOW1TUWwzQlZCbWdidEdRanlXd1NOczlRMEoySXItYmYydVpUQQ?oc=5",
-   "k": "알루미늄 빌렛 재고, 9만 톤 이하로 하락. 가공비는 연중 최고 수준으로 여전히 강세 [SMM 분석]",
-   "d": "2026-12-27"
+   "s": "Benzinga",
+   "t": "Copper Prices Face a 2027 Tariff Test as Million-Ton US Stockpile Starves China",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVHVmZGhtR0l1LTdvZ0RWcGRvS3pQNWVlLTFhWVVtdGt5eHdhZ1VHamR1UHYxOWM5bXoxVnR3NGE5V3hLUXh0Vl9DMjVaSVByMmhoM2JTQVpDNDFKSll3M2xkaHBhcVZ4UnB6dFZGTWNmQnlWRUhLTWJERmFqWm1JZE4xTEktdXRlR1QwU2RHa2hDZ2VENXBoRmZRS0ttRmU0V3VENUFjbFNfendjd3BQWi0yZ2UwVlFTRGx5TUZ0NDdGSmxBdVdxQXJiSnNRakd5YmFyRWt3?oc=5",
+   "k": "미국의 100만 톤 규모 비축으로 중국이 구리 부족에 시달리는 가운데, 2027년 구리 가격이 관세 시험대에 오를 전망",
+   "d": "2026-12-28"
+  },
+  {
+   "s": "Livemint",
+   "t": "Gold vs copper in 2027: How should investors navigate commodities as US interest rates threaten precious metal prices?",
+   "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOFdoM194dXhkOU5pNjlQcFhkanVrdW1DaGx4Z2xYT3F3ZGJhLTl0eEJ5UzZURV8tVjZuT2M5NVM3TkJIV0lDTThIbk1xbG03LUVVYk9KdFhBVVQteFNJWVhOaUlwcktPVURveDZUX2lRWWx1NFl5MTBfVUlVNldGV285dC1iNkgxbzB5Nmp1aXN4TTFtdm82SkplRUcwWGVUXzJNMzRjTHhkcGJNUGpmYVZLZE1tdW4tWV9YcHlZVU9sX0dNczdEZEZqWGpxZVIwY1JHWEZ1TVNObzVQVl9MV1FFU2VFUXgtMEdsR0FnWjI1RTM1RmpJZzdOalkza0s3dTVYSGJqSUJLOFpYQWdINVFR0gGXAkFVX3lxTE1EcWVuNzhqNWROb2tPMVl6Y0JtaVZjNzZvVWp6TURmOXBYY3BJazhYNFlUbW1LWmNveVgzVk1RVktYZzBFM1VsWkFqOGo3OWVneks5cFRIQzVxdGZVR3RFbXdLdk03ZTZTWF9xdnRpRng0SVU0cGdTTm1EOWtQdFFfQ0Nvd050dWxwVFJOSVFTc1hjUU0yTGxDMFlKYUo4anpTaVc5eXRHLVdsMGJaNDZvTTJuWFBPaERtNW9lRWE0Y1NVeW9jbTN2dlZHdHJ5S0ZCR29sWHNUUy1ZLWE5UkxIZ3NFWmZRV3V4MWNDM09icksxNmlIOHRYN1p1MS1rMlhzeGUzbnFRWGtOMl93UFV5UEdUejI0QQ?oc=5",
+   "k": "2027년 금 vs. 구리: 미국 금리가 귀금속 가격에 위협이 되는 상황에서 투자자들은 원자재 시장을 어떻게 헤쳐나가야 할까요?",
+   "d": "2026-12-28"
   },
   {
    "s": "TradingView",
-   "t": "Golkonda Aluminium Extrusions Limited Market Cap – BSE:GOLKONDA",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xVVAtdUdxV25vZWVvZER2NTZOcE1qWGNxaDJ6cHZsOG1lejFvRjhxS0RvVEpGbkxiUEdxS1J3LWhJT215U3FRV0VQODY0OXY4UlBTUHVvSV9uODBlMGlFT1ZsNzB6SjcwV1BXQzRrSWVSQVg1NlZPUTZCUQ?oc=5",
-   "k": "Golkonda Aluminium Extrusions Limited 시가총액 – BSE:GOLKONDA",
+   "t": "Ningbo Jintian Copper (Group) Co. Ltd. Class A Market Cap – SSE:601609",
+   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wMnVlSzZhMWJ2YXlxZ21rT2JPMTREQXdVczVJNUh2WTZnUGhIMjdiM1JpWlJoMTB6ZWZIdDVTRzFmaXJ3VGl1Y2lUQ3Y5MG5Jd21DSl94SFJuQUdjbHBfRU1WUGhMUXVWN2VRNTFNR3JTcDdYOWNJVA?oc=5",
+   "k": "Ningbo Jintian Copper (Group) Co. Ltd. A급 시가총액 – SSE:601609",
+   "d": "2026-12-27"
+  },
+  {
+   "s": "Shanghai Metals Market",
+   "t": "Market sources say an aluminum plant in Yunnan experienced a pot leakage incident in its electrolysis series.",
+   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUi1XdlZnbUVCN241b3ZwSklKaDZjOUtwelVPZE9aX2ZCSzVpdGpvX0tKeGtUWm9QaDFlYTJkRjhFMGxUV0UzbDlVYzdWOWg1NkQyX0VDVk5hdzJyd0tLV3hZZ0tBTHhEb3EydXhBU1didzRiUFQtbEVhWDhlbXA1UXVLN0JfWERXRElKdGRWUUpSSFNVbktOaFpFbzhac0JpUXRLN0hkX3lmOF9RTVl0RkZxUFlWRnhfTlllSmtCRzA2SzVKb3NGOHR4bS1PalRSd1dKYlUyMXRQQ2dqNmVIMXdvMFBEMzhJZFE3VGJNbzZlT0NqNUprRm84djNENEVTR1NxQ0stMjFHaE1PTGU0OA?oc=5",
+   "k": "시장 소식통에 따르면, 윈난성의 한 알루미늄 공장에서 전해 시리즈의 용광로 누출 사고가 발생했다고 합니다.",
    "d": "2026-12-27"
   },
   {
@@ -187,13 +201,6 @@
    "t": "Tons of Christmas packaging saved from trash in Kalamazoo recycling event",
    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb0Yxa3R0TmV1SmNZUzR2YlN1dkpqbUh3RDlMaG1JUGlsZ3lBajA1eWVESktzNWNabmFCSG9OeXFEYnhBNTVUMlAzT3hmM3dKeEZremVod1RjeHFpUHYyZkVmeDk0eFBJaHRBVDhFZzFPZGpFbWtCaDNxdGtIenZQTkpKOVdmQ2NjQ010eWxJX3dJSlk5aTlTaFFrdnVKdDBlNWlV?oc=5",
    "k": "칼라마주 재활용 행사에서 쓰레기 매립을 피한 수많은 크리스마스 포장재",
-   "d": "2026-12-27"
-  },
-  {
-   "s": "IndexBox",
-   "t": "Copper Polishing Slurries Market Growth to 2035 as Advanced Nodes Add Copper CMP Steps Per Wafer",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVEJzU2dGc2tRb2hZUE10Z1dmRmlPdW1kck5fbzh2Q0plX0RqY0NqZWhPUkttUUh6c3k2Rmk0c1NtckRrOEF3OU03VG1tQTItT3ZranlhSVh1QXhsWlNodHZEeE9aMDZmRTU2YzdBMzdpLVRFS1FpN1Q0SHZRckl0TElpZ2ktUlBVQ3FfZ0wzX2wwbEhzR2dFWFNCV2RvT1A0VW5pWFdXcHNiX2pzdUU4VjYzbllmZEtOekZQejFJbVZyM3ct?oc=5",
-   "k": "웨이퍼당 구리 CMP 단계가 증가함에 따라 2035년까지 성장할 구리 연마 슬러리 시장",
    "d": "2026-12-27"
   },
   {
@@ -208,13 +215,6 @@
    "t": "China's aluminium scrap imports surge in November 2026, Thailand and UK lead sources",
    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeEhCRUFSdzJPOVliUGhXemJVcjVWcDJ3OUpOZHhneHMtbDI0VHZqSHZJR0xCb2NocG1uZ09ES0ZXOHMtS3VoLS1FNkx1MVU3czcwVXF2SDN6THVKUTZNYktzaU5XNzZoX19VYmxpU2RpYks0TzBUMEhCbUs2cmRDc0dwRWd6dFBWSTZZRms5SHBJdkV2eE1QeS1Kc2xjWUF2RkdWaTU5NG9aUDk4aFEwMXFwYXphMTlIeXJpaGdVT0hJNk9iYUpTalN5NnZuX28?oc=5",
    "k": "2026년 11월 중국의 알루미늄 고철 수입 급증, 태국과 영국이 주요 수입원",
-   "d": "2026-12-26"
-  },
-  {
-   "s": "TAPinto",
-   "t": "New Year's Week Reminders: Garbage Pickup, Christmas Tree Recycling, Municipal Closures and More From Livingston Township",
-   "u": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNQ1NRamxkNnlSeVZzVzJRTVZRci1HbFRYa2lNWmlZLUNacnhfRktwdEZBbEhiR0FNUWJmMjRCSkwxd25iSWkzNmdRZmdwRDJhczRDcnVuRzR1ZnhvUmtIQ1VqLVRENW1hRmtERUN0YTNGYkRJcGJRRl9PUW00OVJDM3pKQTVHQ1FCSWJqUmQ3c2xfOWJQbnNhdzRWVmpoZzlDdkx6MllBaGh0UlhKWmF2d1FYZ1dPM3U4ekxpVkwyR2JVVk90eHdOZkVMVnVtVFZxQXpSOEpxX3J6UUhjTFpaZ1NobGZGX3pucGhYTDA0M3lpOVBwbDVKb0VfSDVZUWZRcXdyTDJOdk5XdmF0aks4STRFekNMcVdJVVJLdUZRS3FrUFhkMmJ3?oc=5",
-   "k": "새해 첫 주 알림: 쓰레기 수거, 크리스마스 트리 재활용, 시청 휴무 등 리빙스턴 타운십에서 전하는 소식",
    "d": "2026-12-26"
   }
  ]
