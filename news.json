@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:14+09:00",
+ "updated": "2026-12-28T12:17+09:00",
  "items": [
   {
    "s": "BBC",
@@ -27,15 +27,15 @@
   },
   {
    "s": "Yonhap",
-   "t": "(EDITORIAL from Korea JoongAng Daily on Dec. 28)",
-   "u": "https://en.yna.co.kr/view/AEN20261228000600315",
-   "k": "(12월 28일자 중앙일보 사설)"
+   "t": "S. Korea's space, aerospace industry sales in 2025 up nearly 20 pct on-year: data",
+   "u": "https://en.yna.co.kr/view/AEN20261228002400320",
+   "k": "2025년 한국의 우주·항공 산업 매출액, 전년 대비 약 20% 증가: 데이터"
   },
   {
    "s": "Korea Herald",
-   "t": "Lee urges construction of nuclear submarines by mid-2030s",
-   "u": "https://www.koreaherald.com/article/10981000",
-   "k": "이재명, 2030년대 중반까지 핵잠수함 건조 촉구"
+   "t": "AI talk turns to fear and fact-checking in Korea's 2027 trend forecast",
+   "u": "https://www.koreaherald.com/article/10981633",
+   "k": "한국의 2027년 트렌드 전망에서 AI에 대한 논의가 두려움과 팩트 체크로 전환"
   },
   {
    "s": "SCMP",
@@ -45,9 +45,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "How 10 wedding gold coins grew to $36,577",
-   "u": "https://economictimes.indiatimes.com/world/money/her-parents-gave-her-10-gold-coins-for-her-1999-wedding-theyre-now-worth-about-36500-14-times-what-they-paid/articleshow/137081879.cms",
-   "k": "결혼 선물로 받은 금화 10개가 36,577달러로 불어난 이야기"
+   "t": "Trump calls Fed the 'biggest' US enemy over Russia",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/articleshow/137094353.cms",
+   "k": "트럼프 대통령, 연방준비제도를 러시아보다 '더 큰' 미국의 적이라고 비난"
   },
   {
    "s": "DW",
@@ -63,15 +63,15 @@
   },
   {
    "s": "Yonhap",
-   "t": "(EDITORIAL from Korea Times on Dec. 28)",
-   "u": "https://en.yna.co.kr/view/AEN20261228000500315",
-   "k": "(12월 28일자 코리아타임스 사설)"
+   "t": "Number of businesses in S. Korea up 5.8 pct in 2025 from 5 yrs earlier",
+   "u": "https://en.yna.co.kr/view/AEN20261228003100320",
+   "k": "2025년 한국 기업 수, 5년 전 대비 5.8% 증가"
   },
   {
    "s": "Korea Herald",
-   "t": "World No. 2 Andreeva defeats 3rd-ranked Sabalenka to win S. Korea exhibition",
-   "u": "https://www.koreaherald.com/article/10980996",
-   "k": "세계 2위 안드레바, 3위 사발렌카를 꺾고 한국 전시 경기 우승"
+   "t": "N. Korea's Kim attends Constitution Day ceremony for 2nd straight year",
+   "u": "https://www.koreaherald.com/article/10981458",
+   "k": "김정은 북한 국무위원장, 2년 연속 헌법절 기념식 참석"
   },
   {
    "s": "SCMP",
@@ -81,9 +81,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "India may put a price on hair amid export fight",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/govt-weighs-raw-hair-export-curbs-amid-shortages/articleshow/137068981.cms",
-   "k": "정부, 부족 사태 속 원모발 수출 제한 검토"
+   "t": "Gold & silver stare at a crucial week",
+   "u": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/gold-silver-to-remain-volatile-amid-thin-holiday-trade-investors-eye-fed-minutes-analysts/articleshow/137090795.cms",
+   "k": "금과 은, 중요한 한 주를 맞이하다"
   },
   {
    "s": "DW",
@@ -98,16 +98,10 @@
    "k": "놀이터에서 포트폴리오로: 한국의 포켓몬 카드 열풍 속으로"
   },
   {
-   "s": "Yonhap",
-   "t": "Top headlines in major S. Korean newspapers",
-   "u": "https://en.yna.co.kr/view/AEN20261228000400315",
-   "k": "주요 한국 신문의 주요 헤드라인"
-  },
-  {
    "s": "Korea Herald",
-   "t": "Korean city official detained in Cambodia over suspected human trafficking",
-   "u": "https://www.koreaherald.com/article/10980977",
-   "k": "인신매매 혐의로 캄보디아에서 한국 공무원 체포"
+   "t": "Lee urges construction of nuclear submarines by mid-2030s",
+   "u": "https://www.koreaherald.com/article/10981000",
+   "k": "이재명, 2030년대 중반까지 핵잠수함 건조 촉구"
   },
   {
    "s": "SCMP",
@@ -116,77 +110,83 @@
    "k": "보고서에 따르면, 중국 GLP-1 시장 점유율을 위한 글로벌 경쟁이 2027년에 치열해질 것으로 예상됩니다."
   },
   {
+   "s": "Economic Times",
+   "t": "Modi sets $1 tn export goal, asks states to tap FTA win",
+   "u": "https://economictimes.indiatimes.com/news/india/pm-modi-asks-states-to-leverage-ftas-to-achieve-1-trillion-exports-in-fy27-develop-one-global-standard-tourist-destination-each/articleshow/137085876.cms",
+   "k": "모디 총리, 1조 달러 수출 목표 설정 및 FTA 혜택 활용을 주 정부에 요청"
+  },
+  {
    "s": "DW",
    "t": "EVs are booming in Europe, but German carmakers are falling behind",
    "u": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-bus-2091-rdf",
    "k": "유럽에서 전기차 인기가 급증하고 있지만, 독일 자동차 제조업체들은 뒤처지고 있습니다."
   },
   {
+   "s": "Yonhap",
+   "t": "Pickle remains S. Korea's most used AI agent app with over 3 mln users: data",
+   "u": "https://en.yna.co.kr/view/AEN20261228003300320",
+   "k": "Pickle, 300만 명 이상의 사용자를 보유한 한국에서 가장 많이 사용되는 AI 에이전트 앱으로 자리매김: 데이터"
+  },
+  {
    "s": "Korea Herald",
-   "t": "Chinese tourist numbers reach 10-year high as S. Korea gains on Japan",
-   "u": "https://www.koreaherald.com/article/10980963",
-   "k": "한국이 일본을 앞지르며 중국인 관광객 수가 10년 만에 최고치를 기록했습니다."
+   "t": "World No. 2 Andreeva defeats 3rd-ranked Sabalenka to win S. Korea exhibition",
+   "u": "https://www.koreaherald.com/article/10980996",
+   "k": "세계 2위 안드레바, 3위 사발렌카를 꺾고 한국 전시 경기 우승"
+  },
+  {
+   "s": "Economic Times",
+   "t": "How 10 wedding gold coins grew to $36,577",
+   "u": "https://economictimes.indiatimes.com/world/money/her-parents-gave-her-10-gold-coins-for-her-1999-wedding-theyre-now-worth-about-36500-14-times-what-they-paid/articleshow/137081879.cms",
+   "k": "결혼 선물로 받은 금화 10개가 36,577달러로 불어난 이야기"
   },
   {
    "s": "DW",
    "t": "How China's WTO membership changed global trade forever",
    "u": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-bus-2091-rdf",
    "k": "중국의 WTO 가입이 세계 무역을 영원히 바꾼 방식"
-  },
-  {
-   "s": "Yonhap",
-   "t": "Number of major South Korea-U.S. combined exercises remains below 200 for 2nd year",
-   "u": "https://en.yna.co.kr/view/AEN20261227001000315",
-   "k": "한미 연합 주요 훈련 횟수, 2년 연속 200회 미만 유지"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "Korean films turn to streaming as box office revenue slides",
-   "u": "https://www.koreaherald.com/article/10980953",
-   "k": "박스오피스 수익 감소로 한국 영화, 스트리밍으로 전환"
   }
  ],
  "metals": [
   {
-   "s": "Traders Union",
-   "t": "Los Andes Copper Ltd. Stock Price Prediction: Today, Tomorrow, Next Week (LA/CAD)",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5TDdCYXhJR25VRWlUcW5xZk1yRVdDQ3pRb0V1VTdhMkxBOHhYc3htbGNWb3huSnZqWUtCS01zV1NtMHBEZFdBOHpKYk11elE2MXhHTVNmNmRHTE9EbkRHV1hXck5XRGFvS1YwNkx0RklRVEIwZVlHUQ?oc=5",
-   "k": "Los Andes Copper Ltd. 주가 예측: 오늘, 내일, 다음 주(LA/CAD)",
+   "s": "Shanghai Metals Market",
+   "t": "Central China Aluminum Premiums Mixed as Red Alert Downgraded, Market Activity Slows",
+   "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQc25nSXJnTnlKTUVvUjBCN3J6cGRFZnhFVXdlblE1TVVOZDZNb01tVC1TY18waFZPMXR0WGJNSFRLLVhNeWxhNDAzcmtwNU9neHpNR3BFd3M5RVhSNUFsNWJYR2dBUVVXRlBuTTI1QVZhSG03OEt5QjM5V3lfOUxWSmRvQTFKdHV6RnFQYTJNZkFaQVZCQU9uNndBaV9oUWtmaXpWMmg1b24zVDJVSGQ1Q1gxbnJzZmFSUTdmZUMxYXZxSWs0VVBvZDJXcEZac1pRY3JSajgzdUtMZS1CYUZ0SHloby1uTzB4UjNGWWQ1WQ?oc=5",
+   "k": "중국 중부 지역의 알루미늄 프리미엄, 적색 경보 하향 조정 및 시장 활동 둔화로 혼조세",
    "d": "2026-12-28"
   },
   {
-   "s": "Yahoo Finance",
-   "t": "Copper Recycling Stocks Tied To The Coming Supply Squeeze",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN3hqUE1kWVV6SVdfSTBZb3hhUWhwcnNNSzZtYVRSSmhLdmVRVTYtb25zYS00dFNYRDRhNEdlanVMQjZvYndwWExXbVo4eTBzMGVQN0NsTnYxaXpZUk9XZTg3LTY2QTgyQ3Bpb3hmbEVJajNSS3k3aFhlWElMSlJrRDdUeEY4SWR6Tk4yRWktdTVGTHlqaTZLRWZwdV8yaWx5YTU0UHpuRkM?oc=5",
-   "k": "다가오는 공급 부족과 연관된 구리 재활용 주식",
+   "s": "Shanghai Metals Market",
+   "t": "Peru October Copper Output Rises 3.5% Month on Month but Falls 8.5% Year on Year",
+   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPODNwNlF1V0t3ZFFvY1lETjd3Q1NNakwtb3FOd3NrRW16LUpkS1ZZNVY4QlEtVnpzS01hNEdiS3YzdVBxbTE1aG1xc0pJQlJvcUU2bmIyR1ExeFdDdzN1X3BUdi1lenhkZ1BoRGktR1k1ODBVbU9zODhvLWtUQU9yNVBZMURWZ2VJVThFNC1QeEFFMW1oS2ZYS1hDM1pyLTBvbGxYaE1BWHZTUVhTX0I0eVR0a3g2MFU5cGpYRUFmVTZXVHZiRHZlVEFaLXRlOFMwLVpvYTJybFVfa0UxUEJQUWdwUXN0dw?oc=5",
+   "k": "페루의 10월 구리 생산량, 전월 대비 3.5% 증가했지만 전년 동기 대비 8.5% 감소",
    "d": "2026-12-28"
   },
   {
-   "s": "Mining.com",
-   "t": "Some Japanese buyers negotiate sharply lower aluminum premium, sources say",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMW80dXhicjlDam5SQ011bFdhZ2hkUW9fdnhENXctWmNEV3JpWjZxMEZFbG5VaWFUTHZ5Nk1QSEVhSW5VajAtdjNRUi1VUlZfX2dEdjF6WEhKTEdNZXF4S0ZtanJqTWM4eV96RFRUc1ZwWmxKX0hmMUtodExtWUowMThEYzU3dU5lNUZ1Tm9jbDJvbVNFaUt1VlotYmFaMl9oNGxV?oc=5",
-   "k": "일부 일본 구매자들이 알루미늄 프리미엄을 대폭 낮추기 위해 협상 중이라고 소식통들이 전했습니다.",
+   "s": "Shanghai Metals Market",
+   "t": "Dollar ends 8-week winning streak on weekly chart, domestic metals mostly fall, SHFE copper leads gains, gold and silver fall for third straight week [Overnight",
+   "u": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQZWtpaHBuYkhONzhhU2hNX1ZYclNDN1pYRWdpUl9rRXNRa2I1aUFFd3JIRkZTU1cxRFJ2UzdIazBnMFdvZ1VTZDhJUDNYNk5DUVRrbmd0RXJhU3NYY1NpM0lSMktRdlE5Rk1XckJJTmU3U1lUeXdyN3A5WEwyR0hsMC1qS1p0TzJyUVV4WWFlLXpuaFQ4anRGS0ZyRXJScW5PamxPRHdoMUNtNEtxMmQ1MnFSQXNXLVNTbXFob0E3cjFPLWF4Y1lPQmhJWlJUX3lDQXhRZnY4V2E1WFJ3S1pXelZQSXlmZFU2czVUbmRjYy1TRkxTaXdBd3ZySmd1aGZvVk9uRjFlbG43QTJXdFVCMTdUY2l2bWlyMHB1YkotUnNhNmtTbDh4SHBiMkpOdXEycmlLVU9VRm5acTdOTHl6WE9hR2sxU1M5ZFlQZm94ZGNpcW1ZZzgtRnVR?oc=5",
+   "k": "달러, 주간 차트에서 8주 연속 상승세 마감, 국내 금속 대부분 하락, 상하이선물거래소(SHFE) 구리 상승 주도, 금과 은 3주 연속 하락 [야간",
    "d": "2026-12-28"
   },
   {
-   "s": "Mugglehead Investment Magazine",
-   "t": "Metal stocks guide to eight producers from Nucor to Nexa",
-   "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01bHZLc05LdTdNMFktazVmWFZHOFZqRHF6d0ZRWWJBeTV3eC13NWRmVTd3RzBVSUVJRHp3bEZNZU5kLUViSGxaeVk4ZE4?oc=5",
-   "k": "누코어(Nucor)부터 넥사(Nexa)까지 8개 생산 기업의 금속 주식 가이드",
+   "s": "Coinpaper",
+   "t": "Copper Price Forecast: How High Could Copper Prices Go in 2027?",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUkRETHJPaDVnZVlqWmxNcjdSZlk0Sy14ejhyTGZlMm5lanJ5MlloVExrdEk2bFhwMllMTXNBd1ljNGRVcXJzTmVCSERLNldWZWJyZEprRHVTS1pEYVpTRmlwajVwcWp0SUx1Zm9LNy1nZGpkTlIxSG5BR0p3bXRfYmxTU2NOX2p5SzNTb09sTGRrT0k?oc=5",
+   "k": "구리 가격 전망: 2027년 구리 가격은 얼마나 오를 수 있을까요?",
    "d": "2026-12-28"
   },
   {
-   "s": "Livemint",
-   "t": "Gold falls 16%, silver drops 41% in 2026: What drove the sharp correction in metal prices and what investors should know",
-   "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOVl9ucUl1YW9BY1BPTllrR2RwN3JqNVRuQkFja1ZDcDYxT3ItUUFEV1IzbTZLam9wQ09tckpmWURzd194LW4zYndOSnlaM2p1b0RIcWNzVjdHRUk2QkVRb29sWjJoakZlYlU1WnZjaXRmaXFheVpQdkV2MmN2UlJlRU1JYkN5c1lfbzh0eHh2LTBHdXFQakFwRHNVUEFYVnhxaVlIdXZFamdncll4dGl1OG92dW96NVRQN2FtNThETXVCeTRZWXhFa0RCQ3piWW9kSWlXSEZERU5XWVN6aE5YYjJubTBheENmVVNpbnRYNE05dGVjaXhuYWY3QjkwTGE4Ui1LdVp6X3JTUmdPbkFxaTFR0gGXAkFVX3lxTE9YcGxhZTBtWUhlUV83U1FQbHpwRGh0Nmg0QWhBTldUQy0yb2NtZTNJSUEzWjNucnBxRl9sR1pfdnRSMHViYmVhTHpjVUZxcjdhNmdJWE9fcFZpV1d6YUdkWDRKY0JneGlncVFjMVgyblA4UFBjUmlObVBJamdxNC1zeG9xUldOdDFWUUN2UXk3Z21ubDVNY0hBZG1lVU9qX2F1dEdHZURNbjR0ZGtmUFdUcGxPbVJYaEhOU3EyamhCWVZ2a3NGNHl6eGV5dHNvazNUNDNUZ0h6Qmg2ZTJYMzNsN0hhVUg0QWFqWFV6bmFsMHJoZ3ZzYWJORnZfZWRTWGQxMVJwOUMyNVp1SEZ4QS1oc0hiMHRDQQ?oc=5",
-   "k": "2026년 금값 16% 하락, 은값 41% 하락: 금속 가격의 급격한 조정을 초래한 요인과 투자자가 알아두어야 할 사항",
+   "s": "PrimeXBT",
+   "t": "CFTC closed probe of Susquehanna copper futures trades after finding no wrongdoing",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU3lmekRreFZSSUttMXhGUFZUY0Y4U2VRRk1iV0h1VFpYWXRVa1BhX2pNdjQ2UzRtSU9DNnRXY20xSi14UnFKd1JnN2ltLTBsMU9IOVFDWVMyNW16X0V1U0E3SS1mNk90OU1ENXF5YXU2ZUZNU0J6N1VaN3BtYVhSclIwRGxPdUh4aU1MaTBQOUd6c1JkX2o2RVQtTW83SFFhLXNBYWFsZ2Utdk0?oc=5",
+   "k": "CFTC, 위법 행위가 없음을 확인하고 Susquehanna의 구리 선물 거래에 대한 조사를 종결",
    "d": "2026-12-28"
   },
   {
-   "s": "Robinhood",
-   "t": "Copper Price December 28 2026",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXRTbVNJTWhFUU1hVDl4Vm4zSVBiNjZHZVZ3VkNUeDZJaFB6VWhqbXFUUGY5d0h4Rjc1dEFxcUU5ZFhYRk1SZk1UdWJoLXNOZkFlZXQzMWNlNFBBQ3owVW55cFZJbFlZYVQ1WDZ3WFN4ak9QOFlhbEY1akY1VjJwWWU4RFRDWVJzWmNoYWRwVW1IX284Y0t3eXhXb1VJelU1Tk1BVUdn?oc=5",
-   "k": "2026년 12월 28일 구리 가격",
+   "s": "AOL.com",
+   "t": "US probed Susquehanna’s copper trades, closed case, document shows",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR3k5TE82ZFgxUE8tRWEtWUNPWXdHQS11OXlrRXYySmdjWXdJbEpGZEx2c2lXMUEzVlN0UVVmNWZqZW1hQTZYaURVN3otaUl0TEVqZDREaXZDOWRUNDFnSlJHWHpodjN4aXNtQjItZ3A4b2pXak9uSTlHV2h4WjF2b1RuSkhXZw?oc=5",
+   "k": "미국, 서스쿼해나의 구리 거래 조사 후 사건 종결, 문서에 따르면",
    "d": "2026-12-28"
   },
   {
@@ -195,6 +195,13 @@
    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb0Yxa3R0TmV1SmNZUzR2YlN1dkpqbUh3RDlMaG1JUGlsZ3lBajA1eWVESktzNWNabmFCSG9OeXFEYnhBNTVUMlAzT3hmM3dKeEZremVod1RjeHFpUHYyZkVmeDk0eFBJaHRBVDhFZzFPZGpFbWtCaDNxdGtIenZQTkpKOVdmQ2NjQ010eWxJX3dJSlk5aTlTaFFrdnVKdDBlNWlV?oc=5",
    "k": "칼라마주 재활용 행사에서 쓰레기 매립을 피한 수많은 크리스마스 포장재",
    "d": "2026-12-27"
+  },
+  {
+   "s": "Herald.Wales",
+   "t": "Pembrokeshire crematorium metal recycling to raise funds for bereavement charities",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQXVBQXVzTVNORzF4YThKSGdxekVyeklXV2FPNjF5WVNLTjdXbkNPaGRuSlVkMUlKVXpiU1RlOU96bHYwRFB4MWM0Mk9vc2JzRjFLYzlrS2puS2p1OE1xTkk3bG1Mekl4SDJhVlRVcGhRa0JmWHQ2WHBaallnWGlzZmtic1ZzU29fOGxCLThPZW1naFg3bVJ3azRscW43cDBVaE90T3FtMmlOT0VYYTRmTnVqS1QtRXk1aXVqUXFvTzhBcFoxTlNKOA?oc=5",
+   "k": "펨브로크셔 화장터, 자선 단체 기금 마련을 위한 금속 재활용",
+   "d": "2026-12-26"
   },
   {
    "s": "AL Circle",
@@ -209,13 +216,6 @@
    "u": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNQ1NRamxkNnlSeVZzVzJRTVZRci1HbFRYa2lNWmlZLUNacnhfRktwdEZBbEhiR0FNUWJmMjRCSkwxd25iSWkzNmdRZmdwRDJhczRDcnVuRzR1ZnhvUmtIQ1VqLVRENW1hRmtERUN0YTNGYkRJcGJRRl9PUW00OVJDM3pKQTVHQ1FCSWJqUmQ3c2xfOWJQbnNhdzRWVmpoZzlDdkx6MllBaGh0UlhKWmF2d1FYZ1dPM3U4ekxpVkwyR2JVVk90eHdOZkVMVnVtVFZxQXpSOEpxX3J6UUhjTFpaZ1NobGZGX3pucGhYTDA0M3lpOVBwbDVKb0VfSDVZUWZRcXdyTDJOdk5XdmF0aks4STRFekNMcVdJVVJLdUZRS3FrUFhkMmJ3?oc=5",
    "k": "새해 첫 주 알림: 쓰레기 수거, 크리스마스 트리 재활용, 시청 휴무 등 리빙스턴 타운십에서 전하는 소식",
    "d": "2026-12-26"
-  },
-  {
-   "s": "NewsBreak: Local News & Alerts",
-   "t": "Loading a high-performance hydraulic scrap metal baler using a grapple: Hydraulic compression and baling process for scrap metal recycling.",
-   "u": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPQkhYeHJLUngxaFRjb2lOZjJWQUNlV0psbjM3RUp6c2pxelowR3NiZTZZaFFEcFB0NW1kQkJ3bHd4NjF3dE9Tc3JpQnh1TkQ1T09GOTRyMGFxdWhDRmVHQUFhWkdWQmF1YTV0c2drNGJJdFJXM0pWeVY2M2NjcGZkV3piQVF2aHVfZE1HeWFHYW1hbWdFeE9UQjZiQzFnSHNYWlpQZVRfaUFiZEVYS0RIdGVvdU95OGVPR2tfRHRuUDlUZFJlZGFIamNBNy1tRFI5Q0hVVGQwQ1FfRkR1dnpkXzJ1WDRSNDNIdng4Q0NnWW1Pakl5VjRwWVlXcTRIa2RSUEZpQk1MNVhXVGcwdTlPUTNXdXFUZzZiamZvczF6VzVfRlloZktLcld3?oc=5",
-   "k": "그래플을 사용하여 고성능 유압식 고철 프레스 베일러를 적재하는 모습: 고철 재활용을 위한 유압식 압축 및 베일링 공정.",
-   "d": "2026-12-25"
   }
  ]
 }
