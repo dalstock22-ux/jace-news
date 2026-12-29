@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:57+09:00",
+ "updated": "2026-12-30T06:32+09:00",
  "items": [
   {
    "s": "BBC",
@@ -15,9 +15,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?",
-   "u": "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories",
-   "k": "월스트리트는 쿠바 파업을 가볍게 받아들였습니다. 시장 충격으로 인해 미국이 불황에 빠지려면 어떤 일이 일어나야 할까요?"
+   "t": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+   "u": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+   "k": "넷제로 경제? 2026년 말에 GDP가 성장하지 않을 수도 있지만, 속지 마세요."
   },
   {
    "s": "DW",
@@ -33,15 +33,15 @@
   },
   {
    "s": "Yonhap",
-   "t": "S. Korea to issue 219.8 tln won in state bonds in 2027",
-   "u": "https://en.yna.co.kr/view/AEN20261229005800320",
-   "k": "한국, 2027년 국채 219조8,000억원 발행 예정"
+   "t": "N. Korean leader denounces U.S. strike on Cuba as 'crossing red line' again",
+   "u": "https://en.yna.co.kr/view/AEN20261230000300315",
+   "k": "북한 지도자, 미국의 쿠바 공격을 '또다시 레드라인을 넘는 것'이라고 비난"
   },
   {
    "s": "Korea Herald",
-   "t": "How to recycle milk cartons in Korea under the new rules",
-   "u": "https://www.koreaherald.com/article/10983485",
-   "k": "새로운 규정에 따른 한국의 우유팩 재활용 방법"
+   "t": "The introvert's nightmare? Lush Korea's high-energy staff draw attention at home and abroad",
+   "u": "https://www.koreaherald.com/article/10983490",
+   "k": "내향형 인간의 악몽? 국내외에서 주목받는 러쉬 코리아의 에너지 넘치는 직원들"
   },
   {
    "s": "SCMP",
@@ -51,9 +51,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Inside Trump's scramble for Venezuela's oil riches",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/trumps-venezuela-takeover-who-is-pocketing-the-spoils-of-regime-change/articleshow/137138021.cms",
-   "k": "베네수엘라의 석유 자원을 차지하기 위한 트럼프의 각축전 내부"
+   "t": "A trade-up for India’s exporters, but there’s a catch",
+   "u": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-exporters-india-eu-trade-deal-india-us-trade-agreement-india-canada-export-growth-factory-challenges/articleshow/137149061.cms",
+   "k": "인도 수출업체에 유리한 조건이지만, 한 가지 문제가 있습니다."
   },
   {
    "s": "DW",
@@ -69,27 +69,21 @@
   },
   {
    "s": "Yonhap",
-   "t": "Cuba strikes will deepen N. Korea's distrust of U.S.: ex-N.K. diplomat",
-   "u": "https://en.yna.co.kr/view/AEN20261229007800315",
-   "k": "쿠바 공습은 북한의 미국에 대한 불신을 심화시킬 것: 전 북한 외교관"
+   "t": "S. Korea to issue 219.8 tln won in state bonds in 2027",
+   "u": "https://en.yna.co.kr/view/AEN20261229005800320",
+   "k": "한국, 2027년 국채 219조8,000억원 발행 예정"
   },
   {
    "s": "Korea Herald",
-   "t": "Nearly 400,000 immigration records feared leaked in Korea cyberattacks",
-   "u": "https://www.koreaherald.com/article/10983400",
-   "k": "한국에서 발생한 사이버 공격으로 인해 약 40만 건의 출입국 기록이 유출된 것으로 우려됨"
+   "t": "How to recycle milk cartons in Korea under the new rules",
+   "u": "https://www.koreaherald.com/article/10983485",
+   "k": "새로운 규정에 따른 한국의 우유팩 재활용 방법"
   },
   {
    "s": "SCMP",
    "t": "Air China’s Cuba flight remains on track despite US strikes. Will it take off?",
    "u": "https://www.scmp.com/economy/policy/article/3379663/air-chinas-cuba-flight-remains-track-despite-us-strikes-will-it-take",
    "k": "미국의 제재에도 불구하고 에어 차이나의 쿠바행 항공편은 예정대로 운항됩니다. 정말로 운항을 시작할까요?"
-  },
-  {
-   "s": "Economic Times",
-   "t": "LPG price gap leaves oil cos with Rs 74,000 cr bill",
-   "u": "https://economictimes.indiatimes.com/industry/energy/oil-gas/lpg-price-gap-leaves-oil-firms-with-rs-74000-crore-bill-despite-govt-aid/articleshow/137134241.cms",
-   "k": "LPG 가격 차이로 인해 석유 회사에 7,400억 루피의 청구서가 발생했습니다."
   },
   {
    "s": "DW",
@@ -105,27 +99,21 @@
   },
   {
    "s": "Yonhap",
-   "t": "S. Korean gov't official indicted in Cambodia over attempt to bring seasonal workers",
-   "u": "https://en.yna.co.kr/view/AEN20261229007500315",
-   "k": "캄보디아에서 계절 근로자 유치 시도 혐의로 기소된 한국 정부 관계자"
+   "t": "Cuba strikes will deepen N. Korea's distrust of U.S.: ex-N.K. diplomat",
+   "u": "https://en.yna.co.kr/view/AEN20261229007800315",
+   "k": "쿠바 공습은 북한의 미국에 대한 불신을 심화시킬 것: 전 북한 외교관"
   },
   {
    "s": "Korea Herald",
-   "t": "Inside Cuba's tiny Korean community after US airstrikes",
-   "u": "https://www.koreaherald.com/article/10983361",
-   "k": "미국의 공습 이후 쿠바의 작은 한국인 커뮤니티 내부"
+   "t": "Nearly 400,000 immigration records feared leaked in Korea cyberattacks",
+   "u": "https://www.koreaherald.com/article/10983400",
+   "k": "한국에서 발생한 사이버 공격으로 인해 약 40만 건의 출입국 기록이 유출된 것으로 우려됨"
   },
   {
    "s": "SCMP",
    "t": "8 of mainland China’s top 10 billionaires lost wealth this year. Who defied the trend?",
    "u": "https://www.scmp.com/business/money/article/3379500/8-chinas-top-10-billionaires-lost-wealth-year-who-defied-trend",
    "k": "중국 본토 10대 억만장자 중 8명이 올해 자산을 잃었습니다. 이러한 추세를 거스른 사람은 누구일까요?"
-  },
-  {
-   "s": "Economic Times",
-   "t": "Gold & silver prices today: Check city-wise rates",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-and-silver-rate-today-december-29-2026-in-delhi-chennai-hyderabad-and-bengaluru-at-ibja-joyalukkas-tanishq-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/137128690.cms",
-   "k": "오늘의 금값 및 은값: 도시별 가격 확인"
   },
   {
    "s": "DW",
@@ -141,59 +129,71 @@
   },
   {
    "s": "Yonhap",
-   "t": "9 out of 10 S. Koreans feel proud of nationality: survey",
-   "u": "https://en.yna.co.kr/view/AEN20261229007300315",
-   "k": "한국인 10명 중 9명, 국적에 자부심 느껴: 설문조사"
+   "t": "S. Korean gov't official indicted in Cambodia over attempt to bring seasonal workers",
+   "u": "https://en.yna.co.kr/view/AEN20261229007500315",
+   "k": "캄보디아에서 계절 근로자 유치 시도 혐의로 기소된 한국 정부 관계자"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "Inside Cuba's tiny Korean community after US airstrikes",
+   "u": "https://www.koreaherald.com/article/10983361",
+   "k": "미국의 공습 이후 쿠바의 작은 한국인 커뮤니티 내부"
+  },
+  {
+   "s": "SCMP",
+   "t": "China retreat? Booking.com halts domestic hotel bookings for mainland customers",
+   "u": "https://www.scmp.com/business/china-business/article/3379642/china-retreat-bookingcom-halts-domestic-hotel-bookings-mainland-customers",
+   "k": "중국 시장에서 철수? Booking.com, 중국 본토 고객의 국내 호텔 예약 중단"
   }
  ],
  "metals": [
   {
-   "s": "GuruFocus",
-   "t": "YDDL Guides FY2026 Revenue Up 12% on Copper Prices",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNalRfUUEyTkMxbFFlaHFsUGhseW5PUkNuYW01SkpxbmQ2ZmJYd1l2d0taQlRrb0RRQ1N4VVdHdm9pUTRUVzVDWklMODdmbUxCRkUtTXNyS0lndW9DMXRGZ2syd2t2Z2lVQVFMTXRGQXdXRHVlVG0tZDRwdVhyODdHTFNtVnpwbkgxemo3Nm9ZekllQQ?oc=5",
-   "k": "YDDL, 구리 가격 상승에 힘입어 2026 회계연도 매출 12% 증가 전망",
-   "d": "2026-12-29"
+   "s": "AL Circle",
+   "t": "China's 2027 tariff revision covers aluminium, advanced manufacturing inputs and medical products",
+   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVGk4S0ZOUXVpc3FiQmJVX0U1UUx1UGM0TlU3X1FxZHdpd0M1cHJGOTdHZlo3MnMxbHVGRU8zbS13TlQ0T1lxc3Z4U0c5VHdweTkxUzVjbmZRYmE2Y2tSbGU2cUtRVUhWdTZUMi1kMlQtaDlyS01LUk1JSTIwLVJwZC1wLWx6R3hNVnoxQmNtQUx2QnZNYmtnTzVuZ2d3VFFYTGQ5bHBHQjRiSzFuOFNyZ2dyeTU4Q3o1cm43MHZJV05oODBEbzlFWTM1SDdtUQ?oc=5",
+   "k": "중국의 2027년 관세 개정안에는 알루미늄, 첨단 제조 투입재 및 의료 제품이 포함됩니다.",
+   "d": "2026-12-30"
   },
   {
-   "s": "Briefs Finance",
-   "t": "Industrial Metals Slide After LME Holiday",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX2JIWGwybjBzMHFKeXFuZDU3eXVZS2hSUEZYaHM2eHVWS2F1SUpPUUZoSXhXYVFUNXNkX05zQ3BuLXk4anhhZ0wzMGU3d0tQQmR2OXhWRzh2NUdVbWFjbnhESVZqX29KbnJHZlNpMkJaRXVaa2wtSFg3WHlza3hQV0w5N0xERzNhdlczMWJSNlFOdw?oc=5",
-   "k": "LME 휴장 후 산업용 금속 가격 하락",
-   "d": "2026-12-29"
+   "s": "ETF Database",
+   "t": "Copper Selloff Masks a Supply Crunch — Watch COPP",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSzI4MlhUS1F0d1QyMUN4b3FXejhVS1pQZzNFb0s5WGZwQkdULUY5QlNLZWdnZElJWlFENlVDT0hMSUN2ZkZNRFU3OXNaaWJLcllZRDQ1WXlLN3VyT3RDTnF1LWhIVi1OZkhwempDeHJseWs3LWRnVGp0aWJOR3ZEOEF3bkg0SHdJS2J5QnhuYlM?oc=5",
+   "k": "구리 매도세가 공급 부족을 가리는 상황 — COPP에 주목",
+   "d": "2026-12-30"
+  },
+  {
+   "s": "BW Businessworld",
+   "t": "Copper Recovery May Gain Momentum From Q2 2027 As Supply Tightens: Report",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTkFBM252ektIZW5YRVpKUFZJNW9yaE14UjN2ejktNTI5NTVfbzFnRmFzb25yV2xZTGEweFNqYk55NTFIOVhLVDJMWnBKbDhBVnZfLVRjMEJnV1pVM0RMYUpVeXBRZloxRU1lbENhYkdJSVJ2V3ZQbndxSmxNVjRaNHpSd2hZTjRiUkxiLXU0TVhHdzBYWmZseFNBejlGT1VRMHZnMHNObnZGb05Wejc3SlJsRS1Ra0k?oc=5",
+   "k": "공급이 감소하면서 2027년 2분기부터 구리 가격 회복이 가속화될 수 있음: 보고서",
+   "d": "2026-12-30"
   },
   {
    "s": "Mining.com",
+   "t": "Peru smelter pollution plaintiffs secure $150 million payout after two-decade legal battle",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN3B1dHowQlQ0Y21yT1VZbWpfSzA4ZTFfd3N6OFRZa1NwN3lCTmpUUUo4N3R1Q1FoQWJ4V18yMngxbWM3Q3FDWklCVDJVek9VTFZsc2JOenpuekFCVHdCZ2ptbVdLWHJscmR4Z2RmaGdteDBaSjZOMnhSQzk4ek9TWDRhLTBGRk9DelFPcldTcG5MLXZqazFGZC1EVktNdEhMR2RmQWtjUWthcGNqekxYX2pIVQ?oc=5",
+   "k": "페루 제련소 오염 피해자들이 20년에 걸친 법적 다툼 끝에 1억 5천만 달러의 배상금을 받아내다",
+   "d": "2026-12-30"
+  },
+  {
+   "s": "Bloomberg.com",
+   "t": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGxMQnhRbk9xN2xrRG9hMDVXcjRGaWpURklIblA2V1pVaTFQSDBpc1BUanNpdkJLOVVGT3lmR1dRUTdUdV9iZGMzajdoSVRHZTNtQ2l6cHhPY3ZRRWtwTUxnY0ZVeEJBaVhEekgzSTFhMG9zRDcxN2QzTUlWcld0dHhGTEpEUHpfMnJ2VEhGN2NhVlotdC1uYmRlRFh3QUUzTDZRTlhiU3MwaUtUdFJoNw?oc=5",
+   "k": "미국의 쿠바 공격으로 인해 금속 매도세가 이어지면서 알루미늄 가격 하락",
+   "d": "2026-12-30"
+  },
+  {
+   "s": "Kitco",
    "t": "Aluminum price hits 18-month low as squeeze fades, surplus looms",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQejVPazJZRGVNTndDcXdxaTdWTEVkY3paYURJQ3hEdkdkTTlkT0IzMUV4bW9oajdoRmlETGtWLTA5a1N5SHlZOHZXa0VvQWd3c19XQ0RPWDVkYmtYdkdiV3VOejZncVdmdXdTUlJxeEZuVC1OaFZfdUpYTnU4UWsxUG5QLWV5dWhqRTBmazd3WldfdlVzZXc?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUTAzRGw2VGwzcTc4dTY3ZFVFQXdJMmNtTU54dVZtV1B3T2dDQVdwVXNaYXZKMGZZOVgzWTlWYXMzVUhiS2ZjOTJxMDFrcHVnVlhEQkFldl9OVXVCRG9tajdrVFdBRjVOZlMtWldtSjlwbmw4RUJfdFdDbWYzSl9oa29sdkNDT3BKbGQ0NzFRaEJLQkV3NjVlc01Ja1Fxd3VZRGM0V3VQM3ZpdXBjWHpTNw?oc=5",
    "k": "알루미늄 가격, 쇼티지 현상이 사라지고 공급 과잉이 예상되면서 18개월 만에 최저치 기록",
-   "d": "2026-12-29"
-  },
-  {
-   "s": "IndexBox",
-   "t": "Aluminum Futures Hit Lowest Level Since June 2025 - News and Statistics",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQlRmY01PeFMwTjN0clJHYi1GQjB3TmlYUnFBbDBrcHh2T1doQmlIWUxWUWZhcHkxSHhkeGJ2RzVhZUtoc0JUV3RqVGhadE83RkdxdExTUE4zQXZKcjUxczhucWptZlk2R0NxMmxHYnVLUEFuMURQc2FvQTVFLTJsMjVVU0Y3X3ozaVZ0bHBjSDZlSkU4RlYyMQ?oc=5",
-   "k": "알루미늄 선물, 2025년 6월 이후 최저 수준 기록 - 뉴스 및 통계",
-   "d": "2026-12-29"
-  },
-  {
-   "s": "Livemint",
-   "t": "Vedanta Aluminium vs NALCO: Which stock could gain as experts see aluminium prices stabilising in 2027? Target price",
-   "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNellaTEo0Rms5eHk1d1hERW9wN2NMdjV3cmN1b0ZtMUcxdFFQQmYwSVV6YzhPTTVHX3F4SkduajYxSjBSU1VPWFN4S2g3N1FNbDFIVFBLWFZrRVRuaVZEU1RqVlhzVXJNSFNNdW5xWjh1ZmZORy0zdkRveEV2QU1ERFhIcUVUWXI0cWNOS0JQM2ZNakYtdEVXckJ1cHI5OE9jR2w5Nzg4amVEa003WGlwM24zQS1xTVhydmNFWGFFSXp6N3d3T2hEVDRocGcxM1NUUGpDMDVsZHhxQnZKMU1heEh3X3dzQ1lET2tLblZxc1N5ZkZqM2d6RENLZnZldVM0SjZjcVBqak93V0gwRHl2WjV30gGXAkFVX3lxTE9SSmd5Y1hwUUJaYUd3N056ajdvTGRWcEU3QnotNnFJSnkwYnR5WUJGTmd3ZU1BRl9SdmFTaWRSci1TU19PZEp3M1VPbHAxRjFiYUREZEgtSl9SQlVrUGFlbnJ3ZHhhMm9Jdnc4Vm11Nk1VMC1FWHZGTUU2amxJNDk3dnkzNHEya1JGVHEyV29fWmpqbWJSQW9lS3BSWTZPbmFCTnV6X2JyM0hWYkI5Tmg5MnJiam5rR0VvTGNMbWtrcVR0VkltWG84NUY4WTRTRUE0emdjcm5odXMwZHNjNHJDc0xrOGpsd0txNVIwaERzWDJFRFREMDJTN0ZQZ0tyY2tSUkwxZkZxVFpycUwzTnJtYUVHMFV5OA?oc=5",
-   "k": "베단타 알루미늄 vs NALCO: 전문가들이 2027년 알루미늄 가격이 안정화될 것으로 전망하는 가운데, 어떤 주식이 상승할 수 있을까요? 목표 주가",
-   "d": "2026-12-29"
+   "d": "2026-12-30"
   },
   {
    "s": "AL Circle",
    "t": "Thailand’s recyclers seek 90-120 day delay on 50% aluminium scrap export duty",
    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbmxfZ1l1bEFhMUpvWUM1MnlLaHFkR2lBRk5HYm5mNV9HdjZXb3p0aUFWNUI3VUtBZTczNE91SjREU0dxNGNtbDREbDVHNGYzeTExWXN3eXJuaEFfbDlnOVNreWpUM1JOMlZmM1VKbVpnSmI0cDZlcGdCdXM1bXlCU3VXekN0UGJWVF93ODd3R0MyaTdidHRVZEpTQ1JwbFVrVWN2SldmeDJiVDFRdXBqVzlR?oc=5",
    "k": "태국의 재활용 업체들, 알루미늄 고철 수출관세 50%에 대해 90~120일 유예 요청",
-   "d": "2026-12-29"
-  },
-  {
-   "s": "kalkine.ca",
-   "t": "First Quantum Minerals (TSX:FM) Stock Advances as Copper Demand and Mining Development Support Growth Outlook",
-   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS3lGLUtGcHh6MGdmekhEdFpMUkdCRER1ZmxHQXhKVXFPZmZ0MVZmSWI1cUI4dXg1Qnk4LTlTXzJjM3VSNmtzVTJDcklOZGZ2ZVJEWVhIR0tFMWNTQUkxZWFFRUJmSmFkdzN6cUNmazJpOHpOMDFra3pnZE45Ymd5dlZQMlAzRWRNeWdSTFV5bktZcDJ6dU9LVmpYSk9RRDMxUW83NXo2cDFUNUtWNTN1bThoYm54aWYtMVRUbEVHUFQ3UXRoYnVWOC1pMzN1ekhvSVdR?oc=5",
-   "k": "First Quantum Minerals(TSX:FM) 주가, 구리 수요 및 광산 개발에 힘입어 성장 전망 밝음",
    "d": "2026-12-29"
   },
   {
@@ -204,17 +204,17 @@
    "d": "2026-12-29"
   },
   {
+   "s": "Shanghai Metals Market",
+   "t": "SMM Aluminum Flash News | Japan’s Aluminum Mill Product Shipments Rise 6.8% YoY to 144,767 Tonnes in November",
+   "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNNDVLa0QyempWTEtTNEtkLURNMGp0bkRtNF9ZV1NqaDZNcS1pa2JpSXMxenlWekZ3Y2cwbkpmT0ExQ3BvNVNYNGhNa0lkc3lxYXk5T2RPUEJQU0M1SWE5NXRmM0FqeDJ1VGNhbEc3c21LWkhBWlhRNWNvSWk4SC16LUxqZ3YzdzR2eld0eGF3QjQ0SFI4XzVGb1Zyd3pQU3ZQeW4tZG9zZWdteTdYbUJJSUIxaWgxdENhZDdkMVg2YWxCUEdZZFVQRm40T2h4MGdjOG1RdFdDNlBQS0puQ0JKUS1IdFktVW50N1ROSU5SajZXblM4eWFVZHp2Ti1TZGF0R19Td3NoTGtJZw?oc=5",
+   "k": "SMM 알루미늄 플래시 뉴스 | 11월 일본의 알루미늄 압연 제품 출하량, 전년 동기 대비 6.8% 증가한 144,767톤 기록",
+   "d": "2026-12-29"
+  },
+  {
    "s": "Mahoning Matters",
    "t": "Wait, what can I put in my Rumpke recycling cart again?",
    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Ec2hqOVBha0FOOWY5X0ItTXZFWkd6TkVmdE5mSm5JWHJrZGlsQlo1OXRaYTBzcnJ1Zk40UDcybkZvcDlxdkZfQS04YXZlRU9lZEpmVl8xclRFLVJERFFVbHNaanR5dVJwUHJOZzlOay00NWZsNWtWWg?oc=5",
    "k": "잠깐만요. Rumpke 재활용 수거함에는 어떤 것을 넣을 수 있죠?",
-   "d": "2026-12-29"
-  },
-  {
-   "s": "Shanghai Metals Market",
-   "t": "China to Adjust Tariffs on Certain Goods, Aluminum From Jan 1, 2027",
-   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNXBQdndBYnM3NS1RWEFLaThWMEVMbG8wSzJzTFBlbVlYal9HZ013Y2FpNzJvU3RRU3FON2diNVhMa05PdUVTWWVTY0xPb0FSTE1LS3RZejNrSnEwYlVDV0RjME40WUNuODYyN2RLU2NJYXFMbUdHWkU4RjZEcVpWdUwyZFlEZmFySkdJMm02Y0RlTWI4Ym9BR19ReVBBTU9BMFRnRm5qakRhMDc1Y0E3aEV0OFZLVEY1TGl4Z3ozR3hNR0FWeW5RdGFoZWNTXzE2LWtKRWFYZw?oc=5",
-   "k": "중국, 2027년 1월 1일부터 특정 품목 및 알루미늄에 대한 관세 조정 예정",
    "d": "2026-12-29"
   }
  ]
