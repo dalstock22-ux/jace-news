@@ -1,12 +1,6 @@
 {
- "updated": "2026-12-30T11:14+09:00",
+ "updated": "2026-12-30T18:52+09:00",
  "items": [
-  {
-   "s": "BBC",
-   "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-   "k": "트럼프, AI 칩 수출을 엄격히 제한하는 법안에 서명하지 않겠다고 밝혀"
-  },
   {
    "s": "CNBC",
    "t": "From AI bets to oil shocks: Turbulent 2026 in six charts",
@@ -27,33 +21,33 @@
   },
   {
    "s": "Straits Times",
-   "t": "Japanese fashion retailer Uniqlo wins back South Korean shoppers 7 years after boycott",
-   "u": "https://www.straitstimes.com/business/japanese-fashion-retailer-uniqlo-wins-back-south-korean-shoppers-7-years-after-boycott",
-   "k": "일본 패션 소매업체 유니클로, 불매운동 7년 만에 한국 소비자 다시 사로잡다"
+   "t": "Asian shares rise, US dollar steady ahead of Fed minutes",
+   "u": "https://www.straitstimes.com/business/asian-shares-rise-us-dollar-steady-ahead-of-fed-minutes",
+   "k": "연준 의사록 발표를 앞두고 아시아 증시 상승, 미국 달러화 안정세"
   },
   {
    "s": "Yonhap",
-   "t": "(2nd LD) Industrial output rebounds in Nov.; retail sales, facility investment down",
-   "u": "https://en.yna.co.kr/view/AEN20261230001352320",
-   "k": "(2차 LD) 11월 산업생산 반등, 소매판매·설비투자 감소"
+   "t": "Samsung SDI to take full ownership of U.S. battery JV with Stellantis",
+   "u": "https://en.yna.co.kr/view/AEN20261230008400320",
+   "k": "삼성SDI, 스텔란티스와의 미국 배터리 합작사 지분 100% 인수"
   },
   {
    "s": "Korea Herald",
-   "t": "[Treasures From National Museum of Korea] Portable Hemispherical Sundial",
-   "u": "https://www.koreaherald.com/article/10983858",
-   "k": "[국립중앙박물관 소장품] 휴대용 반구일영"
+   "t": "Samsung SDI to buy Stellantis' stake in US battery venture for W1tr",
+   "u": "https://www.koreaherald.com/article/10984583",
+   "k": "삼성SDI, 스텔란티스의 미국 배터리 합작사 지분 1조원에 인수"
   },
   {
    "s": "SCMP",
-   "t": "China pushes powerful SOEs to take greater role in stabilising stock market",
-   "u": "https://www.scmp.com/business/banking-finance/article/3379740/china-pushes-powerful-soes-take-greater-role-stabilising-stock-market",
-   "k": "중국, 강력한 국영기업에 주식시장 안정화에 더 큰 역할 하도록 촉구"
+   "t": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
+   "u": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
+   "k": "중국, 칩 설계 분야에서 AI의 획기적인 발전을 기대하지만, 진전을 위해서는 여전히 미국 모델이 핵심적임"
   },
   {
    "s": "Economic Times",
-   "t": "A trade-up for India’s exporters, but there’s a catch",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-exporters-india-eu-trade-deal-india-us-trade-agreement-india-canada-export-growth-factory-challenges/articleshow/137149061.cms",
-   "k": "인도 수출업체에 유리한 조건이지만, 한 가지 문제가 있습니다."
+   "t": "Gold rate today: 24k vs 22k vs 20k vs 18k prices",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-30-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137159510.cms",
+   "k": "오늘의 금 시세: 24K, 22K, 20K, 18K 가격 비교"
   },
   {
    "s": "DW",
@@ -63,21 +57,33 @@
   },
   {
    "s": "Straits Times",
-   "t": "US removes CXMT from Pentagon’s list of Chinese military companies",
-   "u": "https://www.straitstimes.com/business/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies",
-   "k": "미국, 펜타곤의 중국 군수 기업 목록에서 CXMT 제외"
+   "t": "Japanese fashion retailer Uniqlo wins back South Korean shoppers 7 years after boycott",
+   "u": "https://www.straitstimes.com/business/japanese-fashion-retailer-uniqlo-wins-back-south-korean-shoppers-7-years-after-boycott",
+   "k": "일본 패션 소매업체 유니클로, 불매운동 7년 만에 한국 소비자 다시 사로잡다"
   },
   {
    "s": "Yonhap",
-   "t": "Korean economy in contraction phase after peaking in Sept. 2022: data",
-   "u": "https://en.yna.co.kr/view/AEN20261230001900320",
-   "k": "2022년 9월 정점을 찍은 후 수축 국면에 접어든 한국 경제: 데이터"
+   "t": "S. Korea reaffirms non-involvement principle in war after Iran raps Cheonghae unit bill",
+   "u": "https://en.yna.co.kr/view/AEN20261230007400315",
+   "k": "이란이 청해부대 파견 법안을 비난하자 한국, 전쟁 비참여 원칙 재확인"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "Would you take the pill? Korea's new antidrug film lets you choose",
+   "u": "https://www.koreaherald.com/article/10984556",
+   "k": "당신은 약을 복용하시겠습니까? 선택의 기회를 주는 한국의 새로운 반(反)마약 영화"
   },
   {
    "s": "SCMP",
-   "t": "From local comfort food to global franchise: Chinese ‘malatang’ king’s South Korea test",
-   "u": "https://www.scmp.com/business/china-business/article/3379534/local-comfort-food-global-franchise-chinese-malatang-kings-south-korea-test",
-   "k": "현지 소울 푸드에서 글로벌 프랜차이즈로: 중국 '마라탕' 킹의 한국 진출 테스트"
+   "t": "Gold on track for bumpy 2027 after steepest annual decline in 13 years",
+   "u": "https://www.scmp.com/business/commodities/article/3379770/gold-track-bumpy-2027-after-steepest-annual-decline-13-years",
+   "k": "13년 만에 가장 가파른 연간 하락세를 보인 금, 2027년에도 변동성이 클 것으로 예상"
+  },
+  {
+   "s": "Economic Times",
+   "t": "India's oil trade booms as an old foe warms up",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/azerbaijans-oil-exports-to-india-surge-3-3-times-as-ties-thaw/articleshow/137150610.cms",
+   "k": "오래된 적국의 화해로 인도 석유 무역이 급성장하다"
   },
   {
    "s": "DW",
@@ -87,27 +93,27 @@
   },
   {
    "s": "Straits Times",
-   "t": "US goods trade deficit hits record on AI-led imports surge",
-   "u": "https://www.straitstimes.com/business/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge",
-   "k": "AI 주도 수입 급증으로 미국 상품 무역 적자가 사상 최고치를 기록했습니다."
+   "t": "US removes CXMT from Pentagon’s list of Chinese military companies",
+   "u": "https://www.straitstimes.com/business/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies",
+   "k": "미국, 펜타곤의 중국 군수 기업 목록에서 CXMT 제외"
   },
   {
    "s": "Yonhap",
-   "t": "N. Korea's Kim says has 'good feelings' toward Trump, denounces U.S. strike on Cuba",
-   "u": "https://en.yna.co.kr/view/AEN20261230001151315",
-   "k": "북한 김정은, 트럼프에 대해 '좋은 감정'을 갖고 있다고 밝히고 쿠바에 대한 미국의 공격을 비난"
+   "t": "S. Korean won weakens against U.S. dollar ahead of Fed minutes",
+   "u": "https://en.yna.co.kr/view/AEN20261230006600320",
+   "k": "연준 의사록 공개를 앞두고 미 달러화 대비 원화 가치 하락"
   },
   {
    "s": "Korea Herald",
-   "t": "Industrial output rebounds in Nov.; retail sales, facility investment down",
-   "u": "https://www.koreaherald.com/article/10983838",
-   "k": "11월 산업생산 반등, 소매판매·설비투자 감소"
+   "t": "Sorry, AI. Korea says humans can hang up",
+   "u": "https://www.koreaherald.com/article/10984488",
+   "k": "죄송합니다. 한국에서는 사람이 전화를 끊을 수 있다고 합니다."
   },
   {
    "s": "SCMP",
-   "t": "Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources",
-   "u": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
-   "k": "하오테 에너지 절약, 2027년 홍콩 최초의 IPO를 시작할 예정: 소식통"
+   "t": "SCMP Plus’ year in review 2026: Chinese firms’ global expansion",
+   "u": "https://www.scmp.com/plus/business/china-business/article/3378096/scmp-plus-year-review-2026-chinese-firms-global-expansion",
+   "k": "SCMP Plus 2026년 연말 결산: 중국 기업의 글로벌 진출"
   },
   {
    "s": "DW",
@@ -117,76 +123,84 @@
   },
   {
    "s": "Straits Times",
-   "t": "Singapore factory output up 10.8% in November on growth in precision engineering and electronics",
-   "u": "https://www.straitstimes.com/business/economy/singapore-factory-output-up-10-8-in-november-growth-in-precision-engineering-and-electronics",
-   "k": "정밀 가공 및 전자 산업의 성장으로 11월 싱가포르 공장 생산량 10.8% 증가"
-  },
-  {
-   "s": "SCMP",
-   "t": "Air China’s Cuba flight remains on track despite US strikes. Will it take off?",
-   "u": "https://www.scmp.com/economy/policy/article/3379663/air-chinas-cuba-flight-remains-track-despite-us-strikes-will-it-take",
-   "k": "미국의 제재에도 불구하고 에어 차이나의 쿠바행 항공편은 예정대로 운항됩니다. 정말로 운항을 시작할까요?"
-  },
-  {
-   "s": "DW",
-   "t": "Is China's AI boom starting to show signs of being a bubble?",
-   "u": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-bus-2091-rdf",
-   "k": "중국의 AI 붐이 거품이라는 징후가 나타나기 시작한 것일까요?"
+   "t": "US goods trade deficit hits record on AI-led imports surge",
+   "u": "https://www.straitstimes.com/business/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge",
+   "k": "AI 주도 수입 급증으로 미국 상품 무역 적자가 사상 최고치를 기록했습니다."
   },
   {
    "s": "Yonhap",
-   "t": "Industrial output up in Nov.; retail sales, facility investment down",
-   "u": "https://en.yna.co.kr/view/AEN20261230001300320",
-   "k": "11월 산업생산 증가, 소매판매·설비투자 감소"
+   "t": "S. Korea to distribute 33,000 GPUs next year to support AI development",
+   "u": "https://en.yna.co.kr/view/AEN20261230004900320",
+   "k": "한국, 내년 AI 개발 지원을 위해 GPU 33,000대 보급 예정"
   },
   {
    "s": "Korea Herald",
-   "t": "[Graphic News] South Korea’s top 10 sports stars of 2026",
-   "u": "https://www.koreaherald.com/article/10983350",
-   "k": "[그래픽 뉴스] 2026년 한국 스포츠 스타 톱 10"
+   "t": "Korea's young protesters want to be heard, not labeled",
+   "u": "https://www.koreaherald.com/article/10984336",
+   "k": "한국의 젊은 시위대는 낙인이 아닌 경청을 원한다"
+  },
+  {
+   "s": "SCMP",
+   "t": "China races to contain widening AI cyberattacks as businesses struggle to keep pace",
+   "u": "https://www.scmp.com/tech/policy/article/3379785/china-races-contain-widening-ai-cyberattacks-businesses-struggle-keep-pace",
+   "k": "중국, 확산하는 AI 사이버 공격 억제에 총력 기울여… 기업들은 대응에 어려움 겪어"
   }
  ],
  "metals": [
   {
-   "s": "BigGo Finance",
-   "t": "South Korea's Poongsan Q4 Operating Profit Seen Plunging 90% on Copper Slump, Currency Double Whammy",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Rczhob0VRRXJOcWFiM08ybmVKZFM3Rk81cjJZcGtHT1F1ZkhaUjlrU05ZNktfVTZBUExVTW5WNFFFWEFiQWpWckhNWnUydktobFNrOXlWTi1XX2tRRy1ROEVNYkVIQmswZWRJeUNzZ1FDdkVpTFE?oc=5",
-   "k": "한국 풍산, 구리 가격 하락과 환율 악재로 4분기 영업이익 90% 급감 전망",
+   "s": "AL Circle",
+   "t": "South Africa's aluminium exports enter a tougher US trade chapter as AGOA ends",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcXdaZFkySlVJVmVXcTB6Qk9wUWRrR3p4TUFTWUtacjQ3Q0k4SWd4Mkh6ZGVtWGxiOEs5aG5hN1NabXFaNnRuWFFWVjNjMTlmNXNaejZGalp4U2VsRk5sdG5nQl9kUzA4SDZ1TDFQRUw2dkdxMnZ4MHBPaTR0UWJ6RWEyWDdKcG8yWnNLSHI0NHQ4X08zY2RhN0s2Z1dlOTlsMjFWM0ZzN2gtaUpyYWdmbG9od19DUQ?oc=5",
+   "k": "AGOA가 종료됨에 따라 남아프리카공화국의 알루미늄 수출이 미국과의 더 엄격한 무역 환경에 직면",
    "d": "2026-12-30"
   },
   {
-   "s": "International Business Times Australia",
-   "t": "Capstone Copper Shares Tumble Nearly 2% in Morning ASX Trade as Miner Sits 47% Below 52-Week Peak Level",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSFRneElTQ25saXVUdHR1YUJHaDBMT2Q2bVhuRHFxZms5YkpDcmkzNG00Qm53dkgwV0lTSG9IQTRHajcxV2NGZDRuZWN4YkM2VVd4T2lRQUkyY1p4SXB3LXNtaEdjZXI1UG1kX1R6dVB1Xy1pNzRId2hUTkc5em90TU4yVmU?oc=5",
-   "k": "Capstone Copper 주가가 광산업체가 52주 최고가 대비 47% 하락한 가운데, 아침 ASX 거래에서 거의 2% 하락",
+   "s": "AL Circle",
+   "t": "Raoom Trading expands its aluminium footprint with two-plant acquisition for $4.21m in Saudi Arabia",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbkF1X19wN3NDTVEzdWQyNGMxODVKSHJBX0o2a3Q3QW1KMjNydUtUZE5DamUzcnFLcjU4aTMwblpBaFltUV90SU1KeW9JUzRRdHZLSmcxTjZWd2I1RWVxdDdGVm13UFhZZEZCSnZxNDFZRXY4Y0pVaGlfVk0zbVozbl9vMFNtQ1ZOYzRUS3NSYWRUNC1hcXVVand0cW9kVkNCWjhwMmZ5YlowUG1WQ1lBdTBTYXVLdHdmbzU5S2I0ZFVfeUFpb0FaenhBN2xBVHhq?oc=5",
+   "k": "Raoom Trading, 사우디아라비아에서 421만 달러에 공장 2곳을 인수하며 알루미늄 사업 확장",
    "d": "2026-12-30"
   },
   {
-   "s": "Reuters",
-   "t": "COMMENTARY: A year of thrills and spills leaves LME metals floored",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUERuSjM5dHdhNFdaV2ZlaE03NVZ1M0d5X3NOcG4yRkpFMmxvWk15MmRKeHdFVkFJRmJ2OUN4V0d0OUloVndXWGRKTmE2ZmMwRW10cnhKNy1MbE1jXzIyaFlxVVhCZnVtQUVIdVpFbjdNMldjXzg0ZzYzNnlnd0ZlSmFZTGZlVXFNUnhHV3FhU1RXNjgtVGZQS3k1TV9ObGZKZEY5LXNKWVNIbzhSR3ZoUGFDbkM?oc=5",
-   "k": "해설: LME 금속 가격을 바닥으로 떨어뜨린 한 해의 흥분과 혼란",
+   "s": "BigMint",
+   "t": "India: Imported aluminium scrap prices fall sharply w-o-w on weak demand and year-end slowdown",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRktrcEFQQzNPWW82Q3ZJYUliam1jQnF6VVowUThJWC1JamYwNnZKRVc3N05NYTZ2MWlOT0d0ZDhtYmNCbGhnbE5oUVY2azFTdTFIcVNQZEJkSlcxZ0lHVGJMalN3NFhzakdlTlk2d0lCcEdEU3hBS0E2V04xazdRc25RdlhzS3dRcFozTURfYjFpZEgzTGhiMmlJWmhxQkJrNV9GSmZEMzlVWmNyN1JTMzYxdVR3UmxpWXJIelo3cDVuTkV3a2VBQjZ1bzIyWldMa0lxQ0Fn?oc=5",
+   "k": "인도: 수요 부진과 연말 경기 둔화로 수입 알루미늄 고철 가격이 전주 대비 급락",
    "d": "2026-12-30"
   },
   {
-   "s": "The Lawton Constitution",
-   "t": "Aluminum essential for military, commercial uses; Inola smelter project ‘still on track’",
-   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcXFueVZIYkhJTVNrcVZkR29jcGxLRjQ2WlRuZDBIME1LUTlKZ1FlTlY4eHN0S3pLSW9zbE5FREtHQ0hGOHYxd0ZiZmtnVHo3WTduTy1MLXpZVUcwZnVJUHNTV2NYa0NMQ0FDTUJ1S2YzVml5UjF5d1NJSE82ZTVheENsRlRqX3VWd3VhUGxTVVd3NTlqTlVyX0pSZHEzaW8wMk9FbzJIUDk4eVFFSUNoWlFBVm5vQndRckNJMDZyUGw4R0lVYjVtOTg3aHJRaWluRjhfVUVmM3lRWWx4OUlsb1E2WkZRMlZYZFROUURaSUtlNW9LaFVKQjMtTHk?oc=5",
-   "k": "군사 및 상업적 용도에 필수적인 알루미늄, 이놀라 제련소 프로젝트 '계획대로 진행 중'",
+   "s": "Yieh Corp.",
+   "t": "Thailand’s industry minister plans interagency talks over 50% scrap metal export tax",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTjRsYUJRSnVMRVdBRDRhNkdOdmNJUUtPREFIRUpTeW9tUTN3SW90NEJ6V2wxWF9qUVZmbThMUE1ucUpFWlduc1hpQWx0VE44UE43V2NoVnZpUW9vcW5rZnNnNi1fdmtuTzhZSUtDTnF4b3VTeEpjSDBDcDNMM1ZCUVhmYndPd2s5OGVhTGQ2T19iWlJLd3JYLWg0enYzLU5DQ2FaMWdPSV9jRjVUYzZzT0o1SE8?oc=5",
+   "k": "태국 산업부 장관, 고철 수출세 50% 부과에 대한 부처 간 논의 계획",
    "d": "2026-12-30"
   },
   {
-   "s": "CME Group",
-   "t": "Copper futures turn negative as 10-Year yield tops 5.1%.",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVVVFZzk3UHMzakV5STVUZ0ItMFRHTzJXUXJpVEduU3BSVzVhYWRTVmdRZWlCYlh0MnJsT21YRUw1Zl9WSnlMRXZidkhpLU5lbzhHWjJWcDZENVJOeWxYdC1FNU9YQXdHdUZiakQ5c212cWxNcmx4U2JFNS00TjVEeFpqTFRJMGxJNEJNck1VN1R4aUh4RjJRSkpBMG9KZDBkd0Q4Yy1hM3BxZUtTQUxZ?oc=5",
-   "k": "10년물 국채 금리가 5.1%를 넘어서면서 구리 선물 가격이 하락세로 전환되었습니다.",
+   "s": "Livemint",
+   "t": "Gold vs Silver vs Copper price prediction 2027: Which metal's rate may outperform others on MCX? Experts forecast",
+   "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdkplUzVXQV9xSHNzSHNWa3JoQzNLOXRmMm0zS1lMT3lMckdYOFFqM0I5bUk5emNOaVRDYVNscmRucUFqR1hBNHktSXQxWUNxNVZhQWtucl84VmJJNGJ0bEVJQ0RsUmJ0M0Q0WkhTVmN2VDFtYXNhTWZBUGhjcDRZaGRocGQwcEEzLTFjUWhmZ1VyYWZIcE5NVllEZXU2T1hDbDJBQ1h2TlEzeTNBRjh3NWE3OE1iZnFxeVFZRjg4NXlXRDc1T3NlclIyaTNjdG1ZWFF0Zmd2NHRBUmhZVlBKWElkNFJpdUhqMnF4ZF9ORVREWUZJaDhCWmRHQ2lDTkROS0plLdIBigJBVV95cUxNSWU2a2VkN3hIWm96RnlvZjhBRXhHLXp5QkxTY3ZNYTJ6R2Q0VDAwNVpza0c3OGh0RTZsb3kwWGZUT014eS1DeFFwcEJlNi1HUmEyYVRJN3l1SGdpVmgyVlVhTmJEX2FJUjNPd1EzUi10U1pDTWw1ZGF6OW16Z1hXcEZ1UmU3MEJaYnYwWGFjeHZRSm1mTEhDdWxXeXJZb0xqVjB1QW1DWWJsc1BZcEhNNGo1VnFEcnh1cmZURFhhMHg0NEptWGpvQlNJSU5MU3lOeEZQNG5EWDhveWRsMHFhVzRKQnBYVTd3eVVjQU1zSHBXN0tya3dYcmJTWHhSMlVrbjI1N016c3NwQQ?oc=5",
+   "k": "2027년 금, 은, 구리 가격 전망: MCX에서 어느 금속의 가격이 다른 금속보다 우수한 성과를 보일까요? 전문가의 예측",
    "d": "2026-12-30"
   },
   {
-   "s": "Yahoo Finance",
-   "t": "Southern Copper (SCCO) Registers a Bigger Fall Than the Market: Important Facts to Note",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQazB4bk9lTXBBNFJWdkdPN21uSVRmSGFyM0h6d1FpTTI0ZnFkUndUbTZnanIxbWJoYXF2WmZKQUFvcDFMLVAtUjR1LUhMZHoyZkx0MzNSWm13LVZISmRpUTJjY0gteFJRUkFRN0J2aE5MN3kwSlVZTVc1alhQeHB0aTZDMW1HNFRDb3pqNFJOcFRZQVpnRnI5SWZjc01QMEpZTFNyQg?oc=5",
-   "k": "서던 코퍼(SCCO), 시장보다 더 큰 하락세 기록: 주목할 만한 주요 사실",
+   "s": "BusinessToday Malaysia",
+   "t": "Aluminium Hits 18-Month Low On Supply Glut Fears And AI Jitters",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSjdEQjFwaGNuajVrLVJWZFF3a0tNVUJWNkxoWUZ4ejUySGNsSlpZc0dBcDhNWUxxemtYLUV4VFVuOERyN3dXQ2hSbTdjVndIY2h5TjV1QUJpbXNCOWRnc3l0YXFUQ29wSTVIdGY5NUt5czNlY1l3Z05WYWhSSkUtVHdfWTQzejBwS2NKay0wdDV4ZklhOU9WWENhMDhRTWRWTWtpOHE1ZklrNGVu?oc=5",
+   "k": "공급 과잉 우려와 AI 불안감으로 알루미늄 가격 18개월 만에 최저치 기록",
+   "d": "2026-12-30"
+  },
+  {
+   "s": "AL Circle",
+   "t": "LME aluminium price hits 18-month low, US-Cuba tensions to impact trade",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN011blNNZm1POGlCNmltVDVrY3RvaUQ5NkdCblFMVDhkYnNoZENPdEc4MEVaR3RLaDF3Mk9tai1ZeG03enBoT0FjZHRVTUFCeExjS2RUNV81c1dJdDNkMm54WnpOdWZ5M2MwdE9IYUVoeFU0SGQzNE5OT1RTczlTREhxS1RwYmlvSUVVQmpQUWlzN0daLWNVaHAzUTI0eURPMzBxVGxHMmpYNUZvcWxNTW02dGdKNERS?oc=5",
+   "k": "LME 알루미늄 가격, 18개월 만에 최저치 기록. 미국-쿠바 간 긴장이 무역에 미칠 영향",
+   "d": "2026-12-30"
+  },
+  {
+   "s": "AL Circle",
+   "t": "SHFE aluminium lacks momentum for a rebound, remaining weak in the short term as off-season demand softens",
+   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYTdkZjVIWTRMTUpSN0t3VU1wNnBJRldTZmVyUVJGSjBjRGtDX1ZQUTZDRk9ZVFV0TjQ2TnhMVnRUd0xDNk9lV1VXUjNZZGNNNVlueVJ1WUZxeFhqZGNMM0tVbHRnamI3UVhra0o1ajViTUsyaFZzR25HM3NWZkcwSXF5WW43eklOalF0T1FOMUcyWWVycXhEa0ZFbVVwVVhRNXc3Tm01dGY1Z3NJVFNIR21QMExRV0lVMFRZTHl6bDYtdkEzdkIwRHhOYUd2UGpqQnc5QWZWRFBScVRxcEMtTVJRWGZlYk9JYjEzeQ?oc=5",
+   "k": "상해선물거래소(SHFE) 알루미늄 가격은 반등 모멘텀이 부족하며, 비수기 수요가 감소함에 따라 단기적으로 약세를 유지할 전망입니다.",
    "d": "2026-12-30"
   },
   {
@@ -201,20 +215,6 @@
    "t": "Aluminum prices extend losses, price difference between A00 aluminum and aluminum scrap remains low [Aluminum Scrap Daily Review]",
    "u": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxObGVKSkNoS2d4STJsMEhNZXY2WmdxdS1KME5GMGNXZEJ3RnpYNHRic19jVExpeE1pT0o1b2pla0RlSEhPa0VFVl9qeWJFOU1Na3JyeUNBanBpRDJYNEhDV2JneGFDUG9RZGJtU3ZKQlMtYl80d2M4bEM1RWZKNXdiZS16TTVWcE0xNGNUREQzM09wN2tKWnlKU2ktdm91bDNYUlE0YkJzdXNUQnZGOTVqenZLQ0hsb2FNVlR4R3ZqTlMyOTJGOWFvRGNpYk9SZ3Y0MmlqbWlLX0NWQ285QXVrNF8zM2F4X0N0dnlHeld2X3Y5YzVIMm1sMU1rTU5SOWFGYjAySjE4QlozTldtdm13VE1pZF90aWZ2ZDNPcjhibEZqckFaRWpjQw?oc=5",
    "k": "알루미늄 가격 하락세 지속, A00 알루미늄과 알루미늄 스크랩 간 가격 차이 여전히 낮음 [알루미늄 스크랩 일일 리뷰]",
-   "d": "2026-12-29"
-  },
-  {
-   "s": "Mahoning Matters",
-   "t": "Wait, what can I put in my Rumpke recycling cart again?",
-   "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Ec2hqOVBha0FOOWY5X0ItTXZFWkd6TkVmdE5mSm5JWHJrZGlsQlo1OXRaYTBzcnJ1Zk40UDcybkZvcDlxdkZfQS04YXZlRU9lZEpmVl8xclRFLVJERFFVbHNaanR5dVJwUHJOZzlOay00NWZsNWtWWg?oc=5",
-   "k": "잠깐만요. Rumpke 재활용 수거함에는 어떤 것을 넣을 수 있죠?",
-   "d": "2026-12-29"
-  },
-  {
-   "s": "Shanghai Metals Market",
-   "t": "China to Adjust Tariffs on Certain Goods, Aluminum From Jan 1, 2027",
-   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNXBQdndBYnM3NS1RWEFLaThWMEVMbG8wSzJzTFBlbVlYal9HZ013Y2FpNzJvU3RRU3FON2diNVhMa05PdUVTWWVTY0xPb0FSTE1LS3RZejNrSnEwYlVDV0RjME40WUNuODYyN2RLU2NJYXFMbUdHWkU4RjZEcVpWdUwyZFlEZmFySkdJMm02Y0RlTWI4Ym9BR19ReVBBTU9BMFRnRm5qakRhMDc1Y0E3aEV0OFZLVEY1TGl4Z3ozR3hNR0FWeW5RdGFoZWNTXzE2LWtKRWFYZw?oc=5",
-   "k": "중국, 2027년 1월 1일부터 특정 품목 및 알루미늄에 대한 관세 조정 예정",
    "d": "2026-12-29"
   }
  ]
