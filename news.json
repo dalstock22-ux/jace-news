@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T16:20+09:00",
+ "updated": "2027-01-01T00:44+09:00",
  "items": [
   {
    "s": "BBC",
-   "t": "Trump signs legislation to ban Chinese cars from US market",
-   "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
-   "k": "트럼프, 중국산 자동차 미국 시장 진출 금지 법안에 서명"
+   "t": "Why has the US banned Chinese cars?",
+   "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+   "k": "미국이 중국산 자동차를 금지한 이유는 무엇인가요?"
   },
   {
    "s": "CNBC",
@@ -15,13 +15,13 @@
   },
   {
    "s": "Guardian",
-   "t": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-   "u": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-   "k": "연준 관계자들, 미국 인플레이션 우려 속 추가 금리 인상 전망 - 의사록 공개"
+   "t": "Trump signs bill banning Chinese car sales in US until at least 2042",
+   "u": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+   "k": "트럼프 대통령, 적어도 2042년까지 미국 내 중국산 자동차 판매를 금지하는 법안에 서명"
   },
   {
    "s": "MarketWatch",
-   "t": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+   "t": "Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way",
    "u": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
    "k": "'미친' 소비자들에 대한 케링 CEO의 발언은 명품 산업이 방향을 잃고 있음을 보여줍니다."
   },
@@ -33,39 +33,51 @@
   },
   {
    "s": "Straits Times",
-   "t": "US Fed minutes show strong lean to more rate hikes, heightened inflation concern",
-   "u": "https://www.straitstimes.com/business/economy/us-fed-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern",
-   "k": "미국 연방준비제도 의사록, 추가 금리 인상에 대한 강력한 성향과 인플레이션 우려 고조를 보여줘"
+   "t": "Oil prices up 6% after report that US is weighing new Iran strikes",
+   "u": "https://www.straitstimes.com/business/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes",
+   "k": "미국이 이란에 대한 새로운 공격을 검토하고 있다는 보도 후 유가 6% 상승"
   },
   {
    "s": "Yonhap",
-   "t": "Bodies of 2 S. Koreans missing in Nepal floods identified 4 months after disaster",
-   "u": "https://en.yna.co.kr/view/AEN20261231005051315",
-   "k": "네팔 홍수로 실종된 한국인 2명의 시신, 재난 4개월 만에 신원 확인"
+   "t": "2 S. Koreans released from detention in Cambodia",
+   "u": "https://en.yna.co.kr/view/AEN20261231008000320",
+   "k": "캄보디아에서 구금된 한국인 2명 석방"
   },
   {
    "s": "Korea Herald",
-   "t": "Who were Korea's top TV entertainers of 2026?",
-   "u": "https://www.koreaherald.com/article/10985607",
-   "k": "2026년 한국 최고의 TV 연예인은 누구였나요?"
+   "t": "Two South Koreans released from detention in Cambodia",
+   "u": "https://www.koreaherald.com/article/10985769",
+   "k": "캄보디아에서 구금 중이던 한국인 2명 석방"
   },
   {
    "s": "SCMP",
-   "t": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
-   "u": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
-   "k": "‘좋은 소식’이 곧 전해질 예정: 미국이 규제를 강화하는 가운데 중국이 Z.ai의 칩 관련 성과를 예고"
+   "t": "Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?",
+   "u": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next",
+   "k": "중국 본토, 홍콩 주식 시장이 경기 부양책에 대한 기대가 사라지면서 힘든 한 해를 마무리했습니다. 앞으로의 전망은?"
   },
   {
    "s": "Economic Times",
-   "t": "Gold rate today: Check 24k vs 22k vs 20k prices",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-31-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/137189821.cms",
-   "k": "오늘의 금 시세: 24K, 22K, 20K 가격 비교"
+   "t": "DA in Jan may rise to 68% after latest inflation data",
+   "u": "https://economictimes.indiatimes.com/wealth/save/da-may-rise-to-68-from-january-2027-for-central-government-employees-what-latest-labour-bureau-inflation-numbers-mean-for-salaries-pensions/articleshow/137199639.cms",
+   "k": "최근 물가 상승률 데이터를 고려할 때 1월 DA가 68%까지 상승할 수 있음"
+  },
+  {
+   "s": "BBC",
+   "t": "Household energy bills forecast to fall in spring - but by just 1%",
+   "u": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
+   "k": "가정용 에너지 요금, 봄에 하락할 것으로 예상되지만 하락폭은 단 1%에 그칠 전망"
   },
   {
    "s": "Guardian",
-   "t": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
-   "u": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-   "k": "트럼프, 월스트리트에 제공되는 트루스 소셜 게시물로 헌법 위반 가능성, 판사 판단"
+   "t": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+   "u": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+   "k": "연준 관계자들, 미국 인플레이션 우려 속 추가 금리 인상 전망 - 의사록 공개"
+  },
+  {
+   "s": "MarketWatch",
+   "t": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+   "u": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
+   "k": "35세가 이동식 주택을 사야 할까요? 엘리베이터를 수리하지 않은 임대주를 상대로 소송을 제기할 수 있나요? 이 글들은 2026년 가장 많이 읽힌 Dollar Signs 칼럼이었습니다."
   },
   {
    "s": "DW",
@@ -75,39 +87,39 @@
   },
   {
    "s": "Straits Times",
-   "t": "New Wee Hur group CEO bets on student housing and co-living beyond construction ‘super cycle’",
-   "u": "https://www.straitstimes.com/business/companies-markets/new-wee-hur-group-ceo-bets-on-student-housing-and-co-living-beyond-construction-super-cycle",
-   "k": "New Wee Hur 그룹의 신임 CEO, 건설 '슈퍼 사이클'을 넘어 학생 기숙사와 코리빙에 투자"
+   "t": "China to raise euro weighting above US dollar in 2027 yuan basket adjustment",
+   "u": "https://www.straitstimes.com/business/china-to-raise-euro-weighting-above-us-dollar-in-2027-yuan-basket-adjustment",
+   "k": "중국, 2027년 위안화 바스켓 조정 시 유로화 비중을 미 달러화보다 높일 예정"
   },
   {
    "s": "Yonhap",
-   "t": "S. Korean won logs 8.5 pct gain against U.S. dollar in 2026",
-   "u": "https://en.yna.co.kr/view/AEN20261231006100320",
-   "k": "2026년 한국 원화, 미 달러화 대비 8.5% 상승 기록"
+   "t": "Gov't to tackle economic polarization, foster new growth engines in 2027",
+   "u": "https://en.yna.co.kr/view/AEN20261231006200320",
+   "k": "정부, 2027년 경제 양극화 해소 및 새로운 성장 동력 육성 추진"
   },
   {
    "s": "Korea Herald",
-   "t": "Korea's ETF market tops W400tr with local stocks in lead",
-   "u": "https://www.koreaherald.com/article/10985408",
-   "k": "한국 ETF 시장, 400조 원 돌파... 국내 주식 비중이 가장 높아"
+   "t": "Two South Koreans identified among bodies recovered after Nepal floods",
+   "u": "https://www.koreaherald.com/article/10985739",
+   "k": "네팔 홍수 이후 수습된 시신 중 2명이 한국인으로 확인"
   },
   {
    "s": "SCMP",
-   "t": "Boom and bust: China’s civil servant exam giant faces delisting risk amid debt woes",
-   "u": "https://www.scmp.com/business/china-business/article/3379881/boom-and-bust-chinas-civil-servant-exam-giant-faces-delisting-risk-amid-debt-woes",
-   "k": "호황과 불황: 부채 문제로 상장 폐지 위험에 직면한 중국의 공무원 시험 전문 기업"
+   "t": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
+   "u": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
+   "k": "‘좋은 소식’이 곧 전해질 예정: 미국이 규제를 강화하는 가운데 중국이 Z.ai의 칩 관련 성과를 예고"
   },
   {
    "s": "Economic Times",
-   "t": "India’s battery bet has a little Chinese charge",
-   "u": "https://economictimes.indiatimes.com/industry/renewables/india-proposes-local-battery-storage-equipment-rules-would-allow-imported-cells/articleshow/137188565.cms",
-   "k": "인도의 배터리 투자에 중국 자본이 조금 투입되었습니다."
+   "t": "India eases customs duty on imports from two friends",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-revises-customs-duties-on-multiple-imports-from-australia-and-norway/articleshow/137194116.cms",
+   "k": "인도, 두 우방국으로부터의 수입품에 대한 관세 완화"
   },
   {
    "s": "Guardian",
-   "t": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
-   "u": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
-   "k": "사상 최고치에 달한 가스 가격, AI 및 인플레이션: 2026년 미국 경제를 보여주는 6가지 차트"
+   "t": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+   "u": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+   "k": "트럼프, 월스트리트에 제공되는 트루스 소셜 게시물로 헌법 위반 가능성, 판사 판단"
   },
   {
    "s": "DW",
@@ -117,49 +129,65 @@
   },
   {
    "s": "Straits Times",
-   "t": "Asian shares rise, US dollar steady ahead of Fed minutes",
-   "u": "https://www.straitstimes.com/business/asian-shares-rise-us-dollar-steady-ahead-of-fed-minutes",
-   "k": "연준 의사록 발표를 앞두고 아시아 증시 상승, 미국 달러화 안정세"
+   "t": "YTL PowerSeraya’s new CEO eyes electricity imports, biomethane opportunities",
+   "u": "https://www.straitstimes.com/business/companies-markets/ytl-powerserayas-new-ceo-eyes-electricity-imports-biomethane-opportunities",
+   "k": "YTL 파워세라야의 신임 CEO, 전력 수입 및 바이오메탄 사업 기회 모색"
+  },
+  {
+   "s": "Yonhap",
+   "t": "Bodies of 2 S. Koreans missing in Nepal floods identified 4 months after disaster",
+   "u": "https://en.yna.co.kr/view/AEN20261231005051315",
+   "k": "네팔 홍수로 실종된 한국인 2명의 시신, 재난 4개월 만에 신원 확인"
   },
   {
    "s": "Korea Herald",
-   "t": "Korea considers cybersecurity agency amid hacking wave",
-   "u": "https://www.koreaherald.com/article/10985376",
-   "k": "해킹 사태 속 사이버 보안 기관 설립 검토하는 한국"
-  },
-  {
-   "s": "SCMP",
-   "t": "Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?",
-   "u": "https://www.scmp.com/tech/big-tech/article/3379007/demand-surges-bottlenecks-persist-how-far-can-chinas-chip-supply-chain-go-2027",
-   "k": "수요는 급증하지만 병목 현상은 여전히 지속됩니다. 2027년 중국의 칩 공급망은 어느 정도까지 발전할 수 있을까요?"
-  },
-  {
-   "s": "Economic Times",
-   "t": "Freight train on bridge higher than Eiffel Tower",
-   "u": "https://economictimes.indiatimes.com/industry/transportation/railways/freight-train-crosses-bridge-35-metres-taller-than-eiffel-tower-chenab-bridge-video-captures-engineering-spectacle-in-jammu-and-kashmir/articleshow/137188245.cms",
-   "k": "에펠탑보다 높은 다리 위를 달리는 화물 열차"
-  },
-  {
-   "s": "DW",
-   "t": "ECB raises interest rates again amid Iran war energy inflation",
-   "u": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
-   "k": "이란 전쟁으로 인한 에너지 인플레이션 속에서 유럽중앙은행(ECB)이 다시 금리를 인상하다"
+   "t": "S. Korean won logs 8.5 pct gain against US dollar in 2026",
+   "u": "https://www.koreaherald.com/article/10985613",
+   "k": "2026년 원/달러 환율, 8.5% 상승 전망"
   }
  ],
  "metals": [
   {
-   "s": "Arise News",
-   "t": "Trump Imposes 15% Tariff On Refined Copper Imports, Announces 30% Rate For 2028",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUGdtWDFYdC10YlpCT3g2MF9sTEpZcWVWRlZfZHdMX3c4eUR0eUpMRWVLMS1uMFFkTVJtVnhIdmNHam9SSDZHa1lQc1lUVzFDbGVUZGU4SGFKR3ZPcWVvTnA2NjhTUWUyTVFTaXR3Qm5raW9QWGlMWFZmamV0dWd2c2NnbW13RTBSRTlOZGktWWw4bk91ZGtDRlF3a3lmb0U?oc=5",
-   "k": "트럼프, 정제 구리 수입에 15% 관세 부과, 2028년에는 30% 관세 부과 예정",
-   "d": "2026-12-31"
+   "s": "Qazinform",
+   "t": "Copper prices surge 8% after U.S. announces tariff on refined imports",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUXdrUWlyTGZjSW11RUNXbVVCWF8wenhJWDBvcFJaZlBYLTdQbFVQY0RJbUkzY2Q1eWxWSUd6cFpVRmxvdjVPSHB1YVRRSm1DS21KMGNFY25uRU1uSEJhS05EQV9vRlZadFkycXc3bkpSY1o3bkx0b2ZJRWZlYTRFMUR5SW9YR1ZYTEhhMDdZYVVCNkVHVmJSZWRMMG5EdU5sSlk00gGjAUFVX3lxTE1ZdVJVM0o1WnowckxDOVBOQUhzVXpzOGRrMjhQS0VoYXlsVXQ0cVdHRjZ5d203a2s3RExDOWlYTXVPZGhfYVQwYnhLRkZRdWFHN2xBVEtvQzBuWXB6M3BXZG91cmtQNmQtc1E1WWtKOG45U0MtVVNxWm5aVlhySC1ILTM5N0JLb0RoSjBPZTE2djg1M0hzaFFoYjUxOVpVSWlGWU0?oc=5",
+   "k": "미국이 정제 수입품에 대한 관세를 발표한 후 구리 가격이 8% 급등했습니다.",
+   "d": "2027-01-01"
   },
   {
-   "s": "Shanghai Metals Market",
-   "t": "Tariff shock sends copper prices soaring; year-end LME and SHFE copper closes remain uncertain.",
-   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQVF5RFhyd000QkprNGJzTHJINThsbmh5NU5BUU5GejZTVThrRzJGeHc1SGh6UGJwYmhEU2JDUnJEZ1hQS0hhT1RVa2VpdnBJcGpocUdRQUdtRm1LLXR1OUdJVFJEZDJ0b2lSTUo1dWQtSFU5ZnluamdUVnU1MzZyX1FnX2cxMW4wdTBlN2dxVTdzWkFfSEs5TXBLUHVSLVl2ZTRsbngtWGtUNmYtcGhEbWNWWnlGd182X3c4cDRkbk81YjZkeDBqdl9SS3BtcEZNeUo5REhFMV8zZ2dYcU52RVBfd0ozVGllWXFVenNwckVpNUt2UUhoTUk0M1c?oc=5",
-   "k": "관세 충격으로 구리 가격이 급등하고 있습니다. 연말 LME 및 SHFE 구리 종가는 여전히 불확실합니다.",
-   "d": "2026-12-31"
+   "s": "Proactive financial news",
+   "t": "Copper miners rally as Trump tariff surprise sends prices soaring",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMy1MdTlCYUtjNFNMUV9mSDZnUkFRSUVaZUpDRVc5eGY1MkJDOENFTmVrZldlNVJuc2ZfWHhQb3J3U2lXaTBzZFpTNko1a1JlRHlJQnNBWXdPLUdaR0MxaEhpWUhnSVY0b2toNVhGU01FRy15bVpMLVVjNU43T2VZbkIydEtzeU5zZmJIa25vYXdlc0h4LWgzVEtFcXhZYTJpMWpuZnd0LVJxUG9YYVQwWVV1RGlEcndVX09DSUpKS3pZRE5aaG51TEFrVDRDWGNiQWc?oc=5",
+   "k": "트럼프 대통령의 예기치 않은 관세 부과로 가격이 급등하면서 구리 채굴업체 주가가 상승했습니다.",
+   "d": "2027-01-01"
+  },
+  {
+   "s": "Seeking Alpha",
+   "t": "Trekor Metals leaps 26% amid refined-copper tariff attention (TGB)",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYXhkLXV2eG0xM0k0VWNMMVdXbGcwdWxtbU5SLTBNVFN4RFVBVHdPQS1vMl92elpPMmxZNUdPbC1oWXBIbWJ4NFVzbVlmMnZ3WWU4WTZVS0dGV1R6UkNaUURTeWo4QnpWZ1FOZl9XcXhZTmszd2g4WEJBdmkwZm51c1JrNEprR2pkOEljVFhhejBDWUt0aXR0aXV0X0trUDk0bG5GemVfc1M?oc=5",
+   "k": "정제 구리 관세에 대한 관심 속에 Trekor Metals 주가가 26% 급등(TGB)",
+   "d": "2027-01-01"
+  },
+  {
+   "s": "Barron's",
+   "t": "Freeport Stock and More Winners and Losers From Trump’s Copper Tariffs Bombshell",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOF9uZ3pORFV1X2FpZDhDS292M0xCakxDS0RnSE92UW8xLWxWOUg5dWpuT2M1bjZma20tbGdWa0dVWUhiSE9kc0dRNl9YZGhJWFItak0yWkhra0xkQ0MxTTdGZWtTM1NSRGl0UlNWNDdlYmJOTUExRDkwQlo2ZHJ2azFTZw?oc=5",
+   "k": "트럼프의 구리 관세 폭탄으로 인한 Freeport 주식 및 기타 수혜주와 피해주",
+   "d": "2027-01-01"
+  },
+  {
+   "s": "Benzinga",
+   "t": "Trekor Metals Stock Surges As Trump's 15% Copper Tariff Takes Effect January 1",
+   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMHZ5OEZWVDZaZGpLcGZfM3UzNHZIczQyaW9oM0RqeXhqTEpFRHlMam9hSHJmRHVfbWlSV0lFWXY2SERUclQ1Q1ZlU1NJY1pkSWRRa1ptYmQzZll1b3g5N1BqTmp5MmpjMUFGR0VoalZTZHFjd1c5dDFsX2NlZGs1S3ZxcG9xLVF0cWR5MFdhV2YwNXdzSnZJOHhfZHRicEVPLTYzXzdlcTdNcDRVRmFIaXlhUV9BU0dlaDR4dUdZbDBaTFU3Q3hPMlpLeE42NFdzU0Fn?oc=5",
+   "k": "트럼프의 15% 구리 관세가 1월 1일부터 시행됨에 따라 Trekor Metals 주가가 급등했습니다.",
+   "d": "2027-01-01"
+  },
+  {
+   "s": "Briefs Finance",
+   "t": "White House Tariff Spurs Copper Price Surge",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR1hDOEJqR1Q1OEN1N0M1NEg5M3ZIREJibHJKX0dIMFJzWUtzTFp2WVV2bHRrRlpOOGMyQmJGYXZZTVVlOTBIWTdXWGNzcERDWGlabVlhbUZNaUM3QkRTeUpiNVYxOW45dnVnX1BydzRrMnNkTXhBVWhjN1l4dTdjeWIxc3NlaUFaaVJzRTUzZXRpQQ?oc=5",
+   "k": "백악관의 관세 부과로 구리 가격 급등",
+   "d": "2027-01-01"
   },
   {
    "s": "ThaiPublica",
@@ -169,24 +197,10 @@
    "d": "2026-12-31"
   },
   {
-   "s": "Mining.com",
-   "t": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
-   "k": "트럼프 대통령이 정제된 금속에 관세를 부과하면서 뉴욕에서 구리 가격이 18% 이상 급등",
-   "d": "2026-12-31"
-  },
-  {
-   "s": "Forbes Middle East",
-   "t": "Copper Jumps Nearly 18% As Trump Imposes Import Tariff",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZGxaQ1JibnNtdDNFVllnYW4xVFlkOXF0SFZOVVU0eDB5NV9SNHJfcWNSWlFnUU5mR1VKeGhCSDBqRW1SVU5YeHhRSmhqcUQwZW85bExURE9KUVdkVW1NN0ZPQUhSaGtDcnVGRV9TaEROUFdYMjZtaDRETDdZSXNmY3oxdXp4Vlp5dXFWRWJROHowTmx1V1ZUTFB5OENTOURla2c?oc=5",
-   "k": "트럼프 대통령의 수입 관세 부과로 구리 가격이 거의 18% 급등",
-   "d": "2026-12-31"
-  },
-  {
-   "s": "Yahoo Finance",
-   "t": "Chinese copper stocks surge as U.S. tariff decision lifts metal prices",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGY1dVFtWVR6enVhTG90TEZlcEx5QzFIWjBjRXV3RUxJc2FsT3VtZEh5aVMySlcxcnkxWkNqUWFGWUY0aW1WQnVqMWpuY1E1aEVacEdhcDRBSjA5Q0kyNVZMcWs2RVd3SWRaM2JublBYSkx0eEM5M1hWQk5Calg2ZGFHWVAxOVFXemV6aWhqcHhTcWpHRlNBTGVLWlJtUklG?oc=5",
-   "k": "미국의 관세 부과 결정으로 인해 금속 가격이 상승하면서 중국의 구리 재고가 급증",
+   "s": "Shanghai Metals Market",
+   "t": "Copper scrap futures surged and spreads widened, but year-end supply tightened, causing weak transactions.",
+   "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVEVSazhUS1VwZ1RBLTMyUGc1c0Q3QmtfRkpKSXpydFJkbExhM09vaWNteGw2ZHUxY01DOE92YnVaeWo4dnZDdGM4amZha1pxUi1BRHoyLVFJNGhJSGU4Y3RkNnFkY1daRzcta3Ezcmc5V1JwdVNTRlZOMW96em5zdUtRQVBTa0pFcV9NeElJMFRUNGJVeVlFYjctWWtlTnNoQTMxdmd6c2JDbXpFZzNmVDNQQnRqbG5meTJ6Q3JBblVrbEJYWGlVX296RGE2Sy1vYUhrZnlnRWFJZ09DckxVOGtYZExWWEVyemVJZEdadk9fSWlLVXo4MTlVWTQ3S3lmcTd4R2JQb29yZw?oc=5",
+   "k": "구리 스크랩 선물 가격이 급등하고 스프레드가 확대되었지만, 연말 공급이 감소하면서 거래가 부진했습니다.",
    "d": "2026-12-31"
   },
   {
@@ -202,20 +216,6 @@
    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZEVpRWdMMXdMdzJNUGN6NXVoR0xFNnlBMjRlajZ0V2pQb0FzazA4QVdkYkxyeDNUbzNZUlgzeHc2MTlqMUtiUm5uczF4bEg2ZmQ0aG1zQWF6U29vRm9McmFDdXFSZnZRWDVqREw5blJLRkRNd1lFV3BaeHFLaGVXbGdZOXlxOEtGX0JFSmVFSmZzUnBLak1LYmpYeDMtcE94Y3ZwRUtxdmpDaFdmZ3NpcjdiNnh4VHQ4alRXUlZSaUVNOHM?oc=5",
    "k": "개발업체들, 중국산 철강 관세로 신규 주택 가격 상승할 것이라고 경고",
    "d": "2026-12-31"
-  },
-  {
-   "s": "WOAI",
-   "t": "Residents can recycle holiday lights for cash at local metal recyclers",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZmNTYVdVRUtuQ0YydUVhRjRMMmFVRWwzYWZLMXNmaC12WVQ4RXc1WnhYanlYTTRTaXJYODVZeHRfWDRmSmlOM2tsaHhRNW9fOTYzUkljQWlJbXM4eVlIdlpHVk9KX1dmb2Z6bDYzaDhoYVFQaUhGRlhMVHh6WkxGa3U3Ulk5TTJqUDh2U2dZNnl1blBOR1BkTVhwWVVnYXkyVEtubTBPeUNVYUhLYXc?oc=5",
-   "k": "거주자는 현지 금속 재활용 업체에 크리스마스 조명을 반납하고 현금을 받을 수 있습니다.",
-   "d": "2026-12-31"
-  },
-  {
-   "s": "EIN News",
-   "t": "Five Reputable Metal Recycling Machinery Manufacturers in China 2026: Advancing Resource Recovery Solutions",
-   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdWpNWXRkWHFEZXkxMFNlc1Qwb0ZIaEp6UXdlNHNqRDdRWTVzTkdrTUNQbDRBUjJCblJTb2JjQlI4LVRJOEF4bFBZN3VCakt2MzlleGxVOFA0ajVVNUVoOUFaRzd3WC1GZVFiWnVBZW5aRmdSaFk0dWZ2bU5yZGREbHU2b1M0U3hnbTBzMVljaC1sNmFjemxTXy1WVUxOLWZWS0hkU3JtcEU1OWgzRzM1cVNYcTY5cDdsM2lHTG5fRUtsSnZvd3VISnFLYlJ0aDk3RFVrU1BqVlRYSzdoSWhHOGZn?oc=5",
-   "k": "2026년 중국의 신뢰할 수 있는 금속 재활용 기계 제조업체 5곳: 자원 회수 솔루션 발전",
-   "d": "2026-12-30"
   }
  ]
 }
