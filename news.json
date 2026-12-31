@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-31T03:00+09:00",
+ "updated": "2026-12-31T09:00+09:00",
  "items": [
   {
+   "s": "CNBC",
+   "t": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "u": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "k": "연준 관계자들은 향후 추가적인 금리 인상을 전망하며, 일부는 더 큰 폭의 인상에 대해 열린 태도를 보이고 있다고 의사록에 나타났습니다."
+  },
+  {
    "s": "Guardian",
-   "t": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
-   "u": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-   "k": "트럼프, 월스트리트에 제공되는 트루스 소셜 게시물로 헌법 위반 가능성, 판사 판단"
+   "t": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+   "u": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+   "k": "연준 관계자들, 미국 인플레이션 우려 속 추가 금리 인상 전망 - 의사록 공개"
   },
   {
    "s": "MarketWatch",
-   "t": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
+   "t": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
    "u": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
    "k": "연준은 인플레이션을 억제하기 위해 어느 정도까지 나아갈 의향이 있을까요? 회의록은 12월 투표와 다음 투표에 대한 더 많은 단서를 제공할 수 있습니다."
   },
@@ -21,15 +27,15 @@
   },
   {
    "s": "Straits Times",
-   "t": "New Wee Hur group CEO bets on student housing and co-living beyond construction ‘super cycle’",
-   "u": "https://www.straitstimes.com/business/companies-markets/new-wee-hur-group-ceo-bets-on-student-housing-and-co-living-beyond-construction-super-cycle",
-   "k": "New Wee Hur 그룹의 신임 CEO, 건설 '슈퍼 사이클'을 넘어 학생 기숙사와 코리빙에 투자"
+   "t": "US Fed minutes show strong lean to more rate hikes, heightened inflation concern",
+   "u": "https://www.straitstimes.com/business/economy/us-fed-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern",
+   "k": "미국 연방준비제도 의사록, 추가 금리 인상에 대한 강력한 성향과 인플레이션 우려 고조를 보여줘"
   },
   {
    "s": "Yonhap",
-   "t": "Samsung SDI to take full ownership of U.S. battery JV with Stellantis",
-   "u": "https://en.yna.co.kr/view/AEN20261230008400320",
-   "k": "삼성SDI, 스텔란티스와의 미국 배터리 합작사 지분 100% 인수"
+   "t": "N. Korea to hold New Year's Eve celebration in Pyongyang",
+   "u": "https://en.yna.co.kr/view/AEN20261231001200315",
+   "k": "북한, 평양에서 새해 전야 축제 개최 예정"
   },
   {
    "s": "Korea Herald",
@@ -51,9 +57,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
-   "u": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
-   "k": "사상 최고치에 달한 가스 가격, AI 및 인플레이션: 2026년 미국 경제를 보여주는 6가지 차트"
+   "t": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+   "u": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+   "k": "트럼프, 월스트리트에 제공되는 트루스 소셜 게시물로 헌법 위반 가능성, 판사 판단"
+  },
+  {
+   "s": "MarketWatch",
+   "t": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+   "u": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
+   "k": "35세가 이동식 주택을 사야 할까요? 엘리베이터를 수리하지 않은 임대주를 상대로 소송을 제기할 수 있나요? 이 글들은 2026년 가장 많이 읽힌 Dollar Signs 칼럼이었습니다."
   },
   {
    "s": "DW",
@@ -63,9 +75,15 @@
   },
   {
    "s": "Straits Times",
-   "t": "Asian shares rise, US dollar steady ahead of Fed minutes",
-   "u": "https://www.straitstimes.com/business/asian-shares-rise-us-dollar-steady-ahead-of-fed-minutes",
-   "k": "연준 의사록 발표를 앞두고 아시아 증시 상승, 미국 달러화 안정세"
+   "t": "New Wee Hur group CEO bets on student housing and co-living beyond construction ‘super cycle’",
+   "u": "https://www.straitstimes.com/business/companies-markets/new-wee-hur-group-ceo-bets-on-student-housing-and-co-living-beyond-construction-super-cycle",
+   "k": "New Wee Hur 그룹의 신임 CEO, 건설 '슈퍼 사이클'을 넘어 학생 기숙사와 코리빙에 투자"
+  },
+  {
+   "s": "Yonhap",
+   "t": "(2nd LD) S. Korea's consumer prices up 2.7 pct in 2026, sharpest rise in 3 years",
+   "u": "https://en.yna.co.kr/view/AEN20261231001152320",
+   "k": "(2차 LD) 2026년 한국 소비자물가지수 2.7% 상승, 3년 만에 가장 큰 폭으로 상승"
   },
   {
    "s": "Korea Herald",
@@ -80,10 +98,10 @@
    "k": "중국, 칩 설계 분야에서 AI의 획기적인 발전을 기대하지만, 진전을 위해서는 여전히 미국 모델이 핵심적임"
   },
   {
-   "s": "Economic Times",
-   "t": "Gold rate today: 24k vs 22k vs 20k vs 18k prices",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-30-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137159510.cms",
-   "k": "오늘의 금 시세: 24K, 22K, 20K, 18K 가격 비교"
+   "s": "Guardian",
+   "t": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+   "u": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+   "k": "사상 최고치에 달한 가스 가격, AI 및 인플레이션: 2026년 미국 경제를 보여주는 6가지 차트"
   },
   {
    "s": "DW",
@@ -93,15 +111,15 @@
   },
   {
    "s": "Straits Times",
-   "t": "Japanese fashion retailer Uniqlo wins back South Korean shoppers 7 years after boycott",
-   "u": "https://www.straitstimes.com/business/japanese-fashion-retailer-uniqlo-wins-back-south-korean-shoppers-7-years-after-boycott",
-   "k": "일본 패션 소매업체 유니클로, 불매운동 7년 만에 한국 소비자 다시 사로잡다"
+   "t": "Asian shares rise, US dollar steady ahead of Fed minutes",
+   "u": "https://www.straitstimes.com/business/asian-shares-rise-us-dollar-steady-ahead-of-fed-minutes",
+   "k": "연준 의사록 발표를 앞두고 아시아 증시 상승, 미국 달러화 안정세"
   },
   {
    "s": "Yonhap",
-   "t": "S. Korean won weakens against U.S. dollar ahead of Fed minutes",
-   "u": "https://en.yna.co.kr/view/AEN20261230006600320",
-   "k": "연준 의사록 공개를 앞두고 미 달러화 대비 원화 가치 하락"
+   "t": "S. Korea's consumer prices up 2.7 pct in 2026, sharpest rise in 3 years",
+   "u": "https://en.yna.co.kr/view/AEN20261231001151320",
+   "k": "2026년 한국 소비자물가지수 2.7% 상승, 3년 만에 가장 큰 폭으로 상승"
   },
   {
    "s": "Korea Herald",
@@ -123,84 +141,59 @@
   },
   {
    "s": "Straits Times",
-   "t": "US removes CXMT from Pentagon’s list of Chinese military companies",
-   "u": "https://www.straitstimes.com/business/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies",
-   "k": "미국, 펜타곤의 중국 군수 기업 목록에서 CXMT 제외"
-  },
-  {
-   "s": "Yonhap",
-   "t": "S. Korea to distribute 33,000 GPUs next year to support AI development",
-   "u": "https://en.yna.co.kr/view/AEN20261230004900320",
-   "k": "한국, 내년 AI 개발 지원을 위해 GPU 33,000대 보급 예정"
-  },
-  {
-   "s": "Korea Herald",
-   "t": "Would you take the pill? Korea's new antidrug film lets you choose",
-   "u": "https://www.koreaherald.com/article/10984556",
-   "k": "당신은 약을 복용하시겠습니까? 선택의 기회를 주는 한국의 새로운 반(反)마약 영화"
-  },
-  {
-   "s": "SCMP",
-   "t": "SCMP Plus’ year in review 2026: Chinese firms’ global expansion",
-   "u": "https://www.scmp.com/plus/business/china-business/article/3378096/scmp-plus-year-review-2026-chinese-firms-global-expansion",
-   "k": "SCMP Plus 2026년 연말 결산: 중국 기업의 글로벌 진출"
+   "t": "Japanese fashion retailer Uniqlo wins back South Korean shoppers 7 years after boycott",
+   "u": "https://www.straitstimes.com/business/japanese-fashion-retailer-uniqlo-wins-back-south-korean-shoppers-7-years-after-boycott",
+   "k": "일본 패션 소매업체 유니클로, 불매운동 7년 만에 한국 소비자 다시 사로잡다"
   }
  ],
  "metals": [
   {
-   "s": "Mining.com",
-   "t": "Codelco’s latest output drop puts reduced copper target in doubt",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQTJyQ2s3b1ROdzlrM09RUEZkemZEWmVVTVhwQ2hMTjNHaG0ybXJfMEI4M2E0Y2IzOWFmTDRBVW1HY25sSDVOUEh4YmpIZlZjMGFSTzVrczdjMzdHRzQyU2NzTGZCSDJzbXE4dFd6cHEzTGpqc3JuUDlzbW43SkpkaTBxdEQzVTJoMHRwYy02T2lvWEdzeGc?oc=5",
-   "k": "Codelco의 최근 생산량 감소로 인해 구리 생산 목표량 하향 조정에 의문이 제기됨",
-   "d": "2026-12-31"
-  },
-  {
    "s": "AL Circle",
-   "t": "Hydro to raise aluminium capacity at Norway's Høyanger plant by 6%",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRm84b0llTXc2dm1sTE5ReGtkXzlJOE5NczYxenBEMTZVQ2Nfa3ZJMV92dTVyY2I3bWZpSGpNVHhWOGRrU21JRHpOWi1ZWDQzeW5EaFpLRGwtVi1xS0JhbWRDc05yZFZsVU5LWXFZQ3V1OW1sVVZFWl9RS1lEOV9iVlBaRHlxd180MXprSWU2Rll4OXNfSGwwa2ktT2tXZVoza19jMw?oc=5",
-   "k": "Hydro, 노르웨이 호이앙게르 공장의 알루미늄 생산 능력 6% 증대 예정",
+   "t": "After the ebb of ex-China demand: 2026 aluminium plate/sheet, strip and foil milestones",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTGNMdnN4eU5PTEZad2REYWNPVFRWR0hwUEhYemotcGxGeEtnTlhQcElrNU00S0hIZnBUU2tzNUNuV0FqTlJRdjQ1b0M1RjBsUTBHUlBrUXBsLUt4MTJ0X3MwNDhFT2lXM2dTckw3bjRXQno5MHg4SVFiMVdkeFkwSDlnMVZieUE1RVUzM0VfSkpqbGxTU3FsTktiTnY5OEkxSE5RdUlNVHl5Y1Vjb3FfaXgxdTZHenlBRndVdmFjU0hYeTNnVkRiTzBGU0NnWmFJQUE?oc=5",
+   "k": "중국 이외 지역의 수요 감소 이후: 2026년 알루미늄 판/박판, 스트립 및 호일 주요 지표",
    "d": "2026-12-31"
   },
   {
-   "s": "Anadolu Ajansı",
-   "t": "Aluminum comes under intense selling pressure amid shifting supply expectations",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMV9KZktQQ0k0bU9rTVFIRXliTUYxSjdLcFQxN3dHWDhYb3lPU0xqTmxFSDJiVnI2Tk9oQno0Nm4tdDJvaDJ1LWFqWmRBTUZ1WFJtY3hoc2ZHTVBXQlZQNTNlMG1iS1BsR1Q1V1l1RzlrV2FPQVIwYVd1M2Y0REhnTXlYRTUtUGVzS1preDZGVGk1QzROc2FNaHp6OXlmUFo0ekN5NUtOTW81Y1JhcEN0QkNmN0JRcWlWb0FBWg?oc=5",
-   "k": "공급 전망이 변화하는 가운데 알루미늄은 강한 매도 압력을 받고 있습니다.",
+   "s": "Startup Fortune",
+   "t": "why copper prices are falling after record highs",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa1RPTnZRTWFQNkV1VnhEaFNhVmh5dk91c29xUmZhR1ZGSU15Ym1FSHlwbXUwUGo1RkZyN24yTXBEUm9QZzFuV1ZiYnd4NWE5U0JxVHNNSVN2TVNJZXFxSWM4eFo5QnBLSEJoXzI5ZWJjaHM1R1VaSXNKc29Hek9WTDVwTGRVXzA?oc=5",
+   "k": "구리 가격이 사상 최고치를 기록한 후 하락하는 이유",
    "d": "2026-12-31"
   },
   {
-   "s": "StreetInsider",
-   "t": "Copper Pulls Back as Dollar Strengthens, Concerns Grow Over Industrial Demand",
-   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdE5TTXFzWFFuU2daU2VYZjZTeXp5NVJCZWRnS3dUbHVhdW9zNzZJYThGcXBoSENXTGZQZ256WTFaLU1mYmdNSk91Zkc1TUhSSkw1eXNzSHVHVVRYb2hVeDNFQUhLb2lGNTd3cDV6bjFFdTRtVXJwNWs3dHVJM3JMV0JLSnhBTjQyUnY0LVFwT2E4R3gwWnNZbmsyZ3MxRzV4Q2xPSkxiR3hJLTlaS2hjOEZKaWllaDVMZGRNaHQxVGllMGFIbERMaHBzSzA0RG1qOXZubHE5UTc4QnAtbmtR?oc=5",
-   "k": "달러 강세, 산업 수요에 대한 우려 고조로 구리 가격 하락",
+   "s": "Mining.com",
+   "t": "Emirates Global Aluminium’s Al Taweelah smelter returns to full output",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWRDazhfUWFXbDY0TWJ1SzE3cTlrbUhpSjlrVHI1ckJlQldKblN1ZUxBMUczWFZvWGZhLWFjMllkX0VEcGs5OXc4OFRzdUN3MU5lSHRUNzdsRnlneUFyQ0I3M2czeTNCSE1uU2tnZV9VWUJWVXZ2Y0RUdzdwT0d0TFkyMjRLaEs0SVM3SmY0clJmcDQ0OFI4a09wVTB3Zw?oc=5",
+   "k": "에미레이트 글로벌 알루미늄의 알 타윌라 제련소가 완전 가동으로 복귀",
    "d": "2026-12-31"
   },
   {
-   "s": "BNamericas",
-   "t": "Codelco output drops 21% in November as Chile heads for weaker copper year",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcDFfN2xZMktPTGtPaTVrME5ENHhPNlN6OHlUa1JRdUI3R2tiWGZuQlE1cGswSF9DeWtDdy1jRGRLQkZHYlRBbGt5dzc2ODBXNWN4UTVzQzN4aVBwOUxEblVONEtWV1hyNXNwd3NQQlBheS1kM3BGcWFLS0lyTGZnMTVGc042cW5KMko3akluNm1mWkdEeWgtTlVMLXRKNlgxbm9zWksxUC00OWlCdlkxQTlB?oc=5",
-   "k": "칠레의 올해 구리 생산량이 감소할 것으로 예상되는 가운데, 코델코의 11월 생산량이 21% 감소했습니다.",
+   "s": "BigGo Finance",
+   "t": "Aluminum Hits 18-Month Low as Supply Glut Looms, Worst-Performing Base Metal of 2026",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxYVhsdDdjZ3BqTlpxNUdZbldEUDZoLXJkY2std3J0aXZRc0hDYndrTGNscHZudGdBWUhrQ01SN2tvYlBNb1NTaHJ4LXY5QWhPaWZ5bXprQmoxVndOVHVidGNKZ1k4SzJRc1BqNmExOWt4X250enc?oc=5",
+   "k": "공급 과잉이 임박하면서 알루미늄 가격이 18개월 만에 최저치를 기록했으며, 2026년 비철금속 중 최악의 성과를 보일 것으로 예상됩니다.",
    "d": "2026-12-31"
   },
   {
-   "s": "Proactive financial news",
-   "t": "Gunnison Copper sets sights on expanding US copper production as it looks to 2027",
-   "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQzRTamxhMWY0VDEyeHM5SVp4MVF5WXpUTC1PcGVyVUUxQnRVRTNVYzd5OTM0NlNPLTZpWTlZbEpHTy0ybDlaZHR5NkoyMWdSclF5SkJLUjNpd09EcVJzRkNwUnJKTkhKV2p5TGk2WXduSmVuSTFTbkNEODZRVlliTHR1am02TWJNLW1Fb3VtOHl6ejE3aUtJX0pYcmhBNnRqZFloU1VDV2E3c1NZaGx0ZWRvbk5QUVN3SDllX2sxX3RNc19SWTBHclVOQUlmMDRndHFTTk9keHExamlCMTdNYXNqcXpkbEU?oc=5",
-   "k": "거니슨 코퍼, 2027년을 목표로 미국 내 구리 생산 확대 계획",
-   "d": "2026-12-30"
+   "s": "Kitco",
+   "t": "Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEtyeVZiMUFPdmE2Y0tveHhZNzdETDkxXzRya3pJejhTWDJibUtTX3ExVXI5S1lydUUwZnFIdDVtLTdGMk1ydU1TWEpWUTdKWFBGYjlVUG5MSmV0N0dtSkxUaXVtY0JyaWZ2ZFFwaWpPNDRHVlN3TjZwNXNHdDBDcVZvQWVvNWNydFNQSnM1Sjh6Y095Wmx6Nlo5aFoyOHZMM1JjQ1FCYlprYmFpUkJqdWJHc2s4dw?oc=5",
+   "k": "2027년 불리온 및 전력에 대한 구조적 수요가 증가함에 따라 금 가격은 온스당 4,500달러, 구리 가격은 톤당 14,500달러에 도달할 전망 – 도이체방크",
+   "d": "2026-12-31"
   },
   {
-   "s": "EIN Presswire",
+   "s": "Bloomberg",
+   "t": "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWlTdDN5T1hMaVBla0FlZXJzdnpobEIyemN4X2NYV1J2emM0MmFDUVUwdDJSZVFuanJsN3hYMGVxLUhLU3pCbndhQUU5eEdZRWxOb2NucEh3M0ItaDJxVmY5YW9WbDNNa01nYTlibjU1VmNLTEdDOWZMc2QtbHZzNHZyOGVWTUtaZ0RYaWR1OEplendYa1g4T0kxNVpDR25XdDViZnFvZ2lPRHJGckRiMUFQTEg?oc=5",
+   "k": "공급 과잉 전망 및 AI 불안감으로 인해 알루미늄 가격이 18개월 만에 최저치로 하락",
+   "d": "2026-12-31"
+  },
+  {
+   "s": "EIN News",
    "t": "Five Reputable Metal Recycling Machinery Manufacturers in China 2026: Advancing Resource Recovery Solutions",
-   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNb2VhcGZPWko2N0FxYWxmeEJ6YTBBdnlnZ3pIdXo2a3NkMnFla2xzR0tway1XZGFNc00xTmNqa0hKLVVHUjhqSl8yeTlXcm5mTTJHcnF3UEljYVFMbU9oU0NuMUl2V0NLOUFwNTc5OE1TeTBWUTlCTFJrQUJXMm1VeE96b3dkMkVtLWZra0ZTU0plWTgwaUIzY1hLd1NSX2J1NDFobUJpZlBPOVB0Mzg2MGhmbUo5NmlmakhTTGx0RHZfc2UzVW5iUkNrVVZmdjRSOGJKaGRIUE15S3p0NDJ2WG1hYlJxNzBs?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdWpNWXRkWHFEZXkxMFNlc1Qwb0ZIaEp6UXdlNHNqRDdRWTVzTkdrTUNQbDRBUjJCblJTb2JjQlI4LVRJOEF4bFBZN3VCakt2MzlleGxVOFA0ajVVNUVoOUFaRzd3WC1GZVFiWnVBZW5aRmdSaFk0dWZ2bU5yZGREbHU2b1M0U3hnbTBzMVljaC1sNmFjemxTXy1WVUxOLWZWS0hkU3JtcEU1OWgzRzM1cVNYcTY5cDdsM2lHTG5fRUtsSnZvd3VISnFLYlJ0aDk3RFVrU1BqVlRYSzdoSWhHOGZn?oc=5",
    "k": "2026년 중국의 신뢰할 수 있는 금속 재활용 기계 제조업체 5곳: 자원 회수 솔루션 발전",
-   "d": "2026-12-30"
-  },
-  {
-   "s": "BigMint",
-   "t": "Indias copper scrap prices rise over 2% w-o-w; imports remain volatile",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNk5VLUZNdHJ4d194UkxIYVE0ZkVBRFRfdzNZS2lQaXlnNVlkN2doZUl2RDRTeFVudEJQUGpheFlNMHhidXhQVWVKUElIMHVQX3AwT29Da1JBczU0T2tUVmc5T1MtbVAzMWZ3R1NoVV91bnVPdE12MWE3YVpFUHpIRDhFclFsVkliNFk1alF6WlRPd0REd2ZMS2hib0pTbjVKdmQ3TnM3a2NzNnFkR25TWFM3SzY?oc=5",
-   "k": "인도 구리 스크랩 가격, 전주 대비 2% 이상 상승. 수입은 여전히 변동성 큼",
    "d": "2026-12-30"
   },
   {
@@ -215,6 +208,13 @@
    "t": "India: Imported aluminium scrap prices fall sharply w-o-w on weak demand and year-end slowdown",
    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQY0Z2VE4yS2tvQnB3d1lMUGd4X0JuZnQ3VmhIUnM5aVd3MTdYN3E4NUdRTG9xbmhNOV9QNm5QLUV6c0lMcU5KaDdvSlhaSzdlRlkxbGQxTDlRVFVzS3owQUl3ZC1YdWhkb0FRM3FWSzA5ZWxGRlA0RW5yaHJ4X3I2cHRya3lrcmZCLWF3OC1BeDViYXZTWm9vbVRRY0dxZXJGeE40ZXFubEZ4bmJxaksxdV9ocXAxdllhV2lNU3hxYVJKTENnM0ViWFZRTVViUzBsaTZKSDhGOUpIbW1y?oc=5",
    "k": "인도: 수요 부진 및 연말 경기 둔화로 수입 알루미늄 고철 가격이 전주 대비 급락",
+   "d": "2026-12-30"
+  },
+  {
+   "s": "Shanghai Metals Market",
+   "t": "SMM Stainless Steel Flash | Thailand's industry minister to consult agencies on scrap metal export tax",
+   "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbVJLd1J3Tlh4VllLczNKSm1vbmNtN0dxWDRobGVhcGFkU1JYOWdieGJkLTFnU2MtVXRRR2dJRVdEb0lBdVRjRmN5bW41Rlo3VU9ueGEzX2Jtc2o0U0owcUttRlpOM0tvR3BxdWo1LW1FVWZrLWFUdFJXdXhGQ0VxR015Z2ZzMHlkQzlfUHBVN29fSzZwQkd6eVhHSkdrVG95OGRLZUxrWUZsZExlNnJSOFVGaXlOZ29uMVR0T25xNUVscU56ZTFka0NyTENzeG5tNzgzY0FzSTdGbVhBclNNMnlLSW9TWnhkS0IyT28yVGV5RzBJT1VsajJVcXNCUHFBNDkzRg?oc=5",
+   "k": "SMM 스테인리스 스틸 플래시 | 태국 산업부 장관, 고철 수출세 관련 기관과 협의 예정",
    "d": "2026-12-30"
   }
  ]
