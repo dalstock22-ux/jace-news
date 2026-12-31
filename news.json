@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-31T09:00+09:00",
+ "updated": "2026-12-31T16:20+09:00",
  "items": [
+  {
+   "s": "BBC",
+   "t": "Trump signs legislation to ban Chinese cars from US market",
+   "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+   "k": "트럼프, 중국산 자동차 미국 시장 진출 금지 법안에 서명"
+  },
   {
    "s": "CNBC",
    "t": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -15,9 +21,9 @@
   },
   {
    "s": "MarketWatch",
-   "t": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-   "u": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-   "k": "연준은 인플레이션을 억제하기 위해 어느 정도까지 나아갈 의향이 있을까요? 회의록은 12월 투표와 다음 투표에 대한 더 많은 단서를 제공할 수 있습니다."
+   "t": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+   "u": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+   "k": "'미친' 소비자들에 대한 케링 CEO의 발언은 명품 산업이 방향을 잃고 있음을 보여줍니다."
   },
   {
    "s": "DW",
@@ -33,39 +39,33 @@
   },
   {
    "s": "Yonhap",
-   "t": "N. Korea to hold New Year's Eve celebration in Pyongyang",
-   "u": "https://en.yna.co.kr/view/AEN20261231001200315",
-   "k": "북한, 평양에서 새해 전야 축제 개최 예정"
+   "t": "Bodies of 2 S. Koreans missing in Nepal floods identified 4 months after disaster",
+   "u": "https://en.yna.co.kr/view/AEN20261231005051315",
+   "k": "네팔 홍수로 실종된 한국인 2명의 시신, 재난 4개월 만에 신원 확인"
   },
   {
    "s": "Korea Herald",
-   "t": "S. Korea reaffirms non-involvement principle in war after Iran raps Cheonghae unit bill",
-   "u": "https://www.koreaherald.com/article/10984669",
-   "k": "한국, 이란이 청해부대 파병 법안을 비난한 후 비전쟁 개입 원칙 재확인"
+   "t": "Who were Korea's top TV entertainers of 2026?",
+   "u": "https://www.koreaherald.com/article/10985607",
+   "k": "2026년 한국 최고의 TV 연예인은 누구였나요?"
   },
   {
    "s": "SCMP",
-   "t": "How Etihad’s code-share deal could help China’s C919 jet build its international profile",
-   "u": "https://www.scmp.com/economy/china-economy/article/3379811/how-etihads-code-share-deal-could-help-chinas-c919-jet-build-its-international-profile",
-   "k": "에티하드 항공의 코드셰어 계약이 중국 C919 여객기의 국제적 입지 구축에 도움이 될 수 있는 방법"
+   "t": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
+   "u": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
+   "k": "‘좋은 소식’이 곧 전해질 예정: 미국이 규제를 강화하는 가운데 중국이 Z.ai의 칩 관련 성과를 예고"
   },
   {
    "s": "Economic Times",
-   "t": "India’s KABIL digs deep in Argentina for future gold",
-   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/india-steps-up-critical-mineral-hunt-overseas-begins-lithium-drilling-in-argentina/articleshow/137167287.cms",
-   "k": "인도의 KABIL, 미래의 금을 찾기 위해 아르헨티나에서 대규모 채굴 작업 진행"
+   "t": "Gold rate today: Check 24k vs 22k vs 20k prices",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-31-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/137189821.cms",
+   "k": "오늘의 금 시세: 24K, 22K, 20K 가격 비교"
   },
   {
    "s": "Guardian",
    "t": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
    "u": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
    "k": "트럼프, 월스트리트에 제공되는 트루스 소셜 게시물로 헌법 위반 가능성, 판사 판단"
-  },
-  {
-   "s": "MarketWatch",
-   "t": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
-   "u": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
-   "k": "35세가 이동식 주택을 사야 할까요? 엘리베이터를 수리하지 않은 임대주를 상대로 소송을 제기할 수 있나요? 이 글들은 2026년 가장 많이 읽힌 Dollar Signs 칼럼이었습니다."
   },
   {
    "s": "DW",
@@ -81,21 +81,27 @@
   },
   {
    "s": "Yonhap",
-   "t": "(2nd LD) S. Korea's consumer prices up 2.7 pct in 2026, sharpest rise in 3 years",
-   "u": "https://en.yna.co.kr/view/AEN20261231001152320",
-   "k": "(2차 LD) 2026년 한국 소비자물가지수 2.7% 상승, 3년 만에 가장 큰 폭으로 상승"
+   "t": "S. Korean won logs 8.5 pct gain against U.S. dollar in 2026",
+   "u": "https://en.yna.co.kr/view/AEN20261231006100320",
+   "k": "2026년 한국 원화, 미 달러화 대비 8.5% 상승 기록"
   },
   {
    "s": "Korea Herald",
-   "t": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
-   "u": "https://www.koreaherald.com/article/10984625",
-   "k": "미 국방부, 대만 관련 우려가 커지는 가운데 중국이 군사력을 강화했다고 밝혀"
+   "t": "Korea's ETF market tops W400tr with local stocks in lead",
+   "u": "https://www.koreaherald.com/article/10985408",
+   "k": "한국 ETF 시장, 400조 원 돌파... 국내 주식 비중이 가장 높아"
   },
   {
    "s": "SCMP",
-   "t": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
-   "u": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
-   "k": "중국, 칩 설계 분야에서 AI의 획기적인 발전을 기대하지만, 진전을 위해서는 여전히 미국 모델이 핵심적임"
+   "t": "Boom and bust: China’s civil servant exam giant faces delisting risk amid debt woes",
+   "u": "https://www.scmp.com/business/china-business/article/3379881/boom-and-bust-chinas-civil-servant-exam-giant-faces-delisting-risk-amid-debt-woes",
+   "k": "호황과 불황: 부채 문제로 상장 폐지 위험에 직면한 중국의 공무원 시험 전문 기업"
+  },
+  {
+   "s": "Economic Times",
+   "t": "India’s battery bet has a little Chinese charge",
+   "u": "https://economictimes.indiatimes.com/industry/renewables/india-proposes-local-battery-storage-equipment-rules-would-allow-imported-cells/articleshow/137188565.cms",
+   "k": "인도의 배터리 투자에 중국 자본이 조금 투입되었습니다."
   },
   {
    "s": "Guardian",
@@ -116,77 +122,92 @@
    "k": "연준 의사록 발표를 앞두고 아시아 증시 상승, 미국 달러화 안정세"
   },
   {
-   "s": "Yonhap",
-   "t": "S. Korea's consumer prices up 2.7 pct in 2026, sharpest rise in 3 years",
-   "u": "https://en.yna.co.kr/view/AEN20261231001151320",
-   "k": "2026년 한국 소비자물가지수 2.7% 상승, 3년 만에 가장 큰 폭으로 상승"
-  },
-  {
    "s": "Korea Herald",
-   "t": "Samsung SDI to buy Stellantis' stake in US battery venture for W1tr",
-   "u": "https://www.koreaherald.com/article/10984583",
-   "k": "삼성SDI, 스텔란티스의 미국 배터리 합작사 지분 1조원에 인수"
+   "t": "Korea considers cybersecurity agency amid hacking wave",
+   "u": "https://www.koreaherald.com/article/10985376",
+   "k": "해킹 사태 속 사이버 보안 기관 설립 검토하는 한국"
   },
   {
    "s": "SCMP",
-   "t": "Gold on track for bumpy 2027 after steepest annual decline in 13 years",
-   "u": "https://www.scmp.com/business/commodities/article/3379770/gold-track-bumpy-2027-after-steepest-annual-decline-13-years",
-   "k": "13년 만에 가장 가파른 연간 하락세를 보인 금, 2027년에도 변동성이 클 것으로 예상"
+   "t": "Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?",
+   "u": "https://www.scmp.com/tech/big-tech/article/3379007/demand-surges-bottlenecks-persist-how-far-can-chinas-chip-supply-chain-go-2027",
+   "k": "수요는 급증하지만 병목 현상은 여전히 지속됩니다. 2027년 중국의 칩 공급망은 어느 정도까지 발전할 수 있을까요?"
+  },
+  {
+   "s": "Economic Times",
+   "t": "Freight train on bridge higher than Eiffel Tower",
+   "u": "https://economictimes.indiatimes.com/industry/transportation/railways/freight-train-crosses-bridge-35-metres-taller-than-eiffel-tower-chenab-bridge-video-captures-engineering-spectacle-in-jammu-and-kashmir/articleshow/137188245.cms",
+   "k": "에펠탑보다 높은 다리 위를 달리는 화물 열차"
   },
   {
    "s": "DW",
    "t": "ECB raises interest rates again amid Iran war energy inflation",
    "u": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
    "k": "이란 전쟁으로 인한 에너지 인플레이션 속에서 유럽중앙은행(ECB)이 다시 금리를 인상하다"
-  },
-  {
-   "s": "Straits Times",
-   "t": "Japanese fashion retailer Uniqlo wins back South Korean shoppers 7 years after boycott",
-   "u": "https://www.straitstimes.com/business/japanese-fashion-retailer-uniqlo-wins-back-south-korean-shoppers-7-years-after-boycott",
-   "k": "일본 패션 소매업체 유니클로, 불매운동 7년 만에 한국 소비자 다시 사로잡다"
   }
  ],
  "metals": [
   {
-   "s": "AL Circle",
-   "t": "After the ebb of ex-China demand: 2026 aluminium plate/sheet, strip and foil milestones",
-   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTGNMdnN4eU5PTEZad2REYWNPVFRWR0hwUEhYemotcGxGeEtnTlhQcElrNU00S0hIZnBUU2tzNUNuV0FqTlJRdjQ1b0M1RjBsUTBHUlBrUXBsLUt4MTJ0X3MwNDhFT2lXM2dTckw3bjRXQno5MHg4SVFiMVdkeFkwSDlnMVZieUE1RVUzM0VfSkpqbGxTU3FsTktiTnY5OEkxSE5RdUlNVHl5Y1Vjb3FfaXgxdTZHenlBRndVdmFjU0hYeTNnVkRiTzBGU0NnWmFJQUE?oc=5",
-   "k": "중국 이외 지역의 수요 감소 이후: 2026년 알루미늄 판/박판, 스트립 및 호일 주요 지표",
+   "s": "Arise News",
+   "t": "Trump Imposes 15% Tariff On Refined Copper Imports, Announces 30% Rate For 2028",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUGdtWDFYdC10YlpCT3g2MF9sTEpZcWVWRlZfZHdMX3c4eUR0eUpMRWVLMS1uMFFkTVJtVnhIdmNHam9SSDZHa1lQc1lUVzFDbGVUZGU4SGFKR3ZPcWVvTnA2NjhTUWUyTVFTaXR3Qm5raW9QWGlMWFZmamV0dWd2c2NnbW13RTBSRTlOZGktWWw4bk91ZGtDRlF3a3lmb0U?oc=5",
+   "k": "트럼프, 정제 구리 수입에 15% 관세 부과, 2028년에는 30% 관세 부과 예정",
    "d": "2026-12-31"
   },
   {
-   "s": "Startup Fortune",
-   "t": "why copper prices are falling after record highs",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa1RPTnZRTWFQNkV1VnhEaFNhVmh5dk91c29xUmZhR1ZGSU15Ym1FSHlwbXUwUGo1RkZyN24yTXBEUm9QZzFuV1ZiYnd4NWE5U0JxVHNNSVN2TVNJZXFxSWM4eFo5QnBLSEJoXzI5ZWJjaHM1R1VaSXNKc29Hek9WTDVwTGRVXzA?oc=5",
-   "k": "구리 가격이 사상 최고치를 기록한 후 하락하는 이유",
+   "s": "Shanghai Metals Market",
+   "t": "Tariff shock sends copper prices soaring; year-end LME and SHFE copper closes remain uncertain.",
+   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQVF5RFhyd000QkprNGJzTHJINThsbmh5NU5BUU5GejZTVThrRzJGeHc1SGh6UGJwYmhEU2JDUnJEZ1hQS0hhT1RVa2VpdnBJcGpocUdRQUdtRm1LLXR1OUdJVFJEZDJ0b2lSTUo1dWQtSFU5ZnluamdUVnU1MzZyX1FnX2cxMW4wdTBlN2dxVTdzWkFfSEs5TXBLUHVSLVl2ZTRsbngtWGtUNmYtcGhEbWNWWnlGd182X3c4cDRkbk81YjZkeDBqdl9SS3BtcEZNeUo5REhFMV8zZ2dYcU52RVBfd0ozVGllWXFVenNwckVpNUt2UUhoTUk0M1c?oc=5",
+   "k": "관세 충격으로 구리 가격이 급등하고 있습니다. 연말 LME 및 SHFE 구리 종가는 여전히 불확실합니다.",
+   "d": "2026-12-31"
+  },
+  {
+   "s": "ThaiPublica",
+   "t": "Thailand to Impose 50% Export Duty on Scrap Iron, Copper and Aluminum for One Year",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FU0txUnEycjdoam1pTU9maDBLZVc2cGVOUVJDVlJFcVF4bzhwTkpySXY3MFFTajR5Nm5tQnJUcmpYN213MjVmMUZoZmptb0l3TEhSbHA2WXRyS2h0TWk0UWxIbFpVYU52cmdidTFmSzRoR3NzTTVr?oc=5",
+   "k": "태국, 1년간 고철, 구리, 알루미늄에 50%의 수출관세 부과 예정",
    "d": "2026-12-31"
   },
   {
    "s": "Mining.com",
-   "t": "Emirates Global Aluminium’s Al Taweelah smelter returns to full output",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWRDazhfUWFXbDY0TWJ1SzE3cTlrbUhpSjlrVHI1ckJlQldKblN1ZUxBMUczWFZvWGZhLWFjMllkX0VEcGs5OXc4OFRzdUN3MU5lSHRUNzdsRnlneUFyQ0I3M2czeTNCSE1uU2tnZV9VWUJWVXZ2Y0RUdzdwT0d0TFkyMjRLaEs0SVM3SmY0clJmcDQ0OFI4a09wVTB3Zw?oc=5",
-   "k": "에미레이트 글로벌 알루미늄의 알 타윌라 제련소가 완전 가동으로 복귀",
+   "t": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
+   "k": "트럼프 대통령이 정제된 금속에 관세를 부과하면서 뉴욕에서 구리 가격이 18% 이상 급등",
    "d": "2026-12-31"
   },
   {
-   "s": "BigGo Finance",
-   "t": "Aluminum Hits 18-Month Low as Supply Glut Looms, Worst-Performing Base Metal of 2026",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxYVhsdDdjZ3BqTlpxNUdZbldEUDZoLXJkY2std3J0aXZRc0hDYndrTGNscHZudGdBWUhrQ01SN2tvYlBNb1NTaHJ4LXY5QWhPaWZ5bXprQmoxVndOVHVidGNKZ1k4SzJRc1BqNmExOWt4X250enc?oc=5",
-   "k": "공급 과잉이 임박하면서 알루미늄 가격이 18개월 만에 최저치를 기록했으며, 2026년 비철금속 중 최악의 성과를 보일 것으로 예상됩니다.",
+   "s": "Forbes Middle East",
+   "t": "Copper Jumps Nearly 18% As Trump Imposes Import Tariff",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZGxaQ1JibnNtdDNFVllnYW4xVFlkOXF0SFZOVVU0eDB5NV9SNHJfcWNSWlFnUU5mR1VKeGhCSDBqRW1SVU5YeHhRSmhqcUQwZW85bExURE9KUVdkVW1NN0ZPQUhSaGtDcnVGRV9TaEROUFdYMjZtaDRETDdZSXNmY3oxdXp4Vlp5dXFWRWJROHowTmx1V1ZUTFB5OENTOURla2c?oc=5",
+   "k": "트럼프 대통령의 수입 관세 부과로 구리 가격이 거의 18% 급등",
    "d": "2026-12-31"
   },
   {
-   "s": "Kitco",
-   "t": "Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEtyeVZiMUFPdmE2Y0tveHhZNzdETDkxXzRya3pJejhTWDJibUtTX3ExVXI5S1lydUUwZnFIdDVtLTdGMk1ydU1TWEpWUTdKWFBGYjlVUG5MSmV0N0dtSkxUaXVtY0JyaWZ2ZFFwaWpPNDRHVlN3TjZwNXNHdDBDcVZvQWVvNWNydFNQSnM1Sjh6Y095Wmx6Nlo5aFoyOHZMM1JjQ1FCYlprYmFpUkJqdWJHc2s4dw?oc=5",
-   "k": "2027년 불리온 및 전력에 대한 구조적 수요가 증가함에 따라 금 가격은 온스당 4,500달러, 구리 가격은 톤당 14,500달러에 도달할 전망 – 도이체방크",
+   "s": "Yahoo Finance",
+   "t": "Chinese copper stocks surge as U.S. tariff decision lifts metal prices",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGY1dVFtWVR6enVhTG90TEZlcEx5QzFIWjBjRXV3RUxJc2FsT3VtZEh5aVMySlcxcnkxWkNqUWFGWUY0aW1WQnVqMWpuY1E1aEVacEdhcDRBSjA5Q0kyNVZMcWs2RVd3SWRaM2JublBYSkx0eEM5M1hWQk5Calg2ZGFHWVAxOVFXemV6aWhqcHhTcWpHRlNBTGVLWlJtUklG?oc=5",
+   "k": "미국의 관세 부과 결정으로 인해 금속 가격이 상승하면서 중국의 구리 재고가 급증",
    "d": "2026-12-31"
   },
   {
-   "s": "Bloomberg",
-   "t": "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWlTdDN5T1hMaVBla0FlZXJzdnpobEIyemN4X2NYV1J2emM0MmFDUVUwdDJSZVFuanJsN3hYMGVxLUhLU3pCbndhQUU5eEdZRWxOb2NucEh3M0ItaDJxVmY5YW9WbDNNa01nYTlibjU1VmNLTEdDOWZMc2QtbHZzNHZyOGVWTUtaZ0RYaWR1OEplendYa1g4T0kxNVpDR25XdDViZnFvZ2lPRHJGckRiMUFQTEg?oc=5",
-   "k": "공급 과잉 전망 및 AI 불안감으로 인해 알루미늄 가격이 18개월 만에 최저치로 하락",
+   "s": "Shanghai Metals Market",
+   "t": "China Aluminum Scrap 2026: Compliance Squeezes Supply, Prices Fall",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSFktUnhQdHduRFRiQnk5N3Y0M1hpcUFfU1Nldm4wS1NjdElRbEJnclZRcjBCVURFbHRzT2FxdHJtN2ViTW0xbnhzNTN1cng1cjd0Wi01V2xDNE8xVC1FTzdqbTBpcTVtZTNoTTBDdjNLNmdvcmx4QWtOd244YnNSLVRSenRmeWptYlgzU3Z4bnJWb3poaU5jVmNvOHhnTFJ1MG1rS0ZpdHFJWTRDM2dRZTV3aE9EVFRRcjZxdmdCcVQzMDlJWDd0SlBSX3hDbXV6RWRPd0d3?oc=5",
+   "k": "2026년 중국 알루미늄 고철: 규제로 인한 공급 감소, 가격 하락",
+   "d": "2026-12-31"
+  },
+  {
+   "s": "AFR",
+   "t": "Developers warn Chinese steel tariffs will push up new home prices",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZEVpRWdMMXdMdzJNUGN6NXVoR0xFNnlBMjRlajZ0V2pQb0FzazA4QVdkYkxyeDNUbzNZUlgzeHc2MTlqMUtiUm5uczF4bEg2ZmQ0aG1zQWF6U29vRm9McmFDdXFSZnZRWDVqREw5blJLRkRNd1lFV3BaeHFLaGVXbGdZOXlxOEtGX0JFSmVFSmZzUnBLak1LYmpYeDMtcE94Y3ZwRUtxdmpDaFdmZ3NpcjdiNnh4VHQ4alRXUlZSaUVNOHM?oc=5",
+   "k": "개발업체들, 중국산 철강 관세로 신규 주택 가격 상승할 것이라고 경고",
+   "d": "2026-12-31"
+  },
+  {
+   "s": "WOAI",
+   "t": "Residents can recycle holiday lights for cash at local metal recyclers",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZmNTYVdVRUtuQ0YydUVhRjRMMmFVRWwzYWZLMXNmaC12WVQ4RXc1WnhYanlYTTRTaXJYODVZeHRfWDRmSmlOM2tsaHhRNW9fOTYzUkljQWlJbXM4eVlIdlpHVk9KX1dmb2Z6bDYzaDhoYVFQaUhGRlhMVHh6WkxGa3U3Ulk5TTJqUDh2U2dZNnl1blBOR1BkTVhwWVVnYXkyVEtubTBPeUNVYUhLYXc?oc=5",
+   "k": "거주자는 현지 금속 재활용 업체에 크리스마스 조명을 반납하고 현금을 받을 수 있습니다.",
    "d": "2026-12-31"
   },
   {
@@ -194,27 +215,6 @@
    "t": "Five Reputable Metal Recycling Machinery Manufacturers in China 2026: Advancing Resource Recovery Solutions",
    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdWpNWXRkWHFEZXkxMFNlc1Qwb0ZIaEp6UXdlNHNqRDdRWTVzTkdrTUNQbDRBUjJCblJTb2JjQlI4LVRJOEF4bFBZN3VCakt2MzlleGxVOFA0ajVVNUVoOUFaRzd3WC1GZVFiWnVBZW5aRmdSaFk0dWZ2bU5yZGREbHU2b1M0U3hnbTBzMVljaC1sNmFjemxTXy1WVUxOLWZWS0hkU3JtcEU1OWgzRzM1cVNYcTY5cDdsM2lHTG5fRUtsSnZvd3VISnFLYlJ0aDk3RFVrU1BqVlRYSzdoSWhHOGZn?oc=5",
    "k": "2026년 중국의 신뢰할 수 있는 금속 재활용 기계 제조업체 5곳: 자원 회수 솔루션 발전",
-   "d": "2026-12-30"
-  },
-  {
-   "s": "Yieh Corp.",
-   "t": "Thailand’s industry minister plans interagency talks over 50% scrap metal export tax",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTjRsYUJRSnVMRVdBRDRhNkdOdmNJUUtPREFIRUpTeW9tUTN3SW90NEJ6V2wxWF9qUVZmbThMUE1ucUpFWlduc1hpQWx0VE44UE43V2NoVnZpUW9vcW5rZnNnNi1fdmtuTzhZSUtDTnF4b3VTeEpjSDBDcDNMM1ZCUVhmYndPd2s5OGVhTGQ2T19iWlJLd3JYLWg0enYzLU5DQ2FaMWdPSV9jRjVUYzZzT0o1SE8?oc=5",
-   "k": "태국 산업부 장관, 고철 수출세 50% 부과에 대한 부처 간 논의 계획",
-   "d": "2026-12-30"
-  },
-  {
-   "s": "AL Circle",
-   "t": "India: Imported aluminium scrap prices fall sharply w-o-w on weak demand and year-end slowdown",
-   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQY0Z2VE4yS2tvQnB3d1lMUGd4X0JuZnQ3VmhIUnM5aVd3MTdYN3E4NUdRTG9xbmhNOV9QNm5QLUV6c0lMcU5KaDdvSlhaSzdlRlkxbGQxTDlRVFVzS3owQUl3ZC1YdWhkb0FRM3FWSzA5ZWxGRlA0RW5yaHJ4X3I2cHRya3lrcmZCLWF3OC1BeDViYXZTWm9vbVRRY0dxZXJGeE40ZXFubEZ4bmJxaksxdV9ocXAxdllhV2lNU3hxYVJKTENnM0ViWFZRTVViUzBsaTZKSDhGOUpIbW1y?oc=5",
-   "k": "인도: 수요 부진 및 연말 경기 둔화로 수입 알루미늄 고철 가격이 전주 대비 급락",
-   "d": "2026-12-30"
-  },
-  {
-   "s": "Shanghai Metals Market",
-   "t": "SMM Stainless Steel Flash | Thailand's industry minister to consult agencies on scrap metal export tax",
-   "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbVJLd1J3Tlh4VllLczNKSm1vbmNtN0dxWDRobGVhcGFkU1JYOWdieGJkLTFnU2MtVXRRR2dJRVdEb0lBdVRjRmN5bW41Rlo3VU9ueGEzX2Jtc2o0U0owcUttRlpOM0tvR3BxdWo1LW1FVWZrLWFUdFJXdXhGQ0VxR015Z2ZzMHlkQzlfUHBVN29fSzZwQkd6eVhHSkdrVG95OGRLZUxrWUZsZExlNnJSOFVGaXlOZ29uMVR0T25xNUVscU56ZTFka0NyTENzeG5tNzgzY0FzSTdGbVhBclNNMnlLSW9TWnhkS0IyT28yVGV5RzBJT1VsajJVcXNCUHFBNDkzRg?oc=5",
-   "k": "SMM 스테인리스 스틸 플래시 | 태국 산업부 장관, 고철 수출세 관련 기관과 협의 예정",
    "d": "2026-12-30"
   }
  ]
