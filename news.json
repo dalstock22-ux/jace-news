@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:50+09:00",
+ "updated": "2027-01-02T05:29+09:00",
  "items": [
   {
    "s": "BBC",
@@ -8,22 +8,10 @@
    "k": "가격 상한이 26% 급등하면서 수백만 명의 에너지 요금이 인상됩니다."
   },
   {
-   "s": "CNBC",
-   "t": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "u": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-   "k": "연준 관계자들은 향후 추가적인 금리 인상을 전망하며, 일부는 더 큰 폭의 인상에 대해 열린 태도를 보이고 있다고 의사록에 나타났습니다."
-  },
-  {
    "s": "Guardian",
    "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
    "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
    "k": "트럼프 대통령, 캐나다산 자동차 및 자동차 부품에 대한 관세를 35%로 인상하며 무역 전쟁 재점화"
-  },
-  {
-   "s": "MarketWatch",
-   "t": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-   "u": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-   "k": "채권 시장은 2027년 이전에 주식과 경제에 대해 5%의 경고를 보내고 있습니다."
   },
   {
    "s": "DW",
@@ -57,9 +45,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Bank of Maharashtra fraud: Cops find China link",
-   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-maharashtra-fraud-woman-allegedly-shared-account-details-with-chinese-contacts-for-crypto/articleshow/137221622.cms",
-   "k": "마하라슈트라 은행 사기 사건: 경찰이 중국과의 연관성 발견"
+   "t": "India eyes $60 billion textile exports by FY28",
+   "u": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-eyes-60-billion-textile-exports-by-fy28-plans-to-add-10000-exporters/articleshow/137231810.cms",
+   "k": "인도, 2028회계연도까지 600억 달러 규모의 섬유 수출 목표"
   },
   {
    "s": "Guardian",
@@ -99,9 +87,9 @@
   },
   {
    "s": "Economic Times",
-   "t": "Man orders Rs 1.02l 24-karat gold coin on New Year",
-   "u": "https://economictimes.indiatimes.com/news/new-updates/delhi-customer-buys-rs-132999-samsung-galaxy-s26-ultra-while-another-buyer-orders-rs-1-02-lakh-24-karat-gold-coin-and-instant-popcorn-in-same-order-report-reveals-indias-most-unusual-purchases-on-new-year/articleshow/137220628.cms",
-   "k": "한 남성이 새해를 맞아 24K 금화 102,000루피어치를 주문했습니다."
+   "t": "Tata Steel flags iron ore supply challenge after 2030",
+   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-flags-iron-ore-supply-challenge-after-2030-warns-global-uncertainty-could-weigh-on-india/articleshow/137229072.cms",
+   "k": "타타 스틸, 2030년 이후 철광석 공급 문제 제기"
   },
   {
    "s": "BBC",
@@ -144,49 +132,54 @@
    "t": "Japan’s yen may finally rebound in 2027, but the US dollar could make it a bumpy ride",
    "u": "https://www.scmp.com/economy/policy/article/3379939/japans-yen-may-finally-rebound-2027-us-dollar-could-make-it-bumpy-ride",
    "k": "일본 엔화는 2027년에 마침내 반등할 수 있지만, 미 달러화로 인해 그 과정이 순탄치 않을 수 있습니다."
+  },
+  {
+   "s": "Economic Times",
+   "t": "Bank of Maharashtra fraud: Cops find China link",
+   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-maharashtra-fraud-woman-allegedly-shared-account-details-with-chinese-contacts-for-crypto/articleshow/137221622.cms",
+   "k": "마하라슈트라 은행 사기 사건: 경찰이 중국과의 연관성 발견"
+  },
+  {
+   "s": "BBC",
+   "t": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+   "k": "트럼프 대통령, 무역 전쟁 격화 속 캐나다산 자동차에 대한 미국 관세 인상"
   }
  ],
  "metals": [
   {
-   "s": "finchannel",
-   "t": "U.S. Refined Copper Tariff Starts at 15% on Jan. 1, With a 30% Rate Set for 2028",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOE84MVVJVFJZZEZMdjFweE9DcWhGODU3OG81aUFhTjd1MXROaW1UZEN2QUtPUnVEa21FM3lUemhGYmFkeWdxMzNQMy1HNWFGQkRPTV9oZ2FhNnh2c0hYenZIbDh6MFNIZmY3MTJwWEN1SlhyeWZBVWRVd2kzbHM0clpjN3U0OG9CQlprSXBYU0RJX1lGQ25sSmF2T0Jyc05YVWlhclRVRFlmZG9LQVlaVGppTlB2dXB0cDNCMzc5OWxrajNDUE5pQlBBMEtVbTJEX1dyTHBn?oc=5",
-   "k": "미국, 1월 1일부터 정제 구리에 15% 관세 부과 시작, 2028년에는 30%로 인상 예정",
-   "d": "2027-01-01"
-  },
-  {
-   "s": "immigration-analytics.com",
-   "t": "Trump Sets 15% Tariff on Refined Copper Imports From Jan. 1, Rising to 30% in 2028",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHBUb0REMGx1ajJUcklmcDI0RDFvWkVfTlFnSENXcXNxTllldS1xMkJlOUZUZFl4QUUxZ2tZVDFLc3dfcGp6NjloMm1zV3U1NmgzR0VNVlA0SVhMT3ZES1BXd0gwOFBGY0tBZlBPZERicEhFcVRZS2JiVHE5WU93bFloNlk2N0hHRlA3Q2Q5cWlmUVdxSmdGbXJvSQ?oc=5",
-   "k": "트럼프 대통령, 1월 1일부터 정제 구리 수입품에 15% 관세 부과, 2028년에는 30%로 인상",
-   "d": "2027-01-01"
-  },
-  {
    "s": "Investing.com",
-   "t": "Copper’s Tariff Rally: The Charts Knew Before the News",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVjhRX0UyeGdNVzJwMFlkTWNzZFpIdkI4NjRnY0o2bXI1NzhWQy1pdF9kYmdEelVGT2V4cGVYeFBQbWxBUi1HTmUwNjFEUVRWX3l4M1MtZGg0cXJyaWpzZ1UyR1FETkZzN0ZNYXBIOVZaUUthQk4xMThOa1RHMENJVUtpMENDNk1SNkhxUENlR25oWlZYZDZ1NHpRcllsQQ?oc=5",
-   "k": "구리 가격의 관세 인상: 뉴스가 나오기 전에 이미 차트에서 알 수 있었던 사실",
-   "d": "2027-01-01"
+   "t": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzN2bVF1dERhUUlTYVFIU3pmSjB3am5XS1lhSWNNZ2lSY2tpcTQ4N25NM2RTa0dYUTA2SzdSRGFLaUNjQlhmWFd3dWN3amJQWUxKYi1BYmp3cmJ6WEU4MFZiekdMZHNzc3Ezal9xVExQS0NqQlJ1NlJWTkxPa3FPenp6ckg0Y0NGbjJlNGFCc3lOLWtlWnBLVVFhWjVuazB6ZWlyS3dXSHNxcHJNY0dvVS1tUmhCY1BmUnRHVzI0azJOdw?oc=5",
+   "k": "골드만삭스, 미국이 15% 관세를 발표한 후 최고의 구리 주식으로 꼽은 기업은?",
+   "d": "2027-01-02"
   },
   {
-   "s": "Trefis",
-   "t": "Buy Freeport Stock On The Copper Tariff, Or Wait?",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWRkR1JvMjdnYXI3VG5hQ1hVQ1MtT2haRkkybnJtSGd0bnpOeGhFSl96MG5VejgwRURxaDlyRlFHOXFjNHl5NHhNTGQyMEVMZWFDbjJqdnN3UkxndGlzdnVpRTd2QnByX2l6X05BOXhJbXB2bG85cDNFZVk4MFVrb2JfMVFnWWdUZjNZcDlyTnNsdlRQUDhHUDNwTlpsUUowekhmTXctRVQxVGM?oc=5",
-   "k": "구리 관세에 따른 Freeport 주식을 매수할 것인가, 아니면 기다릴 것인가?",
-   "d": "2027-01-01"
+   "s": "The Globe and Mail",
+   "t": "Trump’s Accounts Bought Freeport 4 Times Before the Copper Tariff",
+   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMzB0UzNHZ294WVY5VjNSd21KRnNkUXZJZE5SQVhobUJYZFFFaVZWbTE4Z3ZBSDNmRDUwZjkzMndPQzkzaVBwQ25WYWd2Q0wtUHdtMnJISF8zWEgxQlNFM05LejYxeVV1eE9GY1hodUswV21Qa0ZHX3RJUXZyaVN2RlJjcXBPNzhVMzdaQ3NXWUw2eE1Da0p5V1JGal93LTZyUkJ3LW1FMEVWU2ZMZVBWVVY1ZFlsWnkxYVNYSXFZQ1hpS2ZkWGpGaC1GakVyRFFSNm9ob253MlZoRXRwZnVZRjFR?oc=5",
+   "k": "트럼프의 계좌가 구리 관세 부과 전에 프리포트를 4번 매수함",
+   "d": "2027-01-02"
   },
   {
-   "s": "NAI500",
-   "t": "Copper Tariff Announced Unexpectedly Boosts Precious Metals Market, Hycroft Mining Rides the Rally",
-   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMG04bF9obTcydHF0Y0paOVZGejRoNV9YLTFmOXFjUkRELWY1T1V3dEVkZnp5TnlNMVRnRHBoNERlbnc5QXh2OERUclByVFVPVkc2bEZWeDZ1Q0E1aS1iOUk0bjIwcVNlRmd0T1c1LW1GUElITHAwMmFFQ2drTTdZLWJWLVc0TlpyaXhEYWF4d2VkUXNBdXpXYWxJU3dvMmJCZFBCTzN4Q0pUZDlacGtrUWZhUVd2RHZRSFVjTGF4WkZiWll0c3N4Nm5B?oc=5",
-   "k": "예상치 못한 구리 관세 발표로 귀금속 시장이 급등하고, 하이크로프트 마이닝(Hycroft Mining)이 상승세를 주도",
-   "d": "2027-01-01"
+   "s": "GoldSilver",
+   "t": "The New U.S. Copper Tariff Starts Today. Why Silver Investors Are Watching",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMW9iSm5lcW5xSkFCenNwTE1jYllXbnkxWmRCa1RMWEtVbkdUTHF3RFZET3hzU3JUbV9oeUlWNEJVWDktc0UybVJFakNfeWhXSE1vUHNpZU1VZjFia2ZJbzRKVmNPWGJZOHQ3SmVsVERxUWp0a2kxelFwajF6LXBJMS1Gc09YcE5U?oc=5",
+   "k": "오늘부터 새로운 미국 구리 관세가 시행됩니다. 은 투자자들이 주목하는 이유",
+   "d": "2027-01-02"
   },
   {
-   "s": "NewsCord",
-   "t": "Trump's 15% Refined Copper Tariff Takes Effect, Sending Prices Higher: 12 outlets compared",
-   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQzBKcGZ6NmxwS2JRV1YxMXI5bEpfWGR2dUFJcXlCQXFRYmQ5cDNEVFJ5RnZIcDhvVXZuM20xU2JBX1BvZm43dnNkZF9SMVhRYzNlZUt6X1NWZzhxcWc1Z3oyM1hMOGZ6X2twbHUydjVVc1BBUjFVQUUxaFFsbzREQ0VOX1BZeXNYcVd1UlNjaTJ0RUdpNFppUkVmLW1ZVHJmM0k0MDM4QUk4cF9udmhFUThMUWVVcEVWZ01RemdmMjdhNHRwdjBoeWdZcUZLa0EzazhuNktBOA?oc=5",
-   "k": "트럼프의 정제 구리 15% 관세 부과 조치 발효, 가격 상승 유발: 12개 매체 비교",
+   "s": "The Maltese Herald",
+   "t": "Trump ends the year with new tariffs on copper pushing up price by 10%",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWGJqcWVTTnhaYkplQ0ltRHlLTTdyYkNhSGJzU0MxNU5WUkhxU3ZkZ1hPY0hrZ0ozYmJFQlpCdDZBTGZ2cGZGN0pNTS1SN2g5elhMVXppVXh1UjVPYU9fR25NWUZ6d3N3UGY4bEMzS3k0UWUzenJwTmx0YV84TUd3TUxDX0JnT2w3TW04bUphVjFCWkZEa0VHYnQxakhfTngtZF9TbjVtN1lrLXFxUW5V?oc=5",
+   "k": "트럼프 대통령, 구리에 대한 새로운 관세 부과로 연말을 맞이하며 구리 가격 10% 상승",
+   "d": "2027-01-02"
+  },
+  {
+   "s": "teesdurhampost.co.uk",
+   "t": "Industrial Boost for Hartlepool as North East Recycling Firm Snaps Up Former Unimetals Site",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbnlQT3Y3bFdNS2tvb21IR0lraU9VcWFNYm1LWkZpOEMydTBYR2ZxTThXbWVzY0l0YWJuZnE5NnY2LWFKQ3BlaGUxVXdPbUgwMnVSWEpWVEtFSzZER0pjakpwWkEzTm1WMUt4UGg0OXhRM2QtckNEcWJoRlBLMDl4dWl2SkxxaXRYZmJJVzlRTDNxRW5YaFM3a3psQ2lJWjJiNjVrYjZzc1pOR2dITWt4VE9CVTFPRE9hUHVqdk5ETm9EMTRrM0p1cw?oc=5",
+   "k": "노스이스트 리사이클링(North East Recycling)이 이전 유니메탈스(Unimetals) 부지를 매입하며 하틀풀(Hartlepool)에 산업적 활력 불어넣어",
    "d": "2027-01-01"
   },
   {
@@ -211,10 +204,17 @@
    "d": "2027-01-01"
   },
   {
-   "s": "teesdurhampost.co.uk",
-   "t": "Industrial Boost for Hartlepool as North East Recycling Firm Snaps Up Former Unimetals Site",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbnlQT3Y3bFdNS2tvb21IR0lraU9VcWFNYm1LWkZpOEMydTBYR2ZxTThXbWVzY0l0YWJuZnE5NnY2LWFKQ3BlaGUxVXdPbUgwMnVSWEpWVEtFSzZER0pjakpwWkEzTm1WMUt4UGg0OXhRM2QtckNEcWJoRlBLMDl4dWl2SkxxaXRYZmJJVzlRTDNxRW5YaFM3a3psQ2lJWjJiNjVrYjZzc1pOR2dITWt4VE9CVTFPRE9hUHVqdk5ETm9EMTRrM0p1cw?oc=5",
-   "k": "노스이스트 리사이클링(North East Recycling)이 이전 유니메탈스(Unimetals) 부지를 매입하며 하틀풀(Hartlepool)에 산업적 활력 불어넣어",
+   "s": "The Globe and Mail",
+   "t": "Copper Is Next. Here’s What Tariffs Did to Steel and Aluminum Stocks",
+   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTkVKQUdPSjdJN1VmQkRESlpUX3o2TGRaN3NoYUpLdGdBZE96WlJKQ05yWThldloydkppamx3QVVTNFF1UGNJS3lQdGFDZHF0RWExQ2ZsMDB5eWhxX3h3VkVKY0FMczlYU3FOVDlCYzRPSzA0RUFZVWdVekw0RG9zZFJ0MzFSTDk5QlY5b2h2azdMQTN2cGRUN1hUeGNrU1U5anBrdHlEeEJuM0NTRHhJU0dJc2hfWW9ydjNYVUpPdnUwMnlMamllQjlSVUFyR3pyOXZqNW9EZE1DZlV6WmJxRTRMRlNSdw?oc=5",
+   "k": "다음은 구리입니다. 관세가 철강 및 알루미늄 주식에 미친 영향은 다음과 같습니다.",
+   "d": "2027-01-01"
+  },
+  {
+   "s": "WWMT",
+   "t": "Tons of electronics and Styrofoam saved from landfill in Kalamazoo recycling event",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVS1sWC1zS1ZiS2FzX0NuRnFoVFB0cmFVS0ZXYzVlYk83cTZKcTRvSnVDZUFVc3U2MmYzbGhSM0tIOGpybFNnVVk4bTVCNkdJU1lZNFV4NGp2VU9pbDIwazBQRmdIV05sMTVndjltV3dHbUlIWHhVSFdXOGxNS0VVVEVjM2dmWDc4WEpoZEdESjByNmRlazNnNGV0bjRnZy1laVdIaWZMaVNBZVJ0N251Z1BXaVlXVVQ5?oc=5",
+   "k": "칼라마주 재활용 행사에서 매립지에서 구해낸 수많은 전자제품과 스티로폼",
    "d": "2027-01-01"
   }
  ]
