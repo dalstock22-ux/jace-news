@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T12:14+09:00",
+ "updated": "2027-01-01T20:50+09:00",
  "items": [
   {
    "s": "BBC",
-   "t": "Will I get the £100 energy payment and when will I receive it?",
-   "u": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o",
-   "k": "£100의 에너지 지원금을 받을 수 있나요? 언제 받을 수 있나요?"
+   "t": "Energy bills rise for millions as price cap jumps by 26%",
+   "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+   "k": "가격 상한이 26% 급등하면서 수백만 명의 에너지 요금이 인상됩니다."
   },
   {
    "s": "CNBC",
@@ -39,33 +39,27 @@
   },
   {
    "s": "Yonhap",
-   "t": "S. Korea's chip boom to continue in 2027; 4 pct GDP growth depends on global AI investments: bank chiefs",
-   "u": "https://en.yna.co.kr/view/AEN20270101001800320",
-   "k": "한국의 반도체 호황, 2027년까지 지속될 전망. GDP 성장률 4%는 글로벌 AI 투자에 달려 있어: 은행장들 의견"
+   "t": "Volvo Car Korea says clients' personal data possibly leaked in hacking attack",
+   "u": "https://en.yna.co.kr/view/AEN20270101003900315",
+   "k": "볼보자동차코리아, 해킹 공격으로 고객 개인정보 유출 가능성 있다고 밝혀"
   },
   {
    "s": "Korea Herald",
-   "t": "Man fined W18m for falsifying customs declarations on collectible imports",
-   "u": "https://www.koreaherald.com/article/10985956",
-   "k": "수입 수집품에 대한 세관 신고서 위조로 1,800만원의 벌금형을 선고받은 남성"
+   "t": "From Kenya to S. Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace",
+   "u": "https://www.koreaherald.com/article/10986030",
+   "k": "케냐에서 한국, 뉴욕시에 이르기까지, 많은 사람들이 불꽃놀이와 평화에 대한 희망을 품고 2027년을 맞이합니다."
   },
   {
    "s": "SCMP",
-   "t": "Rich Chinese expected to increase their investment in overseas assets: report",
-   "u": "https://www.scmp.com/business/money/money-news/article/3379772/rich-chinese-expected-increase-their-investment-overseas-assets-report",
-   "k": "중국 부유층, 해외 자산 투자 확대 전망: 보고서"
+   "t": "What’s the next step for Hong Kong as it grows into an offshore yuan hub?",
+   "u": "https://www.scmp.com/business/banking-finance/article/3380020/whats-next-step-hong-kong-it-grows-offshore-yuan-hub",
+   "k": "홍콩이 역외 위안화 허브로 성장함에 따라 다음 단계는 무엇인가요?"
   },
   {
    "s": "Economic Times",
-   "t": "India stops export of a critical mineral amid crunch",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-stops-export-of-top-grade-baryte-as-reserves-deplete/articleshow/137214300.cms",
-   "k": "인도, 공급난 속 핵심 광물 수출 중단"
-  },
-  {
-   "s": "BBC",
-   "t": "Four things to consider as energy prices soar",
-   "u": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
-   "k": "에너지 가격이 치솟는 가운데 고려해야 할 네 가지 사항"
+   "t": "Bank of Maharashtra fraud: Cops find China link",
+   "u": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-maharashtra-fraud-woman-allegedly-shared-account-details-with-chinese-contacts-for-crypto/articleshow/137221622.cms",
+   "k": "마하라슈트라 은행 사기 사건: 경찰이 중국과의 연관성 발견"
   },
   {
    "s": "Guardian",
@@ -87,33 +81,33 @@
   },
   {
    "s": "Yonhap",
-   "t": "N. Korean leader touts 'pivotal breakthrough' in anti-air missile interception",
-   "u": "https://en.yna.co.kr/view/AEN20270101001700315",
-   "k": "북한 지도자, 대공 미사일 요격 '중대한 진전' 홍보"
+   "t": "N. Korean leader touts 'pivotal breakthrough' in anti-missile defense",
+   "u": "https://en.yna.co.kr/view/AEN20270101001751315",
+   "k": "북한 지도자, 미사일 방어 체계에서 '중대한 돌파구'를 자랑하다"
   },
   {
    "s": "Korea Herald",
-   "t": "Korea's monthly exports hit $141.3b in December on record chip sales",
-   "u": "https://www.koreaherald.com/article/10985947",
-   "k": "반도체 수출액 사상 최대치 달성으로 12월 한국의 월간 수출액 1,413억 달러 기록"
+   "t": "Japanese whisky bucks Korea’s sobering trend",
+   "u": "https://www.koreaherald.com/article/10985282",
+   "k": "일본 위스키, 한국의 침체된 추세를 뒤집다"
   },
   {
    "s": "SCMP",
-   "t": "Japan’s yen may finally rebound in 2027, but the US dollar could make it a bumpy ride",
-   "u": "https://www.scmp.com/economy/policy/article/3379939/japans-yen-may-finally-rebound-2027-us-dollar-could-make-it-bumpy-ride",
-   "k": "일본 엔화는 2027년에 마침내 반등할 수 있지만, 미 달러화로 인해 그 과정이 순탄치 않을 수 있습니다."
+   "t": "Rich Chinese expected to increase their investment in overseas assets: report",
+   "u": "https://www.scmp.com/business/money/money-news/article/3379772/rich-chinese-expected-increase-their-investment-overseas-assets-report",
+   "k": "중국 부유층, 해외 자산 투자 확대 전망: 보고서"
   },
   {
    "s": "Economic Times",
-   "t": "Gold loans surge 60% in November",
-   "u": "https://economictimes.indiatimes.com/industry/banking/finance/gold-loans-surge-60-to-nearly-rs-9-8-lakh-crore/articleshow/137213574.cms",
-   "k": "11월 골드론 60% 급증"
+   "t": "Man orders Rs 1.02l 24-karat gold coin on New Year",
+   "u": "https://economictimes.indiatimes.com/news/new-updates/delhi-customer-buys-rs-132999-samsung-galaxy-s26-ultra-while-another-buyer-orders-rs-1-02-lakh-24-karat-gold-coin-and-instant-popcorn-in-same-order-report-reveals-indias-most-unusual-purchases-on-new-year/articleshow/137220628.cms",
+   "k": "한 남성이 새해를 맞아 24K 금화 102,000루피어치를 주문했습니다."
   },
   {
    "s": "BBC",
-   "t": "Why has the US banned Chinese cars?",
-   "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
-   "k": "미국이 중국산 자동차를 금지한 이유는 무엇인가요?"
+   "t": "Energy bills are soaring - here are four things you can do",
+   "u": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
+   "k": "에너지 가격이 치솟는 가운데 고려해야 할 네 가지 사항"
   },
   {
    "s": "Guardian",
@@ -135,87 +129,93 @@
   },
   {
    "s": "Yonhap",
-   "t": "(2nd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales",
-   "u": "https://en.yna.co.kr/view/AEN20270101001452320",
-   "k": "(2차 LD) 12월 한국 월간 수출액, 반도체 판매 사상 최고치로 1,413억 달러 기록"
+   "t": "(3rd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales",
+   "u": "https://en.yna.co.kr/view/AEN20270101001453320",
+   "k": "(3차 LD) 12월 한국 월간 수출액, 반도체 판매 사상 최고치로 1,413억 달러 기록"
   },
   {
    "s": "Korea Herald",
-   "t": "Korean Air Welcomes first passengers of 2027",
-   "u": "https://www.koreaherald.com/article/10985923",
-   "k": "대한항공, 2027년 첫 승객을 맞이하다"
+   "t": "N. Korea's Kim calls for more 'vigorous struggle' at New Year's celebrations",
+   "u": "https://www.koreaherald.com/article/10986002",
+   "k": "북한 김정은, 신년 축하 행사에서 '더욱 강력한 투쟁' 촉구"
+  },
+  {
+   "s": "SCMP",
+   "t": "Japan’s yen may finally rebound in 2027, but the US dollar could make it a bumpy ride",
+   "u": "https://www.scmp.com/economy/policy/article/3379939/japans-yen-may-finally-rebound-2027-us-dollar-could-make-it-bumpy-ride",
+   "k": "일본 엔화는 2027년에 마침내 반등할 수 있지만, 미 달러화로 인해 그 과정이 순탄치 않을 수 있습니다."
   }
  ],
  "metals": [
   {
-   "s": "Yahoo Finance",
-   "t": "3 U.S. Manufacturing Stocks With Pricing Power as Copper Tariffs Raise Costs",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOEtMNkJ1MWxYaldXNDdNTWtheWFUbHVhM3ppWlpKTnlnUi1RTS1NQUJjWF9keVQyb1hId0xJXzh2aGl6cE5uMXBxb2dpTlEwOExxR0o2OWVNTjJ6VDFCOV96WjNlOER6WVVlWmRxcXJtNVE2WUtWQ2htRFZabW9zYW5hX1BpNWVMcThuY3Bxd0I0UGpwcWdmSlRiMnZ2QQ?oc=5",
-   "k": "구리 관세 인상으로 비용이 증가하는 가운데 가격 결정력을 갖춘 미국 제조업 주식 3종목",
+   "s": "finchannel",
+   "t": "U.S. Refined Copper Tariff Starts at 15% on Jan. 1, With a 30% Rate Set for 2028",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOE84MVVJVFJZZEZMdjFweE9DcWhGODU3OG81aUFhTjd1MXROaW1UZEN2QUtPUnVEa21FM3lUemhGYmFkeWdxMzNQMy1HNWFGQkRPTV9oZ2FhNnh2c0hYenZIbDh6MFNIZmY3MTJwWEN1SlhyeWZBVWRVd2kzbHM0clpjN3U0OG9CQlprSXBYU0RJX1lGQ25sSmF2T0Jyc05YVWlhclRVRFlmZG9LQVlaVGppTlB2dXB0cDNCMzc5OWxrajNDUE5pQlBBMEtVbTJEX1dyTHBn?oc=5",
+   "k": "미국, 1월 1일부터 정제 구리에 15% 관세 부과 시작, 2028년에는 30%로 인상 예정",
    "d": "2027-01-01"
   },
   {
-   "s": "Al Jazeera",
-   "t": "Trump announces 15 percent tariff on copper imports to US",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVRyN2RaMUJWdzFrMEgxTGU5UHZSLTVFV29fNU1vZGRjTUVCUVFNeHZFc2FaTV9FRnFSTFZDcFhxQzJDNTNXYURUNFVDdllQeEV2LUdVTllzYW1PYUhQcVQyN2xyd3B1VnlPbVJSWlhQbm4yQ1pWYlRGYkNRZVdIUHNlOXk0VDBJV1FDOXpGT1JRTkc2X0RNekxobW8tRzNRWXfSAacBQVVfeXFMUEt4UUVaNldXMlJHalN2elRyR29ERkRvM3NaMTNSWEhGVnVkdjdmRVBMRVdkMDNhVVdBZjRTWFdLcXB6bnlTc2I4ckdNVmYyb3R3U0NNUGpuTld1bXAxdlJmZkpKcjBMMWNNd0R4ZFlGUl9EbWFRSXFhZ0t1cmhrWk5UdTd6RmZLVG1XcGYwWS1kVmRkWWdlWWpoTmpONVF2NEZvRkRCT0k?oc=5",
-   "k": "트럼프 대통령, 미국으로 수입되는 구리에 15% 관세 부과 발표",
+   "s": "immigration-analytics.com",
+   "t": "Trump Sets 15% Tariff on Refined Copper Imports From Jan. 1, Rising to 30% in 2028",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHBUb0REMGx1ajJUcklmcDI0RDFvWkVfTlFnSENXcXNxTllldS1xMkJlOUZUZFl4QUUxZ2tZVDFLc3dfcGp6NjloMm1zV3U1NmgzR0VNVlA0SVhMT3ZES1BXd0gwOFBGY0tBZlBPZERicEhFcVRZS2JiVHE5WU93bFloNlk2N0hHRlA3Q2Q5cWlmUVdxSmdGbXJvSQ?oc=5",
+   "k": "트럼프 대통령, 1월 1일부터 정제 구리 수입품에 15% 관세 부과, 2028년에는 30%로 인상",
    "d": "2027-01-01"
   },
   {
-   "s": "Supply Chain Dive",
-   "t": "US to install 15% tariff on refined copper starting Jan. 1",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVnlkRVVTdHRHNmxCTDhNN2pMTHVSZjJEVEtrVVBWZ09Ib3pGMWJBUkc3RWlxZkhXMjdZV0dENFhIZGQzdDBXZk5DQXQ4b0NJMEpRVlBLbS1ZSVRvd1dqSnE0T1RSTzRacUFXaGZ1NUFfS2ZERUsxS2tjc3RiT1kzcHZ1dVFGenlDWnNnaWM0UEI0cWFkSWdNbnJyblJGeEpMaXk0?oc=5",
-   "k": "미국, 1월 1일부터 정제 구리에 15% 관세 부과 예정",
+   "s": "Investing.com",
+   "t": "Copper’s Tariff Rally: The Charts Knew Before the News",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVjhRX0UyeGdNVzJwMFlkTWNzZFpIdkI4NjRnY0o2bXI1NzhWQy1pdF9kYmdEelVGT2V4cGVYeFBQbWxBUi1HTmUwNjFEUVRWX3l4M1MtZGg0cXJyaWpzZ1UyR1FETkZzN0ZNYXBIOVZaUUthQk4xMThOa1RHMENJVUtpMENDNk1SNkhxUENlR25oWlZYZDZ1NHpRcllsQQ?oc=5",
+   "k": "구리 가격의 관세 인상: 뉴스가 나오기 전에 이미 차트에서 알 수 있었던 사실",
    "d": "2027-01-01"
   },
   {
-   "s": "Yahoo Finance",
-   "t": "Trekor Metals (TSX:TKO) Stock May Be Above Fair Value Following Copper Tariff News",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZHdvSWR2SDF6ZEtIbEhNang0ak96WFpUejdqNWZ4eEY0TXRtMnVSQlZIa0dLRlF1YUhPS1RPNlVWVEhJNlJnQURhbFRzd05DRjBzb3JzdjNaTWdiQXEyekVmZ2pTUEZ6VDh6WkpWWm9PRXNDaEpQaWdVOGNGeVVXN3Q3V1JYMWEtSEVPNjE0UngwTGpGQzlV?oc=5",
-   "k": "Trekor Metals(TSX:TKO) 주가가 구리 관세 관련 소식에 따라 적정 가치를 상회할 수 있음",
+   "s": "Trefis",
+   "t": "Buy Freeport Stock On The Copper Tariff, Or Wait?",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWRkR1JvMjdnYXI3VG5hQ1hVQ1MtT2haRkkybnJtSGd0bnpOeGhFSl96MG5VejgwRURxaDlyRlFHOXFjNHl5NHhNTGQyMEVMZWFDbjJqdnN3UkxndGlzdnVpRTd2QnByX2l6X05BOXhJbXB2bG85cDNFZVk4MFVrb2JfMVFnWWdUZjNZcDlyTnNsdlRQUDhHUDNwTlpsUUowekhmTXctRVQxVGM?oc=5",
+   "k": "구리 관세에 따른 Freeport 주식을 매수할 것인가, 아니면 기다릴 것인가?",
    "d": "2027-01-01"
   },
   {
-   "s": "Data Center Dynamics",
-   "t": "US to set 15% tariff on refined copper imports",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS0R6WmFnMFdZcVlPMUNqZlBiTHJtT0hwUFVTdV81U0kwUHNzVzd6SXotd214NGkzVkpkc0t4VVA0QnhSbWszZF8yWGVQLUc0a0RNcWY1b3E4RVd1WXVfd0p2bHBVdldTTFAyU0xEbVFYWWM2aWlMTzY3Q0RHT1l2SmhFaGFySnlqR1dHNzNycTJJZnc?oc=5",
-   "k": "미국, 정제 구리 수입품에 15% 관세 부과 예정",
+   "s": "NAI500",
+   "t": "Copper Tariff Announced Unexpectedly Boosts Precious Metals Market, Hycroft Mining Rides the Rally",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMG04bF9obTcydHF0Y0paOVZGejRoNV9YLTFmOXFjUkRELWY1T1V3dEVkZnp5TnlNMVRnRHBoNERlbnc5QXh2OERUclByVFVPVkc2bEZWeDZ1Q0E1aS1iOUk0bjIwcVNlRmd0T1c1LW1GUElITHAwMmFFQ2drTTdZLWJWLVc0TlpyaXhEYWF4d2VkUXNBdXpXYWxJU3dvMmJCZFBCTzN4Q0pUZDlacGtrUWZhUVd2RHZRSFVjTGF4WkZiWll0c3N4Nm5B?oc=5",
+   "k": "예상치 못한 구리 관세 발표로 귀금속 시장이 급등하고, 하이크로프트 마이닝(Hycroft Mining)이 상승세를 주도",
    "d": "2027-01-01"
   },
   {
-   "s": "CME Group",
-   "t": "Copper futures surged as 15% refined copper tariff neared.",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHUtYkJKejVFX3dZWmZ5U0xITzgxS3U0OU0tblJhbEktWTFhUk1FTWk3MThzcWZSV1g5NjBWSjRPOTdJbmdoT2diSXZQY3kxRVk2cjZqYkZ6TU93R2h1YVg2X2pNb29VcWN1OVpBSUFFZzFnTEVWVzJWanFNT0E5MDg4VjBGNDYwcWtSaEtuVWpWOXdwZDh5ckxERG9IQWJPZ2NhNDNPNW5FbWloYTNv?oc=5",
-   "k": "정제 구리에 대한 15% 관세 부과 시점이 다가오면서 구리 선물 가격이 급등했습니다.",
+   "s": "NewsCord",
+   "t": "Trump's 15% Refined Copper Tariff Takes Effect, Sending Prices Higher: 12 outlets compared",
+   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQzBKcGZ6NmxwS2JRV1YxMXI5bEpfWGR2dUFJcXlCQXFRYmQ5cDNEVFJ5RnZIcDhvVXZuM20xU2JBX1BvZm43dnNkZF9SMVhRYzNlZUt6X1NWZzhxcWc1Z3oyM1hMOGZ6X2twbHUydjVVc1BBUjFVQUUxaFFsbzREQ0VOX1BZeXNYcVd1UlNjaTJ0RUdpNFppUkVmLW1ZVHJmM0k0MDM4QUk4cF9udmhFUThMUWVVcEVWZ01RemdmMjdhNHRwdjBoeWdZcUZLa0EzazhuNktBOA?oc=5",
+   "k": "트럼프의 정제 구리 15% 관세 부과 조치 발효, 가격 상승 유발: 12개 매체 비교",
    "d": "2027-01-01"
   },
   {
-   "s": "Shanghai Metals Market",
-   "t": "SMM Analysis | Annual Review and Outlook for Secondary Aluminum Alloy: Supply Contraction and Demand Under Pressure",
-   "u": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRVpYZnhSQTl4U0FXSHRHUF9pNjFfQjdpdENJdml5OXhWM0Z0Qmw0YjJySXMwVGNuT3JQSl9rR1RwMTM0aDBjZVRUUGp1R3JBZUVHNUhQdlhmRnNpU3pFRW5LcGZ0WmJlZTNsYXpyQmpUaktWcmNRbjRjRjNFV1BnOEpLdGlGb3lKNTBBR25FVnNSeDFoMFlvRnZlS0xHbU14V2c1MTd6UDlNV2dmRnBfdEtaWmlNT1VMeFJKZGVfaVMyek52NHVCTVRyaU9rZXZUSkw4ZVBvRkxzMXhOUWxiTFJrcUw3Q0tvMzdnTzdQRFhrRHVtUVBFdlZUUzMzckZtYlVLelE3ZV9nRjdEU1F4TEFFVVlQUQ?oc=5",
-   "k": "SMM 분석 | 2차 알루미늄 합금 연례 검토 및 전망: 공급 감소 및 수요 압박",
-   "d": "2026-12-31"
+   "s": "American Recycler",
+   "t": "World crude steel production decreases",
+   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVWxWT2hGRW1INjRGc2UxRTlLYmExMDFXR1pkYXJzR3VHZDZ4S3F2VF9wZWpwR1hXUHAteXdaRTdsa1hhVXh0dHBWRzFCSV9GTDJ4b25nLTl6cXFzSGN6RER0VUxJMHJDbjdkX2NTZGI3NTRFRjhzcTlyQnRrTFI1alZ1MDQtSVVkelE1cldWUQ?oc=5",
+   "k": "세계 조강 생산량 감소",
+   "d": "2027-01-01"
   },
   {
-   "s": "Shanghai Metals Market",
-   "t": "Tariff moves fuel wild copper price swings; year-end ex-China secondary copper trading stays sluggish.",
-   "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYkhSei1heW1RZ1ZKTlRkektjNkJlRm10SC10M19WdjRtb0Z6N0hGWkRpSGxTdzdkQktLd1Zua3pkUzZUYXhKb1plVE1sOVBjR0duSFk0aUx5X04wblY1VnVxSGpQcUhMZGZEMjMxUjRpa2xWRk5VWjFyN2s2VUNHWnc2QURyOE96UUxzRWQxVnlWYW1VS2Rla1k3bENBaW5HYk1URjl1cVFSWWdGYjJQNEJBQ2E1Nmx2eFdCQ3lYOV93cVVycDR0MHNlUHZqWG9fSnhYQTBTcS1ZQzZlM2Z3aG9mWkFTa05ZN24wUjRrbEJIU3VDaExMSWZBbF9jeVJrWi1oSVh3?oc=5",
-   "k": "관세 변동으로 인해 구리 가격이 급등락하고 있으며, 연말 중국 이외 지역의 2차 구리 거래는 부진한 상태입니다.",
-   "d": "2026-12-31"
+   "s": "American Recycler",
+   "t": "Novelis Supplies Recycled Content Aluminum Sheet to Hyundai",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWm9MZ2FTeDI3dE5ISldEOTh2TnNPcnFfTU1mMmdSNXZucDl3VXZ3c2k5akQ5M05JOVJ1OEhFUUZjaHBNMkd1YXJrY1NKdjRPdm1HQmJfT3FzZTJfcVZFaFRidHVhUFlnbEV0eVBwYUhjMTk5ODBhLTZvRGhUMHJFYnZiUEJGMnRmYWVjYXdSN2lSTXg2ZmJrLWFfdl93bHNFM1d4aC1GUkI?oc=5",
+   "k": "노벨리스, 현대차에 재활용 소재 알루미늄 판재 공급",
+   "d": "2027-01-01"
   },
   {
-   "s": "Shanghai Metals Market",
-   "t": "Copper scrap futures surged and spreads widened, but year-end supply tightened, causing weak transactions.",
-   "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVEVSazhUS1VwZ1RBLTMyUGc1c0Q3QmtfRkpKSXpydFJkbExhM09vaWNteGw2ZHUxY01DOE92YnVaeWo4dnZDdGM4amZha1pxUi1BRHoyLVFJNGhJSGU4Y3RkNnFkY1daRzcta3Ezcmc5V1JwdVNTRlZOMW96em5zdUtRQVBTa0pFcV9NeElJMFRUNGJVeVlFYjctWWtlTnNoQTMxdmd6c2JDbXpFZzNmVDNQQnRqbG5meTJ6Q3JBblVrbEJYWGlVX296RGE2Sy1vYUhrZnlnRWFJZ09DckxVOGtYZExWWEVyemVJZEdadk9fSWlLVXo4MTlVWTQ3S3lmcTd4R2JQb29yZw?oc=5",
-   "k": "구리 스크랩 선물 가격이 급등하고 스프레드가 확대되었지만, 연말 공급이 감소하면서 거래가 부진했습니다.",
-   "d": "2026-12-31"
+   "s": "American Recycler",
+   "t": "Louisiana Scrap Metal Recycling Expands Operations",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa2QwUmdWaG80S3NnZ3pSekFaU1duYnNKY0hCZWVPLXRsTGVvZEtlQWtTaUx6Sk9OT0J4RF8xYWZJXy05SGJlXzVVNl81aGRmbjJxLUtGT1NBRGJwTy1pNU1fOFNYdFNrM3pVQ051TDduOTBicEpjOFFsdmNyUUJEczExX3VCeERaTVdGZWNn?oc=5",
+   "k": "루이지애나주 고철 재활용 업체, 사업 확장",
+   "d": "2027-01-01"
   },
   {
-   "s": "Shanghai Metals Market",
-   "t": "China Aluminum Scrap 2026: Compliance Squeezes Supply, Prices Fall",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSFktUnhQdHduRFRiQnk5N3Y0M1hpcUFfU1Nldm4wS1NjdElRbEJnclZRcjBCVURFbHRzT2FxdHJtN2ViTW0xbnhzNTN1cng1cjd0Wi01V2xDNE8xVC1FTzdqbTBpcTVtZTNoTTBDdjNLNmdvcmx4QWtOd244YnNSLVRSenRmeWptYlgzU3Z4bnJWb3poaU5jVmNvOHhnTFJ1MG1rS0ZpdHFJWTRDM2dRZTV3aE9EVFRRcjZxdmdCcVQzMDlJWDd0SlBSX3hDbXV6RWRPd0d3?oc=5",
-   "k": "2026년 중국 알루미늄 고철: 규제로 인한 공급 감소, 가격 하락",
-   "d": "2026-12-31"
+   "s": "teesdurhampost.co.uk",
+   "t": "Industrial Boost for Hartlepool as North East Recycling Firm Snaps Up Former Unimetals Site",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbnlQT3Y3bFdNS2tvb21IR0lraU9VcWFNYm1LWkZpOEMydTBYR2ZxTThXbWVzY0l0YWJuZnE5NnY2LWFKQ3BlaGUxVXdPbUgwMnVSWEpWVEtFSzZER0pjakpwWkEzTm1WMUt4UGg0OXhRM2QtckNEcWJoRlBLMDl4dWl2SkxxaXRYZmJJVzlRTDNxRW5YaFM3a3psQ2lJWjJiNjVrYjZzc1pOR2dITWt4VE9CVTFPRE9hUHVqdk5ETm9EMTRrM0p1cw?oc=5",
+   "k": "노스이스트 리사이클링(North East Recycling)이 이전 유니메탈스(Unimetals) 부지를 매입하며 하틀풀(Hartlepool)에 산업적 활력 불어넣어",
+   "d": "2027-01-01"
   }
  ]
 }
