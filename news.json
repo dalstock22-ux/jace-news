@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T07:12+09:00",
+ "updated": "2027-01-01T12:14+09:00",
  "items": [
   {
    "s": "BBC",
-   "t": "Why has the US banned Chinese cars?",
-   "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
-   "k": "미국이 중국산 자동차를 금지한 이유는 무엇인가요?"
+   "t": "Will I get the £100 energy payment and when will I receive it?",
+   "u": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o",
+   "k": "£100의 에너지 지원금을 받을 수 있나요? 언제 받을 수 있나요?"
   },
   {
    "s": "CNBC",
@@ -15,9 +15,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-   "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가가 급등했습니다."
+   "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "k": "트럼프 대통령, 캐나다산 자동차 및 자동차 부품에 대한 관세를 35%로 인상하며 무역 전쟁 재점화"
   },
   {
    "s": "MarketWatch",
@@ -33,45 +33,45 @@
   },
   {
    "s": "Straits Times",
-   "t": "Oil prices up 6% after report that US is weighing new Iran strikes",
-   "u": "https://www.straitstimes.com/business/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes",
-   "k": "미국이 이란에 대한 새로운 공격을 검토하고 있다는 보도 후 유가 6% 상승"
+   "t": "M1-StarHub merger a ‘good trade’ for Keppel, non-cash loss does not suggest weaker returns: CEO",
+   "u": "https://www.straitstimes.com/business/m1-starhub-merger-a-good-trade-for-keppel-non-cash-loss-does-not-suggest-weaker-returns-ceo",
+   "k": "M1-StarHub 합병은 Keppel에게 '좋은 거래'이며, 비현금 손실은 수익률 하락을 의미하지 않음: CEO"
   },
   {
    "s": "Yonhap",
-   "t": "Lee vows to address economic polarization in New Year's address",
-   "u": "https://en.yna.co.kr/view/AEN20261231007700315",
-   "k": "이재명 대통령, 신년사에서 경제 양극화 해소 다짐"
+   "t": "S. Korea's chip boom to continue in 2027; 4 pct GDP growth depends on global AI investments: bank chiefs",
+   "u": "https://en.yna.co.kr/view/AEN20270101001800320",
+   "k": "한국의 반도체 호황, 2027년까지 지속될 전망. GDP 성장률 4%는 글로벌 AI 투자에 달려 있어: 은행장들 의견"
   },
   {
    "s": "Korea Herald",
-   "t": "Two South Koreans released from detention in Cambodia",
-   "u": "https://www.koreaherald.com/article/10985769",
-   "k": "캄보디아에서 구금 중이던 한국인 2명 석방"
+   "t": "Man fined W18m for falsifying customs declarations on collectible imports",
+   "u": "https://www.koreaherald.com/article/10985956",
+   "k": "수입 수집품에 대한 세관 신고서 위조로 1,800만원의 벌금형을 선고받은 남성"
   },
   {
    "s": "SCMP",
-   "t": "Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?",
-   "u": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next",
-   "k": "중국 본토, 홍콩 주식 시장이 경기 부양책에 대한 기대가 사라지면서 힘든 한 해를 마무리했습니다. 앞으로의 전망은?"
+   "t": "Rich Chinese expected to increase their investment in overseas assets: report",
+   "u": "https://www.scmp.com/business/money/money-news/article/3379772/rich-chinese-expected-increase-their-investment-overseas-assets-report",
+   "k": "중국 부유층, 해외 자산 투자 확대 전망: 보고서"
   },
   {
    "s": "Economic Times",
-   "t": "Govt extends customs duty exemption on cotton imports",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/govt-extends-customs-duty-exemption-on-cotton-imports-till-june-30-2027/articleshow/137205386.cms",
-   "k": "정부, 면화 수입에 대한 관세 면제 연장"
+   "t": "India stops export of a critical mineral amid crunch",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-stops-export-of-top-grade-baryte-as-reserves-deplete/articleshow/137214300.cms",
+   "k": "인도, 공급난 속 핵심 광물 수출 중단"
   },
   {
    "s": "BBC",
-   "t": "Household energy bills forecast to fall in spring - but by just 1%",
-   "u": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
-   "k": "가정용 에너지 요금, 봄에 하락할 것으로 예상되지만 하락폭은 단 1%에 그칠 전망"
+   "t": "Four things to consider as energy prices soar",
+   "u": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
+   "k": "에너지 가격이 치솟는 가운데 고려해야 할 네 가지 사항"
   },
   {
    "s": "Guardian",
-   "t": "Trump signs bill banning Chinese car sales in US until at least 2042",
-   "u": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-   "k": "트럼프 대통령, 적어도 2042년까지 미국 내 중국산 자동차 판매를 금지하는 법안에 서명"
+   "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가가 급등했습니다."
   },
   {
    "s": "DW",
@@ -81,39 +81,45 @@
   },
   {
    "s": "Straits Times",
-   "t": "China to raise euro weighting above US dollar in 2027 yuan basket adjustment",
-   "u": "https://www.straitstimes.com/business/china-to-raise-euro-weighting-above-us-dollar-in-2027-yuan-basket-adjustment",
-   "k": "중국, 2027년 위안화 바스켓 조정 시 유로화 비중을 미 달러화보다 높일 예정"
+   "t": "Oil prices up 6% after report that US is weighing new Iran strikes",
+   "u": "https://www.straitstimes.com/business/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes",
+   "k": "미국이 이란에 대한 새로운 공격을 검토하고 있다는 보도 후 유가 6% 상승"
   },
   {
    "s": "Yonhap",
-   "t": "N. Korean leader's goodwill toward Trump signals little change in nuclear stance: experts",
-   "u": "https://en.yna.co.kr/view/AEN20270101000200315",
-   "k": "북한 지도자의 트럼프에 대한 호의는 핵 태도에 거의 변화가 없음을 시사: 전문가들"
+   "t": "N. Korean leader touts 'pivotal breakthrough' in anti-air missile interception",
+   "u": "https://en.yna.co.kr/view/AEN20270101001700315",
+   "k": "북한 지도자, 대공 미사일 요격 '중대한 진전' 홍보"
   },
   {
    "s": "Korea Herald",
-   "t": "Two South Koreans identified among bodies recovered after Nepal floods",
-   "u": "https://www.koreaherald.com/article/10985739",
-   "k": "네팔 홍수 이후 수습된 시신 중 2명이 한국인으로 확인"
+   "t": "Korea's monthly exports hit $141.3b in December on record chip sales",
+   "u": "https://www.koreaherald.com/article/10985947",
+   "k": "반도체 수출액 사상 최대치 달성으로 12월 한국의 월간 수출액 1,413억 달러 기록"
   },
   {
    "s": "SCMP",
-   "t": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
-   "u": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
-   "k": "‘좋은 소식’이 곧 전해질 예정: 미국이 규제를 강화하는 가운데 중국이 Z.ai의 칩 관련 성과를 예고"
+   "t": "Japan’s yen may finally rebound in 2027, but the US dollar could make it a bumpy ride",
+   "u": "https://www.scmp.com/economy/policy/article/3379939/japans-yen-may-finally-rebound-2027-us-dollar-could-make-it-bumpy-ride",
+   "k": "일본 엔화는 2027년에 마침내 반등할 수 있지만, 미 달러화로 인해 그 과정이 순탄치 않을 수 있습니다."
   },
   {
    "s": "Economic Times",
-   "t": "DA in Jan may rise to 68% after latest inflation data",
-   "u": "https://economictimes.indiatimes.com/wealth/save/da-may-rise-to-68-from-january-2027-for-central-government-employees-what-latest-labour-bureau-inflation-numbers-mean-for-salaries-pensions/articleshow/137199639.cms",
-   "k": "최근 물가 상승률 데이터를 고려할 때 1월 DA가 68%까지 상승할 수 있음"
+   "t": "Gold loans surge 60% in November",
+   "u": "https://economictimes.indiatimes.com/industry/banking/finance/gold-loans-surge-60-to-nearly-rs-9-8-lakh-crore/articleshow/137213574.cms",
+   "k": "11월 골드론 60% 급증"
+  },
+  {
+   "s": "BBC",
+   "t": "Why has the US banned Chinese cars?",
+   "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+   "k": "미국이 중국산 자동차를 금지한 이유는 무엇인가요?"
   },
   {
    "s": "Guardian",
-   "t": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-   "u": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-   "k": "연준 관계자들, 미국 인플레이션 우려 속 추가 금리 인상 전망 - 의사록 공개"
+   "t": "Trump signs bill banning Chinese car sales in US until at least 2042",
+   "u": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+   "k": "트럼프 대통령, 적어도 2042년까지 미국 내 중국산 자동차 판매를 금지하는 법안에 서명"
   },
   {
    "s": "DW",
@@ -123,70 +129,64 @@
   },
   {
    "s": "Straits Times",
-   "t": "YTL PowerSeraya’s new CEO eyes electricity imports, biomethane opportunities",
-   "u": "https://www.straitstimes.com/business/companies-markets/ytl-powerserayas-new-ceo-eyes-electricity-imports-biomethane-opportunities",
-   "k": "YTL 파워세라야의 신임 CEO, 전력 수입 및 바이오메탄 사업 기회 모색"
+   "t": "China to raise euro weighting above US dollar in 2027 yuan basket adjustment",
+   "u": "https://www.straitstimes.com/business/china-to-raise-euro-weighting-above-us-dollar-in-2027-yuan-basket-adjustment",
+   "k": "중국, 2027년 위안화 바스켓 조정 시 유로화 비중을 미 달러화보다 높일 예정"
   },
   {
    "s": "Yonhap",
-   "t": "2 S. Koreans released from detention in Cambodia",
-   "u": "https://en.yna.co.kr/view/AEN20261231008000320",
-   "k": "캄보디아에서 구금된 한국인 2명 석방"
+   "t": "(2nd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales",
+   "u": "https://en.yna.co.kr/view/AEN20270101001452320",
+   "k": "(2차 LD) 12월 한국 월간 수출액, 반도체 판매 사상 최고치로 1,413억 달러 기록"
   },
   {
    "s": "Korea Herald",
-   "t": "S. Korean won logs 8.5 pct gain against US dollar in 2026",
-   "u": "https://www.koreaherald.com/article/10985613",
-   "k": "2026년 원/달러 환율, 8.5% 상승 전망"
-  },
-  {
-   "s": "SCMP",
-   "t": "Boom and bust: China’s civil servant exam giant faces delisting risk amid debt woes",
-   "u": "https://www.scmp.com/business/china-business/article/3379881/boom-and-bust-chinas-civil-servant-exam-giant-faces-delisting-risk-amid-debt-woes",
-   "k": "호황과 불황: 부채 문제로 상장 폐지 위험에 직면한 중국의 공무원 시험 전문 기업"
+   "t": "Korean Air Welcomes first passengers of 2027",
+   "u": "https://www.koreaherald.com/article/10985923",
+   "k": "대한항공, 2027년 첫 승객을 맞이하다"
   }
  ],
  "metals": [
   {
-   "s": "Bloomberg",
-   "t": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5",
-   "k": "구리 가격 급등과 유가 상승으로 인플레이션 우려가 다시 고조되면서 미국 선물 시장이 하락세",
+   "s": "Yahoo Finance",
+   "t": "3 U.S. Manufacturing Stocks With Pricing Power as Copper Tariffs Raise Costs",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOEtMNkJ1MWxYaldXNDdNTWtheWFUbHVhM3ppWlpKTnlnUi1RTS1NQUJjWF9keVQyb1hId0xJXzh2aGl6cE5uMXBxb2dpTlEwOExxR0o2OWVNTjJ6VDFCOV96WjNlOER6WVVlWmRxcXJtNVE2WUtWQ2htRFZabW9zYW5hX1BpNWVMcThuY3Bxd0I0UGpwcWdmSlRiMnZ2QQ?oc=5",
+   "k": "구리 관세 인상으로 비용이 증가하는 가운데 가격 결정력을 갖춘 미국 제조업 주식 3종목",
    "d": "2027-01-01"
   },
   {
-   "s": "The Motley Fool",
-   "t": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
-   "u": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQWXFLVDBzNkRwS05ORThJMHZpVjBtRF9ZaWhQdmFiMXVvMEw5Q3JHSDJ0WXRCX3NvUGNkYjhzYnJoRjJ3NjRaV0tBMUhBMlVDYl8yZFQ1bVVuaVhRWjV2aTlJZGVFMm9OeTdtWFB1Nzg5SHZkanRQeTVjeWhpdS05NGNHZEI4ZWFsV05uRFNTbUd3dzlyaWpXVkswQ3hMT2ZOeUptV3dUTTZPNjZPVllKSnFoRmNnODhYcVpaVkpMSG5xd0ZjVFZMaC1lUlZUWGdsYjV6WF94Z0NJOXFELVRKRkRvaUlaUndHT1EwUnViaHVDYkxqV0F1S2x2aXp5MEZKSFpxeGNsSjFKbFJ2NE1wNTFiUFhaRUp0OGk1SzZ3Vm96VTJiSWc?oc=5",
-   "k": "오늘의 주식 시장, 12월 31일: 유가 급등 및 구리 관세로 인해 2026년 마지막 거래일에 다우, S&P 500, 나스닥이 하락했습니다.",
+   "s": "Al Jazeera",
+   "t": "Trump announces 15 percent tariff on copper imports to US",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVRyN2RaMUJWdzFrMEgxTGU5UHZSLTVFV29fNU1vZGRjTUVCUVFNeHZFc2FaTV9FRnFSTFZDcFhxQzJDNTNXYURUNFVDdllQeEV2LUdVTllzYW1PYUhQcVQyN2xyd3B1VnlPbVJSWlhQbm4yQ1pWYlRGYkNRZVdIUHNlOXk0VDBJV1FDOXpGT1JRTkc2X0RNekxobW8tRzNRWXfSAacBQVVfeXFMUEt4UUVaNldXMlJHalN2elRyR29ERkRvM3NaMTNSWEhGVnVkdjdmRVBMRVdkMDNhVVdBZjRTWFdLcXB6bnlTc2I4ckdNVmYyb3R3U0NNUGpuTld1bXAxdlJmZkpKcjBMMWNNd0R4ZFlGUl9EbWFRSXFhZ0t1cmhrWk5UdTd6RmZLVG1XcGYwWS1kVmRkWWdlWWpoTmpONVF2NEZvRkRCT0k?oc=5",
+   "k": "트럼프 대통령, 미국으로 수입되는 구리에 15% 관세 부과 발표",
+   "d": "2027-01-01"
+  },
+  {
+   "s": "Supply Chain Dive",
+   "t": "US to install 15% tariff on refined copper starting Jan. 1",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVnlkRVVTdHRHNmxCTDhNN2pMTHVSZjJEVEtrVVBWZ09Ib3pGMWJBUkc3RWlxZkhXMjdZV0dENFhIZGQzdDBXZk5DQXQ4b0NJMEpRVlBLbS1ZSVRvd1dqSnE0T1RSTzRacUFXaGZ1NUFfS2ZERUsxS2tjc3RiT1kzcHZ1dVFGenlDWnNnaWM0UEI0cWFkSWdNbnJyblJGeEpMaXk0?oc=5",
+   "k": "미국, 1월 1일부터 정제 구리에 15% 관세 부과 예정",
    "d": "2027-01-01"
   },
   {
    "s": "Yahoo Finance",
-   "t": "Copper Tariffs Just Changed The Case For Freeport McMoRan Stock",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZzJsSUY1a2w2UzhsV0JpUTViX0I4V2tCUmRmckJKNEhiS1dDbndaZ0lENFVNamhoZHBTcE9TMVYxQUluMFFfQThSWkVTNkF2RExWUzJpYk80ZnlRbDJUbGhOUVNTRGFSNjdtcjFIbmFta096TzBtVTVGckZDb0tlWnEwakVuYUdpSk9jY0hNaHp6VWpHUE00bjJ3RTJtb0t3SGFuLQ?oc=5",
-   "k": "구리 관세가 Freeport McMoRan 주식에 미치는 영향이 막 변경되었습니다.",
+   "t": "Trekor Metals (TSX:TKO) Stock May Be Above Fair Value Following Copper Tariff News",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZHdvSWR2SDF6ZEtIbEhNang0ak96WFpUejdqNWZ4eEY0TXRtMnVSQlZIa0dLRlF1YUhPS1RPNlVWVEhJNlJnQURhbFRzd05DRjBzb3JzdjNaTWdiQXEyekVmZ2pTUEZ6VDh6WkpWWm9PRXNDaEpQaWdVOGNGeVVXN3Q3V1JYMWEtSEVPNjE0UngwTGpGQzlV?oc=5",
+   "k": "Trekor Metals(TSX:TKO) 주가가 구리 관세 관련 소식에 따라 적정 가치를 상회할 수 있음",
    "d": "2027-01-01"
   },
   {
-   "s": "WSJ",
-   "t": "Copper Jumps After U.S. Imposes New Tariff",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
-   "k": "미국이 새로운 관세를 부과하자 구리 가격 급등",
+   "s": "Data Center Dynamics",
+   "t": "US to set 15% tariff on refined copper imports",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS0R6WmFnMFdZcVlPMUNqZlBiTHJtT0hwUFVTdV81U0kwUHNzVzd6SXotd214NGkzVkpkc0t4VVA0QnhSbWszZF8yWGVQLUc0a0RNcWY1b3E4RVd1WXVfd0p2bHBVdldTTFAyU0xEbVFYWWM2aWlMTzY3Q0RHT1l2SmhFaGFySnlqR1dHNzNycTJJZnc?oc=5",
+   "k": "미국, 정제 구리 수입품에 15% 관세 부과 예정",
    "d": "2027-01-01"
   },
   {
-   "s": "CNBC",
-   "t": "Copper surges as White House imposes 15% tariff",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWGxBTUgtTjdNWG0zblNhTWVCTXFFNEVLTFdfNXFUVGc2ZFppT2p3MkFoejE3blcxa29VVXNYYUlFNkNVQVF5UHFlYkxRb1hUMjNjeVotNXoyeXlOdVE1NFFwdWotVkpvVnIwMTU2b2Z4bE9ZbjVNMDFoVUxXcjZvdTFleTBKQmktN3llN1VaU2xnVHBxMG1FSC11VVNudw?oc=5",
-   "k": "백악관이 15% 관세를 부과하면서 구리 가격 급등",
-   "d": "2027-01-01"
-  },
-  {
-   "s": "Barchart.com",
-   "t": "Copper Price Alert: Copper Is on Track for Its Best Day in History as Trump Levies New Tariffs",
-   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMHNyMU04dGpyNnNWY2lpLWhjdXhjQUVPcGd3aTlQcUZLdDZvVmtQOFZFNGRRdE5Sa0szTWF3cFNtbE95XzhReElVSjQtTnFBdXhyaVYwbFVzM0N3NUNiYmVSOVNYemNPODM2RlUyNXFhTzZTeDZYZUNBNHYtRmdDWXVNYUR3U2tsb19VZ3lPcWV4V2h4TmlRNlo1RkdtdWcxb0U2bXdtSXBoSjJIQm9VbjB2ODZtY2tVb29TTUVnclYwbTMzYnk2cnBWTnAzdzVzdG9B?oc=5",
-   "k": "구리 가격 경고: 트럼프 대통령이 새로운 관세를 부과하면서 구리가 사상 최고가를 기록할 전망",
+   "s": "CME Group",
+   "t": "Copper futures surged as 15% refined copper tariff neared.",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHUtYkJKejVFX3dZWmZ5U0xITzgxS3U0OU0tblJhbEktWTFhUk1FTWk3MThzcWZSV1g5NjBWSjRPOTdJbmdoT2diSXZQY3kxRVk2cjZqYkZ6TU93R2h1YVg2X2pNb29VcWN1OVpBSUFFZzFnTEVWVzJWanFNT0E5MDg4VjBGNDYwcWtSaEtuVWpWOXdwZDh5ckxERG9IQWJPZ2NhNDNPNW5FbWloYTNv?oc=5",
+   "k": "정제 구리에 대한 15% 관세 부과 시점이 다가오면서 구리 선물 가격이 급등했습니다.",
    "d": "2027-01-01"
   },
   {
