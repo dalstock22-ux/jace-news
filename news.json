@@ -1,17 +1,17 @@
 {
- "updated": "2027-01-02T17:30+09:00",
+ "updated": "2027-01-03T00:49+09:00",
  "items": [
   {
    "s": "BBC",
-   "t": "Energy bills rise for millions as price cap jumps by 26%",
-   "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "k": "가격 상한이 26% 급등하면서 수백만 명의 에너지 요금이 인상됩니다."
+   "t": "Surge in heating oil prices after strikes on Iran",
+   "u": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno",
+   "k": "이란에 대한 공격 이후 난방유 가격 급등"
   },
   {
    "s": "Guardian",
-   "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-   "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-   "k": "트럼프 대통령, 캐나다산 자동차 및 자동차 부품에 대한 관세를 35%로 인상하며 무역 전쟁 재점화"
+   "t": "Opening a coffee shop, in this economy? Some US small businesses say they’re ‘not in a bad place at all’",
+   "u": "https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy",
+   "k": "이런 경제 상황에서 커피숍을 연다고요? 일부 미국 소상공인들은 '상황이 전혀 나쁘지 않다'고 말합니다."
   },
   {
    "s": "DW",
@@ -27,9 +27,9 @@
   },
   {
    "s": "Yonhap",
-   "t": "(2nd LD) S. Korea mulls reviving fuel price cap scheme amid fresh U.S.-Israeli strikes on Iran",
-   "u": "https://en.yna.co.kr/view/AEN20270102001252320",
-   "k": "(2차 LD) 한국, 이란에 대한 미국-이스라엘의 새로운 공습 속에서 유가 상한제 부활 검토"
+   "t": "(3rd LD) S. Korea mulls reviving fuel price cap scheme amid fresh U.S.-Israeli strikes on Iran",
+   "u": "https://en.yna.co.kr/view/AEN20270102001253320",
+   "k": "(3차 LD) 한국, 이란에 대한 미국-이스라엘의 새로운 공습 속에서 유가 상한제 부활 검토"
   },
   {
    "s": "Korea Herald",
@@ -45,15 +45,21 @@
   },
   {
    "s": "Economic Times",
-   "t": "Gold rates today: Check prices across brands",
-   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-january-2-2027-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137226698.cms",
-   "k": "오늘의 금 시세: 브랜드별 가격 확인"
+   "t": "Iran to shut oil tap in the Gulf after US strikes",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/iran-bans-oil-tankers-from-docking-at-gulf-and-sea-of-oman-terminals-crude-price-today-trump-attacks-tehran/articleshow/137240242.cms",
+   "k": "이란, 미국 공습 후 걸프 지역 석유 공급 중단"
+  },
+  {
+   "s": "BBC",
+   "t": "Middle East conflict could tip world closer to recession, economist warns",
+   "u": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o",
+   "k": "경제학자, 중동 분쟁이 세계를 경기 침체에 더 가깝게 할 수 있다고 경고"
   },
   {
    "s": "Guardian",
-   "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-   "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가가 급등했습니다."
+   "t": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "k": "트럼프 대통령, 캐나다산 자동차 및 자동차 부품에 대한 관세를 35%로 인상하며 무역 전쟁 재점화"
   },
   {
    "s": "DW",
@@ -62,16 +68,10 @@
    "k": "쿠바 경제가 붕괴하는 이유"
   },
   {
-   "s": "Straits Times",
-   "t": "Oil prices up 6% after report that US is weighing new Iran strikes",
-   "u": "https://www.straitstimes.com/business/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes",
-   "k": "미국이 이란에 대한 새로운 공격을 검토하고 있다는 보도 후 유가 6% 상승"
-  },
-  {
    "s": "Yonhap",
-   "t": "S. Korea steps up efforts to protect nationals in Mideast amid renewed Iran strikes",
-   "u": "https://en.yna.co.kr/view/AEN20270102000951315",
-   "k": "이란의 재공격 속에서 중동 지역 자국민 보호를 위한 노력을 강화하는 한국"
+   "t": "(3rd LD) S. Korea steps up efforts to protect nationals in Mideast amid renewed Iran strikes",
+   "u": "https://en.yna.co.kr/view/AEN20270102000953315",
+   "k": "(3차 LD) 이란의 재공격 속 한국, 중동 내 자국민 보호를 위한 노력 강화"
   },
   {
    "s": "Korea Herald",
@@ -87,21 +87,15 @@
   },
   {
    "s": "Economic Times",
-   "t": "India eyes $60 billion textile exports by FY28",
-   "u": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-eyes-60-billion-textile-exports-by-fy28-plans-to-add-10000-exporters/articleshow/137231810.cms",
-   "k": "인도, 2028회계연도까지 600억 달러 규모의 섬유 수출 목표"
-  },
-  {
-   "s": "BBC",
-   "t": "Energy bills are soaring - here are four things you can do",
-   "u": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
-   "k": "에너지 가격이 치솟는 가운데 고려해야 할 네 가지 사항"
+   "t": "Gold rates today: Check prices across brands",
+   "u": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-january-2-2027-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137226698.cms",
+   "k": "오늘의 금 시세: 브랜드별 가격 확인"
   },
   {
    "s": "Guardian",
-   "t": "Trump signs bill banning Chinese car sales in US until at least 2042",
-   "u": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-   "k": "트럼프 대통령, 적어도 2042년까지 미국 내 중국산 자동차 판매를 금지하는 법안에 서명"
+   "t": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+   "u": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+   "k": "트럼프 대통령이 이란에 대한 새로운 공격을 고려하고 있다고 밝힌 후 유가가 급등했습니다."
   },
   {
    "s": "DW",
@@ -110,16 +104,16 @@
    "k": "트럼프의 TRIPP 무역 회랑이 러시아, 터키, 이란에 미치는 영향"
   },
   {
-   "s": "Straits Times",
-   "t": "China to raise euro weighting above US dollar in 2027 yuan basket adjustment",
-   "u": "https://www.straitstimes.com/business/china-to-raise-euro-weighting-above-us-dollar-in-2027-yuan-basket-adjustment",
-   "k": "중국, 2027년 위안화 바스켓 조정 시 유로화 비중을 미 달러화보다 높일 예정"
+   "s": "Yonhap",
+   "t": "(2nd LD) S. Korea steps up efforts to protect nationals in Mideast amid renewed Iran strikes",
+   "u": "https://en.yna.co.kr/view/AEN20270102000952315",
+   "k": "(2차 속보) 이란의 재공격 속 한국, 중동 내 자국민 보호를 위한 노력 강화"
   },
   {
-   "s": "Yonhap",
-   "t": "S. Korea ready to mobilize all resources amid fresh U.S.-Israeli strikes on Iran",
-   "u": "https://en.yna.co.kr/view/AEN20270102001251320",
-   "k": "미-이스라엘의 이란에 대한 새로운 공격 속에서 모든 자원을 동원할 준비가 된 한국"
+   "s": "Korea Herald",
+   "t": "S. Korea ready to mobilize all resources amid fresh US-Israeli strikes on Iran",
+   "u": "https://www.koreaherald.com/article/10986242",
+   "k": "미-이스라엘의 이란에 대한 새로운 공습 속에서 모든 자원을 동원할 준비가 된 한국"
   },
   {
    "s": "SCMP",
@@ -128,25 +122,66 @@
    "k": "상하이와 홍콩, 국경 간 금 거래 생태계 구축을 위한 노력 확대"
   },
   {
-   "s": "Economic Times",
-   "t": "Tata Steel flags iron ore supply challenge after 2030",
-   "u": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-flags-iron-ore-supply-challenge-after-2030-warns-global-uncertainty-could-weigh-on-india/articleshow/137229072.cms",
-   "k": "타타 스틸, 2030년 이후 철광석 공급 문제 제기"
-  },
-  {
    "s": "BBC",
-   "t": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-   "k": "트럼프 대통령, 무역 전쟁 격화 속 캐나다산 자동차에 대한 미국 관세 인상"
+   "t": "Energy bills rise for millions as price cap jumps by 26%",
+   "u": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+   "k": "가격 상한이 26% 급등하면서 수백만 명의 에너지 요금이 인상됩니다."
   },
   {
    "s": "DW",
    "t": "ECB raises interest rates again amid Iran war energy inflation",
    "u": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
    "k": "이란 전쟁으로 인한 에너지 인플레이션 속에서 유럽중앙은행(ECB)이 다시 금리를 인상하다"
+  },
+  {
+   "s": "Yonhap",
+   "t": "(2nd LD) S. Korea mulls reviving fuel price cap scheme amid fresh U.S.-Israeli strikes on Iran",
+   "u": "https://en.yna.co.kr/view/AEN20270102001252320",
+   "k": "(2차 LD) 한국, 이란에 대한 미국-이스라엘의 새로운 공습 속에서 유가 상한제 부활 검토"
+  },
+  {
+   "s": "Korea Herald",
+   "t": "N. Korean leader Kim visits mausoleum to honor late leaders on New Year's Day",
+   "u": "https://www.koreaherald.com/article/10986195",
+   "k": "북한 김정은 국무위원장, 새해 첫날 고(故) 지도자들을 기리기 위해 영묘 방문"
   }
  ],
  "metals": [
+  {
+   "s": "Seeking Alpha",
+   "t": "Freeport-McMoRan: Copper Tariffs Aren't The Driving Force (NYSE:FCX)",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbE11eUZHNXV2ZnNMZ21PQWZUdmZTOHZselNtQk8tQnhHbVp2RXdDOFVxVHZVSnh2dDdjZTRXTHpEb3E3dllJRFdtUmpWZGRzeW5Ydjc0cHZPTHBzM21pVGgtampnLVVvX0c3dEVQRFRwakJwUXJKY0JWZ2ZjdXBFaUlPeEY3M0cwZHVNeUYtVkJRa3pDU0dvX0pB?oc=5",
+   "k": "프리포트-맥모란: 구리 관세가 주된 요인은 아님(NYSE:FCX)",
+   "d": "2027-01-03"
+  },
+  {
+   "s": "Antigua News",
+   "t": "Freeport shares jump 12.5% after US copper tariff announcement",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQelJxZHpoOXlkVWp4WmdDLTZlZ2ExMF9qWXNOQmNjMlVmajVRb0I5aG9YRDlRWTNpMXp6QmVrYlV2MEY5SndQeUZweVVfY3RYdElyM2xJTklfbkI1TWFtODBNVHNPUTk5T0lTOFpWUWNYYnRyUFZPelF5a2Y0SDRJSm5lbU0?oc=5",
+   "k": "미국 정부의 구리 관세 부과 발표 후 프리포트 주가 12.5% 급등",
+   "d": "2027-01-02"
+  },
+  {
+   "s": "Seeking Alpha",
+   "t": "Copper Makes A Higher Low, Spikes Higher, And COPX Rallies With The Red Metal",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlNzQWtGY2xFYUlaSGg5ekFLMjg3VG01YmVjUkl2YVh2dTRQRkRKb19SVmZkVTRLMnVLcndlU1hDUmdQS1N1VlZnZTJTSDlMVW9zZHdES3kyZVBFNVpmaWhUaUxVUnJCZzZCT2xlZTkxMExFRVJtdTZSV3lNdXQ5Tkp2YTFPOFhfWFRNSTVLbE1DZmF2VDB1YXhiN2ZtSDlXX3VhR05oQU1QazZrTVYwbEwzSlRlMHc?oc=5",
+   "k": "구리 가격이 더 높은 저점을 형성하고 더 높이 치솟으며, COPX가 구리 가격과 함께 상승합니다.",
+   "d": "2027-01-02"
+  },
+  {
+   "s": "MenaFN",
+   "t": "Copper Soars 8 Percent as Trump Unveils 15 Percent Import Tariff",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRXcwbU5nOTIzZEVJdkVlT3RCdm1uNjd5SFRDbzJpLUFqNDdFdTE1YW5PTmZUSm13SFYyOFJ0cmY3ZDVGdjFidkswQ25FM0d2MFN0bnBWOVhaQmhRUlFlM0RwTDFYZjc1aVpwQ0RROHFBc2k5Y3RGT0Z1UWRsX0lIcVF0anhsMlAtUXV4YXY4Tk1jR1JfbEh1a09n?oc=5",
+   "k": "트럼프 대통령이 15%의 수입 관세를 발표하자 구리 가격이 8% 급등",
+   "d": "2027-01-02"
+  },
+  {
+   "s": "AL Circle",
+   "t": "China's aluminium billet market faces tight balance in 2026 amid weak supply and demand; 2027 outlook remains cautious.",
+   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUWVRejJNWFJGdjFYOGtXTVZiczVmdFNQaDNWWEhkXzcwTnIxMWdQZ1ZxbERMLVduNkllTXIwYUdHVlVvTDFQaUhWa3RjX0RsdWQ5VDExdnEtUnNKb0JiTEdPTUFzVHFMQWFmYzQ5UGdJNEZlUEFiREh0NkM2dHU5QUJTUXR3YXNKaVRzQ2lTb1lGaHNCZHFpc1hrVEctaHROdkNDT2pRMWRPUnU3MmR6SURtNDJsQUwwVjRHOVhEd1Iwazl6NTZ1enVCZnlmeHFXWUlaNlNYaFIwMXc4T3JaeUllb3Q3ZHJjWl9ZTzJsMVVVRVRBR1BfcWx6Vmk?oc=5",
+   "k": "중국의 알루미늄 빌렛 시장은 공급과 수요가 부진한 가운데 2026년 수급이 타이트한 상황에 직면할 것으로 보이며, 2027년 전망은 여전히 신중한 수준입니다.",
+   "d": "2027-01-02"
+  },
   {
    "s": "NewsCord",
    "t": "Trump's 15% Copper Tariff Takes Effect as Chile Seeks Talks: 43 outlets compared",
@@ -155,45 +190,10 @@
    "d": "2027-01-02"
   },
   {
-   "s": "Yahoo Finance",
-   "t": "Which ETFs Give You Hudbay After Copper Tariff News?",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbW5GUEhYUjNyOGVnUG5IQ0s0WW5jamppSlllQTdFck5zX2xhenZBdzZvdzg1a29HUExRS2pMaTBHXzRIcWZzaERObDJKZHh6NXdGQXVnZFFPWWRCWVVtUnNtT3VXS01PN3llWm8xNEljcDdaZmVyMFVVQW1GNDUyVU5aLUJZbGtwOEkzVWNNUnJEdDRKVUV5aVdlTQ?oc=5",
-   "k": "구리 관세 소식 이후 허드베이를 제공하는 ETF는 무엇인가요?",
-   "d": "2027-01-02"
-  },
-  {
    "s": "teesdurhampost.co.uk",
    "t": "Industrial Boost for Hartlepool as North East Recycling Firm Snaps Up Former Unimetals Site",
    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbnlQT3Y3bFdNS2tvb21IR0lraU9VcWFNYm1LWkZpOEMydTBYR2ZxTThXbWVzY0l0YWJuZnE5NnY2LWFKQ3BlaGUxVXdPbUgwMnVSWEpWVEtFSzZER0pjakpwWkEzTm1WMUt4UGg0OXhRM2QtckNEcWJoRlBLMDl4dWl2SkxxaXRYZmJJVzlRTDNxRW5YaFM3a3psQ2lJWjJiNjVrYjZzc1pOR2dITWt4VE9CVTFPRE9hUHVqdk5ETm9EMTRrM0p1cw?oc=5",
    "k": "노스이스트 리사이클링(North East Recycling)이 이전 유니메탈스(Unimetals) 부지를 매입하며 하틀풀(Hartlepool)에 산업적 활력 불어넣어",
-   "d": "2027-01-02"
-  },
-  {
-   "s": "KEYE",
-   "t": "Copper tariff begins today; builders watch for rising material costs",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNHg3UE1KTzA5NTFkelYzT2xzNmFaOTBNOV9RNk82WVBJVXFlbE5ibFFDMFF1YzVPaGR2Z3ZHRGtLczVzMnRuWkdjZ0Y0ejVsaDlxX2MxRUNUcHUtR3hxYWlvSDN3cnFldGdzSEJ3TDJiSmJucVNkczRxdWJza0RXeTE1NjNxOEN3b1hQMWR0dy1mNHg2bnktdGhhTENxd2xlRHc?oc=5",
-   "k": "오늘부터 구리 관세 부과 시작, 건설업체들 자재 비용 상승 주시",
-   "d": "2027-01-02"
-  },
-  {
-   "s": "PrimeXBT",
-   "t": "Goldman Sachs names Freeport-McMoRan the main winner from new US copper tariff",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdkJlRGl2NzdXNl9HcE1lc3VsR2FNSmNiREJWY3d2ZjNhakQ1RkwzS21Oel9CQWVCcnMxdjlYajlROG8tTnI5b3NnblhhUTI0X0s5R3lPMjNOazV5cWc2RDhFVEtXbEFYSmJUVjNEY1MzM3FhRk5jaWRzSkp3SW10UGdxbjRBNW1uVHlGNVFIN1NzdTEwUDl4QV9qd0xmV0pmaFRmRktvdw?oc=5",
-   "k": "골드만삭스, 프리포트-맥모란을 미국의 새로운 구리 관세의 최대 수혜자로 지목",
-   "d": "2027-01-02"
-  },
-  {
-   "s": "Investing.com",
-   "t": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzN2bVF1dERhUUlTYVFIU3pmSjB3am5XS1lhSWNNZ2lSY2tpcTQ4N25NM2RTa0dYUTA2SzdSRGFLaUNjQlhmWFd3dWN3amJQWUxKYi1BYmp3cmJ6WEU4MFZiekdMZHNzc3Ezal9xVExQS0NqQlJ1NlJWTkxPa3FPenp6ckg0Y0NGbjJlNGFCc3lOLWtlWnBLVVFhWjVuazB6ZWlyS3dXSHNxcHJNY0dvVS1tUmhCY1BmUnRHVzI0azJOdw?oc=5",
-   "k": "골드만삭스, 미국이 15% 관세를 발표한 후 최고의 구리 주식으로 꼽은 기업은?",
-   "d": "2027-01-02"
-  },
-  {
-   "s": "Yahoo Finance",
-   "t": "3 U.S. Industrial Stocks Retail Investors Are Watching As Copper Tariffs Bite",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOTYwLW92MWpPdXZyS1NFM0xJdXFDZy1pYWF1aDdMdFc3azFJZUVUYkhMUzBLeXJLM0JZb2p1SUc4NlFhTU91SmV5eXhsNDlhVUgzOTJYVWM5dTZJdzRJQ3JpcW9pdm9TTHQ1aVozY3RiOHc2elBLWlBEX29xcmZ3ZUZQcVlTdWdheHI4NGxyTmdrRWxhRnF0WA?oc=5",
-   "k": "구리 관세 인상으로 소매 투자자들이 주목하는 미국 산업주 3종목",
    "d": "2027-01-02"
   },
   {
