@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:29+09:00",
+ "updated": "2027-01-02T10:39+09:00",
  "items": [
   {
    "s": "BBC",
@@ -27,9 +27,9 @@
   },
   {
    "s": "Yonhap",
-   "t": "Volvo Car Korea says clients' personal data possibly leaked in hacking attack",
-   "u": "https://en.yna.co.kr/view/AEN20270101003900315",
-   "k": "볼보자동차코리아, 해킹 공격으로 고객 개인정보 유출 가능성 있다고 밝혀"
+   "t": "N. Korean leader Kim visits mausoleum to honor late leaders on New Year's Day",
+   "u": "https://en.yna.co.kr/view/AEN20270102000251315",
+   "k": "북한 김정은 국무위원장, 새해 첫날 고(故) 지도자들을 기리기 위해 영묘 방문"
   },
   {
    "s": "Korea Herald",
@@ -39,9 +39,9 @@
   },
   {
    "s": "SCMP",
-   "t": "What’s the next step for Hong Kong as it grows into an offshore yuan hub?",
-   "u": "https://www.scmp.com/business/banking-finance/article/3380020/whats-next-step-hong-kong-it-grows-offshore-yuan-hub",
-   "k": "홍콩이 역외 위안화 허브로 성장함에 따라 다음 단계는 무엇인가요?"
+   "t": "Shanghai and Hong Kong expanding efforts to build cross-border gold trading ecosystem",
+   "u": "https://www.scmp.com/business/commodities/article/3380062/shanghai-and-hong-kong-expanding-efforts-build-cross-border-gold-trading-ecosystem",
+   "k": "상하이와 홍콩, 국경 간 금 거래 생태계 구축을 위한 노력 확대"
   },
   {
    "s": "Economic Times",
@@ -69,9 +69,9 @@
   },
   {
    "s": "Yonhap",
-   "t": "N. Korean leader touts 'pivotal breakthrough' in anti-missile defense",
-   "u": "https://en.yna.co.kr/view/AEN20270101001751315",
-   "k": "북한 지도자, 미사일 방어 체계에서 '중대한 돌파구'를 자랑하다"
+   "t": "Top headlines in major S. Korean newspapers",
+   "u": "https://en.yna.co.kr/view/AEN20270102000500315",
+   "k": "주요 한국 신문의 주요 헤드라인"
   },
   {
    "s": "Korea Herald",
@@ -81,9 +81,9 @@
   },
   {
    "s": "SCMP",
-   "t": "Rich Chinese expected to increase their investment in overseas assets: report",
-   "u": "https://www.scmp.com/business/money/money-news/article/3379772/rich-chinese-expected-increase-their-investment-overseas-assets-report",
-   "k": "중국 부유층, 해외 자산 투자 확대 전망: 보고서"
+   "t": "What’s the next step for Hong Kong as it grows into an offshore yuan hub?",
+   "u": "https://www.scmp.com/business/banking-finance/article/3380020/whats-next-step-hong-kong-it-grows-offshore-yuan-hub",
+   "k": "홍콩이 역외 위안화 허브로 성장함에 따라 다음 단계는 무엇인가요?"
   },
   {
    "s": "Economic Times",
@@ -116,12 +116,6 @@
    "k": "중국, 2027년 위안화 바스켓 조정 시 유로화 비중을 미 달러화보다 높일 예정"
   },
   {
-   "s": "Yonhap",
-   "t": "(3rd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales",
-   "u": "https://en.yna.co.kr/view/AEN20270101001453320",
-   "k": "(3차 LD) 12월 한국 월간 수출액, 반도체 판매 사상 최고치로 1,413억 달러 기록"
-  },
-  {
    "s": "Korea Herald",
    "t": "N. Korea's Kim calls for more 'vigorous struggle' at New Year's celebrations",
    "u": "https://www.koreaherald.com/article/10986002",
@@ -129,9 +123,9 @@
   },
   {
    "s": "SCMP",
-   "t": "Japan’s yen may finally rebound in 2027, but the US dollar could make it a bumpy ride",
-   "u": "https://www.scmp.com/economy/policy/article/3379939/japans-yen-may-finally-rebound-2027-us-dollar-could-make-it-bumpy-ride",
-   "k": "일본 엔화는 2027년에 마침내 반등할 수 있지만, 미 달러화로 인해 그 과정이 순탄치 않을 수 있습니다."
+   "t": "Rich Chinese expected to increase their investment in overseas assets: report",
+   "u": "https://www.scmp.com/business/money/money-news/article/3379772/rich-chinese-expected-increase-their-investment-overseas-assets-report",
+   "k": "중국 부유층, 해외 자산 투자 확대 전망: 보고서"
   },
   {
    "s": "Economic Times",
@@ -144,9 +138,36 @@
    "t": "Trump raises US auto tariffs on Canada in trade war escalation",
    "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
    "k": "트럼프 대통령, 무역 전쟁 격화 속 캐나다산 자동차에 대한 미국 관세 인상"
+  },
+  {
+   "s": "DW",
+   "t": "ECB raises interest rates again amid Iran war energy inflation",
+   "u": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-bus-2091-rdf",
+   "k": "이란 전쟁으로 인한 에너지 인플레이션 속에서 유럽중앙은행(ECB)이 다시 금리를 인상하다"
   }
  ],
  "metals": [
+  {
+   "s": "NewsCord",
+   "t": "Trump's 15% Copper Tariff Takes Effect as Chile Seeks Talks: 43 outlets compared",
+   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmh0V2pNMkRBZXo1bGpTblY3QUdzV3k3RWRCVUJ3Z29WOWxoZndvNndyZ3JRZ3U1V3dlQ1pZSkI2YzZIbmZLNVhSYUttZzJsM3VHRHd2a2pXeFdtdEJ0WFpkNHE1WG1hdWNyWkc5MjB2bDlDREhNU2N3aDJ6VllhSmxtRE4zdXc3QVlPMnpVRGJ1QnU2anJzWVdmdHRoUXYwT3RfQk1sejM2SjJMbTRWZmZnNVVBTHJvT2plcmszM1Q1SmF2YUVUUHFUTQ?oc=5",
+   "k": "칠레가 협상을 모색하는 가운데 트럼프의 15% 구리 관세가 발효: 43개 매체 비교",
+   "d": "2027-01-02"
+  },
+  {
+   "s": "Yahoo Finance",
+   "t": "Which ETFs Give You Hudbay After Copper Tariff News?",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbW5GUEhYUjNyOGVnUG5IQ0s0WW5jamppSlllQTdFck5zX2xhenZBdzZvdzg1a29HUExRS2pMaTBHXzRIcWZzaERObDJKZHh6NXdGQXVnZFFPWWRCWVVtUnNtT3VXS01PN3llWm8xNEljcDdaZmVyMFVVQW1GNDUyVU5aLUJZbGtwOEkzVWNNUnJEdDRKVUV5aVdlTQ?oc=5",
+   "k": "구리 관세 소식 이후 허드베이를 제공하는 ETF는 무엇인가요?",
+   "d": "2027-01-02"
+  },
+  {
+   "s": "KEYE",
+   "t": "Copper tariff begins today; builders watch for rising material costs",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNHg3UE1KTzA5NTFkelYzT2xzNmFaOTBNOV9RNk82WVBJVXFlbE5ibFFDMFF1YzVPaGR2Z3ZHRGtLczVzMnRuWkdjZ0Y0ejVsaDlxX2MxRUNUcHUtR3hxYWlvSDN3cnFldGdzSEJ3TDJiSmJucVNkczRxdWJza0RXeTE1NjNxOEN3b1hQMWR0dy1mNHg2bnktdGhhTENxd2xlRHc?oc=5",
+   "k": "오늘부터 구리 관세 부과 시작, 건설업체들 자재 비용 상승 주시",
+   "d": "2027-01-02"
+  },
   {
    "s": "Investing.com",
    "t": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
@@ -155,25 +176,18 @@
    "d": "2027-01-02"
   },
   {
-   "s": "The Globe and Mail",
+   "s": "Goa Chronicle",
+   "t": "US imposes 15% tariff on refined copper imports",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tS1o5M2hLYjE0Ukl3a2hHMUZkbV9UVTJfbWZxdGhESFR0QkM4RnRzLUVyeE9zVkU0Ui13V1RaalB1SVBEbGc1VzBMNGxBS3lsQ3Vrdzlka3cyQzB2SDFTVWNMZURJUWdhNk1hLXlybmNnbFZTM3hLbE81MXA?oc=5",
+   "k": "미국, 정제 구리 수입에 15% 관세 부과",
+   "d": "2027-01-02"
+  },
+  {
+   "s": "Yahoo Finance",
    "t": "Trump’s Accounts Bought Freeport 4 Times Before the Copper Tariff",
-   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMzB0UzNHZ294WVY5VjNSd21KRnNkUXZJZE5SQVhobUJYZFFFaVZWbTE4Z3ZBSDNmRDUwZjkzMndPQzkzaVBwQ25WYWd2Q0wtUHdtMnJISF8zWEgxQlNFM05LejYxeVV1eE9GY1hodUswV21Qa0ZHX3RJUXZyaVN2RlJjcXBPNzhVMzdaQ3NXWUw2eE1Da0p5V1JGal93LTZyUkJ3LW1FMEVWU2ZMZVBWVVY1ZFlsWnkxYVNYSXFZQ1hpS2ZkWGpGaC1GakVyRFFSNm9ob253MlZoRXRwZnVZRjFR?oc=5",
-   "k": "트럼프의 계좌가 구리 관세 부과 전에 프리포트를 4번 매수함",
-   "d": "2027-01-02"
-  },
-  {
-   "s": "GoldSilver",
-   "t": "The New U.S. Copper Tariff Starts Today. Why Silver Investors Are Watching",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMW9iSm5lcW5xSkFCenNwTE1jYllXbnkxWmRCa1RMWEtVbkdUTHF3RFZET3hzU3JUbV9oeUlWNEJVWDktc0UybVJFakNfeWhXSE1vUHNpZU1VZjFia2ZJbzRKVmNPWGJZOHQ3SmVsVERxUWp0a2kxelFwajF6LXBJMS1Gc09YcE5U?oc=5",
-   "k": "오늘부터 새로운 미국 구리 관세가 시행됩니다. 은 투자자들이 주목하는 이유",
-   "d": "2027-01-02"
-  },
-  {
-   "s": "The Maltese Herald",
-   "t": "Trump ends the year with new tariffs on copper pushing up price by 10%",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWGJqcWVTTnhaYkplQ0ltRHlLTTdyYkNhSGJzU0MxNU5WUkhxU3ZkZ1hPY0hrZ0ozYmJFQlpCdDZBTGZ2cGZGN0pNTS1SN2g5elhMVXppVXh1UjVPYU9fR25NWUZ6d3N3UGY4bEMzS3k0UWUzenJwTmx0YV84TUd3TUxDX0JnT2w3TW04bUphVjFCWkZEa0VHYnQxakhfTngtZF9TbjVtN1lrLXFxUW5V?oc=5",
-   "k": "트럼프 대통령, 구리에 대한 새로운 관세 부과로 연말을 맞이하며 구리 가격 10% 상승",
-   "d": "2027-01-02"
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNjVzSVBfWVo1WVUya3dPMFJTZGdzUlNzb2hKOHVrcVkxYjJsSDA2ZkVoNVJIeFIzOUdmZDkwbWhZQWpydUFUZEFKMnl1R21XTVMwSDBpZ1JjWHF1dTI4bWt0ME9TSkRXcVh1TWN3MDQxalpkM3ZzOFVrd0s1elhGWEtrbEIyN1FmY29ERmpnNDVoRFZHZTdFVktUeHd1QQ?oc=5",
+   "k": "트럼프의 계좌가 구리 관세 부과 전에 프리포트를 4번 매수",
+   "d": "2027-01-01"
   },
   {
    "s": "teesdurhampost.co.uk",
@@ -201,20 +215,6 @@
    "t": "Louisiana Scrap Metal Recycling Expands Operations",
    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa2QwUmdWaG80S3NnZ3pSekFaU1duYnNKY0hCZWVPLXRsTGVvZEtlQWtTaUx6Sk9OT0J4RF8xYWZJXy05SGJlXzVVNl81aGRmbjJxLUtGT1NBRGJwTy1pNU1fOFNYdFNrM3pVQ051TDduOTBicEpjOFFsdmNyUUJEczExX3VCeERaTVdGZWNn?oc=5",
    "k": "루이지애나주 고철 재활용 업체, 사업 확장",
-   "d": "2027-01-01"
-  },
-  {
-   "s": "The Globe and Mail",
-   "t": "Copper Is Next. Here’s What Tariffs Did to Steel and Aluminum Stocks",
-   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTkVKQUdPSjdJN1VmQkRESlpUX3o2TGRaN3NoYUpLdGdBZE96WlJKQ05yWThldloydkppamx3QVVTNFF1UGNJS3lQdGFDZHF0RWExQ2ZsMDB5eWhxX3h3VkVKY0FMczlYU3FOVDlCYzRPSzA0RUFZVWdVekw0RG9zZFJ0MzFSTDk5QlY5b2h2azdMQTN2cGRUN1hUeGNrU1U5anBrdHlEeEJuM0NTRHhJU0dJc2hfWW9ydjNYVUpPdnUwMnlMamllQjlSVUFyR3pyOXZqNW9EZE1DZlV6WmJxRTRMRlNSdw?oc=5",
-   "k": "다음은 구리입니다. 관세가 철강 및 알루미늄 주식에 미친 영향은 다음과 같습니다.",
-   "d": "2027-01-01"
-  },
-  {
-   "s": "WWMT",
-   "t": "Tons of electronics and Styrofoam saved from landfill in Kalamazoo recycling event",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVS1sWC1zS1ZiS2FzX0NuRnFoVFB0cmFVS0ZXYzVlYk83cTZKcTRvSnVDZUFVc3U2MmYzbGhSM0tIOGpybFNnVVk4bTVCNkdJU1lZNFV4NGp2VU9pbDIwazBQRmdIV05sMTVndjltV3dHbUlIWHhVSFdXOGxNS0VVVEVjM2dmWDc4WEpoZEdESjByNmRlazNnNGV0bjRnZy1laVdIaWZMaVNBZVJ0N251Z1BXaVlXVVQ5?oc=5",
-   "k": "칼라마주 재활용 행사에서 매립지에서 구해낸 수많은 전자제품과 스티로폼",
    "d": "2027-01-01"
   }
  ]
